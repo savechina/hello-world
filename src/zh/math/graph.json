@@ -1,0 +1,327 @@
+{
+  "path": "math",
+  "lang": "zh",
+  "updated": "2026-12-20",
+  "nodes": [
+    {
+      "id": "probability-foundations",
+      "type": "concept",
+      "label": "概率基础：用频率理解不确定",
+      "chapter": "01-probability-intuition.md"
+    },
+    {
+      "id": "explain-gamblers-fallacy",
+      "type": "assessment_point",
+      "label": "解释赌徒谬误",
+      "chapter": "01-probability-intuition.md",
+      "criteria": "能用自己的话解释独立事件为什么不补偿，并给出一个反例"
+    },
+    {
+      "id": "probabilistic-thinking",
+      "type": "mental_model",
+      "label": "概率思维",
+      "chapter": "01-probability-intuition.md",
+      "description": "把不确定性写成分布，而不是一个确定答案"
+    },
+    {
+      "id": "descriptive-statistics",
+      "type": "concept",
+      "label": "描述统计：平均数与离散程度",
+      "chapter": "02-statistics-judgment.md"
+    },
+    {
+      "id": "base-rates",
+      "type": "concept",
+      "label": "基础比率",
+      "chapter": "02-statistics-judgment.md"
+    },
+    {
+      "id": "interpret-spread",
+      "type": "assessment_point",
+      "label": "解释离散程度",
+      "chapter": "02-statistics-judgment.md",
+      "criteria": "能举例说明同一平均数为何可能对应完全不同的风险"
+    },
+    {
+      "id": "spot-base-rate-error",
+      "type": "assessment_point",
+      "label": "识别基础比率错误",
+      "chapter": "02-statistics-judgment.md",
+      "criteria": "能在生活判断中指出被忽略的基础比率，并说明修正方向"
+    },
+    {
+      "id": "exponential-growth",
+      "type": "concept",
+      "label": "指数增长",
+      "chapter": "03-exponential-growth.md"
+    },
+    {
+      "id": "compare-linear-exponential",
+      "type": "assessment_point",
+      "label": "比较线性与指数增长",
+      "chapter": "03-exponential-growth.md",
+      "criteria": "能用具体数值说明指数增长何时超过线性增长"
+    },
+    {
+      "id": "compounding",
+      "type": "mental_model",
+      "label": "复利与累积",
+      "chapter": "03-exponential-growth.md",
+      "description": "小的持续变化经过重复作用会带来非线性结果"
+    },
+    {
+      "id": "logarithms",
+      "type": "concept",
+      "label": "对数：指数的逆运算",
+      "chapter": "04-logarithms.md"
+    },
+    {
+      "id": "invert-exponential-with-log",
+      "type": "assessment_point",
+      "label": "用对数反推指数",
+      "chapter": "04-logarithms.md",
+      "criteria": "能从增长倍数反推出需要的时间或次数"
+    },
+    {
+      "id": "scale-thinking",
+      "type": "mental_model",
+      "label": "尺度思维",
+      "chapter": "04-logarithms.md",
+      "description": "在数量级之间移动，比较相对变化而不是只看绝对值"
+    },
+    {
+      "id": "similar-triangles-proportion",
+      "type": "concept",
+      "label": "相似三角形与比例",
+      "chapter": "05-similar-triangles.md"
+    },
+    {
+      "id": "measure-with-similar-triangles",
+      "type": "assessment_point",
+      "label": "用相似三角形测高",
+      "chapter": "05-similar-triangles.md",
+      "criteria": "能把同一时刻的影子、杆高和塔高写成比例式，并说明对应关系"
+    },
+    {
+      "id": "pythagorean-distance",
+      "type": "concept",
+      "label": "勾股定理：直角三角形的边长关系",
+      "chapter": "06-pythagorean-theorem.md"
+    },
+    {
+      "id": "acute-angle-ratios",
+      "type": "concept",
+      "label": "锐角三角函数：角决定边比",
+      "chapter": "06-pythagorean-theorem.md"
+    },
+    {
+      "id": "use-pythagorean-theorem",
+      "type": "assessment_point",
+      "label": "用勾股定理算距离",
+      "chapter": "06-pythagorean-theorem.md",
+      "criteria": "能把现实中的对角线或梯子问题转成直角三角形，并判断何时该用逆定理"
+    },
+    {
+      "id": "circles-pi-arc-sector",
+      "type": "concept",
+      "label": "圆：圆周率、弧长与扇形",
+      "chapter": "07-circles.md"
+    },
+    {
+      "id": "explain-circle-relationships",
+      "type": "assessment_point",
+      "label": "解释圆的关系",
+      "chapter": "07-circles.md",
+      "criteria": "能说明半径、弦心距、半弦的关系，并区分弧长与弦长"
+    },
+    {
+      "id": "rotation-projection",
+      "type": "concept",
+      "label": "旋转与投影：转着看世界",
+      "chapter": "08-rotation-projection.md"
+    },
+    {
+      "id": "identify-rotations-and-views",
+      "type": "assessment_point",
+      "label": "识别旋转与三视图",
+      "chapter": "08-rotation-projection.md",
+      "criteria": "能说出旋转中心、方向与角度；能按长对正、高平齐、宽相等读写三视图"
+    },
+    {
+      "id": "deductive-logic",
+      "type": "concept",
+      "label": "演绎逻辑",
+      "chapter": "09-logic-argumentation.md"
+    },
+    {
+      "id": "proof-and-counterexample",
+      "type": "concept",
+      "label": "证明与反例",
+      "chapter": "09-logic-argumentation.md"
+    },
+    {
+      "id": "evaluate-argument",
+      "type": "assessment_point",
+      "label": "评估论证",
+      "chapter": "09-logic-argumentation.md",
+      "criteria": "能区分前提与结论，并说明推理是否有效"
+    },
+    {
+      "id": "build-counterexample",
+      "type": "assessment_point",
+      "label": "构造反例",
+      "chapter": "09-logic-argumentation.md",
+      "criteria": "能针对一个全称命题构造有效反例"
+    },
+    {
+      "id": "first-principles",
+      "type": "mental_model",
+      "label": "第一性原理",
+      "chapter": "09-logic-argumentation.md",
+      "description": "回到定义与约束，再重建结论"
+    },
+    {
+      "id": "inversion",
+      "type": "mental_model",
+      "label": "逆向思考",
+      "chapter": "09-logic-argumentation.md",
+      "description": "从相反方向或失败条件出发检验论证"
+    },
+    {
+      "id": "quadratic-families",
+      "type": "concept",
+      "label": "二次：根式、方程与抛物线",
+      "chapter": "10-quadratic-families.md"
+    },
+    {
+      "id": "solve-and-model-quadratics",
+      "type": "assessment_point",
+      "label": "解二次关系并建模",
+      "chapter": "10-quadratic-families.md",
+      "criteria": "能用判别式判断根的情况，并说明抛物线顶点与方程根的联系"
+    },
+    {
+      "id": "functions-as-models",
+      "type": "concept",
+      "label": "函数作为模型",
+      "chapter": "11-functions-modeling.md"
+    },
+    {
+      "id": "state-domain-assumptions",
+      "type": "assessment_point",
+      "label": "说明定义域与假设",
+      "chapter": "11-functions-modeling.md",
+      "criteria": "能指出一个函数模型适用的输入范围与关键假设"
+    },
+    {
+      "id": "map-is-not-territory",
+      "type": "mental_model",
+      "label": "地图不是疆域",
+      "chapter": "11-functions-modeling.md",
+      "description": "模型只保留对目标有用的关系，不能代替现实本身"
+    },
+    {
+      "id": "inverse-variation",
+      "type": "concept",
+      "label": "反比例函数：积不变的变化",
+      "chapter": "11-functions-modeling.md"
+    },
+    {
+      "id": "derivative-rate-of-change",
+      "type": "concept",
+      "label": "导数：瞬时变化率",
+      "chapter": "12-calculus-rates.md"
+    },
+    {
+      "id": "explain-derivative",
+      "type": "assessment_point",
+      "label": "解释导数",
+      "chapter": "12-calculus-rates.md",
+      "criteria": "能结合图像说明导数如何描述某一点的瞬时变化"
+    },
+    {
+      "id": "marginal-thinking",
+      "type": "mental_model",
+      "label": "边际思维",
+      "chapter": "13-calculus-accumulation.md",
+      "description": "关注再增加一单位会带来多少变化"
+    },
+    {
+      "id": "integral-accumulation",
+      "type": "concept",
+      "label": "积分：累积与面积",
+      "chapter": "13-calculus-accumulation.md"
+    },
+    {
+      "id": "connect-rate-and-area",
+      "type": "assessment_point",
+      "label": "连接变化率与累积量",
+      "chapter": "13-calculus-accumulation.md",
+      "criteria": "能说明为什么面积可以表示累积，并联系导数与积分"
+    },
+    {
+      "id": "math-worldview-synthesis",
+      "type": "concept",
+      "label": "数学世界观整合",
+      "chapter": "14-comprehensive-self-check.md"
+    },
+    {
+      "id": "math-path-mastery",
+      "type": "assessment_point",
+      "label": "数学路径综合掌握",
+      "chapter": "14-comprehensive-self-check.md",
+      "criteria": "能不用套公式，重新解释概率、增长、逻辑、函数与微积分的核心直觉"
+    }
+  ],
+  "edges": [
+    {"source": "probability-foundations", "target": "descriptive-statistics", "type": "prerequisite"},
+    {"source": "probability-foundations", "target": "base-rates", "type": "related"},
+    {"source": "descriptive-statistics", "target": "base-rates", "type": "related"},
+    {"source": "descriptive-statistics", "target": "exponential-growth", "type": "prerequisite"},
+    {"source": "exponential-growth", "target": "logarithms", "type": "prerequisite"},
+    {"source": "deductive-logic", "target": "proof-and-counterexample", "type": "related"},
+    {"source": "functions-as-models", "target": "derivative-rate-of-change", "type": "prerequisite"},
+    {"source": "derivative-rate-of-change", "target": "integral-accumulation", "type": "prerequisite"},
+    {"source": "integral-accumulation", "target": "math-worldview-synthesis", "type": "prerequisite"},
+    {"source": "probability-foundations", "target": "probabilistic-thinking", "type": "related"},
+    {"source": "descriptive-statistics", "target": "probabilistic-thinking", "type": "related"},
+    {"source": "exponential-growth", "target": "compounding", "type": "related"},
+    {"source": "logarithms", "target": "scale-thinking", "type": "related"},
+    {"source": "deductive-logic", "target": "first-principles", "type": "related"},
+    {"source": "proof-and-counterexample", "target": "inversion", "type": "related"},
+    {"source": "functions-as-models", "target": "map-is-not-territory", "type": "related"},
+    {"source": "derivative-rate-of-change", "target": "marginal-thinking", "type": "related"},
+    {"source": "integral-accumulation", "target": "compounding", "type": "related"},
+    {"source": "probability-foundations", "target": "explain-gamblers-fallacy", "type": "related"},
+    {"source": "descriptive-statistics", "target": "interpret-spread", "type": "related"},
+    {"source": "base-rates", "target": "spot-base-rate-error", "type": "related"},
+    {"source": "exponential-growth", "target": "compare-linear-exponential", "type": "related"},
+    {"source": "logarithms", "target": "invert-exponential-with-log", "type": "related"},
+    {"source": "deductive-logic", "target": "evaluate-argument", "type": "related"},
+    {"source": "proof-and-counterexample", "target": "build-counterexample", "type": "related"},
+    {"source": "functions-as-models", "target": "state-domain-assumptions", "type": "related"},
+    {"source": "derivative-rate-of-change", "target": "explain-derivative", "type": "related"},
+    {"source": "integral-accumulation", "target": "connect-rate-and-area", "type": "related"},
+    {"source": "math-worldview-synthesis", "target": "math-path-mastery", "type": "related"},
+    {"source": "logarithms", "target": "similar-triangles-proportion", "type": "prerequisite"},
+    {"source": "similar-triangles-proportion", "target": "pythagorean-distance", "type": "prerequisite"},
+    {"source": "pythagorean-distance", "target": "circles-pi-arc-sector", "type": "prerequisite"},
+    {"source": "circles-pi-arc-sector", "target": "rotation-projection", "type": "prerequisite"},
+    {"source": "rotation-projection", "target": "deductive-logic", "type": "prerequisite"},
+    {"source": "proof-and-counterexample", "target": "quadratic-families", "type": "prerequisite"},
+    {"source": "quadratic-families", "target": "functions-as-models", "type": "prerequisite"},
+    {"source": "similar-triangles-proportion", "target": "measure-with-similar-triangles", "type": "related"},
+    {"source": "similar-triangles-proportion", "target": "scale-thinking", "type": "related"},
+    {"source": "similar-triangles-proportion", "target": "first-principles", "type": "related"},
+    {"source": "pythagorean-distance", "target": "use-pythagorean-theorem", "type": "related"},
+    {"source": "pythagorean-distance", "target": "first-principles", "type": "related"},
+    {"source": "circles-pi-arc-sector", "target": "explain-circle-relationships", "type": "related"},
+    {"source": "circles-pi-arc-sector", "target": "compounding", "type": "related"},
+    {"source": "circles-pi-arc-sector", "target": "integral-accumulation", "type": "related"},
+    {"source": "rotation-projection", "target": "identify-rotations-and-views", "type": "related"},
+    {"source": "rotation-projection", "target": "inversion", "type": "related"},
+    {"source": "quadratic-families", "target": "solve-and-model-quadratics", "type": "related"},
+    {"source": "quadratic-families", "target": "compounding", "type": "related"},
+    {"source": "functions-as-models", "target": "inverse-variation", "type": "related"}
+  ]
+}

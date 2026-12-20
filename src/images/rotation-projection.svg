@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">旋转与三视图：换角度看物体</title>
+  <desc id="desc">左图：一个箭头绕旋转中心转过旋转角得到新位置；右图：L 形块的正面、上面、侧面三视图，标注长对正、高平齐、宽相等。</desc>
+  <rect width="720" height="420" fill="#ffffff"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2937">旋转与三视图：换角度看物体</text>
+  <line x1="360" y1="65" x2="360" y2="375" stroke="#e5e7eb" stroke-width="1.5"/>
+  <defs>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <text x="165" y="78" font-size="15" font-weight="700" fill="#1f2937">旋转</text>
+    <text x="505" y="78" font-size="15" font-weight="700" fill="#1f2937">三视图</text>
+  </g>
+  <line x1="160" y1="250" x2="280" y2="250" stroke="#6b7280" stroke-width="3" marker-end="url(#ar)"/>
+  <line x1="160" y1="250" x2="220" y2="146" stroke="#2563eb" stroke-width="3" marker-end="url(#ar)"/>
+  <path d="M 280 250 A 120 120 0 0 0 220 146" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M 200 250 A 40 40 0 0 0 180 215" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="160" cy="250" r="4" fill="#1f2937"/>
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">
+    <text x="160" y="285" text-anchor="middle" fill="#1f2937">旋转中心</text>
+    <text x="225" y="270" text-anchor="middle" fill="#6b7280">原来的位置</text>
+    <text x="232" y="125" fill="#2563eb">旋转后</text>
+    <text x="204" y="230" fill="#dc2626">θ</text>
+    <text x="268" y="178" fill="#dc2626">旋转角 θ</text>
+  </g>
+  <g stroke="#374151" stroke-width="2" fill="#f3f4f6">
+    <polygon points="395,100 450,100 450,155 505,155 505,210 395,210"/>
+    <rect x="395" y="250" width="110" height="60"/>
+    <rect x="555" y="100" width="60" height="110"/>
+  </g>
+  <line x1="450" y1="250" x2="450" y2="310" stroke="#374151" stroke-width="2"/>
+  <line x1="555" y1="155" x2="615" y2="155" stroke="#374151" stroke-width="2"/>
+  <g stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
+    <line x1="395" y1="210" x2="395" y2="250"/>
+    <line x1="505" y1="210" x2="505" y2="250"/>
+    <line x1="505" y1="100" x2="555" y2="100"/>
+    <line x1="505" y1="210" x2="555" y2="210"/>
+    <path d="M 505 310 L 540 310 L 540 160 L 555 160"/>
+  </g>
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">
+    <text x="450" y="90">正面</text>
+    <text x="450" y="330">上面</text>
+    <text x="585" y="90">侧面</text>
+    <text x="450" y="234" font-size="12" fill="#6b7280">长对正</text>
+    <text x="530" y="160" font-size="12" fill="#6b7280">高平齐</text>
+    <text x="540" y="335" font-size="12" fill="#6b7280">宽相等</text>
+    <text x="360" y="405" font-size="13" fill="#6b7280">旋转与三视图：转着看全一个物体</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+[book]
+authors = ["RenYan Wei"]
+language = "zh-CN"
+text-direction = "ltr"
+src = "src"
+title = "Hello World - 通识知识手册"
+description = "Hello World 是一套基于认知科学原理的通识知识手册：从数学直觉出发，建立可溯源、可复习、可迁移的世界观。"
+
+[output.html]
+default-theme = "light"
+site-url = "/hello-world/"
+git-repository-url = "https://github.com/savechina/hello-world"
+git-repository-icon = "fab-github"
+additional-js = ["assets/js/lang-switch.js", "assets/js/mermaid-init.js", "./theme/pagetoc.js"]
+additional-css = ["assets/css/lang-switch.css", "assets/css/katex.min.css", "assets/css/reader-theme.css", "./theme/pagetoc.css"]
+no-section-label = true
+
+[preprocessor.frontmatter]
+before = ["mathpunc", "mermaid"]
+command = "python3 scripts/mdbook_frontmatter.py"
+
+[preprocessor.mathpunc]
+before = ["katex"]
+command = "python3 scripts/mathpunc_compat.py"
+
+[preprocessor.katex]
+after = ["links"]
+no-css = true
+throw-on-error = true
+
+[preprocessor.mermaid]
+before = ["mathpunc"]
+command = "mdbook-mermaid"

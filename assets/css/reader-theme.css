@@ -1,0 +1,316 @@
+:root {
+  --reader-body-font: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", Georgia, "Times New Roman", serif;
+  --reader-heading-font: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --reader-code-font: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  --reader-radius: 10px;
+  --reader-accent: var(--links);
+  --reader-accent-wash: var(--quote-bg);
+  --reader-accent-border: var(--quote-border);
+  --reader-quiet: var(--sidebar-non-existant);
+  --reader-visited: var(--sidebar-fg);
+}
+
+.light,
+html:not(.js) {
+  --bg: #fbf7ef;
+  --fg: #2c2823;
+  --sidebar-bg: #f4ede1;
+  --sidebar-fg: #5a5146;
+  --sidebar-non-existant: #8f8376;
+  --sidebar-active: #a14624;
+  --sidebar-spacer: #e4d9c8;
+  --links: #9a3e20;
+  --inline-code-color: #8f3d20;
+  --quote-bg: #f6efe3;
+  --quote-border: #dcc5a8;
+  --table-border-color: #e3d8c6;
+  --table-header-bg: #efe5d5;
+  --table-alternate-bg: #f8f3ea;
+  --searchbar-bg: #fffdf8;
+  --searchbar-border-color: #d8cbb7;
+  --searchbar-fg: #2c2823;
+  --reader-accent: #9a3e20;
+  --reader-accent-wash: #f7ebde;
+  --reader-accent-border: #e5c7ae;
+  --reader-quiet: #6d6257;
+  --reader-visited: #745d4f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#mdbook-content {
+  font-family: var(--reader-body-font);
+  font-size: 18px;
+  line-height: 1.95;
+  color: var(--fg);
+}
+
+#mdbook-content main {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+#mdbook-content p {
+  margin: 1.1em 0;
+  line-height: 1.9;
+}
+
+#mdbook-content li {
+  margin: 0.35em 0;
+  line-height: 1.8;
+}
+
+#mdbook-content h1,
+#mdbook-content h2,
+#mdbook-content h3,
+#mdbook-content h4 {
+  font-family: var(--reader-heading-font);
+  color: var(--fg);
+  letter-spacing: 0.01em;
+}
+
+#mdbook-content h1 {
+  margin: 0.2em 0 1.35em;
+  padding-bottom: 0.55em;
+  border-bottom: 2px solid var(--reader-accent-border);
+  font-size: clamp(2rem, 4vw, 2.65rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+#mdbook-content h2 {
+  margin-top: 2.4em;
+  margin-bottom: 0.85em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--table-border-color);
+  font-size: 1.45rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+#mdbook-content h3 {
+  margin-top: 1.9em;
+  margin-bottom: 0.65em;
+  font-size: 1.16rem;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+#mdbook-content h4 {
+  margin-top: 1.6em;
+  margin-bottom: 0.55em;
+  font-size: 1.03rem;
+  font-weight: 600;
+}
+
+#mdbook-content h2[id="开篇"],
+#mdbook-content h2[id="仁言曰"] {
+  color: var(--reader-accent);
+  border-bottom-color: transparent;
+}
+
+#mdbook-content h2[id="开篇"] + p {
+  margin-top: 1.15em;
+  padding: 0.25rem 0 0.25rem 1.1rem;
+  border-left: 4px solid var(--reader-accent);
+  font-size: 1.08em;
+  line-height: 1.9;
+}
+
+#mdbook-content h2[id="仁言曰"] + p {
+  margin: 1em 0 1.5em;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--reader-accent-border);
+  border-left: 5px solid var(--reader-accent);
+  border-radius: var(--reader-radius);
+  background: var(--reader-accent-wash);
+  color: var(--fg);
+  font-size: 1.03em;
+  line-height: 1.85;
+}
+
+#mdbook-content a {
+  color: var(--links);
+  text-underline-offset: 0.18em;
+}
+
+#mdbook-content a:visited {
+  color: var(--reader-visited);
+}
+
+#mdbook-content a:hover {
+  text-decoration: underline;
+}
+
+#mdbook-content blockquote {
+  margin: 1.35em 0;
+  padding: 0.8rem 1.05rem;
+  border-left: 4px solid var(--quote-border);
+  border-radius: 0 8px 8px 0;
+  background: var(--quote-bg);
+  color: var(--fg);
+}
+
+#mdbook-content blockquote p {
+  margin: 0;
+}
+
+#mdbook-content details {
+  margin: 1.2em 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--table-border-color);
+  border-radius: var(--reader-radius);
+  background: var(--quote-bg);
+}
+
+#mdbook-content summary {
+  cursor: pointer;
+  color: var(--reader-accent);
+  font-weight: 600;
+}
+
+#mdbook-content details[open] summary {
+  margin-bottom: 0.65rem;
+}
+
+#mdbook-content code {
+  font-family: var(--reader-code-font);
+  color: var(--inline-code-color);
+}
+
+#mdbook-content pre {
+  border-radius: 8px;
+}
+
+#mdbook-content .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+#mdbook-content .table-wrapper {
+  overflow-x: auto;
+  margin: 1.35em 0;
+}
+
+#mdbook-content table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--table-border-color);
+  font-size: 0.95em;
+}
+
+#mdbook-content th,
+#mdbook-content td {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--table-border-color);
+  text-align: left;
+  vertical-align: top;
+}
+
+#mdbook-content th {
+  background: var(--table-header-bg);
+  font-weight: 600;
+}
+
+#mdbook-content tr:nth-child(even) {
+  background: var(--table-alternate-bg);
+}
+
+#mdbook-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.4em auto;
+  border-radius: 8px;
+}
+
+#mdbook-content .mermaid {
+  margin: 1.5em 0;
+  text-align: center;
+}
+
+#mdbook-content hr {
+  margin: 2.2em 0;
+  border: 0;
+  border-top: 1px solid var(--table-border-color);
+}
+
+#mdbook-content a:focus-visible,
+#mdbook-content summary:focus-visible,
+#mdbook-content button:focus-visible,
+#mdbook-sidebar a:focus-visible {
+  outline: 3px solid var(--reader-accent);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+::selection {
+  background: var(--reader-accent-wash);
+  color: var(--fg);
+}
+
+#mdbook-sidebar,
+.sidebar {
+  background: var(--sidebar-bg);
+}
+
+#mdbook-sidebar .chapter-item a,
+#sidebar .chapter-item a {
+  color: var(--sidebar-fg);
+}
+
+#mdbook-sidebar .chapter-item a.active,
+#sidebar .chapter-item a.active {
+  color: var(--sidebar-active);
+}
+
+#mdbook-menu-bar,
+.menu-bar {
+  background: var(--bg);
+  border-bottom: 1px solid var(--table-border-color);
+  box-shadow: none;
+}
+
+@media (max-width: 700px) {
+  #mdbook-content {
+    font-size: 17px;
+    line-height: 1.9;
+  }
+
+  #mdbook-content h1 {
+    font-size: 1.85rem;
+  }
+
+  #mdbook-content h2 {
+    margin-top: 2em;
+    font-size: 1.3rem;
+  }
+
+  #mdbook-content h2[id="开篇"] + p,
+  #mdbook-content h2[id="仁言曰"] + p {
+    padding-right: 0.85rem;
+    padding-left: 0.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  #mdbook-content {
+    max-width: none;
+    font-size: 11pt;
+  }
+
+  #mdbook-content h1,
+  #mdbook-content h2,
+  #mdbook-content h3 {
+    break-after: avoid;
+  }
+}

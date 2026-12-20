@@ -1,0 +1,71 @@
+name: Build and Publish Book
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Install mdBook and preprocessors
+        run: |
+          cargo install mdbook --version 0.5.4 --locked
+          cargo install mdbook-katex --version 0.10.0 --locked
+          cargo install mdbook-mermaid --version 0.17.1 --locked
+          cargo install mdbook-mathpunc --version 0.2.0 --locked
+      - name: Install validation dependencies
+        run: python3 -m pip install pyyaml==6.0.3 "jsonschema>=4.20,<5"
+      - name: Build book
+        run: mdbook build
+      - name: Normalize canonical and Open Graph URLs
+        run: python3 scripts/fix_book_urls.py
+      - name: Validate Chinese math slice
+        run: python3 scripts/validate_book.py
+      - name: Run validator tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Configure GitHub Pages
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: book
+      - name: Upload downloadable book artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: hello-world-book
+          path: book
+
+  deploy:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
