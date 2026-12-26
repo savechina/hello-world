@@ -20,6 +20,16 @@ class ValidatorTests(unittest.TestCase):
             REPO_ROOT / "docs" / "specs" / "001-general-knowledge" / "contracts",
             self.root / "docs" / "specs" / "001-general-knowledge" / "contracts",
         )
+        for rel in (
+            "AGENTS.md",
+            "docs/style-guide.md",
+            "docs/specs/001-general-knowledge/spec.md",
+            "docs/specs/001-general-knowledge/quickstart.md",
+            "docs/specs/001-general-knowledge/tasks.md",
+        ):
+            target = self.root / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(REPO_ROOT / rel, target)
         shutil.copytree(REPO_ROOT / "assets", self.root / "assets")
         shutil.copytree(REPO_ROOT / "theme", self.root / "theme")
         book_dir = self.root / "book"
@@ -38,17 +48,39 @@ class ValidatorTests(unittest.TestCase):
         (book_dir / "index.html").write_text(
             '<!doctype html><html><head>'
             '<link rel="stylesheet" href="assets/css/reader-theme-0123456789abcdef.css">'
+            '<link rel="stylesheet" href="assets/css/lang-switch-0123456789abcdef.css">'
             '<link rel="stylesheet" href="theme/pagetoc-0123456789abcdef.css">'
             "</head><body><span class=\"katex\">x</span>"
+            '<script src="assets/js/language-nav-core-0123456789abcdef.js"></script>'
+            '<script src="assets/js/lang-switch-0123456789abcdef.js"></script>'
             '<script src="assets/js/mermaid-init.js"></script>'
             '<script src="theme/pagetoc-0123456789abcdef.js"></script></body></html>',
             encoding="utf-8",
         )
         (book_dir / "404.html").write_text(
-            '<!doctype html><html><head><base href="/hello-world/"></head>'
-            "<body>Not found</body></html>",
+            '<!doctype html><html><head><base href="/hello-world/">'
+            '<link rel="stylesheet" href="assets/css/lang-switch-0123456789abcdef.css">'
+            "</head><body>Not found"
+            '<script src="assets/js/language-nav-core-0123456789abcdef.js"></script>'
+            '<script src="assets/js/lang-switch-0123456789abcdef.js"></script></body></html>',
             encoding="utf-8",
         )
+        for lang, html_lang, og_locale in (
+            ("zh", "zh-CN", "zh_CN"),
+            ("en", "en", "en_US"),
+        ):
+            home = book_dir / lang / "introduction.html"
+            home.parent.mkdir(parents=True, exist_ok=True)
+            home.write_text(
+                f'<!doctype html><html lang="{html_lang}"><head>'
+                f'<meta property="og:locale" content="{og_locale}">'
+                '<link rel="stylesheet" href="../assets/css/lang-switch-0123456789abcdef.css">'
+                "</head><body>"
+                '<script src="../assets/js/language-nav-core-0123456789abcdef.js"></script>'
+                '<script src="../assets/js/lang-switch-0123456789abcdef.js"></script>'
+                "</body></html>",
+                encoding="utf-8",
+            )
 
     def tearDown(self):
         self.temp_dir.cleanup()
@@ -77,11 +109,20 @@ class ValidatorTests(unittest.TestCase):
         kept = [line for line in lines if marker not in line]
         path.write_text("".join(kept), encoding="utf-8")
 
-    def test_valid_slice_passes(self):
+    def remove_from_all_built_pages(self, pattern):
+        for page in (self.root / "book").rglob("*.html"):
+            text = page.read_text(encoding="utf-8")
+            page.write_text(re.sub(pattern, "", text), encoding="utf-8")
+
+    def test_valid_full_book_passes(self):
         result = self.run_validator()
         self.assertEqual(result.returncode, 0, msg=result.stderr)
-        self.assertIn("OK: Chinese math slice validated", result.stdout)
+        self.assertRegex(
+            result.stdout.strip().splitlines()[-1],
+            r"^OK — 0 errors, \d+ warnings \(advisory\)$",
+        )
         self.assertNotIn("prose-style warning", result.stderr)
+        self.assertNotIn("near-collision pair", result.stderr)
 
     def test_fragmented_prose_warns(self):
         path = self.chapter_path()
@@ -214,6 +255,34 @@ class ValidatorTests(unittest.TestCase):
         result = self.run_validator()
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("page TOC stylesheet is not linked in built HTML", result.stderr)
+
+    def test_language_nav_core_script_not_linked_in_built_html_fails(self):
+        self.remove_from_all_built_pages(
+            r'<script[^>]*language-nav-core[^>]*></script>'
+        )
+        result = self.run_validator()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn(
+            "built HTML does not link the language navigation core script",
+            result.stderr,
+        )
+
+    def test_language_nav_stylesheet_not_linked_in_built_html_fails(self):
+        self.remove_from_all_built_pages(
+            r'<link[^>]*lang-switch[^>]*>'
+        )
+        result = self.run_validator()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn(
+            "built HTML does not link the language navigation stylesheet",
+            result.stderr,
+        )
+
+    def test_missing_built_language_home_fails(self):
+        (self.root / "book" / "zh" / "introduction.html").unlink()
+        result = self.run_validator()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("missing built language home for 'zh'", result.stderr)
 
     def test_canonical_metadata_link_is_allowed(self):
         index = self.root / "book" / "index.html"
@@ -361,12 +430,12 @@ class ValidatorTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("missing discovery block", result.stderr)
 
-    def test_missing_anchor_line_warns(self):
+    def test_missing_anchor_line_fails(self):
         path = self.chapter_path("04-logarithms.md")
         self.remove_lines_containing(path, "重新走一遍")
         result = self.run_validator("--skip-html")
-        self.assertEqual(result.returncode, 0, msg=result.stderr)
-        self.assertIn("anchor line", result.stderr)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("no formula anchor line", result.stderr)
 
     def test_single_discovery_block_fails(self):
         path = self.chapter_path("04-logarithms.md")
@@ -408,6 +477,574 @@ class ValidatorTests(unittest.TestCase):
         result = self.run_validator("--skip-html")
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("plain knowledge content", result.stderr)
+
+    def test_missing_english_discovery_block_fails(self):
+        path = self.root / "src" / "en" / "math" / "01-probability-intuition.md"
+        self.remove_lines_containing(path, "Stop and Think")
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("missing discovery block", result.stderr)
+
+    def test_missing_cross_path_links_fails(self):
+        path = self.chapter_path("01-probability-intuition.md")
+        lines = path.read_text(encoding="utf-8").splitlines(keepends=True)
+        kept = [line for line in lines if "../" not in line]
+        path.write_text("".join(kept), encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("at least two chapters in different knowledge paths", result.stderr)
+
+    def test_about_hello_required_heading_fails(self):
+        path = self.root / "src" / "zh" / "about-hello.md"
+        path.write_text(path.read_text(encoding="utf-8").replace("## 使命", "## 目标", 1), encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("missing required H2 section '使命'", result.stderr)
+
+    def test_faq_feedback_link_fails(self):
+        path = self.root / "src" / "zh" / "faq.md"
+        path.write_text(
+            path.read_text(encoding="utf-8").replace("#feedback-form-placeholder", "#feedback"),
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("missing labeled feedback link", result.stderr)
+
+    def test_glossary_canonical_heading_fails(self):
+        path = self.root / "src" / "zh" / "glossary.md"
+        path.write_text(path.read_text(encoding="utf-8").replace("## 假说", "## 猜测", 1), encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("missing canonical term heading '假说'", result.stderr)
+
+    def test_stale_frontier_without_reviewed_at_fails(self):
+        path = self.root / "src" / "zh" / "math" / "frontier.md"
+        path.write_text(
+            re.sub(
+                r'as_of: "\d{4}-\d{2}-\d{2}"',
+                'as_of: "2020-01-01"',
+                path.read_text(encoding="utf-8"),
+                count=1,
+            ),
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("frontier as_of is older than 12 months", result.stderr)
+
+    def test_bilingual_parity_mismatch_fails(self):
+        path = self.root / "src" / "en" / "math" / "01-probability-intuition.md"
+        text = path.read_text(encoding="utf-8").replace("difficulty: foundational", "difficulty: advanced", 1)
+        path.write_text(text, encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("bilingual parity mismatch for 'difficulty'", result.stderr)
+
+    def test_path_mermaid_graph_mismatch_fails(self):
+        graph_path = self.root / "src" / "zh" / "math" / "graph.json"
+        graph = json.loads(graph_path.read_text(encoding="utf-8"))
+        graph["nodes"].append(
+            {
+                "id": "unlisted-node",
+                "type": "concept",
+                "label": "Unlisted Node",
+                "chapter": "01-probability-intuition.md",
+            }
+        )
+        graph_path.write_text(json.dumps(graph), encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("no rendered path-level Mermaid graph matches graph.json", result.stderr)
+
+    def test_english_fk_warning(self):
+        path = self.root / "src" / "en" / "math" / "01-probability-intuition.md"
+        complex_sentence = (
+            "\nProbability theory fundamentally necessitates extraordinarily sophisticated epistemological "
+            "considerations concerning indeterminate stochastic phenomena and counterintuitive statistical "
+            "regularities across exceptionally heterogeneous observational circumstances.\n"
+        )
+        path.write_text(
+            path.read_text(encoding="utf-8") + complex_sentence * 100,
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertIn("English Flesch-Kincaid grade", result.stderr)
+
+    def test_error_messages_include_file_line_and_fix_hint(self):
+        path = self.chapter_path("04-logarithms.md")
+        self.remove_lines_containing(path, "停下来想一想")
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 1, msg=result.stderr)
+        self.assertRegex(
+            result.stderr,
+            rf"{re.escape(str(path))}:\d+: missing discovery block",
+        )
+        self.assertIn("→ fix:", result.stderr)
+
+    def test_malformed_yaml_reports_file_line(self):
+        path = self.chapter_path()
+        text = path.read_text(encoding="utf-8").replace("title:", "title: [bad", 1)
+        path.write_text(text, encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 1, msg=result.stderr)
+        self.assertRegex(
+            result.stderr,
+            rf"{re.escape(str(path))}:3: invalid YAML frontmatter",
+        )
+        self.assertIn("→ fix:", result.stderr)
+
+    def test_success_verdict_reports_advisory_warning_count(self):
+        path = self.chapter_path()
+        fragmented = "\n".join(["这是很短的话。"] * 70)
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n" + fragmented + "\n",
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertRegex(
+            result.stdout.strip().splitlines()[-1],
+            r"^OK — 0 errors, [1-9]\d* warnings \(advisory\)$",
+        )
+
+    def test_failure_verdict_line(self):
+        path = self.chapter_path("04-logarithms.md")
+        self.remove_lines_containing(path, "停下来想一想")
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 1, msg=result.stderr)
+        self.assertRegex(
+            result.stderr.strip().splitlines()[-1],
+            r"^FAIL — \d+ errors, \d+ warnings$",
+        )
+        self.assertTrue(
+            all(
+                line.startswith(("ERROR: ", "WARN: ", "FAIL — "))
+                for line in result.stderr.splitlines()
+            ),
+            msg=result.stderr,
+        )
+
+    def test_help_documents_flags_and_exit_codes(self):
+        result = self.run_validator("--help")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        help_text = " ".join(result.stdout.split())
+        for flag in ("--root", "--book-dir", "--skip-html", "--verbose"):
+            self.assertIn(flag, help_text)
+        for marker in ("Exit codes:", "0 = ok", "1 = findings", "2 = crash"):
+            self.assertIn(marker, help_text)
+
+    def test_fix_book_urls_prefix_and_exit_codes(self):
+        script = REPO_ROOT / "scripts" / "fix_book_urls.py"
+        missing = subprocess.run(
+            [sys.executable, str(script), "--book-dir", str(self.root / "missing-book")],
+            text=True,
+            capture_output=True,
+            check=False,
+        )
+        self.assertEqual(missing.returncode, 1)
+        self.assertTrue(missing.stderr.startswith("ERROR:"), msg=missing.stderr)
+        ok = subprocess.run(
+            [sys.executable, str(script), "--book-dir", str(self.root / "book")],
+            text=True,
+            capture_output=True,
+            check=False,
+        )
+        self.assertEqual(ok.returncode, 0, msg=ok.stderr)
+        self.assertTrue(ok.stdout.startswith("OK — "), msg=ok.stdout)
+
+    def test_mathpunc_compat_error_prefix_and_exit_code(self):
+        script = REPO_ROOT / "scripts" / "mathpunc_compat.py"
+        result = subprocess.run(
+            [sys.executable, str(script)],
+            input="not-json",
+            text=True,
+            capture_output=True,
+            check=False,
+        )
+        self.assertEqual(result.returncode, 1, msg=result.stderr)
+        self.assertTrue(result.stderr.startswith("ERROR:"), msg=result.stderr)
+
+    def test_verbose_gates_info_metrics(self):
+        quiet = self.run_validator("--skip-html")
+        self.assertEqual(quiet.returncode, 0, msg=quiet.stderr)
+        self.assertNotIn("INFO:", quiet.stdout)
+        verbose = self.run_validator("--skip-html", "--verbose")
+        self.assertEqual(verbose.returncode, 0, msg=verbose.stderr)
+        self.assertIn("INFO: prose zh FR-024 metrics:", verbose.stdout)
+        self.assertIn("INFO: prose en FK metrics:", verbose.stdout)
+
+    def test_crash_exits_2_with_compact_trace(self):
+        path = self.chapter_path()
+        path.unlink()
+        path.mkdir()
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 2, msg=result.stderr)
+        self.assertIn("ERROR: validator crashed:", result.stderr)
+        self.assertIn("IsADirectoryError", result.stderr)
+        self.assertRegex(
+            result.stderr,
+            r"\(at .+:\d+; rerun with --verbose for full trace\)",
+        )
+        verbose = self.run_validator("--skip-html", "--verbose")
+        self.assertEqual(verbose.returncode, 2, msg=verbose.stderr)
+        self.assertIn("Traceback (most recent call last):", verbose.stderr)
+
+    def test_measured_reading_time_over_ceiling_warns(self):
+        path = self.chapter_path()
+        filler = "这一段补充说明前面的概念在真实问题里的用法。" * 240
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n" + filler + "\n",
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertIn("measured reading time", result.stderr)
+        self.assertIn("math SC-008 tier ceiling", result.stderr)
+        self.assertIn("chars ÷ 350", result.stderr)
+        self.assertIn("SC-008 re-baseline", result.stderr)
+        self.assertIn("thresholds are frozen afterward", result.stderr)
+
+    def test_measured_reading_time_non_math_tier_warns(self):
+        path = self.root / "src" / "zh" / "philosophy" / "01-thinking-frameworks.md"
+        filler = "这一段补充说明前面的概念在真实问题里的用法。" * 150
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n" + filler + "\n",
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertIn("non-math SC-008 tier ceiling", result.stderr)
+        self.assertIn("12-minute", result.stderr)
+
+    def test_path_project_heading_missing_in_math_final_review_fails(self):
+        path = self.root / "src" / "zh" / "math" / "14-comprehensive-self-check.md"
+        self.remove_lines_containing(path, "## 路径实践项目")
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 1, msg=result.stderr)
+        self.assertIn("missing required H2 section '## 路径实践项目'", result.stderr)
+        self.assertIn("→ fix:", result.stderr)
+        self.assertIn(str(path), result.stderr)
+
+    def test_path_project_heading_not_enforced_on_order8_baseline(self):
+        path = self.root / "src" / "zh" / "philosophy" / "08-comprehensive-review.md"
+        self.remove_lines_containing(path, "## 路径实践项目")
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertNotIn("missing required H2 section '## 路径实践项目'", result.stderr)
+
+    def test_path_project_heading_missing_on_order9_review_fails(self):
+        src = self.root / "src" / "zh" / "philosophy" / "08-comprehensive-review.md"
+        dst = src.with_name("09-comprehensive-review.md")
+        text = src.read_text(encoding="utf-8")
+        text = text.replace("order: 8", "order: 9", 1)
+        text = "\n".join(
+            line for line in text.splitlines() if "## 路径实践项目" not in line
+        ) + "\n"
+        dst.write_text(text, encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 1, msg=result.stderr)
+        self.assertIn(str(dst), result.stderr)
+        self.assertIn("missing required H2 section '## 路径实践项目'", result.stderr)
+
+    def test_unlisted_markdown_fails(self):
+        orphan = self.root / "src" / "zh" / "extra-note.md"
+        orphan.write_text("# 孤儿笔记\n\n未列入 SUMMARY 的草稿。\n", encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("unlisted markdown file (not in SUMMARY.md)", result.stderr)
+        self.assertIn("orphan-recurrence guard", result.stderr)
+        self.assertIn(str(orphan), result.stderr)
+
+    def test_duplicate_part_label_fails(self):
+        summary = self.root / "src" / "SUMMARY.md"
+        summary.write_text(
+            summary.read_text(encoding="utf-8") + "\n# 中文 · 数学路径\n",
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("duplicate Part label '中文 · 数学路径'", result.stderr)
+        self.assertIn("unique display label", result.stderr)
+
+    def test_r1_near_collision_pair_warns(self):
+        summary = self.root / "src" / "SUMMARY.md"
+        summary.write_text(
+            summary.read_text(encoding="utf-8") + "\n# 中文 · 生活路径\n",
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertIn("near-collision pair", result.stderr)
+        self.assertIn("实践·Practice", result.stderr)
+        self.assertIn("T237", result.stderr)
+
+    def test_readme_path_label_mismatch_fails(self):
+        readme = self.root / "src" / "README.md"
+        readme.write_text(
+            readme.read_text(encoding="utf-8").replace(
+                "[数学路径](zh/math/01-probability-intuition.md)",
+                "[常识路径](zh/math/01-probability-intuition.md)",
+                1,
+            ),
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("does not match the canonical label for zh/math", result.stderr)
+        self.assertIn("常识路径", result.stderr)
+
+    def test_apex_preview_advisory_warns(self):
+        path = self.chapter_path("04-logarithms.md")
+        text = path.read_text(encoding="utf-8")
+        start = text.index("## 你会学到什么")
+        end = text.index("## ", start + 5)
+        replacement = "## 你会学到什么\n\n- 了解对数的定义。\n- 会把乘除变成加减。\n\n"
+        path.write_text(text[:start] + replacement + text[end:], encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertIn("pyramid advisory (apex-preview)", result.stderr)
+        self.assertIn("capability promise", result.stderr)
+        self.assertIn("FR-021(d)", result.stderr)
+        self.assertIn("docs/style-guide.md", result.stderr)
+
+    def test_heading_claim_advisory_warns(self):
+        path = self.chapter_path("03-exponential-growth.md")
+        path.write_text(
+            path.read_text(encoding="utf-8").replace(
+                "### 线性增长每次只加同一个数", "### 线性增长", 1
+            ),
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertIn("pyramid advisory (heading-claim)", result.stderr)
+        self.assertIn("'线性增长'", result.stderr)
+        self.assertIn("bare topic label", result.stderr)
+
+    def test_suspicious_first_sentence_advisory_warns(self):
+        path = self.chapter_path("03-exponential-growth.md")
+        text = path.read_text(encoding="utf-8")
+        marker = "## 历史脉络\n\n"
+        self.assertIn(marker, text)
+        path.write_text(
+            text.replace(marker, marker + "然而，这个故事要从一张棋盘说起。\n", 1),
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertIn("pyramid advisory (first-sentence)", result.stderr)
+        self.assertIn("'历史脉络' opens with a suspicious first sentence", result.stderr)
+        self.assertIn("然而，这个故事要从一张棋盘说起。…", result.stderr)
+
+    def test_model_tag_without_anchor_warns(self):
+        path = self.chapter_path()
+        text = path.read_text(encoding="utf-8")
+        anchor = "[概率思维](../mental_models.md#probabilistic-thinking-概率思维)"
+        self.assertIn(anchor, text, "fixture must carry the model anchor link")
+        path.write_text(text.replace(anchor, "这套思考方式", 1), encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertIn(
+            "model tag 'probabilistic-thinking' has no anchor in the body", result.stderr
+        )
+        self.assertIn("editorial pass T239", result.stderr)
+        self.assertIn("never auto-edit", result.stderr)
+
+    def test_model_linkage_reports_zh_name_map_and_fallback(self):
+        verbose = self.run_validator("--skip-html", "--verbose")
+        self.assertEqual(verbose.returncode, 0, msg=verbose.stderr)
+        self.assertIn(
+            "INFO: model-tag linkage: zh-name map built from src/zh/mental_models.md",
+            verbose.stdout,
+        )
+        (self.root / "src" / "zh" / "mental_models.md").unlink()
+        fallback = self.run_validator("--skip-html", "--verbose")
+        self.assertIn("falling back to ID-only matching", fallback.stdout)
+
+    def insert_math_section(self, name, block):
+        path = self.chapter_path(name)
+        text = path.read_text(encoding="utf-8")
+        marker = "## 小结与下一步"
+        self.assertIn(marker, text, "fixture must carry the summary heading")
+        path.write_text(text.replace(marker, block + marker, 1), encoding="utf-8")
+        return path
+
+    def zero_skip_warnings_for(self, result, filename):
+        return [
+            line
+            for line in result.stderr.splitlines()
+            if "zero-skip advisory" in line and filename in line
+        ]
+
+    def test_zero_skip_numeric_first_advisory_warns(self):
+        block = (
+            "## 临时极限小节\n\n把这个动作直接写成一般式子：\n\n"
+            "$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$\n\n"
+        )
+        self.insert_math_section("03-exponential-growth.md", block)
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertEqual(len(self.zero_skip_warnings_for(result, "03-exponential-growth")), 1)
+        self.assertIn("zero-skip advisory (numeric-first)", result.stderr)
+        self.assertIn("no numeric antecedent", result.stderr)
+        self.assertIn("FR-016 numeric-first", result.stderr)
+
+    def test_zero_skip_numeric_first_clean_with_numeric_antecedent(self):
+        block = (
+            "## 临时极限小节\n\n"
+            "先用真实数字走一遍：取 $h=0.1$、$0.01$、$0.001$，把每一步除法写全，"
+            "得到平均速度 $6.1$、$6.01$、$6.001$。\n\n"
+            "$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$\n\n"
+        )
+        self.insert_math_section("03-exponential-growth.md", block)
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertEqual(self.zero_skip_warnings_for(result, "03-exponential-growth"), [])
+
+    def test_zero_skip_self_check_digit_advisory_warns(self):
+        path = self.chapter_path("01-probability-intuition.md")
+        text = path.read_text(encoding="utf-8")
+        self.assertGreaterEqual(text.count("</details>"), 1, "fixture must carry a details answer")
+        injection = (
+            "</details>\n\n<details><summary>参考要点（补充）</summary>\n\n"
+            "从极限的定义推导频率的稳定值，再按求导的步骤说明瞬时变化，"
+            "最后用积分把每一步拼起来即可。\n\n</details>"
+        )
+        path.write_text(text.replace("</details>", injection, 1), encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertEqual(
+            len(self.zero_skip_warnings_for(result, "01-probability-intuition")), 1
+        )
+        self.assertIn("zero-skip advisory (self-check-digit)", result.stderr)
+        self.assertIn("contains no digit", result.stderr)
+        self.assertIn("FR-016 chain re-walk", result.stderr)
+
+    def test_zero_skip_self_check_digit_clean_with_digits(self):
+        path = self.chapter_path("01-probability-intuition.md")
+        text = path.read_text(encoding="utf-8")
+        self.assertGreaterEqual(text.count("</details>"), 1, "fixture must carry a details answer")
+        injection = (
+            "</details>\n\n<details><summary>参考要点（补充）</summary>\n\n"
+            "从极限的定义推导频率的稳定值：先算 $n=10$、$100$、$1000$ 时的 "
+            "$0.7$、$0.52$、$0.503$，再按求导步骤把每一步除法写全。\n\n</details>"
+        )
+        path.write_text(text.replace("</details>", injection, 1), encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertEqual(result.returncode, 0, msg=result.stderr)
+        self.assertEqual(self.zero_skip_warnings_for(result, "01-probability-intuition"), [])
+
+    def test_zero_skip_counts_reported_in_verbose(self):
+        verbose = self.run_validator("--skip-html", "--verbose")
+        self.assertEqual(verbose.returncode, 0, msg=verbose.stderr)
+        self.assertIn("INFO: zero-skip advisory counts:", verbose.stdout)
+
+    def test_freshness_stamp_missing_fails(self):
+        tasks = self.root / "docs" / "specs" / "001-general-knowledge" / "tasks.md"
+        self.remove_lines_containing(tasks, "synced-to-spec: 2026-12-26")
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("missing 'synced-to-spec:' stamp", result.stderr)
+        self.assertIn(str(tasks), result.stderr)
+        self.assertIn("(spec Updated: 2026-12-26)", result.stderr)
+
+    def test_freshness_stamp_stale_fails(self):
+        agents = self.root / "AGENTS.md"
+        agents.write_text(
+            agents.read_text(encoding="utf-8").replace(
+                "synced-to-spec: 2026-12-26", "synced-to-spec: 2026-12-24", 1
+            ),
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("'synced-to-spec: 2026-12-24' does not match the spec", result.stderr)
+        self.assertIn("(Updated: 2026-12-26)", result.stderr)
+        self.assertIn("refresh its stamp after a real sync", result.stderr)
+
+    def test_missing_kernel_support_page_fails(self):
+        (self.root / "src" / "zh" / "world_logic.md").unlink()
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("missing required support page", result.stderr)
+        self.assertIn("world_logic.md", result.stderr)
+
+    def test_world_logic_required_h2_missing_fails(self):
+        path = self.root / "src" / "zh" / "world_logic.md"
+        path.write_text(
+            path.read_text(encoding="utf-8").replace("## 跨层机制", "## 其它机制", 1),
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("missing required H2 section '## 跨层机制'", result.stderr)
+
+    def test_world_logic_checklist_count_fails(self):
+        path = self.root / "src" / "zh" / "world_logic.md"
+        lines = path.read_text(encoding="utf-8").splitlines(keepends=True)
+        out = []
+        removed = False
+        in_section = False
+        for line in lines:
+            if line.startswith("### 一页纸内核检查表"):
+                in_section = True
+            elif in_section and line.startswith("### "):
+                in_section = False
+            if in_section and not removed and line.startswith("- [ ]"):
+                removed = True
+                continue
+            out.append(line)
+        self.assertTrue(removed, "fixture must contain a checklist checkbox")
+        path.write_text("".join(out), encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("checkbox items; expected 4", result.stderr)
+
+    def test_world_logic_budget_exceeded_fails(self):
+        path = self.root / "src" / "zh" / "world_logic.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n" + "超预算测试文字。" * 700 + "\n",
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("D3 budget exceeded", result.stderr)
+        self.assertIn("world_logic.md", result.stderr)
+
+    def test_independent_capability_required_h2_missing_fails(self):
+        path = self.root / "src" / "zh" / "independent_capability.md"
+        path.write_text(
+            path.read_text(encoding="utf-8").replace("## 品味与判断", "## 品味", 1),
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("missing required H2 section '## 品味与判断'", result.stderr)
+
+    def test_independent_capability_path_brief_word_budget_fails(self):
+        path = self.root / "src" / "en" / "independent_capability.md"
+        text = path.read_text(encoding="utf-8")
+        marker = "#### Path Practice Project Brief: Math\n"
+        self.assertIn(marker, text)
+        text = text.replace(marker, marker + "\n" + "word " * 320 + "\n", 1)
+        path.write_text(text, encoding="utf-8")
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("path project brief 'Path Practice Project Brief: Math'", result.stderr)
+        self.assertIn("max 300", result.stderr)
+
+    def test_kernel_support_page_parity_mismatch_fails(self):
+        path = self.root / "src" / "en" / "world_logic.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n## Extra Section\n\nText.\n",
+            encoding="utf-8",
+        )
+        result = self.run_validator("--skip-html")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("bilingual support-page heading parity mismatch", result.stderr)
+        self.assertIn("world_logic.md", result.stderr)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,228 @@
+{
+  "path": "life",
+  "lang": "en",
+  "updated": "2026-12-20",
+  "nodes": [
+    {
+      "id": "abz-planning",
+      "type": "concept",
+      "label": "ABZ planning",
+      "chapter": "01-abz-planning.md",
+      "description": "Preparing a response for each of several possible futures"
+    },
+    {
+      "id": "iceberg-model",
+      "type": "concept",
+      "label": "Iceberg model",
+      "chapter": "02-iceberg-model.md",
+      "description": "Four-layer observation framework from events down to patterns, structures, mental models"
+    },
+    {
+      "id": "cognitive-boundary",
+      "type": "concept",
+      "label": "Cognitive boundary",
+      "chapter": "03-cognitive-breakthrough.md",
+      "description": "Comfort zone, learning zone, panic zone layering and hidden competing commitments"
+    },
+    {
+      "id": "after-action-review",
+      "type": "concept",
+      "label": "After-action review",
+      "chapter": "04-after-action-review.md",
+      "description": "Structured reflection: goal, facts, gap cause, what to do next time"
+    },
+    {
+      "id": "leadership-responsibility",
+      "type": "concept",
+      "label": "Leadership and responsibility",
+      "chapter": "05-leadership.md",
+      "description": "Influence, delegation, feedback, and taking the risk of being rejected"
+    },
+    {
+      "id": "knowledge-types-and-gaps",
+      "type": "concept",
+      "label": "Knowledge types and gaps",
+      "chapter": "06-knowledge-types-and-gaps.md",
+      "description": "Distinction between explicit and tacit knowledge and the distance between knowing and doing"
+    },
+    {
+      "id": "happiness-relationships-meaning",
+      "type": "concept",
+      "label": "Happiness, relationships, and meaning",
+      "chapter": "07-happiness-relationships-meaning.md",
+      "description": "PERMA model, relationship quality, sense of meaning, and attention allocation"
+    },
+    {
+      "id": "comprehensive-life-review",
+      "type": "concept",
+      "label": "Comprehensive life review",
+      "chapter": "08-comprehensive-review.md",
+      "description": "Putting choices back into time and examining life from a long-term perspective"
+    },
+    {
+      "id": "probabilistic-thinking",
+      "type": "mental_model",
+      "label": "Probabilistic thinking",
+      "chapter": "01-abz-planning.md",
+      "description": "Preparing a response for each of several possible futures"
+    },
+    {
+      "id": "inversion",
+      "type": "mental_model",
+      "label": "Inversion",
+      "chapter": "03-cognitive-breakthrough.md",
+      "description": "Not asking why I cannot do it, but what am I holding on to that keeps me from doing it"
+    },
+    {
+      "id": "map-is-not-territory",
+      "type": "mental_model",
+      "label": "Map is not territory",
+      "chapter": "02-iceberg-model.md",
+      "description": "What you see is only the model, not the whole fact"
+    },
+    {
+      "id": "first-principles",
+      "type": "mental_model",
+      "label": "First principles",
+      "chapter": "03-cognitive-breakthrough.md",
+      "description": "Rebuilding concepts from experience, not relying on authority or analogy"
+    },
+    {
+      "id": "compounding",
+      "type": "mental_model",
+      "label": "Compounding",
+      "chapter": "04-after-action-review.md",
+      "description": "Long-term accumulation of small choices produces huge differences"
+    },
+    {
+      "id": "marginal-thinking",
+      "type": "mental_model",
+      "label": "Marginal thinking",
+      "chapter": "07-happiness-relationships-meaning.md",
+      "description": "Trade-offs in allocating attention across multiple dimensions"
+    },
+    {
+      "id": "design-abz-plan",
+      "type": "assessment_point",
+      "label": "Design ABZ plan",
+      "chapter": "01-abz-planning.md",
+      "criteria": "Can write out A, B, and Z plans for a specific matter and distinguish reversible from irreversible decisions"
+    },
+    {
+      "id": "identify-hidden-structure",
+      "type": "assessment_point",
+      "label": "Identify hidden structure",
+      "chapter": "02-iceberg-model.md",
+      "criteria": "Can analyze a specific behavior or event using the four-layer iceberg model"
+    },
+    {
+      "id": "identify-cognitive-boundary",
+      "type": "assessment_point",
+      "label": "Identify cognitive boundary",
+      "chapter": "03-cognitive-breakthrough.md",
+      "criteria": "Can use reverse questioning to find hidden competing commitments"
+    },
+    {
+      "id": "conduct-after-action-review",
+      "type": "assessment_point",
+      "label": "Conduct after-action review",
+      "chapter": "04-after-action-review.md",
+      "criteria": "Can separate facts from interpretations and write out the four review steps"
+    },
+    {
+      "id": "explain-leadership-without-authority",
+      "type": "assessment_point",
+      "label": "Explain leadership without authority",
+      "chapter": "05-leadership.md",
+      "criteria": "Can distinguish power from influence and explain the keys to delegation and feedback"
+    },
+    {
+      "id": "distinguish-explicit-tacit-knowledge",
+      "type": "assessment_point",
+      "label": "Distinguish explicit and tacit knowledge",
+      "chapter": "06-knowledge-types-and-gaps.md",
+      "criteria": "Can give examples of explicit and tacit knowledge and explain how to cross the knowledge gap"
+    },
+    {
+      "id": "evaluate-life-balance",
+      "type": "assessment_point",
+      "label": "Evaluate life balance",
+      "chapter": "07-happiness-relationships-meaning.md",
+      "criteria": "Can examine life focus using the PERMA model"
+    },
+    {
+      "id": "integrate-life-path-concepts",
+      "type": "assessment_point",
+      "label": "Integrate Life path concepts",
+      "chapter": "08-comprehensive-review.md",
+      "criteria": "Can string the eight pieces into one map and write a one-page plan for yourself in three years"
+    }
+  ],
+  "edges": [
+    {
+      "source": "abz-planning",
+      "target": "iceberg-model",
+      "type": "prerequisite"
+    },
+    {
+      "source": "iceberg-model",
+      "target": "cognitive-boundary",
+      "type": "prerequisite"
+    },
+    {
+      "source": "cognitive-boundary",
+      "target": "after-action-review",
+      "type": "prerequisite"
+    },
+    {
+      "source": "after-action-review",
+      "target": "leadership-responsibility",
+      "type": "prerequisite"
+    },
+    {
+      "source": "leadership-responsibility",
+      "target": "knowledge-types-and-gaps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "knowledge-types-and-gaps",
+      "target": "happiness-relationships-meaning",
+      "type": "prerequisite"
+    },
+    {
+      "source": "happiness-relationships-meaning",
+      "target": "comprehensive-life-review",
+      "type": "prerequisite"
+    },
+    {
+      "source": "probabilistic-thinking",
+      "target": "abz-planning",
+      "type": "related"
+    },
+    {
+      "source": "inversion",
+      "target": "cognitive-boundary",
+      "type": "related"
+    },
+    {
+      "source": "map-is-not-territory",
+      "target": "iceberg-model",
+      "type": "related"
+    },
+    {
+      "source": "first-principles",
+      "target": "cognitive-boundary",
+      "type": "related"
+    },
+    {
+      "source": "compounding",
+      "target": "after-action-review",
+      "type": "related"
+    },
+    {
+      "source": "marginal-thinking",
+      "target": "happiness-relationships-meaning",
+      "type": "related"
+    }
+  ]
+}

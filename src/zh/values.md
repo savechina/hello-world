@@ -81,6 +81,16 @@
 相关章：[12](math/12-calculus-rates.md)、
 [02](math/02-statistics-judgment.md)。
 
+## 六条路径里的同一组约定
+
+同样的七条约定，在六条路径里会以不同场景出现：
+
+- 思想路径：[实事求是](philosophy/02-seek-truth-from-facts.md) 练 `integrity`，[多面共存思维](philosophy/06-multi-perspective-thinking.md) 练 `empathy`。
+- 社会路径：[复式记账](society/04-double-entry-bookkeeping.md) 练 `integrity`，[信息素养](society/06-information-literacy.md) 练 `critical-thinking`。
+- 人生路径：[ABZ 理论](life/01-abz-planning.md) 练 `prudence`，[幸福、关系与意义](life/07-happiness-relationships-meaning.md) 练 `empathy`。
+- 实践路径：[小组协作](common-sense/04-collaboration.md) 练 `integrity`，[真实性](common-sense/05-authenticity.md) 练 `empathy`。
+- 自然路径：[系统之美](nature/01-systems-beauty.md) 练 `prudence`，[流行病、演化与生物基础](nature/07-epidemics-evolution-biology.md) 练 `rationality`。
+
 ## 把它们放在一起
 
 七条约定互相咬合：理性与批判管你怎么想，诚实与同理管你怎么待人，好奇、长期、谨慎管你怎么走远。单拿一条都容易，七条同时守住才是难点。

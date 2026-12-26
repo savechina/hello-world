@@ -9,9 +9,12 @@ so source files keep their frontmatter untouched. It is idempotent: content
 without frontmatter is passed through byte-for-byte.
 """
 
+import html
 import json
 import re
 import sys
+
+import yaml
 
 # Leading YAML frontmatter block: an opening "---" line, the YAML body, and a
 # closing "---" line. Anchored at the very start of the content so thematic
@@ -56,6 +59,19 @@ def strip_frontmatter(content):
     return LEADING_BLANK_LINES_RE.sub("", rest)
 
 
+def render_chapter(content):
+    """Expose citations without rendering private metadata or interpreting it as markup."""
+    body = strip_frontmatter(content)
+    if body == content:
+        return body
+    meta = yaml.safe_load(FRONTMATTER_RE.match(content).group(0)[4:].rsplit("---", 1)[0])
+    if not isinstance(meta, dict) or "order" not in meta or not meta.get("sources"):
+        return body
+    heading = "参考来源" if meta.get("lang") == "zh" else "Sources"
+    items = "".join(f"<li>{html.escape(str(source))}</li>" for source in meta["sources"])
+    return body.rstrip() + f'\n\n<section class="chapter-sources"><h2>{heading}</h2><ul>{items}</ul></section>\n'
+
+
 def strip_item(item):
     """Recursively strip frontmatter from one book item (chapter or container)."""
     if not isinstance(item, dict):
@@ -65,7 +81,7 @@ def strip_item(item):
         return
     content = chapter.get("content")
     if isinstance(content, str):
-        chapter["content"] = strip_frontmatter(content)
+        chapter["content"] = render_chapter(content)
     sub_items = chapter.get("sub_items")
     if isinstance(sub_items, list):
         for child in sub_items:

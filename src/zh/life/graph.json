@@ -1,0 +1,228 @@
+{
+  "path": "life",
+  "lang": "zh",
+  "updated": "2026-12-20",
+  "nodes": [
+    {
+      "id": "abz-planning",
+      "type": "concept",
+      "label": "ABZ 计划",
+      "chapter": "01-abz-planning.md",
+      "description": "为多种可能的未来各准备一个回应"
+    },
+    {
+      "id": "iceberg-model",
+      "type": "concept",
+      "label": "冰山模型",
+      "chapter": "02-iceberg-model.md",
+      "description": "从事件往下挖到模式、结构、心智模型的四层观察框架"
+    },
+    {
+      "id": "cognitive-boundary",
+      "type": "concept",
+      "label": "认知边界",
+      "chapter": "03-cognitive-breakthrough.md",
+      "description": "舒适区、学习区、恐慌区的分层与隐藏的竞争性承诺"
+    },
+    {
+      "id": "after-action-review",
+      "type": "concept",
+      "label": "复盘四步",
+      "chapter": "04-after-action-review.md",
+      "description": "目标、事实、差距原因、下次怎么做的结构化反思"
+    },
+    {
+      "id": "leadership-responsibility",
+      "type": "concept",
+      "label": "领导力与责任",
+      "chapter": "05-leadership.md",
+      "description": "影响力、授权、反馈与承担被拒绝的风险"
+    },
+    {
+      "id": "knowledge-types-and-gaps",
+      "type": "concept",
+      "label": "知识类别与知识沟",
+      "chapter": "06-knowledge-types-and-gaps.md",
+      "description": "显性知识与隐性知识的区分以及知道与做到的距离"
+    },
+    {
+      "id": "happiness-relationships-meaning",
+      "type": "concept",
+      "label": "幸福、关系与意义",
+      "chapter": "07-happiness-relationships-meaning.md",
+      "description": "PERMA 模型、关系质量、意义感与注意力分配"
+    },
+    {
+      "id": "comprehensive-life-review",
+      "type": "concept",
+      "label": "人生综合复习",
+      "chapter": "08-comprehensive-review.md",
+      "description": "把选择放回时间里用长期视角审视生活"
+    },
+    {
+      "id": "probabilistic-thinking",
+      "type": "mental_model",
+      "label": "概率思维",
+      "chapter": "01-abz-planning.md",
+      "description": "为多种可能的未来各准备一个回应"
+    },
+    {
+      "id": "inversion",
+      "type": "mental_model",
+      "label": "逆向思维",
+      "chapter": "03-cognitive-breakthrough.md",
+      "description": "不问为什么做不到而是问我在坚持什么才做不到"
+    },
+    {
+      "id": "map-is-not-territory",
+      "type": "mental_model",
+      "label": "地图不是疆域",
+      "chapter": "02-iceberg-model.md",
+      "description": "看见的只是模型不是全部事实"
+    },
+    {
+      "id": "first-principles",
+      "type": "mental_model",
+      "label": "第一性原理",
+      "chapter": "03-cognitive-breakthrough.md",
+      "description": "从经验出发重建概念不靠权威和类比"
+    },
+    {
+      "id": "compounding",
+      "type": "mental_model",
+      "label": "复利思维",
+      "chapter": "04-after-action-review.md",
+      "description": "小选择的长期累积产生巨大差异"
+    },
+    {
+      "id": "marginal-thinking",
+      "type": "mental_model",
+      "label": "边际思维",
+      "chapter": "07-happiness-relationships-meaning.md",
+      "description": "在多个维度之间分配注意力的权衡"
+    },
+    {
+      "id": "design-abz-plan",
+      "type": "assessment_point",
+      "label": "设计 ABZ 计划",
+      "chapter": "01-abz-planning.md",
+      "criteria": "能为一件具体的事写出 A、B、Z 三个方案并区分可逆与不可逆决策"
+    },
+    {
+      "id": "identify-hidden-structure",
+      "type": "assessment_point",
+      "label": "识别隐藏结构",
+      "chapter": "02-iceberg-model.md",
+      "criteria": "能用四层冰山模型分析一个具体行为或事件"
+    },
+    {
+      "id": "identify-cognitive-boundary",
+      "type": "assessment_point",
+      "label": "识别认知边界",
+      "chapter": "03-cognitive-breakthrough.md",
+      "criteria": "能用反向提问找到隐藏的竞争性承诺"
+    },
+    {
+      "id": "conduct-after-action-review",
+      "type": "assessment_point",
+      "label": "进行复盘",
+      "chapter": "04-after-action-review.md",
+      "criteria": "能把事实和解释分开并写出复盘四步"
+    },
+    {
+      "id": "explain-leadership-without-authority",
+      "type": "assessment_point",
+      "label": "解释无头衔的领导力",
+      "chapter": "05-leadership.md",
+      "criteria": "能区分权力与影响力并说明授权和反馈的关键"
+    },
+    {
+      "id": "distinguish-explicit-tacit-knowledge",
+      "type": "assessment_point",
+      "label": "区分显性与隐性知识",
+      "chapter": "06-knowledge-types-and-gaps.md",
+      "criteria": "能举出显性知识和隐性知识的例子并说明跨越知识沟的方法"
+    },
+    {
+      "id": "evaluate-life-balance",
+      "type": "assessment_point",
+      "label": "评估生活平衡",
+      "chapter": "07-happiness-relationships-meaning.md",
+      "criteria": "能用 PERMA 模型审视自己的生活重心"
+    },
+    {
+      "id": "integrate-life-path-concepts",
+      "type": "assessment_point",
+      "label": "整合人生路径概念",
+      "chapter": "08-comprehensive-review.md",
+      "criteria": "能把八篇概念串成一张地图并给三年后的自己写一页计划"
+    }
+  ],
+  "edges": [
+    {
+      "source": "abz-planning",
+      "target": "iceberg-model",
+      "type": "prerequisite"
+    },
+    {
+      "source": "iceberg-model",
+      "target": "cognitive-boundary",
+      "type": "prerequisite"
+    },
+    {
+      "source": "cognitive-boundary",
+      "target": "after-action-review",
+      "type": "prerequisite"
+    },
+    {
+      "source": "after-action-review",
+      "target": "leadership-responsibility",
+      "type": "prerequisite"
+    },
+    {
+      "source": "leadership-responsibility",
+      "target": "knowledge-types-and-gaps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "knowledge-types-and-gaps",
+      "target": "happiness-relationships-meaning",
+      "type": "prerequisite"
+    },
+    {
+      "source": "happiness-relationships-meaning",
+      "target": "comprehensive-life-review",
+      "type": "prerequisite"
+    },
+    {
+      "source": "probabilistic-thinking",
+      "target": "abz-planning",
+      "type": "related"
+    },
+    {
+      "source": "inversion",
+      "target": "cognitive-boundary",
+      "type": "related"
+    },
+    {
+      "source": "map-is-not-territory",
+      "target": "iceberg-model",
+      "type": "related"
+    },
+    {
+      "source": "first-principles",
+      "target": "cognitive-boundary",
+      "type": "related"
+    },
+    {
+      "source": "compounding",
+      "target": "after-action-review",
+      "type": "related"
+    },
+    {
+      "source": "marginal-thinking",
+      "target": "happiness-relationships-meaning",
+      "type": "related"
+    }
+  ]
+}

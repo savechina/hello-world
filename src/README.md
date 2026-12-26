@@ -2,13 +2,31 @@
 
 ## 从这里开始
 
-第一版切片是**中文数学路径**：十四个来自生活的问题——连输五把该赢了吗、怎么不爬就测出塔高、为什么车轮是圆的、此刻到底有多快——每个问题都逼你从初中已有的数学和物理知识出发，自己发明一件工具来解决它。AI 能告诉你任何公式，但决定问什么问题、发现直觉哪里错了、从经验中重建理解，这三件事 AI 替你做不了。这本书练的就是这三件事。
+《Hello World》是一本教你“自己发明知识”的通识书。它从一个生活问题出发，让你先猜、再验证、再发现规律。AI 能很快给出公式和答案，但决定问什么问题、发现直觉哪里错了、从经验中重建理解，这三件事仍然要由你自己完成。
+
+全书有六条知识路径：数学、思想、社会、人生、实践、自然；每条路径都提供中文与英文版本。每篇都短、可溯源，并带有一个不评分的自测。
+
+### 中文
 
 - [进入中文文档](zh/introduction.md)
-- [查看学习路径](zh/learning_path.md)
-- [从第一篇开始：概率](zh/math/01-probability-intuition.md)
+- [学习路径与进度清单](zh/learning_path.md)
+- [世界内核与思维地图](zh/world_logic.md)
+- [独立能力](zh/independent_capability.md)
+- [思维模型](zh/mental_models.md)
+- [普世价值](zh/values.md)
+- [关于 Hello](zh/about-hello.md) · [常见问题](zh/faq.md) · [术语表](zh/glossary.md)
+- [数学路径](zh/math/01-probability-intuition.md) · [思想路径](zh/philosophy/01-thinking-frameworks.md) · [社会路径](zh/society/01-money-from-where.md) · [人生路径](zh/life/01-abz-planning.md) · [实践路径](zh/common-sense/01-balanced-life.md) · [自然路径](zh/nature/01-systems-beauty.md)
 
-英文版与其余五条知识路径已作为全书面待办记录在 `docs/specs/001-general-knowledge/tasks.md` 的 Phase 13–17（T140–T196）。
+### English
+
+- [Introduction](en/introduction.md)
+- [Learning Path and Progress Checklist](en/learning_path.md)
+- [World Kernel and Thinking Map](en/world_logic.md)
+- [Independent Capability](en/independent_capability.md)
+- [Mental Models](en/mental_models.md)
+- [Universal Values](en/values.md)
+- [About Hello](en/about-hello.md) · [FAQ](en/faq.md) · [Glossary](en/glossary.md)
+- [Math Path](en/math/01-probability-intuition.md) · [Philosophy Path](en/philosophy/01-thinking-frameworks.md) · [Society Path](en/society/01-money-from-where.md) · [Life Path](en/life/01-abz-planning.md) · [Practice Path](en/common-sense/01-balanced-life.md) · [Nature Path](en/nature/01-systems-beauty.md)
 
 ## 关于 Hello
 
@@ -19,8 +37,8 @@ Hello 是一个基于认知科学原理的通识阅读项目。每篇都短、�
 ## 阅读方式
 
 1. 先读导言，了解路径和静态学习循环。
-2. 按 01 到 14 顺序阅读数学路径。
-3. 读完每篇，用“自己重新发明”自测检查理解。
+2. 选一条路径，按编号顺序阅读。
+3. 读完每篇，用章末的知识检查或“自己重新发明”自测检查理解。
 4. 用学习路径页的清单标记进度，并回到前置章节复习没掌握的概念。
 
 这四步和导言里的学习循环是同一套：先弄懂，再自测，不达标就沿前置链回去补，达标了在清单上打勾。整套流程不依赖在线服务，打印出来或者离线阅读都能照着走。

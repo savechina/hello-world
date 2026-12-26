@@ -1,0 +1,168 @@
+{
+  "path": "philosophy",
+  "lang": "zh",
+  "updated": "2026-12-20",
+  "nodes": [
+    {
+      "id": "framework-thinking",
+      "type": "concept",
+      "label": "框架思维：先搭结构再找答案",
+      "chapter": "01-thinking-frameworks.md"
+    },
+    {
+      "id": "decompose-problem",
+      "type": "assessment_point",
+      "label": "用第一性原理拆解问题",
+      "chapter": "01-thinking-frameworks.md",
+      "criteria": "能把一个复杂问题拆成可独立解决的小问题，并说明拆解逻辑"
+    },
+    {
+      "id": "first-principles",
+      "type": "mental_model",
+      "label": "第一性原理",
+      "chapter": "01-thinking-frameworks.md",
+      "description": "回到定义与约束，再重建结论"
+    },
+    {
+      "id": "map-is-not-territory",
+      "type": "mental_model",
+      "label": "地图不是疆域",
+      "chapter": "01-thinking-frameworks.md",
+      "description": "模型只保留对目标有用的关系，不能代替现实本身"
+    },
+    {
+      "id": "fact-vs-opinion",
+      "type": "concept",
+      "label": "事实与观点：分辨可检验陈述",
+      "chapter": "02-seek-truth-from-facts.md"
+    },
+    {
+      "id": "identify-testable-claims",
+      "type": "assessment_point",
+      "label": "识别可检验陈述",
+      "chapter": "02-seek-truth-from-facts.md",
+      "criteria": "能判断一个陈述是事实还是观点，并说明检验方法"
+    },
+    {
+      "id": "probabilistic-thinking",
+      "type": "mental_model",
+      "label": "概率思维",
+      "chapter": "02-seek-truth-from-facts.md",
+      "description": "把不确定性写成分布，而不是一个确定答案"
+    },
+    {
+      "id": "cognitive-biases",
+      "type": "concept",
+      "label": "认知偏见：大脑的省力捷径",
+      "chapter": "03-cognitive-biases.md"
+    },
+    {
+      "id": "identify-anchoring-availability",
+      "type": "assessment_point",
+      "label": "识别锚定与可得性偏见",
+      "chapter": "03-cognitive-biases.md",
+      "criteria": "能在生活判断中指出锚定效应或可得性启发，并说明对抗方法"
+    },
+    {
+      "id": "inversion",
+      "type": "mental_model",
+      "label": "逆向思考",
+      "chapter": "03-cognitive-biases.md",
+      "description": "从相反方向或失败条件出发检验论证"
+    },
+    {
+      "id": "mindware",
+      "type": "concept",
+      "label": "心件：装在脑子里的工具",
+      "chapter": "04-mindware.md"
+    },
+    {
+      "id": "distinguish-declarative-procedural",
+      "type": "assessment_point",
+      "label": "区分陈述性知识与程序性知识",
+      "chapter": "04-mindware.md",
+      "criteria": "能举例说明陈述性知识与程序性知识的区别，并设计刻意练习方案"
+    },
+    {
+      "id": "compounding",
+      "type": "mental_model",
+      "label": "复利与累积",
+      "chapter": "04-mindware.md",
+      "description": "小的持续变化经过重复作用会带来非线性结果"
+    },
+    {
+      "id": "stoic-dichotomy-control",
+      "type": "concept",
+      "label": "斯多葛控制二分法",
+      "chapter": "05-stoicism-control.md"
+    },
+    {
+      "id": "apply-control-dichotomy",
+      "type": "assessment_point",
+      "label": "应用控制二分法",
+      "chapter": "05-stoicism-control.md",
+      "criteria": "能在一个生活场景中分清可控与不可控，并说明精力分配策略"
+    },
+    {
+      "id": "multi-perspective-thinking",
+      "type": "concept",
+      "label": "多面共存思维",
+      "chapter": "06-multi-perspective-thinking.md"
+    },
+    {
+      "id": "steelman-opposing-view",
+      "type": "assessment_point",
+      "label": "钢人论证",
+      "chapter": "06-multi-perspective-thinking.md",
+      "criteria": "能把对方的论点强化到最强版本再回应，并说明价值冲突的平衡方法"
+    },
+    {
+      "id": "scientific-method",
+      "type": "concept",
+      "label": "科学方法与证据",
+      "chapter": "07-scientific-method-evidence.md"
+    },
+    {
+      "id": "evaluate-research-claim",
+      "type": "assessment_point",
+      "label": "评估研究发现",
+      "chapter": "07-scientific-method-evidence.md",
+      "criteria": "能从样本、对照组、相关性vs因果性、可重复性四个维度评估一个研究发现"
+    },
+    {
+      "id": "philosophy-synthesis",
+      "type": "concept",
+      "label": "哲学综合：思维基础设施",
+      "chapter": "08-comprehensive-review.md"
+    },
+    {
+      "id": "philosophy-path-mastery",
+      "type": "assessment_point",
+      "label": "思想路径综合掌握",
+      "chapter": "08-comprehensive-review.md",
+      "criteria": "能不用笔记，重述八章核心动作，并举例说明怎么用一个生活问题串联八个动作"
+    }
+  ],
+  "edges": [
+    {"source": "framework-thinking", "target": "fact-vs-opinion", "type": "prerequisite"},
+    {"source": "fact-vs-opinion", "target": "cognitive-biases", "type": "prerequisite"},
+    {"source": "cognitive-biases", "target": "mindware", "type": "prerequisite"},
+    {"source": "mindware", "target": "stoic-dichotomy-control", "type": "prerequisite"},
+    {"source": "stoic-dichotomy-control", "target": "multi-perspective-thinking", "type": "prerequisite"},
+    {"source": "multi-perspective-thinking", "target": "scientific-method", "type": "prerequisite"},
+    {"source": "scientific-method", "target": "philosophy-synthesis", "type": "prerequisite"},
+    {"source": "framework-thinking", "target": "decompose-problem", "type": "related"},
+    {"source": "framework-thinking", "target": "first-principles", "type": "related"},
+    {"source": "framework-thinking", "target": "map-is-not-territory", "type": "related"},
+    {"source": "fact-vs-opinion", "target": "identify-testable-claims", "type": "related"},
+    {"source": "fact-vs-opinion", "target": "probabilistic-thinking", "type": "related"},
+    {"source": "cognitive-biases", "target": "identify-anchoring-availability", "type": "related"},
+    {"source": "cognitive-biases", "target": "inversion", "type": "related"},
+    {"source": "mindware", "target": "distinguish-declarative-procedural", "type": "related"},
+    {"source": "mindware", "target": "compounding", "type": "related"},
+    {"source": "stoic-dichotomy-control", "target": "apply-control-dichotomy", "type": "related"},
+    {"source": "multi-perspective-thinking", "target": "steelman-opposing-view", "type": "related"},
+    {"source": "scientific-method", "target": "evaluate-research-claim", "type": "related"},
+    {"source": "philosophy-synthesis", "target": "philosophy-path-mastery", "type": "related"}
+  ]
+}

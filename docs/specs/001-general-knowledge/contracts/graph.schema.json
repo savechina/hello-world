@@ -8,7 +8,7 @@
   "properties": {
     "path": {
       "type": "string",
-      "enum": ["philosophy", "society", "self-life", "common-sense", "natural-world", "math"],
+      "enum": ["philosophy", "society", "life", "common-sense", "nature", "math"],
       "description": "Knowledge path id; must match directory."
     },
     "lang": {
@@ -84,7 +84,7 @@
           },
           "target_path": {
             "type": "string",
-            "enum": ["philosophy", "society", "self-life", "common-sense", "natural-world", "math"],
+            "enum": ["philosophy", "society", "life", "common-sense", "nature", "math"],
             "description": "Target path id; required when type is cross_path."
           }
         },

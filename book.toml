@@ -11,7 +11,7 @@ default-theme = "light"
 site-url = "/hello-world/"
 git-repository-url = "https://github.com/savechina/hello-world"
 git-repository-icon = "fab-github"
-additional-js = ["assets/js/lang-switch.js", "assets/js/mermaid-init.js", "./theme/pagetoc.js"]
+additional-js = ["assets/js/language-nav-core.js", "assets/js/lang-switch.js", "assets/js/mermaid-init.js", "./theme/pagetoc.js"]
 additional-css = ["assets/css/lang-switch.css", "assets/css/katex.min.css", "assets/css/reader-theme.css", "./theme/pagetoc.css"]
 no-section-label = true
 

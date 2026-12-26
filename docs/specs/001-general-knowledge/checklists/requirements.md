@@ -31,5 +31,6 @@
 
 ## Notes
 
-- All items passed on first validation. No spec updates required.
-- Ready for `/speckit.clarify` or `/speckit.plan`.
+- 2026-12-26 review. SC-012, SC-013, SC-016 and SC-022 now check observable outcomes. Rendering and packaging instructions are in the authoring contract.
+- Checked the current requirements and success criteria separately from the dated decision history. FR-037 identifies the governing documents and requires freshness. The file format, renderers and check commands belong to the contracts and plan.
+- This checklist covers specification quality. It does not certify the pilot or target edition.

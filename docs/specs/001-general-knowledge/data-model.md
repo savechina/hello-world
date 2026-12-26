@@ -1,28 +1,18 @@
 # Data Model — Hello World General Knowledge Book
 
-**Feature**: `001-general-knowledge` | **Date**: 2026-12-19 | **Spec**: [spec.md](./spec.md)
+**Feature**: `001-general-knowledge` | **Date**: 2026-12-20 (baseline) / 2026-12-22 (Decision 22 plan) / 2026-12-25 (T213 sync) | **Spec**: [spec.md](./spec.md)
 
-This is a content/static-site project (no database). The data model covers the file layout, YAML frontmatter, per-path knowledge graphs, frontier metadata, and supporting pages that must stay machine-readable (FR-014, FR-027, SC-010, SC-022).
+**Freshness**: `synced-to-spec: 2026-12-26` (matches spec.md `Updated` date; stamp format codified in §5)
 
-**Approved slice scope (2026-12-20, D5/D8/D9/D10)**: the first implementation is Chinese `math` only. Its target tree is:
+This is a content/static-site project (no database). The data model covers the file layout, YAML frontmatter, per-path knowledge graphs, frontier metadata, supporting pages, and editorial module evaluation that must stay machine-readable (FR-014, FR-027, SC-010, SC-022).
 
-```text
-src/
-├── SUMMARY.md
-├── README.md
-├── zh/
-│   ├── introduction.md
-│   ├── learning_path.md
-│   ├── mental_models.md
-│   ├── values.md
-│   └── math/
-│       ├── graph.json
-│       ├── frontier.md
-│       └── 01-probability-intuition.md ... 14-comprehensive-self-check.md
-└── images/  (probability-frequency, exponential-growth, log-scale, derivative-slope, area-under-curve SVG)
-```
+**Historical release (2026-12-20)**: all six paths ship in both `zh` and `en` — 108 chapters (math 14 per language; five non-math paths 8 per language), 12 per-path `graph.json` files, 12 `frontier.md` pages, seven supporting pages per language, and 10 static SVG charts. The earlier Chinese-only math slice (D5/D8/D9/D10) was the first vertical slice; the full-book model below is now implemented and validated by `scripts/validate_book.py` and **81 Python fixture tests now** (44 at the 2026-12-20 baseline: 41 full-book + 3 language-navigation built-HTML fixtures; 12 Node navigation tests separately).
 
-English (`en/`), the other five paths, and the `about-hello`/`faq`/`glossary` pages are not part of the Chinese math slice; they are tracked as open full-book backlog in `tasks.md` Phases 13–17 (T140–T196, migrated from the retired `TODOS.md` on 2026-12-20); the full-book model below remains the eventual target.
+**Planned non-math reorganization (Decision 22, 2026-12-22; not yet implemented)**: target **118 chapters** — math 14 per language; each non-math path 9 per language (8 content modules + 1 order-9 comprehensive review), 45 non-math + 14 math = 59 per language. The order-5 content chapter also carries the `## 阶段复习` / `## Stage review` section. The seven canonical values remain; **no new chapter frontmatter fields** are added. Model vocabulary expands through per-path `graph.json` `mental_model` nodes and `mental_models.md`; the module value/model matrix is editorial in `research.md` Decision 22.
+
+**Current shared guides**: Both editions include nine supporting pages per language, including `world_logic.md` and `independent_capability.md`.
+
+**Target reading map**: FR-005 pairs Math/Philosophy, Nature/Society and Life/Craft. A pair is a navigation aid with no prerequisite edge.
 
 ## 1. File and Directory Model
 
@@ -31,11 +21,11 @@ English (`en/`), the other five paths, and the `about-hello`/`faq`/`glossary` pa
 | Concept | Values / Path | Notes |
 |---|---|---|
 | Language (`lang`) | `zh`, `en` (extensible) | First two; add without redesign (FR-011) |
-| Knowledge path (`path`) | `philosophy`, `society`, `self-life`, `common-sense`, `natural-world`, `math` | Maps to FR-005; display names 思想/社会/人生/生活/自然·科学/数学 |
+| Knowledge path (`path`) | `math`, `philosophy`, `nature`, `society`, `life`, plus one edition-specific ID | Pilot 实践 / Practice uses `common-sense`. Target 创造 / Craft uses `craft`. |
 | Chapter file | `src/<lang>/<path>/<NN>-<slug>.md` | `NN` two-digit order; `slug` kebab-case ASCII |
 | Path knowledge graph | `src/<lang>/<path>/graph.json` | FR-027; canonical JSON (spec allows `.yml`) |
 | Frontier page | `src/<lang>/<path>/frontier.md` | FR-028; path companion (not counted in the 8–14-piece budget) |
-| Supporting pages | `src/<lang>/{about-hello,introduction,learning_path,faq,glossary,mental_models,values}.md` | Per-language; `mental_models`/`values` for FR-025/FR-030 |
+| Supporting pages | `src/<lang>/{about-hello,introduction,learning_path,faq,glossary,mental_models,values}.md` baseline; Decision 23 target adds `world_logic.md`, `independent_capability.md` (9 total) | Per-language; `mental_models`/`values` for FR-025/FR-030; `world_logic`/`independent_capability` for FR-032/FR-033 |
 | Images | `src/images/<slug>.svg` / `.png` | Referenced relatively from chapters |
 | TOC | `src/SUMMARY.md` | Per-language sections; ordered links |
 | Self-hosted runtime assets | `assets/css/...`, `assets/js/...`, `src/assets/js/mermaid.min.js`, `theme/pagetoc.*`, `theme/head.hbs` | reader theme, page TOC, SEO head, lazy Mermaid init/runtime, lang-switch; KaTeX CSS in `assets/css/`, KaTeX fonts in `src/assets/css/fonts/`; Mermaid runtime copied from `src/assets/js/` |
@@ -54,15 +44,17 @@ src/
 │   ├── glossary.md
 │   ├── mental_models.md
 │   ├── values.md
+│   ├── world_logic.md                 # Decision 23 target
+│   ├── independent_capability.md      # Decision 23 target
 │   ├── math/
 │   │   ├── graph.json
 │   │   ├── frontier.md
 │   │   └── 01-<slug>.md ... 14-<slug>.md      # 13 content + 1 comprehensive self-check (14-chapter scope clarified 2026-12-20: 相似 05, 勾股 06, 圆 07, 旋转与投影 08, 二次 10; 反比例织入 11; 锐角三角函数织入 06)
-│   ├── philosophy/{graph.json, frontier.md, 01-<slug>.md ...}
-│   ├── society/{graph.json, frontier.md, 01-<slug>.md ...}
-│   ├── self-life/{graph.json, frontier.md, 01-<slug>.md ...}
-│   ├── common-sense/{graph.json, frontier.md, 01-<slug>.md ...}
-│   └── natural-world/{graph.json, frontier.md, 01-<slug>.md ...}
+│   ├── philosophy/{graph.json, frontier.md, 01-<slug>.md ... 09-<slug>.md}   # baseline 8; Decision 22 target 9
+│   ├── society/{graph.json, frontier.md, 01-<slug>.md ... 09-<slug>.md}
+│   ├── life/{graph.json, frontier.md, 01-<slug>.md ... 09-<slug>.md}
+│   ├── craft/{graph.json, frontier.md, 01-<slug>.md ... 09-<slug>.md}  # replaces pilot common-sense/
+│   └── nature/{graph.json, frontier.md, 01-<slug>.md ... 09-<slug>.md}
 ├── zh/                                            # mirror of en layout
 └── images/
 ```
@@ -73,13 +65,13 @@ src/
 
 | Field | Type | Required | Rules |
 |---|---|---|---|
-| `id` | string | yes | One of `philosophy`, `society`, `self-life`, `common-sense`, `natural-world`, `math` |
+| `id` | string | yes | One of the six active IDs in §1. Never mix pilot and target IDs. |
 | `title` | string | yes | Display name (e.g., 数学 / Mathematics) |
-| `chapters` | ordered list | yes | 8–14 knowledge pieces (FR-005; math path 14 per FR-015); includes path-end comprehensive review if separate chapter |
+| `chapters` | ordered list | yes | 8–14 knowledge pieces (FR-005; math path 14 per FR-015; Decision 22 target non-math 9 = 8 content + 1 review); includes path-end comprehensive review if separate chapter |
 | `difficulty_range` | enum set | derived | Min/max difficulty of chapters |
 | `has_timeline` | boolean | derived | ≥1 historical timeline per path (SC-003) |
 | `has_mid_review` | boolean | derived | Mid-path stage review at end of `order: 5` chapter (FR-023) |
-| `has_path_end_review` | boolean | derived | Comprehensive review/self-check at path end (FR-023) |
+| `has_path_end_review` | boolean | derived | Comprehensive review/self-check at path end (FR-023); Decision 22 target non-math order 9 |
 | `graph_file` | path | yes | `src/<lang>/<path>/graph.json` (FR-027) |
 | `frontier_page` | path | yes | `src/<lang>/<path>/frontier.md` (FR-028) |
 | `mastery_loop` | structure | yes | Assessment points + criteria + remediation routing + progress checklist (FR-029) |
@@ -98,20 +90,27 @@ src/
 | `misconceptions` | string[] | yes | At least 1 (FR-007) |
 | `sources` | string[] | yes | At least 1 credible source; every substantive claim traceable (FR-004) |
 | `prerequisites` | string[] | yes | Relative links to prior chapters; empty `[]` for a path's first chapter (FR-022) |
-| `estimated_read_minutes` | integer 1–5 | yes | Consistent with SC-008/SC-017 |
+| `estimated_read_minutes` | positive integer, rounded up per language | yes | Consistent with SC-008/SC-017; demoted to a display hint only (T213) — SC-008 compliance is measured from actual body length at the `ReadingTimeConstants` below, never from this value |
 | `concepts` | string[] | yes | ≥1 IDs resolving to `concept` nodes in the path graph (FR-027) |
 | `assessment_points` | string[] | yes | ≥1 IDs resolving to `assessment_point` nodes in the path graph (FR-027/FR-029) |
 | `models` | string[] | yes | ≥1 mental-model IDs/names; listed in `mental_models.md` (FR-025) |
 | `values` | string[] | yes | ≥1 canonical values slug (FR-030): `rationality`, `integrity`, `curiosity`, `empathy`, `critical-thinking`, `long-termism`, `prudence` |
-| `cross_refs` | string[] | optional | Relative links to related chapters, ideally other paths (FR-008) |
+| `cross_refs` | string[] | optional | Optional metadata for related chapter links; every chapter MUST still include explicit body links to ≥2 chapters in different paths (FR-008/SC-006); when present, entries MUST resolve |
 | `self_check` | boolean | required true for `math` | Math chapter ends with "自己重新发明" self-check (FR-017); other paths end with static knowledge check (FR-020) |
-| `evidentiary_labels` | in body | yes | Claims labeled as fact / theory / hypothesis / debunked pseudoscience (FR-004) |
+| `evidentiary_labels` | in body | yes | Claims labeled as established fact / scientific theory / hypothesis / debunked pseudoscience (FR-004); Chinese canonical terms `已确立的事实` / `科学理论` / `假说` / `被证伪的伪科学` |
 | `recall_hook` | in body | yes | Short recall/review prompt referencing an earlier chapter (SC-014) |
 | `template_sections` | in body | yes | Sections required by FR-021 (standard or math-specific template) |
 | `knowledge_check` | in body | yes | Static non-graded retrieval prompt with optional `<details>` reference (FR-020) |
 
-**Identity**: `(lang, path, order)` unique. **Ordering**: ascending `order` within a path. **Size**: readable in under 5 minutes (SC-008).
-**Review rule**: the chapter with `order: 5` (closest midpoint) includes a `## 阶段复习` section with collapsible core points and comprehensive self-check (FR-023). The final chapter is a path-end comprehensive review/self-check (math path: `order: 14`; counts within the 8–14-piece budget).
+**Identity**: `(lang, path, order)` unique. **Ordering**: ascending `order` within a path. **Size**: readable within its SC-008 reading-time tier (non-math ≤ 12 minutes; math ≤ 20 minutes after the 2026-12-26 one-time re-baseline), validated from actual body length at the language reading-speed constants (`ReadingTimeConstants` below); `estimated_read_minutes` must match the text and index and is not sufficient evidence for the SC-008 tier promise.
+**Review rule**: the chapter with `order: 5` (closest midpoint) includes a `## 阶段复习` section with collapsible core points and comprehensive self-check (FR-023). The final chapter is a path-end comprehensive review/self-check (math path: `order: 14`; Decision 22 target for non-math: `order: 9`; counts within the 8–14-piece budget). The order-5 chapter may be a content chapter carrying the stage-review section; in Decision 22 it is the last content module of the first half, covering chapters 1–5 in the stage review.
+
+### ReadingTimeConstants (SC-008; measured reading time)
+
+- **Fields**: `zh_chars_per_minute` ≈ **350** zh characters per minute; `en_words_per_minute` ≈ **200** English words per minute — both provisional values [estimated: 成人默读常规值] written into `scripts/validate_book.py` per the Session 2026-12-24 reading-speed Q&A; layered SC-008 ceilings after the 2026-12-26 re-baseline: `non_math_ceiling_min` = **12** and `math_ceiling_min` = **20** (T264).
+- **Rules**: Divide the measured body length by the language speed, round up to at least one minute and synchronize metadata, chapter and index. Check the prose budget separately from observed reading time. For SC-030 use actual elapsed minutes per reader per chapter and the applicable tier cap.
+- **Re-baseline clause (SC-008)**: if applying the constants shows the shipped baseline widely exceeds 5 minutes per chapter, the threshold is formally re-baselined ONCE (layered durations or a new threshold) with the rationale recorded — a one-time calibration required before the SC-030 pilot; thresholds are fixed afterward and not re-declarable. **Exercised 2026-12-26 (T264)**: measured baseline all 108 chapters exceeded 5.0 min (zh median 7.7 / max 14.1, en median 9.0 / max 19.7); re-baselined to non-math ≤ 12 min and math ≤ 20 min; thresholds now frozen.
+- **Relationship**: consumed by the measured-reading-time validator check (T223, live 2026-12-26) and the kernel-page D3 budget gate (§5 rule 29); not a frontmatter field.
 
 ### KnowledgeGraph (`graph.json`)
 
@@ -151,7 +150,8 @@ src/
 | `path` | enum | yes | Matches directory |
 | `lang` | enum | yes | Matches language |
 | `kind` | const | yes | `"frontier"` |
-| `as_of` | ISO date | yes | Information date; >12 months old flagged for review or marked historical |
+| `as_of` | ISO date | yes | Information date; >12 months old requires `reviewed_at` (≤12 months old) or `historical: true` |
+| `reviewed_at` | ISO date | conditional | Date of the most recent freshness review; required when `as_of` is >12 months old and `historical` is not true |
 | `sources` | string[] | yes | ≥1 source |
 | `historical` | boolean | optional | Set `true` when explicitly labeled historical |
 | `frontier_questions` | in body | yes | 2–3 questions, each with consensus/dispute boundary + strongest arguments (FR-028) |
@@ -170,12 +170,38 @@ src/
 
 ### MentalModel
 
-- **Fields**: `id`/name, `short_definition`, optional `examples`, `chapter_refs`, optional `inversion/checklist` note.
-- **Rules**: All chapter `models` values appear in `mental_models.md` (FR-025/SC-020); page covers cross-path latticework (path-derived + classic Poor Charlie's Almanack models).
+- **Fields**: `id`, `name`, `short_definition`, optional `examples`, `chapter_refs`, optional `inversion` and `checklist` notes; Decision 22 documentation also records **value claim / best-fit scope**, **evidence status** (strong/moderate/contested/normative-practical), **limitations/failure modes**, and **named alternative** in `mental_models.md` (editorial; not a new frontmatter field).
+- **Rules**: All chapter `models` values appear in `mental_models.md` (FR-025/SC-020); page covers cross-path latticework (path-derived + classic Poor Charlie's Almanack models). Each model ID used in a chapter must resolve to a `type: "mental_model"` node in that path's graph; if a model is reused across paths, each path graph that annotates it must contain the node and graphs must keep zh/en ID parity. Primary models must pass the five-part model test and be a model, not a metaphor; see `research.md` Decision 22.
+
+### ModuleValueClaim (editorial, Decisions 22 and 34)
+
+- **Fields**: `path`, `order`, `slug`, `value_claim`, `primary_model_id`, `secondary_model_ids`, `named_alternative`, `evidence_status` (`strong`/`moderate`/`contested`/`normative-practical`), `scope_limits`, `failure_mode`, `disposition` (`keep`/`reshape`/`merge`/`move`/`retire`/`new`), optional `notes`.
+- **Rules**: One row per content chapter in each language and edition. Apply §8 to all six paths. Require a named rival, weighted score ≥20/27 with no zero and all five model tests. Keep records outside chapter metadata.
+- **Relationship**: Resolves to a `Chapter` by `(path, order, slug)` and to a `MentalModel` by `primary_model_id`/`secondary_model_ids`; migration dispositions in Decisions 22e and 34.
+
+### WorldLogicLensMap (editorial; Decision 23)
+
+- **Fields**: `layers` (physical/energy, living/ecological, mind/behavior, social/institutional, formal/modeled), `mechanisms` (feedback/systems, energy/constraints, evolution/selection, incentives/trade-offs, information/uncertainty, networks/scale, emergence/complexity, learning/verification), `kernel` (five invariants: constraints/flows; causality/feedback; variation/selection; agency/strategic interaction; information/models/meaning; plus one growth/verification loop; FR-005 pairs for the active edition), `path_lenses` (path id, central question, what it explains, evidence style, blind spots, path/concept links), `history_of_ideas_threads` (problem, prior answer, turning point, rival, present consensus/debate, selection criteria, omissions, non-Western/global thread), `reading_paths`, `further_reading`, `limits_and_position`.
+- **Rules**: lives at `src/<lang>/world_logic.md`; multi-lens reading map, not a grand unified theory or seventh path; no graph/frontier/sequence; path links by path/concept/anchors, never fragile chapter numbers; each mechanism has evidence status, scope/limits/failure mode, rival/contested framing; no fixed canon, whig/presentism/first-discoverer myth, or worldview preaching; path independence preserved; zh/en required H2 skeleton mirrors contract §2.8.
+
+### CapabilityFramework (editorial; Decision 23)
+
+- **Fields**: `outcomes` (8 observable outcomes mapped to sections/self-checks), `practice_feedback_loop` (question/prediction → action → external feedback with solitary fallbacks → internal reflection → revised model → spaced re-test), `verification_protocol`, `domain_cards` (math proof, science experiment, social/causal + historical/factual claims, philosophy argument, life/common-sense decision, engineering/CPU design), `taste_rubric` (validity gate + depth/simplicity/robustness/evidence/fit/framing/originality; exemplar comparison; no weighted score), `templates` (predictions/confidence, error log, verification checklist, project sheet), `limits_safety`.
+- **Rules**: lives at `src/<lang>/independent_capability.md`; static Markdown/printable checklists only; no runtime AI/interactive quiz/scoring; AI cases carry status/date labels and never promise instant expert verification; protocol includes provenance/citation checks, independent reproduction, verifiable-vs-unfalsifiable/value distinction, stop/escalation rules, appropriate reliance, never model-as-ground-truth; taste is diagnostic/domain-specific, not contrarian preference; zh/en H2 skeleton mirrors contract §2.8.
+
+### PathPracticeProject (editorial; Decision 23)
+
+- **Fields**: `path`, `project_title`, `goal`, `deliverable`, `constraints`, `success_criteria`, `external_feedback_sources`, `internal_reflection`, `timebox`, `ai_use_rule`, `safety_privacy`, `anchor` to full brief in `independent_capability.md`.
+- **Rules**: one project per path per language; full brief/template lives on `independent_capability.md` (six-path H3 section); final review chapter contains only a compact `## 路径实践项目` / `## Path Practice Project` block before closing check; `learning_path.md` lists project/checkpoint links; projects are offline-doable with solitary fallbacks; must not push chapters over their SC-008 tier/readability budgets; added after Decision 22’s 9-chapter/final-order-9 structure (or same wave), never authored against the 8-chapter baseline.
+
+### PracticeFeedbackPrompt (editorial; Decision 23)
+
+- **Fields**: `prediction_or_action` (independent-first), `external_feedback_signal` (person/data/test/benchmark/primary source; fallback), `internal_feedback_signal` (confusion/confidence/emotion/effort; signal not truth), `revise_and_retest`.
+- **Rules**: embedded inside existing `## 实践应用` / `## Practical Takeaway` (do not rename heading or add a competing math practice block); compact, connected prose; new/reshaped content modules required first; baseline backlog tracked; no new frontmatter fields or interactive scoring; never substitute for existing reconstruction markers (`停下来想一想`, insight naming, thinking-moves footer) or knowledge check.
 
 ### ValuesTheme
 
-- **Fields**: canonical slug (`rationality`, `integrity`, `curiosity`, `empathy`, `critical-thinking`, `long-termism`, `prudence`), display name, description, cases/reflection prompts.
+- **Fields**: `slug` (`rationality`, `integrity`, `curiosity`, `empathy`, `critical-thinking`, `long-termism`, `prudence`), `display_name`, `description`, `cases`, `reflection_prompts`.
 - **Rules**: Every chapter has ≥1 `values` entry from the canonical list; `values.md` summarizes themes with cases and prompts; values modeled not preached (FR-030/SC-025, FR-009).
 
 ### Concept
@@ -198,7 +224,7 @@ src/
 
 ### LearningLevel
 
-- **Enum**: `foundational` | `intermediate` | `advanced`.
+- **Enum**: `level` takes `foundational` | `intermediate` | `advanced`.
 - **Mapping**: supports future 小学 → 大学 tiers (FR-013); `math` path anchors at 初三 baseline (content starts at Grade 9 and builds upward).
 
 ### Formula
@@ -214,8 +240,14 @@ src/
 
 ### KnowledgeCheck / SelfCheck
 
-- **Fields**: `kind` (`chapter` | `review` | `path-end`), `prompt`, `reference_points`/`answer_guidance` (intuition-based, no formula recall for math).
+- **Fields**: `kind` (`chapter` | `review` | `path-end`), `prompt`, `reference_points` or `answer_guidance` (intuition-based, no formula recall for math).
 - **Rules**: required at end of every chapter (FR-020; math uses FR-017 "自己重新发明"); mid-path and path-end reviews include comprehensive self-checks (FR-023).
+
+### StyleGuide (`docs/style-guide.md`; FR-037)
+
+- **Fields**: `content` — the six style sources consolidated in one readable handbook, no assembly required: the 《烧掉数学书》 reconstruction kernel (FR-016), the 《穷查理宝典》 dialogue-friendly tone, the blog's 仁言曰 teacher's voice and five-part pattern, the Feynman plain-language restatement rule (FR-024), the slop red-lines / signature-voice boundary (SC-019), and the plain-voice jargon budget (FR-024); `structure_rules` — the pyramid × reconstruction unified chapter structure in contributor terms (SCQA opening, the two sanctioned section shapes, claim headings; FR-021); `examples` — do/don't examples drawn directly from the 2026-12-25 slop-removal receipts; `worked_examples` — Feynman restatement worked examples with the 初三 comprehension bar (FR-024); `stamp` — a `synced-to-spec: YYYY-MM-DD` line per the §5 freshness stamp format.
+- **Rules**: strictly DERIVED from `spec.md`, never the reverse — the normative source is the union of FR-016, FR-024, SC-019, the three reference models (《穷查理宝典》, 《烧掉数学书》, the blog), and the Session 2026-12-25 clarify records (FR-037(a)); written for the primary contributor persona, an AI agent author under human supervision (FR-037(c)); where the handbook and the spec disagree, the spec wins and the disagreement is treated as a bug (FR-037(b)); regenerates with each downstream sync; not a reader-facing page and not a chapter frontmatter field.
+- **Relationship**: sits in the entry-document reading chain `AGENTS.md` → constitution (`.specify/memory/constitution.md`) → `spec.md` (incl. FR-037) → `docs/style-guide.md` → `contracts/authoring-contract.md` (FR-037(d)).
 
 ## 3. Frontmatter Example (YAML)
 
@@ -272,19 +304,46 @@ Validation is defined by `contracts/graph.schema.json`; frontier metadata by `co
 3. `order` matches the `NN` filename prefix and is unique within `(lang, path)`.
 4. `misconceptions`, `sources`, `concepts`, `assessment_points`, `models`, `values` each have ≥1 entry (FR-004/007/025/027/030).
 5. `prerequisites` entries resolve to existing chapters; first chapter may be empty (FR-022).
-6. `estimated_read_minutes` is integer 1–5 (SC-008/SC-017).
+6. Validate the positive whole-minute estimate in all three locations under FR-022 and SC-017. The SC-008 prose budget uses unrounded counts. A successful estimate check cannot establish SC-030.
 7. `math` chapters have `self_check: true`; every chapter ends with a knowledge-check section (FR-017/020/SC-015); `math` path has a path-end comprehensive self-check (FR-017/SC-011).
 8. Every chapter has ≥1 evidentiary label and one misconception explanation (FR-004/SC-004).
-9. Required chapter-template sections per path type (FR-021/SC-016); cognitive-load/voice checks (FR-024/SC-019).
+9. Required chapter-template sections per path type (FR-021/SC-016); every chapter (all paths, both languages) contains the reconstruction discovery elements (2–3 recommended, at least 2 enforced stop-and-think blocks, insight naming, thinking-moves footer, formula anchor line when display formulas exist) and cognitive-load/voice checks (FR-016/FR-024/SC-019).
 10. Every chapter includes a recall/review hook; every path has mid-path (order 5) and path-end comprehensive reviews (FR-023/SC-014/SC-018).
 11. Formula delimiters `$...$` / `$$...$$` balanced; `math` chapters use ≥1 formula/chart; other paths optional (FR-018/019); images resolve; local links resolve.
-12. `graph.json` validates against `contracts/graph.schema.json`; node IDs unique; every chapter's `concepts`/`assessment_points` resolve to nodes in the same path graph; every node's `chapter` exists; prerequisite edges acyclic; `cross_path` edges point to existing nodes in target path graph (FR-027/SC-022).
-13. `frontier.md` validates against `contracts/frontier-frontmatter.schema.json`; required sections present (2–3 frontier questions + industry progress + expert learning); `sources` ≥1; `as_of` present; if `as_of` older than 12 months it MUST be reviewed or marked `historical: true` (FR-028/SC-023).
+12. `graph.json` validates against `contracts/graph.schema.json`; node IDs unique; every chapter's `concepts`/`assessment_points` resolve to nodes in the same path graph; every node's `chapter` exists; prerequisite edges acyclic; `cross_path` edges point to existing nodes in target path graph; the path-level rendered Mermaid graph matches `graph.json` nodes/edges (FR-027/SC-022).
+13. `frontier.md` validates against `contracts/frontier-frontmatter.schema.json`; required sections present (2–3 frontier questions + industry progress + expert learning); `sources` ≥1; `as_of` present; if `as_of` older than 12 months, `reviewed_at` (≤12 months old) or `historical: true` MUST be present (FR-028/SC-023).
 14. Mastery loop artifacts exist per path: assessment points, mastery criteria, remediation routing to valid prerequisites, static progress checklist in `learning_path.md` (FR-029/SC-024).
 15. `mental_models.md` maps all distinct `models` values used in chapters across six paths; `values.md` summarizes canonical values themes; every chapter has ≥1 `values` entry (FR-025/FR-030/SC-020/SC-025).
 16. `mental_models.md`/`values.md` include cross-path connections/inversion checklists and reflection prompts respectively; `values` modeled through reasoning, not preaching (FR-009/SC-025).
 17. `SUMMARY.md` lists all chapters, review pages, frontier pages, and supporting pages per language in order.
 18. Editorial review confirms SC-014 (standalone paths, values, recall), SC-019 (voice), SC-024 (mastery routing), SC-025 (values modeling).
+19. Every chapter includes explicit body links to ≥2 chapters in different knowledge paths (FR-008/SC-006); `cross_refs` frontmatter is optional metadata and, when present, MUST resolve; graph `cross_path` edges are optional metadata and MUST resolve when present. `zh`/`en` mirror slugs, order, difficulty, prerequisites, graph node/edge IDs, frontier structure, and support-page sets (FR-011/SC-007).
+20. Supporting pages per language: baseline seven pages exist; `about-hello` has required H2 sections; FAQ has labeled feedback link/placeholder; glossary has canonical evidence-term headings/anchors and links; zh/en support-page parity (contract §2.8; T150).
+21. **Decision 22 (planned)**: each non-math path has 9 chapters (8 content + order-9 comprehensive review), with the order-5 content chapter carrying the stage-review section; every content module has a Decision 34 `ModuleValueClaim` row; primary model resolves to a same-path `mental_model` graph node and `mental_models.md` entry; no new frontmatter fields; zh/en slugs/order/titles/graph IDs/frontier structure/support pages mirror. Validator structural constants must be updated (`NON_MATH_CHAPTERS`, non-math `final_order = 9`); existing baseline parity defects (English Chinese anchors, CJK leaks, SUMMARY title drift, nature frontier `historical` consistency) must be zero before handoff.
+22. **Decision 23 (shipped)**: nine supporting pages per language (adds `world_logic.md`, `independent_capability.md`); required H2 skeletons, links, and printable checklist markers exist in both languages; no seventh path, no path rename (D-N1), no new chapter files/frontmatter fields; every path-end review contains the compact project block before closing check; new/reshaped practical-takeaway sections contain the practice-feedback prompt; full protocols/briefs/templates live on `independent_capability.md`; static/printable only; no orphan/unlisted markdown under `src/<lang>/` (stale `src/en/natural-world/`, `src/en/self-life/` removed); validator support-page set/SUMMARY exact order/tests/route tests updated together; Decision 22 structural update precedes or co-ships with path-end project authoring. Editorial gates confirm no worldview preaching, history-of-ideas/no-canon guardrails, evidence/status labels, appropriate reliance, no overclaims, and path independence.
+23. **Reading map**: Keep the kernel and derivation sections. Map each path exactly once in the FR-005 pairs at migration. Alternative lens names stay in research.
+24. **Unlisted markdown (T224, live 2026-12-26)**: no `.md` file under `src/` exists that is neither listed in `SUMMARY.md` nor a canonical page/directory artifact — an orphan-recurrence guard (the 18 title-only English slug stubs were deleted 2026-12-25; fixtures in `tests/test_validate_book.py`).
+25. **Label uniqueness and consistency (T225, live 2026-12-26)**: zh/en Part display labels are pairwise distinct within each language (R1 collision 生活 vs 人生), and the labels used in `src/README.md`, `src/<lang>/introduction.md`, and `src/<lang>/learning_path.md` match the validator's `PART_LABELS` / `SUMMARY.md` Part titles (R1 pre-pilot fix touches ~10 label surfaces).
+26. **Pyramid advisory subset (T226, live 2026-12-26)**: warning-level, advisory machine-check subset of FR-021(d) — chapter-opening operational apex preview present (你会学到什么 capability-promise pattern, "读完你能自己重新推导出 X"), a heading-claim pattern report (headings state claims, never bare category words), and a suspicious-first-sentence report (question/transition/scene-clause openers in argument sections); section grouping and dialogue quality remain editorial semantic review.
+27. **Model-tag↔body linkage report (T227, live 2026-12-26)**: heuristic warning when a frontmatter `models` tag has no anchor (English model ID or zh model name) anywhere in the chapter body (receipt: 40 chapters / 58 tags unanchored, 2026-12-25 six-path verification; 42 strong / 16 weak heuristic hits); resolved by the teach-or-untag editorial pass (T239), not by auto-editing.
+28. **Zero-skip heuristic (planned, T262)**: in `math` chapters, display formulas containing lim/Σ/derivative/integral notation must have a numeric antecedent earlier in the same section — a 3+ element sequence with 10× spacing (e.g., Δx = 0.1/0.01/0.001) or a digit-bearing arithmetic chain; derivation-verb self-check answers must contain ≥1 digit — advisory warnings per the FR-016 verification split (machine heuristic + editorial semantic review).
+29. **Kernel-page D3 budgets (planned)**: `world_logic.md` ≤4,500 zh chars / ≤3,000 en words; `independent_capability.md` ≤7,000 zh chars / ≤4,500 en words; each path project brief ≤300 en words (2026-12-24 D3 re-derivation from the mandated-content inventory; the old 3,000/2,000 and 4,000/2,600 caps are void) — checked by the validator from actual body length at the `ReadingTimeConstants` (SC-029/FR-035).
+30. **Freshness stamps (T228, live 2026-12-26)**: every carrier document listed in the freshness stamp format below carries a `synced-to-spec: YYYY-MM-DD` line whose date matches spec.md's `Updated` date; missing or stale stamps fail with a fix hint.
+
+31. **Hamming methodology editorial rules (Session 2026-12-26)**: representation-shift naming (FR-016), prepared-mind/failure history narratives (FR-021/FR-032(d)), three retrieval hooks (FR-029(b)), model/simulation validity + internal redundancy checks and worth-solving problem framing (FR-033), and the fundamentals admission test recorded in the Content Ownership Map (FR-035) are editorial rules — no new frontmatter field, entity, schema, or validator gate.
+
+### Freshness stamp format (T228, live 2026-12-26)
+
+Every downstream document derived from `spec.md` carries a single stamp line of the form:
+
+```text
+synced-to-spec: YYYY-MM-DD
+```
+
+- **Date value**: equals the `Updated` date on spec.md's header (currently `2026-12-26`).
+- **Carriers (T228)**: `AGENTS.md`, `contracts/authoring-contract.md`, `quickstart.md`, `tasks.md`, and `docs/style-guide.md`. This document (`data-model.md`) also carries the stamp as a downstream artifact (T213), though it is not a T228 carrier.
+- **Validator check (T228, live 2026-12-26)**: verifies stamp presence and date match with spec.md's `Updated` date on each carrier, emitting a fix hint when the stamp is missing or stale; stamps are refreshed with each downstream sync (the T216 style-guide and T217 AGENTS.md artifacts feed the first run).
+- **Derivation direction**: downstream docs derive from spec.md; the stamp records which spec revision they reflect, so a stale stamp means the document has not been re-synced (FR-037(b)).
 
 ## 6. Content Lifecycle
 
@@ -292,4 +351,74 @@ Validation is defined by `contracts/graph.schema.json`; frontier metadata by `co
 Outline → Draft → Review (factual + readability + cognitive template) → Revise → Validate (mdbook build + script) → Frontier freshness review
 ```
 
-A piece is "done" only after validation passes (constitution Writing Workflow step 5) and the editorial gates (sources traceable, recall hook present, values modeled, path independently readable). No draft markers or placeholders may ship. Frontier pages are re-reviewed when `as_of` exceeds 12 months; stale pages must be updated or explicitly marked historical.
+A piece is "done" only after validation passes (constitution Writing Workflow step 5) and the editorial gates (sources traceable, recall hook present, values modeled, path independently readable). No draft markers or placeholders may ship. Frontier pages are re-reviewed when `as_of` exceeds 12 months; stale pages must be refreshed, carry `reviewed_at` ≤12 months old, or be marked `historical: true`.
+
+## 7. Language Navigation Model (2026-12-20)
+
+This model covers the reader-facing multilingual navigation clarified in FR-011/SC-007/US6. It is static/client-side: no database, no server route table, no online service.
+
+### Language
+
+- **Fields**: `code` (`zh`, `en`; extensible), `label` (native name, e.g., `简体中文`, `English`), `shortLabel` (`中文`, `EN`), `htmlLang` (`zh-CN`, `en`), `homePath` (`zh/introduction.html`, `en/introduction.html`), `tocPrefix` (`zh/`, `en/`).
+- **Rules**: Every supported language MUST have one `introduction.md`/built `introduction.html` home and a language section in `SUMMARY.md`; adding a language MUST only require adding content + a registry entry, without redesigning the build.
+- **Relationship**: A `Language` owns its `SUMMARY.md` sections, pages, graph/frontier files, and language home.
+
+### LanguageRoute
+
+- **Fields**: `currentLang` (`zh` | `en` | `root`), `targetLang` (`zh` | `en`), `currentRelativePath` (path below the language prefix), `targetPath`, `resolution` (`exact` | `nearest-in-path` | `home`), optional `query`.
+- **Rules**: `exact` when the equivalent target path exists in the target language TOC; otherwise `nearest-in-path` chooses the target-language page in the same knowledge path with the smallest absolute difference in numeric chapter order (tie → lower order; non-numbered path page → first available page in that path); otherwise `home` is the target language's `introduction.html` (or first target-language TOC entry). Root/bilingual page → target `home`. Localized heading hashes are dropped on switch; query strings are preserved when present.
+- **Relationship**: Computed at click time from the current URL and the full route index captured before TOC replacement.
+
+### LanguageMenuState
+
+- **Fields**: `languages` (ordered list of `Language`), `activeCode` (`zh` | `en` | `null` for root), `open` (boolean), `items` (menu links with `aria-current` on active).
+- **Rules**: Menu lists every supported language with native labels; active language marked with `aria-current`; root has no active marker; keyboard/pointer accessible; Escape closes and returns focus to the trigger; no third-party library or online dependency.
+
+### TocReplacementRule
+
+- **Fields**: `activeLang`, `neutralEntries` (root overview `index.html`), `fullTocSnapshot` (original rendered `<ol class="chapter">`), `routeIndex` (all language routes captured before replacement), `removedLanguages` (all supported languages except `activeLang`), `preservedState` (active link, `path_to_root` hrefs, `scrollTop`, `.on-this-page` rows, fold handlers).
+- **Rules**: On a language page, the sidebar DOM MUST be replaced with a new `<ol class="chapter">` containing only the neutral root overview and the active language's Part Titles and chapter/supporting-page links. Other-language nodes MUST be removed from the DOM, not merely hidden. Active-language page entries and mdBook's dynamic `.header-item` page-heading entries MUST remain/be restored. Replacement MUST run after mdBook 0.5's `mdbook-sidebar-scrollbox` inserts the TOC and MUST NOT depend on legacy `#sidebar`; it MUST reinitialize `.active`, `.chapter-fold-toggle` handlers, scroll position, and existing `.on-this-page` rows (or leave them for mdBook's `DOMContentLoaded` handler when not yet inserted). On the root page, keep the full bilingual TOC.
+- **Relationship**: Consumes `SUMMARY.md`/built `toc-*.js` output; captures `routeIndex` for `LanguageRoute`; independent of `theme/pagetoc.js` (right-side page TOC, which follows the active page's headings).
+
+### Validation rules
+
+1. Every supported language has a source `introduction.md` and built `introduction.html` home, and a language section in `SUMMARY.md`.
+2. Built HTML links the language-navigation script/CSS; the script integrates with mdBook 0.5 `#mdbook-sidebar` / `mdbook-sidebar-scrollbox` (no legacy `#sidebar` dependency).
+3. TOC replacement removes every other-language `.part-title` and chapter/supporting-page node from the DOM on language pages while keeping the root overview and active-language entries; root page keeps both languages.
+4. Language menu includes all registry languages with native labels; active language is marked; root has no active marker; keyboard/focus contract holds.
+5. Route resolution follows exact → nearest-in-path → home using the full route index; root → target home; missing target pages never produce a dead link.
+6. Replacement preserves/reinitializes mdBook active link, fold toggles, scroll position, and on-this-page headers; no duplicate handlers on repeated runs.
+7. No runtime dependency/CDN is added; search-index language filtering, preference persistence, and server redirects remain out of scope.
+
+### Out of scope (deferred)
+
+- Filtering mdBook's global search index by language.
+- Remembering the last chosen language across visits (`localStorage`/cookie).
+- Server-side redirects or separate per-language builds.
+- Authoring additional language content beyond `zh`/`en`.
+
+## 8. Edition and evidence records (editorial, FR-031/038/039)
+
+These are review records in research.md and quickstart.md. No new frontmatter, graph fields or persistent reader data are required.
+
+| Record | Key and relationships | Required evidence and constraints |
+|---|---|---|
+| Edition | revision, language, pilot or target | 54 = 48 content + 6 reviews or 59 = 53 + 6. Each chapter has exactly one counterpart by edition, path and order. |
+| ModuleValueClaim extension | edition, chapter, model, primary teaching location | Seven integers 0–3 in Decision 22a order. Sum plus C2 and C3. Include distinguishing case, rival prediction, source, failure condition and five test results. One owner per mechanism per language. |
+| Review | edition, path, final chapter | Referenced models, unfamiliar task, expected reasoning, remediation and project. No new primary model or value score. |
+| Evidence check | FR-039 row, language, passage, claim | Source, population, design, measured outcome, competing interpretation, limits, contrary findings, new question, answer and graph criterion. Link the paired record across languages. |
+| Project trial | path, question, output, observation, revision | Life records a prediction, observation and changed choice. Craft records v1, criterion, trial type (user or independent), observation, justified v2 and retest. Keep personal notes with the reader. |
+| Legacy route | language, old URL, optional fragment | One primary current destination and zero or more secondary links. No loops, chains, cross-language jumps or duplicate owners. |
+
+### Editorial field names
+
+Use these names to refer to the records above. They describe editorial observations and do not change published schemas.
+
+- Edition — `revision`, `language`, `stage` (pilot or target), `chapters`.
+- ModuleValueClaim — `edition`, `owner`, `scores`, `rival_case`, `source`, `checks`, `verdict`, in addition to §2.
+- Review — `edition`, `path`, `chapter`, `models`, `transfer_task`, `reasoning`, `remediation`, `project`.
+- EvidenceCheck — `row`, `language`, `passage`, `claim`, `source`, `population`, `design`, `outcome`, `alternative`, `limits`, `contrary_findings`, `question`, `answer`, `criterion`, `counterpart`.
+- ProjectTrial — `path`, `question`, `output`, `observation`, `revision`, `criterion`, `trial_type`, `retest`. Apply the path-specific requirements above.
+- LegacyRoute — `language`, `old_url`, optional `fragment`, `destination`, `secondary_links`.
+
+**Transitions.** A model candidate moves from proposed to compared to accepted only after evidence and tests pass. A failure returns it to revision or records retirement and a successor. A frozen pilot remains pending with incomplete observations. Failure returns to remediation. Only a recorded SC-030 pass permits migration. A target candidate reaches release after bilingual audit, route checks and validation. Preserve the previous edition for rollback.

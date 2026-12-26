@@ -1,0 +1,385 @@
+{
+  "path": "nature",
+  "lang": "en",
+  "updated": "2026-12-26",
+  "nodes": [
+    {
+      "id": "feedback-loops",
+      "type": "concept",
+      "label": "Feedback loops: positive and negative",
+      "chapter": "01-systems-beauty.md"
+    },
+    {
+      "id": "stocks-and-flows",
+      "type": "concept",
+      "label": "Stocks and flows",
+      "chapter": "01-systems-beauty.md"
+    },
+    {
+      "id": "identify-feedback-loop",
+      "type": "assessment_point",
+      "label": "Identify feedback loops",
+      "chapter": "01-systems-beauty.md",
+      "criteria": "Identify positive and negative feedback loops in everyday scenes and explain how delays cause oscillation"
+    },
+    {
+      "id": "map-is-not-territory",
+      "type": "mental_model",
+      "label": "The map is not the territory",
+      "chapter": "01-systems-beauty.md",
+      "description": "All models simplify reality, and simplification always loses information"
+    },
+    {
+      "id": "compounding",
+      "type": "mental_model",
+      "label": "Compounding",
+      "chapter": "01-systems-beauty.md",
+      "description": "Each level of growth builds on the accumulation of the previous level"
+    },
+    {
+      "id": "emergence",
+      "type": "concept",
+      "label": "Emergence: the whole is more than the sum of its parts",
+      "chapter": "02-complexity.md"
+    },
+    {
+      "id": "self-organization",
+      "type": "concept",
+      "label": "Self-organization: order without a conductor",
+      "chapter": "02-complexity.md"
+    },
+    {
+      "id": "explain-emergence",
+      "type": "assessment_point",
+      "label": "Explain emergence",
+      "chapter": "02-complexity.md",
+      "criteria": "Explain emergence in your own words and give an example beyond a flock of birds"
+    },
+    {
+      "id": "scale-thinking",
+      "type": "mental_model",
+      "label": "Scale thinking",
+      "chapter": "02-complexity.md",
+      "description": "Different rules apply at different scales"
+    },
+    {
+      "id": "ant-mill",
+      "type": "concept",
+      "label": "Ant mill: a positive-feedback trap",
+      "chapter": "03-ant-mill.md"
+    },
+    {
+      "id": "positive-feedback-trap",
+      "type": "concept",
+      "label": "Positive-feedback trap",
+      "chapter": "03-ant-mill.md"
+    },
+    {
+      "id": "identify-collective-trap",
+      "type": "assessment_point",
+      "label": "Identify collective traps",
+      "chapter": "03-ant-mill.md",
+      "criteria": "Identify positive-feedback traps in daily life and distinguish collective wisdom from collective blind following"
+    },
+    {
+      "id": "inversion",
+      "type": "mental_model",
+      "label": "Inversion",
+      "chapter": "03-ant-mill.md",
+      "description": "Think from the opposite side; avoiding failure matters more than chasing success"
+    },
+    {
+      "id": "network-structure",
+      "type": "concept",
+      "label": "Network structure: nodes, edges, and degree",
+      "chapter": "04-network-science.md"
+    },
+    {
+      "id": "centrality",
+      "type": "concept",
+      "label": "Centrality and hubs",
+      "chapter": "04-network-science.md"
+    },
+    {
+      "id": "weak-ties",
+      "type": "concept",
+      "label": "The strength of weak ties",
+      "chapter": "04-network-science.md"
+    },
+    {
+      "id": "analyze-spread-pattern",
+      "type": "assessment_point",
+      "label": "Analyze spread patterns",
+      "chapter": "04-network-science.md",
+      "criteria": "Analyze how network structure shapes the speed and range of spread"
+    },
+    {
+      "id": "probabilistic-thinking",
+      "type": "mental_model",
+      "label": "Probabilistic thinking",
+      "chapter": "04-network-science.md",
+      "description": "Write uncertainty as a distribution instead of one certain answer"
+    },
+    {
+      "id": "model-reality-gap",
+      "type": "concept",
+      "label": "The gap between model and reality",
+      "chapter": "05-map-is-not-territory.md"
+    },
+    {
+      "id": "abstraction",
+      "type": "concept",
+      "label": "Abstraction and simplification",
+      "chapter": "05-map-is-not-territory.md"
+    },
+    {
+      "id": "evaluate-model-limits",
+      "type": "assessment_point",
+      "label": "Evaluate model limits",
+      "chapter": "05-map-is-not-territory.md",
+      "criteria": "Point out the boundary of a model and explain when it fails"
+    },
+    {
+      "id": "first-principles",
+      "type": "mental_model",
+      "label": "First principles",
+      "chapter": "05-map-is-not-territory.md",
+      "description": "Derive from the most basic assumptions instead of analogy"
+    },
+    {
+      "id": "domino-effect",
+      "type": "concept",
+      "label": "Domino effect",
+      "chapter": "06-domino-effect-physics.md"
+    },
+    {
+      "id": "energy-transfer",
+      "type": "concept",
+      "label": "Energy transfer and torque",
+      "chapter": "06-domino-effect-physics.md"
+    },
+    {
+      "id": "critical-point",
+      "type": "concept",
+      "label": "Tipping point",
+      "chapter": "06-domino-effect-physics.md"
+    },
+    {
+      "id": "explain-domino-physics",
+      "type": "assessment_point",
+      "label": "Explain domino physics",
+      "chapter": "06-domino-effect-physics.md",
+      "criteria": "Explain rotation using potential energy and gravitational torque and measure wave speed separately"
+    },
+    {
+      "id": "epidemic-spread",
+      "type": "concept",
+      "label": "Epidemic spread",
+      "chapter": "07-epidemics-evolution-biology.md"
+    },
+    {
+      "id": "natural-selection",
+      "type": "concept",
+      "label": "Natural selection",
+      "chapter": "07-epidemics-evolution-biology.md"
+    },
+    {
+      "id": "r0",
+      "type": "concept",
+      "label": "Basic reproduction number R0",
+      "chapter": "07-epidemics-evolution-biology.md"
+    },
+    {
+      "id": "explain-r0-and-selection",
+      "type": "assessment_point",
+      "label": "Explain R0 and natural selection",
+      "chapter": "07-epidemics-evolution-biology.md",
+      "criteria": "Explain R0, the immunity threshold, continued transmission at an effective reproduction number of one, and resistance by natural selection"
+    },
+    {
+      "id": "path-integration",
+      "type": "concept",
+      "label": "Path integration: circular causality",
+      "chapter": "08-comprehensive-review.md"
+    },
+    {
+      "id": "synthesize-nature",
+      "type": "assessment_point",
+      "label": "Synthesize the Nature path",
+      "chapter": "08-comprehensive-review.md",
+      "criteria": "Connect the eight chapters into one map and use at least two concepts to analyze a new problem"
+    }
+  ],
+  "edges": [
+    {
+      "source": "feedback-loops",
+      "target": "emergence",
+      "type": "prerequisite"
+    },
+    {
+      "source": "emergence",
+      "target": "ant-mill",
+      "type": "prerequisite"
+    },
+    {
+      "source": "ant-mill",
+      "target": "network-structure",
+      "type": "prerequisite"
+    },
+    {
+      "source": "network-structure",
+      "target": "model-reality-gap",
+      "type": "prerequisite"
+    },
+    {
+      "source": "model-reality-gap",
+      "target": "domino-effect",
+      "type": "prerequisite"
+    },
+    {
+      "source": "domino-effect",
+      "target": "epidemic-spread",
+      "type": "prerequisite"
+    },
+    {
+      "source": "epidemic-spread",
+      "target": "path-integration",
+      "type": "prerequisite"
+    },
+    {
+      "source": "stocks-and-flows",
+      "target": "feedback-loops",
+      "type": "related"
+    },
+    {
+      "source": "identify-feedback-loop",
+      "target": "feedback-loops",
+      "type": "related"
+    },
+    {
+      "source": "map-is-not-territory",
+      "target": "feedback-loops",
+      "type": "related"
+    },
+    {
+      "source": "compounding",
+      "target": "feedback-loops",
+      "type": "related"
+    },
+    {
+      "source": "self-organization",
+      "target": "emergence",
+      "type": "related"
+    },
+    {
+      "source": "explain-emergence",
+      "target": "emergence",
+      "type": "related"
+    },
+    {
+      "source": "scale-thinking",
+      "target": "emergence",
+      "type": "related"
+    },
+    {
+      "source": "positive-feedback-trap",
+      "target": "ant-mill",
+      "type": "related"
+    },
+    {
+      "source": "identify-collective-trap",
+      "target": "ant-mill",
+      "type": "related"
+    },
+    {
+      "source": "inversion",
+      "target": "ant-mill",
+      "type": "related"
+    },
+    {
+      "source": "centrality",
+      "target": "network-structure",
+      "type": "related"
+    },
+    {
+      "source": "weak-ties",
+      "target": "network-structure",
+      "type": "related"
+    },
+    {
+      "source": "analyze-spread-pattern",
+      "target": "network-structure",
+      "type": "related"
+    },
+    {
+      "source": "probabilistic-thinking",
+      "target": "network-structure",
+      "type": "related"
+    },
+    {
+      "source": "abstraction",
+      "target": "model-reality-gap",
+      "type": "related"
+    },
+    {
+      "source": "evaluate-model-limits",
+      "target": "model-reality-gap",
+      "type": "related"
+    },
+    {
+      "source": "first-principles",
+      "target": "model-reality-gap",
+      "type": "related"
+    },
+    {
+      "source": "energy-transfer",
+      "target": "domino-effect",
+      "type": "related"
+    },
+    {
+      "source": "critical-point",
+      "target": "domino-effect",
+      "type": "related"
+    },
+    {
+      "source": "explain-domino-physics",
+      "target": "domino-effect",
+      "type": "related"
+    },
+    {
+      "source": "natural-selection",
+      "target": "epidemic-spread",
+      "type": "related"
+    },
+    {
+      "source": "r0",
+      "target": "epidemic-spread",
+      "type": "related"
+    },
+    {
+      "source": "explain-r0-and-selection",
+      "target": "epidemic-spread",
+      "type": "related"
+    },
+    {
+      "source": "synthesize-nature",
+      "target": "path-integration",
+      "type": "related"
+    },
+    {
+      "source": "positive-feedback-trap",
+      "target": "feedback-loops",
+      "type": "related"
+    },
+    {
+      "source": "critical-point",
+      "target": "model-reality-gap",
+      "type": "related"
+    },
+    {
+      "source": "r0",
+      "target": "network-structure",
+      "type": "related"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "path": "society",
+  "lang": "zh",
+  "updated": "2026-12-20",
+  "nodes": [
+    {
+      "id": "money-origin",
+      "type": "concept",
+      "label": "货币起源：从物物交换到信用",
+      "chapter": "01-money-from-where.md"
+    },
+    {
+      "id": "transaction-costs",
+      "type": "concept",
+      "label": "交易成本与交换媒介",
+      "chapter": "01-money-from-where.md"
+    },
+    {
+      "id": "explain-money-as-credit",
+      "type": "assessment_point",
+      "label": "解释货币作为信用",
+      "chapter": "01-money-from-where.md",
+      "criteria": "用商品货币和信用货币各一例说明接受条件，并区分货币功能与起源假说"
+    },
+    {
+      "id": "map-is-not-territory",
+      "type": "mental_model",
+      "label": "地图不是疆域",
+      "chapter": "01-money-from-where.md",
+      "description": "模型只保留对目标有用的关系，不能代替现实本身"
+    },
+    {
+      "id": "debt-and-interest",
+      "type": "concept",
+      "label": "债务与利息：时间的价格",
+      "chapter": "02-debt-and-promises.md"
+    },
+    {
+      "id": "promise-and-default",
+      "type": "concept",
+      "label": "承诺与违约：信用体系的基础",
+      "chapter": "02-debt-and-promises.md"
+    },
+    {
+      "id": "explain-interest-as-time-price",
+      "type": "assessment_point",
+      "label": "解释利息是时间的价格",
+      "chapter": "02-debt-and-promises.md",
+      "criteria": "能用同一篮商品区分名义利率和实际回报，并说明等额借款和负债对净资产的影响"
+    },
+    {
+      "id": "compounding",
+      "type": "mental_model",
+      "label": "复利与累积",
+      "chapter": "02-debt-and-promises.md",
+      "description": "小的持续变化经过重复作用会带来非线性结果"
+    },
+    {
+      "id": "credit-cycles",
+      "type": "concept",
+      "label": "信贷周期：繁荣与收缩",
+      "chapter": "03-financial-cycles.md"
+    },
+    {
+      "id": "leverage-and-bubbles",
+      "type": "concept",
+      "label": "杠杆与泡沫",
+      "chapter": "03-financial-cycles.md"
+    },
+    {
+      "id": "explain-cycle-turning-point",
+      "type": "assessment_point",
+      "label": "解释周期转折点",
+      "chapter": "03-financial-cycles.md",
+      "criteria": "能说明信贷周期四个阶段及杠杆如何放大风险"
+    },
+    {
+      "id": "inversion",
+      "type": "mental_model",
+      "label": "逆向思考",
+      "chapter": "03-financial-cycles.md",
+      "description": "从相反方向或失败条件出发检验论证"
+    },
+    {
+      "id": "double-entry-bookkeeping",
+      "type": "concept",
+      "label": "复式记账：每笔交易记两次",
+      "chapter": "04-double-entry-bookkeeping.md"
+    },
+    {
+      "id": "accounting-equation",
+      "type": "concept",
+      "label": "会计等式：资产 = 负债 + 权益",
+      "chapter": "04-double-entry-bookkeeping.md"
+    },
+    {
+      "id": "explain-accounting-equation",
+      "type": "assessment_point",
+      "label": "解释会计等式",
+      "chapter": "04-double-entry-bookkeeping.md",
+      "criteria": "能说明会计等式为什么永远成立，并举例记录一笔交易"
+    },
+    {
+      "id": "first-principles",
+      "type": "mental_model",
+      "label": "第一性原理",
+      "chapter": "04-double-entry-bookkeeping.md",
+      "description": "回到定义与约束，再重建结论"
+    },
+    {
+      "id": "information-diffusion",
+      "type": "concept",
+      "label": "信息传播：从口传到算法",
+      "chapter": "05-information-diffusion-history.md"
+    },
+    {
+      "id": "media-evolution",
+      "type": "concept",
+      "label": "媒介演变与筛选机制",
+      "chapter": "05-information-diffusion-history.md"
+    },
+    {
+      "id": "explain-media-shift",
+      "type": "assessment_point",
+      "label": "解释媒介变革",
+      "chapter": "05-information-diffusion-history.md",
+      "criteria": "能说明五个传播阶段及每种媒介的优势与盲区"
+    },
+    {
+      "id": "scale-thinking",
+      "type": "mental_model",
+      "label": "尺度思维",
+      "chapter": "05-information-diffusion-history.md",
+      "description": "在数量级之间移动，比较相对变化而不是只看绝对值"
+    },
+    {
+      "id": "information-literacy",
+      "type": "concept",
+      "label": "信息素养：来源验证与交叉验证",
+      "chapter": "06-information-literacy.md"
+    },
+    {
+      "id": "source-verification",
+      "type": "concept",
+      "label": "来源验证与基础比率判断",
+      "chapter": "06-information-literacy.md"
+    },
+    {
+      "id": "evaluate-information-credibility",
+      "type": "assessment_point",
+      "label": "评估信息可信度",
+      "chapter": "06-information-literacy.md",
+      "criteria": "能用来源验证、交叉验证和基础比率判断一条信息的可信度"
+    },
+    {
+      "id": "probabilistic-thinking",
+      "type": "mental_model",
+      "label": "概率思维",
+      "chapter": "06-information-literacy.md",
+      "description": "把不确定性写成分布，而不是一个确定答案"
+    },
+    {
+      "id": "institutions",
+      "type": "concept",
+      "label": "制度：解决集体行动问题",
+      "chapter": "07-institutions-and-cooperation.md"
+    },
+    {
+      "id": "cooperation-and-trust",
+      "type": "concept",
+      "label": "协作与信任：公共品与博弈",
+      "chapter": "07-institutions-and-cooperation.md"
+    },
+    {
+      "id": "explain-institution-design",
+      "type": "assessment_point",
+      "label": "解释制度设计",
+      "chapter": "07-institutions-and-cooperation.md",
+      "criteria": "能举例比较道德承诺与制度安排如何影响合作，并指出规则生效的条件"
+    },
+    {
+      "id": "society-synthesis",
+      "type": "concept",
+      "label": "社会系统整合：从交易到制度",
+      "chapter": "08-comprehensive-review.md"
+    },
+    {
+      "id": "society-path-mastery",
+      "type": "assessment_point",
+      "label": "社会路径综合掌握",
+      "chapter": "08-comprehensive-review.md",
+      "criteria": "能不用套概念，重新解释货币、债务、周期、记账、信息、制度的核心直觉及其相互关系"
+    }
+  ],
+  "edges": [
+    {"source": "money-origin", "target": "transaction-costs", "type": "related"},
+    {"source": "transaction-costs", "target": "debt-and-interest", "type": "prerequisite"},
+    {"source": "debt-and-interest", "target": "promise-and-default", "type": "related"},
+    {"source": "debt-and-interest", "target": "credit-cycles", "type": "prerequisite"},
+    {"source": "credit-cycles", "target": "leverage-and-bubbles", "type": "related"},
+    {"source": "credit-cycles", "target": "double-entry-bookkeeping", "type": "prerequisite"},
+    {"source": "double-entry-bookkeeping", "target": "accounting-equation", "type": "related"},
+    {"source": "double-entry-bookkeeping", "target": "information-diffusion", "type": "prerequisite"},
+    {"source": "information-diffusion", "target": "media-evolution", "type": "related"},
+    {"source": "information-diffusion", "target": "information-literacy", "type": "prerequisite"},
+    {"source": "information-literacy", "target": "source-verification", "type": "related"},
+    {"source": "information-literacy", "target": "institutions", "type": "prerequisite"},
+    {"source": "institutions", "target": "cooperation-and-trust", "type": "related"},
+    {"source": "institutions", "target": "society-synthesis", "type": "prerequisite"},
+    {"source": "money-origin", "target": "explain-money-as-credit", "type": "related"},
+    {"source": "debt-and-interest", "target": "explain-interest-as-time-price", "type": "related"},
+    {"source": "credit-cycles", "target": "explain-cycle-turning-point", "type": "related"},
+    {"source": "double-entry-bookkeeping", "target": "explain-accounting-equation", "type": "related"},
+    {"source": "information-diffusion", "target": "explain-media-shift", "type": "related"},
+    {"source": "information-literacy", "target": "evaluate-information-credibility", "type": "related"},
+    {"source": "institutions", "target": "explain-institution-design", "type": "related"},
+    {"source": "society-synthesis", "target": "society-path-mastery", "type": "related"},
+    {"source": "money-origin", "target": "map-is-not-territory", "type": "related"},
+    {"source": "debt-and-interest", "target": "compounding", "type": "related"},
+    {"source": "credit-cycles", "target": "inversion", "type": "related"},
+    {"source": "double-entry-bookkeeping", "target": "first-principles", "type": "related"},
+    {"source": "information-diffusion", "target": "scale-thinking", "type": "related"},
+    {"source": "information-literacy", "target": "probabilistic-thinking", "type": "related"},
+    {"source": "institutions", "target": "first-principles", "type": "related"},
+    {"source": "society-synthesis", "target": "map-is-not-territory", "type": "related"}
+  ]
+}

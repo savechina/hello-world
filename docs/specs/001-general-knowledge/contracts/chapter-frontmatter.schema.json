@@ -27,7 +27,7 @@
     },
     "path": {
       "type": "string",
-      "enum": ["philosophy", "society", "self-life", "common-sense", "natural-world", "math"],
+      "enum": ["philosophy", "society", "life", "common-sense", "nature", "math"],
       "description": "Knowledge path id; must match the directory name."
     },
     "lang": {
@@ -66,8 +66,7 @@
     "estimated_read_minutes": {
       "type": "integer",
       "minimum": 1,
-      "maximum": 5,
-      "description": "Estimated reading time in minutes, 1-5 (FR-022/SC-008)."
+      "description": "SC-008 prose estimate rounded up in minutes for this language (FR-022)."
     },
     "concepts": {
       "type": "array",

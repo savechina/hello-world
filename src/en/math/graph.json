@@ -1,0 +1,327 @@
+{
+  "path": "math",
+  "lang": "en",
+  "updated": "2026-12-20",
+  "nodes": [
+    {
+      "id": "probability-foundations",
+      "type": "concept",
+      "label": "Probability foundations: understanding uncertainty through frequency",
+      "chapter": "01-probability-intuition.md"
+    },
+    {
+      "id": "explain-gamblers-fallacy",
+      "type": "assessment_point",
+      "label": "Explain the gambler's fallacy",
+      "chapter": "01-probability-intuition.md",
+      "criteria": "Can explain in their own words why independent events do not compensate, and give a counterexample"
+    },
+    {
+      "id": "probabilistic-thinking",
+      "type": "mental_model",
+      "label": "Probabilistic thinking",
+      "chapter": "01-probability-intuition.md",
+      "description": "Write uncertainty as a distribution, not a single certain answer"
+    },
+    {
+      "id": "descriptive-statistics",
+      "type": "concept",
+      "label": "Descriptive statistics: averages and spread",
+      "chapter": "02-statistics-judgment.md"
+    },
+    {
+      "id": "base-rates",
+      "type": "concept",
+      "label": "Base rates",
+      "chapter": "02-statistics-judgment.md"
+    },
+    {
+      "id": "interpret-spread",
+      "type": "assessment_point",
+      "label": "Interpret spread",
+      "chapter": "02-statistics-judgment.md",
+      "criteria": "Can give an example showing why the same average can correspond to completely different risks"
+    },
+    {
+      "id": "spot-base-rate-error",
+      "type": "assessment_point",
+      "label": "Spot a base-rate error",
+      "chapter": "02-statistics-judgment.md",
+      "criteria": "Can point out an ignored base rate in a daily judgment and say how to correct it"
+    },
+    {
+      "id": "exponential-growth",
+      "type": "concept",
+      "label": "Exponential growth",
+      "chapter": "03-exponential-growth.md"
+    },
+    {
+      "id": "compare-linear-exponential",
+      "type": "assessment_point",
+      "label": "Compare linear and exponential growth",
+      "chapter": "03-exponential-growth.md",
+      "criteria": "Can use concrete numbers to show when exponential growth overtakes linear growth"
+    },
+    {
+      "id": "compounding",
+      "type": "mental_model",
+      "label": "Compounding and accumulation",
+      "chapter": "03-exponential-growth.md",
+      "description": "Small sustained changes, repeated, produce nonlinear results"
+    },
+    {
+      "id": "logarithms",
+      "type": "concept",
+      "label": "Logarithms: the inverse of exponentials",
+      "chapter": "04-logarithms.md"
+    },
+    {
+      "id": "invert-exponential-with-log",
+      "type": "assessment_point",
+      "label": "Invert an exponential with a logarithm",
+      "chapter": "04-logarithms.md",
+      "criteria": "Can work out the time or number of steps from a growth multiple"
+    },
+    {
+      "id": "scale-thinking",
+      "type": "mental_model",
+      "label": "Scale thinking",
+      "chapter": "04-logarithms.md",
+      "description": "Move between orders of magnitude; compare relative change instead of only absolute values"
+    },
+    {
+      "id": "similar-triangles-proportion",
+      "type": "concept",
+      "label": "Similar triangles and proportion",
+      "chapter": "05-similar-triangles.md"
+    },
+    {
+      "id": "measure-with-similar-triangles",
+      "type": "assessment_point",
+      "label": "Measure heights with similar triangles",
+      "chapter": "05-similar-triangles.md",
+      "criteria": "Can write the shadow, pole height, and tower height at the same moment as a proportion, and explain the correspondence"
+    },
+    {
+      "id": "pythagorean-distance",
+      "type": "concept",
+      "label": "Pythagorean theorem: the side-length relation in right triangles",
+      "chapter": "06-pythagorean-theorem.md"
+    },
+    {
+      "id": "acute-angle-ratios",
+      "type": "concept",
+      "label": "Acute-angle trigonometric ratios: the angle decides the side ratio",
+      "chapter": "06-pythagorean-theorem.md"
+    },
+    {
+      "id": "use-pythagorean-theorem",
+      "type": "assessment_point",
+      "label": "Use the Pythagorean theorem to compute distance",
+      "chapter": "06-pythagorean-theorem.md",
+      "criteria": "Can turn a real diagonal or ladder problem into a right triangle, and judge when to use the converse"
+    },
+    {
+      "id": "circles-pi-arc-sector",
+      "type": "concept",
+      "label": "Circles: pi, arc length, and sector area",
+      "chapter": "07-circles.md"
+    },
+    {
+      "id": "explain-circle-relationships",
+      "type": "assessment_point",
+      "label": "Explain circle relationships",
+      "chapter": "07-circles.md",
+      "criteria": "Can describe the relation among radius, center-to-chord distance, and half-chord, and tell arc length from chord length"
+    },
+    {
+      "id": "rotation-projection",
+      "type": "concept",
+      "label": "Rotation and projection: seeing the world by turning it",
+      "chapter": "08-rotation-projection.md"
+    },
+    {
+      "id": "identify-rotations-and-views",
+      "type": "assessment_point",
+      "label": "Identify rotations and orthographic views",
+      "chapter": "08-rotation-projection.md",
+      "criteria": "Can name the center, direction, and angle of a rotation; can read and write orthographic views using length alignment, height matching, and width agreement"
+    },
+    {
+      "id": "deductive-logic",
+      "type": "concept",
+      "label": "Deductive logic",
+      "chapter": "09-logic-argumentation.md"
+    },
+    {
+      "id": "proof-and-counterexample",
+      "type": "concept",
+      "label": "Proof and counterexample",
+      "chapter": "09-logic-argumentation.md"
+    },
+    {
+      "id": "evaluate-argument",
+      "type": "assessment_point",
+      "label": "Evaluate an argument",
+      "chapter": "09-logic-argumentation.md",
+      "criteria": "Can tell premises from conclusions and say whether the reasoning is valid"
+    },
+    {
+      "id": "build-counterexample",
+      "type": "assessment_point",
+      "label": "Build a counterexample",
+      "chapter": "09-logic-argumentation.md",
+      "criteria": "Can construct a valid counterexample to a universal claim"
+    },
+    {
+      "id": "first-principles",
+      "type": "mental_model",
+      "label": "First principles",
+      "chapter": "09-logic-argumentation.md",
+      "description": "Return to definitions and constraints, then rebuild the conclusion"
+    },
+    {
+      "id": "inversion",
+      "type": "mental_model",
+      "label": "Inversion",
+      "chapter": "09-logic-argumentation.md",
+      "description": "Check an argument from the opposite direction or from the failure condition"
+    },
+    {
+      "id": "quadratic-families",
+      "type": "concept",
+      "label": "Quadratics: radicals, equations, and parabolas",
+      "chapter": "10-quadratic-families.md"
+    },
+    {
+      "id": "solve-and-model-quadratics",
+      "type": "assessment_point",
+      "label": "Solve and model quadratic relationships",
+      "chapter": "10-quadratic-families.md",
+      "criteria": "Can use the discriminant to judge the nature of the roots, and explain the connection between the vertex of the parabola and the roots of the equation"
+    },
+    {
+      "id": "functions-as-models",
+      "type": "concept",
+      "label": "Functions as models",
+      "chapter": "11-functions-modeling.md"
+    },
+    {
+      "id": "state-domain-assumptions",
+      "type": "assessment_point",
+      "label": "State the domain and assumptions",
+      "chapter": "11-functions-modeling.md",
+      "criteria": "Can point out the input range and key assumptions where a function model applies"
+    },
+    {
+      "id": "map-is-not-territory",
+      "type": "mental_model",
+      "label": "The map is not the territory",
+      "chapter": "11-functions-modeling.md",
+      "description": "A model keeps only the relations useful for its purpose; it cannot replace reality itself"
+    },
+    {
+      "id": "inverse-variation",
+      "type": "concept",
+      "label": "Inverse variation: change where the product stays fixed",
+      "chapter": "11-functions-modeling.md"
+    },
+    {
+      "id": "derivative-rate-of-change",
+      "type": "concept",
+      "label": "Derivative: instantaneous rate of change",
+      "chapter": "12-calculus-rates.md"
+    },
+    {
+      "id": "explain-derivative",
+      "type": "assessment_point",
+      "label": "Explain the derivative",
+      "chapter": "12-calculus-rates.md",
+      "criteria": "Can use a graph to explain how the derivative describes instantaneous change at a point"
+    },
+    {
+      "id": "marginal-thinking",
+      "type": "mental_model",
+      "label": "Marginal thinking",
+      "chapter": "13-calculus-accumulation.md",
+      "description": "Focus on how much change one more unit brings"
+    },
+    {
+      "id": "integral-accumulation",
+      "type": "concept",
+      "label": "Integral: accumulation and area",
+      "chapter": "13-calculus-accumulation.md"
+    },
+    {
+      "id": "connect-rate-and-area",
+      "type": "assessment_point",
+      "label": "Connect rate of change and accumulation",
+      "chapter": "13-calculus-accumulation.md",
+      "criteria": "Can explain why area can stand for accumulation, and connect the derivative to the integral"
+    },
+    {
+      "id": "math-worldview-synthesis",
+      "type": "concept",
+      "label": "Math worldview synthesis",
+      "chapter": "14-comprehensive-self-check.md"
+    },
+    {
+      "id": "math-path-mastery",
+      "type": "assessment_point",
+      "label": "Math path comprehensive mastery",
+      "chapter": "14-comprehensive-self-check.md",
+      "criteria": "Can re-explain the core intuitions of probability, growth, logic, functions, and calculus without reaching for formulas"
+    }
+  ],
+  "edges": [
+    {"source": "probability-foundations", "target": "descriptive-statistics", "type": "prerequisite"},
+    {"source": "probability-foundations", "target": "base-rates", "type": "related"},
+    {"source": "descriptive-statistics", "target": "base-rates", "type": "related"},
+    {"source": "descriptive-statistics", "target": "exponential-growth", "type": "prerequisite"},
+    {"source": "exponential-growth", "target": "logarithms", "type": "prerequisite"},
+    {"source": "deductive-logic", "target": "proof-and-counterexample", "type": "related"},
+    {"source": "functions-as-models", "target": "derivative-rate-of-change", "type": "prerequisite"},
+    {"source": "derivative-rate-of-change", "target": "integral-accumulation", "type": "prerequisite"},
+    {"source": "integral-accumulation", "target": "math-worldview-synthesis", "type": "prerequisite"},
+    {"source": "probability-foundations", "target": "probabilistic-thinking", "type": "related"},
+    {"source": "descriptive-statistics", "target": "probabilistic-thinking", "type": "related"},
+    {"source": "exponential-growth", "target": "compounding", "type": "related"},
+    {"source": "logarithms", "target": "scale-thinking", "type": "related"},
+    {"source": "deductive-logic", "target": "first-principles", "type": "related"},
+    {"source": "proof-and-counterexample", "target": "inversion", "type": "related"},
+    {"source": "functions-as-models", "target": "map-is-not-territory", "type": "related"},
+    {"source": "derivative-rate-of-change", "target": "marginal-thinking", "type": "related"},
+    {"source": "integral-accumulation", "target": "compounding", "type": "related"},
+    {"source": "probability-foundations", "target": "explain-gamblers-fallacy", "type": "related"},
+    {"source": "descriptive-statistics", "target": "interpret-spread", "type": "related"},
+    {"source": "base-rates", "target": "spot-base-rate-error", "type": "related"},
+    {"source": "exponential-growth", "target": "compare-linear-exponential", "type": "related"},
+    {"source": "logarithms", "target": "invert-exponential-with-log", "type": "related"},
+    {"source": "deductive-logic", "target": "evaluate-argument", "type": "related"},
+    {"source": "proof-and-counterexample", "target": "build-counterexample", "type": "related"},
+    {"source": "functions-as-models", "target": "state-domain-assumptions", "type": "related"},
+    {"source": "derivative-rate-of-change", "target": "explain-derivative", "type": "related"},
+    {"source": "integral-accumulation", "target": "connect-rate-and-area", "type": "related"},
+    {"source": "math-worldview-synthesis", "target": "math-path-mastery", "type": "related"},
+    {"source": "logarithms", "target": "similar-triangles-proportion", "type": "prerequisite"},
+    {"source": "similar-triangles-proportion", "target": "pythagorean-distance", "type": "prerequisite"},
+    {"source": "pythagorean-distance", "target": "circles-pi-arc-sector", "type": "prerequisite"},
+    {"source": "circles-pi-arc-sector", "target": "rotation-projection", "type": "prerequisite"},
+    {"source": "rotation-projection", "target": "deductive-logic", "type": "prerequisite"},
+    {"source": "proof-and-counterexample", "target": "quadratic-families", "type": "prerequisite"},
+    {"source": "quadratic-families", "target": "functions-as-models", "type": "prerequisite"},
+    {"source": "similar-triangles-proportion", "target": "measure-with-similar-triangles", "type": "related"},
+    {"source": "similar-triangles-proportion", "target": "scale-thinking", "type": "related"},
+    {"source": "similar-triangles-proportion", "target": "first-principles", "type": "related"},
+    {"source": "pythagorean-distance", "target": "use-pythagorean-theorem", "type": "related"},
+    {"source": "pythagorean-distance", "target": "first-principles", "type": "related"},
+    {"source": "circles-pi-arc-sector", "target": "explain-circle-relationships", "type": "related"},
+    {"source": "circles-pi-arc-sector", "target": "compounding", "type": "related"},
+    {"source": "circles-pi-arc-sector", "target": "integral-accumulation", "type": "related"},
+    {"source": "rotation-projection", "target": "identify-rotations-and-views", "type": "related"},
+    {"source": "rotation-projection", "target": "inversion", "type": "related"},
+    {"source": "quadratic-families", "target": "solve-and-model-quadratics", "type": "related"},
+    {"source": "quadratic-families", "target": "compounding", "type": "related"},
+    {"source": "functions-as-models", "target": "inverse-variation", "type": "related"}
+  ]
+}

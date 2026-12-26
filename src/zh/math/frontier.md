@@ -3,13 +3,20 @@ title: "数学 · 前沿与专家视角"
 path: math
 lang: zh
 kind: frontier
-as_of: "2026-12-20"
+as_of: "2026-12-26"
 historical: false
 sources:
   - "OECD (2023). PISA 2022 Assessment and Analytical Framework. DOI: 10.1787/dfe0bf9c-en"
   - "Pepin, B., Buchholtz, N., Salinas-Hernández, U. (2025). A Scoping Survey of ChatGPT in Mathematics Education. Digital Experiences in Mathematics Education, 11, 9-41. DOI: 10.1007/s40751-025-00172-1"
   - "Walkington, C. (2025). The implications of generative artificial intelligence for mathematics education. School Science and Mathematics. DOI: 10.1111/ssm.18356"
   - "Awang, A. A., Yusop, F. D., Danaee, M. (2025). Current practices and future direction of artificial intelligence in mathematics education: A systematic review. DOI: 10.29333/iejme/16006"
+  - "AlphaProof (2025). Nature, 2025 年 11 月：每步推理由 Lean 内核独立验证"
+  - "AlphaGeometry (2024). Nature 625；及 AlphaGeometry 2"
+  - "FunSearch (2024). Nature"
+  - "GNoME (2023). Nature 623/624"
+  - "Klowden & Tao (2026). arXiv:2603.26524"
+  - "Bastounis et al. (2026). arXiv:2610.08144"
+  - "Google DeepMind (2025). Gemini with Deep Think at the IMO. https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
 ---
 
 # 数学 · 前沿与专家视角
@@ -20,15 +27,15 @@ sources:
 
 ### 问题一：AI 的数学推理，离「真懂」还有多远？
 
-**共识边界**：到 2025 年，多数研究者同意一件事，就是大模型在标准化测验上的分数很高。GPT-4 在 SAT 数学取得约 700 分，推理模型在数学奥赛资格赛上也有大幅进步。这些成绩是已确立的事实，出处见 Walkington (2025) 的综述。
+**共识边界**：Google DeepMind 报告，Gemini 的一个高级版本在 2025 年国际数学奥林匹克试题上达到了金牌分数线。这项成绩描述的是特定系统在这套题目上的表现。
 
-**争议边界**：分数高，是否等于理解？学界在这里是分裂的。一派认为，模型的解题路径可以被逐步检验，它已经具备可用的推理能力；另一派指出，模型在复杂、抽象的证明上仍会失手，而且错误难以预测。Pepin 等 (2025) 的综述也记录了「偶尔出错」这一共同观察，双方对现象没有分歧，分歧在于这个现象该怎么估量。
+**争议边界**：做对一套题，能不能说明遇到新条件也会推理？可以把一道题的条件改掉，看系统能否找出原证明失效的那一步。
 
 **最强论据对比**：
 
-- 支持方最强论据：大规模测验分数，加上模型能生成可读的中间步骤。
-- 反对方最强论据：能力随题目结构剧烈波动，且一致性与严谨性尚不达标。
-- 目前的稳妥判断：把 AI 当草稿伙伴，别当裁判。
+- 支持方最强论据：一道难题的解答如果经得起独立逐步检查，就表明系统在这道题上给出了可用的推理。
+- 反对方最强论据：Bastounis 等人的预印本展示了翻译问题。机器核对的命题可能已经偏离原题，检查成功也未必回答了原问题。
+- 目前的稳妥判断：生成归模型，验证归内核，「算不算真懂」的判断仍留给人。把 AI 当草稿伙伴，别让模型给自己当裁判。
 
 这个问题背后是第 09 章练过的动作：一条推理链，只要一步出错，结论就不可靠——AI 的推理链也一样。
 
@@ -62,7 +69,7 @@ PISA 考的建模循环——把现实翻译成数学、算完再翻回来——
 
 ## 行业与实践最新进展
 
-对应问题一：教育科技产品普遍接入了大模型，提供解题与讲题功能。能力评测的分数在持续刷新，但"错误可发现性"仍是产品痛点，用户很难判断哪一步出了错。为此，行业开始给输出加上引用与不确定性提示。
+对应问题一：比较两种核验方式。奥赛解答可以交给评阅人打分。AlphaProof 则让 Lean 检查形式化证明。后者还要补做一步，把形式化命题译回日常语言，逐条核对原题条件。
 
 对应问题二：课堂试点的关注点从"能不能用"转向了"怎么用才不伤学习"。主流做法是限制直接给答案，要求 AI 先问后答；教师培训与使用规范也被提上日程，见 Awang 等 (2025) 的系统综述。
 
@@ -102,6 +109,16 @@ PISA 考的建模循环——把现实翻译成数学、算完再翻回来——
 - Awang, A. A., Yusop, F. D., Danaee, M. (2025).
   *Current practices and future direction of artificial intelligence in mathematics education: A systematic review*.
   DOI: [10.29333/iejme/16006](https://doi.org/10.29333/iejme/16006)
+- AlphaProof (2025). *Nature*, 2025 年 11 月.
+  信任机制：每一步推理由 Lean 内核独立验证.
+- AlphaGeometry (2024). *Nature* 625；及 AlphaGeometry 2.
+- FunSearch (2024). *Nature*.
+- GNoME (2023). *Nature* 623/624.
+- Klowden & Tao (2026).
+  arXiv: [2603.26524](https://arxiv.org/abs/2603.26524)
+- Bastounis et al. (2026).
+  arXiv: [2610.08144](https://arxiv.org/abs/2610.08144)
+- [Google DeepMind，2025 年奥赛报告](https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/)
 
 回到总入口，见[导言](../introduction.md)。
 想看本路径的进度与检查点，见[学习路径](../learning_path.md)。

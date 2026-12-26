@@ -1,0 +1,227 @@
+{
+  "path": "society",
+  "lang": "en",
+  "updated": "2026-12-20",
+  "nodes": [
+    {
+      "id": "money-origin",
+      "type": "concept",
+      "label": "Money origin: from barter to credit",
+      "chapter": "01-money-from-where.md"
+    },
+    {
+      "id": "transaction-costs",
+      "type": "concept",
+      "label": "Transaction costs and medium of exchange",
+      "chapter": "01-money-from-where.md"
+    },
+    {
+      "id": "explain-money-as-credit",
+      "type": "assessment_point",
+      "label": "Explain money as credit",
+      "chapter": "01-money-from-where.md",
+      "criteria": "Give one commodity and one credit example, explain acceptance and distinguish functions from origin hypotheses"
+    },
+    {
+      "id": "map-is-not-territory",
+      "type": "mental_model",
+      "label": "Map is not territory",
+      "chapter": "01-money-from-where.md",
+      "description": "Models only retain relationships useful for the target; they cannot replace reality itself"
+    },
+    {
+      "id": "debt-and-interest",
+      "type": "concept",
+      "label": "Debt and interest: the price of time",
+      "chapter": "02-debt-and-promises.md"
+    },
+    {
+      "id": "promise-and-default",
+      "type": "concept",
+      "label": "Promise and default: foundation of the credit system",
+      "chapter": "02-debt-and-promises.md"
+    },
+    {
+      "id": "explain-interest-as-time-price",
+      "type": "assessment_point",
+      "label": "Explain interest as time's price",
+      "chapter": "02-debt-and-promises.md",
+      "criteria": "Use a fixed basket to distinguish nominal and real returns and explain why equal increases in cash and debt leave net worth unchanged"
+    },
+    {
+      "id": "compounding",
+      "type": "mental_model",
+      "label": "Compounding and accumulation",
+      "chapter": "02-debt-and-promises.md",
+      "description": "Small sustained changes, through repetition, produce nonlinear results"
+    },
+    {
+      "id": "credit-cycles",
+      "type": "concept",
+      "label": "Credit cycles: boom and contraction",
+      "chapter": "03-financial-cycles.md"
+    },
+    {
+      "id": "leverage-and-bubbles",
+      "type": "concept",
+      "label": "Leverage and bubbles",
+      "chapter": "03-financial-cycles.md"
+    },
+    {
+      "id": "explain-cycle-turning-point",
+      "type": "assessment_point",
+      "label": "Explain cycle turning points",
+      "chapter": "03-financial-cycles.md",
+      "criteria": "Can explain the four credit cycle stages and how leverage amplifies risk"
+    },
+    {
+      "id": "inversion",
+      "type": "mental_model",
+      "label": "Inversion",
+      "chapter": "03-financial-cycles.md",
+      "description": "Examine arguments from the opposite direction or failure conditions"
+    },
+    {
+      "id": "double-entry-bookkeeping",
+      "type": "concept",
+      "label": "Double-entry bookkeeping: recording every transaction twice",
+      "chapter": "04-double-entry-bookkeeping.md"
+    },
+    {
+      "id": "accounting-equation",
+      "type": "concept",
+      "label": "Accounting equation: assets = liabilities + equity",
+      "chapter": "04-double-entry-bookkeeping.md"
+    },
+    {
+      "id": "explain-accounting-equation",
+      "type": "assessment_point",
+      "label": "Explain the accounting equation",
+      "chapter": "04-double-entry-bookkeeping.md",
+      "criteria": "Can explain why the accounting equation always holds and give an example of recording a transaction"
+    },
+    {
+      "id": "first-principles",
+      "type": "mental_model",
+      "label": "First principles",
+      "chapter": "04-double-entry-bookkeeping.md",
+      "description": "Return to definitions and constraints, then rebuild conclusions"
+    },
+    {
+      "id": "information-diffusion",
+      "type": "concept",
+      "label": "Information diffusion: from oral to algorithmic",
+      "chapter": "05-information-diffusion-history.md"
+    },
+    {
+      "id": "media-evolution",
+      "type": "concept",
+      "label": "Media evolution and filtering mechanisms",
+      "chapter": "05-information-diffusion-history.md"
+    },
+    {
+      "id": "explain-media-shift",
+      "type": "assessment_point",
+      "label": "Explain media shifts",
+      "chapter": "05-information-diffusion-history.md",
+      "criteria": "Can explain the five spread stages and each medium's advantages and blind spots"
+    },
+    {
+      "id": "scale-thinking",
+      "type": "mental_model",
+      "label": "Scale thinking",
+      "chapter": "05-information-diffusion-history.md",
+      "description": "Moving between orders of magnitude, comparing relative changes rather than only absolute values"
+    },
+    {
+      "id": "information-literacy",
+      "type": "concept",
+      "label": "Information literacy: source verification and cross-verification",
+      "chapter": "06-information-literacy.md"
+    },
+    {
+      "id": "source-verification",
+      "type": "concept",
+      "label": "Source verification and base rate judgment",
+      "chapter": "06-information-literacy.md"
+    },
+    {
+      "id": "evaluate-information-credibility",
+      "type": "assessment_point",
+      "label": "Evaluate information credibility",
+      "chapter": "06-information-literacy.md",
+      "criteria": "Can use source verification, cross-verification, and base rate judgment to assess a piece of information's credibility"
+    },
+    {
+      "id": "probabilistic-thinking",
+      "type": "mental_model",
+      "label": "Probabilistic thinking",
+      "chapter": "06-information-literacy.md",
+      "description": "Express uncertainty as distributions, not single certain answers"
+    },
+    {
+      "id": "institutions",
+      "type": "concept",
+      "label": "Institutions: solving collective action problems",
+      "chapter": "07-institutions-and-cooperation.md"
+    },
+    {
+      "id": "cooperation-and-trust",
+      "type": "concept",
+      "label": "Cooperation and trust: public goods and games",
+      "chapter": "07-institutions-and-cooperation.md"
+    },
+    {
+      "id": "explain-institution-design",
+      "type": "assessment_point",
+      "label": "Explain institutional design",
+      "chapter": "07-institutions-and-cooperation.md",
+      "criteria": "Can compare how moral commitments and rules affect cooperation in an example and identify a condition for the rule to work"
+    },
+    {
+      "id": "society-synthesis",
+      "type": "concept",
+      "label": "Society system synthesis: from exchange to institutions",
+      "chapter": "08-comprehensive-review.md"
+    },
+    {
+      "id": "society-path-mastery",
+      "type": "assessment_point",
+      "label": "Society path comprehensive mastery",
+      "chapter": "08-comprehensive-review.md",
+      "criteria": "Can re-explain the core intuitions of money, debt, cycles, bookkeeping, information, and institutions and their interrelationships without relying on memorized concepts"
+    }
+  ],
+  "edges": [
+    {"source": "money-origin", "target": "transaction-costs", "type": "related"},
+    {"source": "transaction-costs", "target": "debt-and-interest", "type": "prerequisite"},
+    {"source": "debt-and-interest", "target": "promise-and-default", "type": "related"},
+    {"source": "debt-and-interest", "target": "credit-cycles", "type": "prerequisite"},
+    {"source": "credit-cycles", "target": "leverage-and-bubbles", "type": "related"},
+    {"source": "credit-cycles", "target": "double-entry-bookkeeping", "type": "prerequisite"},
+    {"source": "double-entry-bookkeeping", "target": "accounting-equation", "type": "related"},
+    {"source": "double-entry-bookkeeping", "target": "information-diffusion", "type": "prerequisite"},
+    {"source": "information-diffusion", "target": "media-evolution", "type": "related"},
+    {"source": "information-diffusion", "target": "information-literacy", "type": "prerequisite"},
+    {"source": "information-literacy", "target": "source-verification", "type": "related"},
+    {"source": "information-literacy", "target": "institutions", "type": "prerequisite"},
+    {"source": "institutions", "target": "cooperation-and-trust", "type": "related"},
+    {"source": "institutions", "target": "society-synthesis", "type": "prerequisite"},
+    {"source": "money-origin", "target": "explain-money-as-credit", "type": "related"},
+    {"source": "debt-and-interest", "target": "explain-interest-as-time-price", "type": "related"},
+    {"source": "credit-cycles", "target": "explain-cycle-turning-point", "type": "related"},
+    {"source": "double-entry-bookkeeping", "target": "explain-accounting-equation", "type": "related"},
+    {"source": "information-diffusion", "target": "explain-media-shift", "type": "related"},
+    {"source": "information-literacy", "target": "evaluate-information-credibility", "type": "related"},
+    {"source": "institutions", "target": "explain-institution-design", "type": "related"},
+    {"source": "society-synthesis", "target": "society-path-mastery", "type": "related"},
+    {"source": "money-origin", "target": "map-is-not-territory", "type": "related"},
+    {"source": "debt-and-interest", "target": "compounding", "type": "related"},
+    {"source": "credit-cycles", "target": "inversion", "type": "related"},
+    {"source": "double-entry-bookkeeping", "target": "first-principles", "type": "related"},
+    {"source": "information-diffusion", "target": "scale-thinking", "type": "related"},
+    {"source": "information-literacy", "target": "probabilistic-thinking", "type": "related"},
+    {"source": "institutions", "target": "first-principles", "type": "related"},
+    {"source": "society-synthesis", "target": "map-is-not-territory", "type": "related"}
+  ]
+}
