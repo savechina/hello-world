@@ -35,9 +35,16 @@
     return null;
   }
 
-  function splitPathForLanguage(pathname, languages) {
+  function splitPathForLanguage(pathname, languages, bookBase) {
     var list = languages || LANGUAGES;
-    var segments = String(pathname || '').split('/');
+    var path = String(pathname || '');
+    if (bookBase) {
+      var base = bookBase.endsWith('/') ? bookBase : bookBase + '/';
+      var parts = path.startsWith(base) ? path.slice(base.length).split('/') : [];
+      var lang = findLanguage(parts[0], list);
+      return { prefix: base, lang: lang && lang.code, relative: lang && parts.slice(1).join('/') };
+    }
+    var segments = path.split('/');
     for (var i = 0; i < segments.length; i += 1) {
       if (findLanguage(segments[i], list)) {
         var prefix = i > 0 ? segments.slice(0, i).join('/') + '/' : '';
@@ -51,8 +58,8 @@
     return { prefix: null, lang: null, relative: null };
   }
 
-  function detectLanguage(pathname, languages) {
-    return splitPathForLanguage(pathname, languages).lang;
+  function detectLanguage(pathname, languages, bookBase) {
+    return splitPathForLanguage(pathname, languages, bookBase).lang;
   }
 
   function getRelativePath(pathname, langCode, languages) {
@@ -155,13 +162,19 @@
     return best === null ? candidates[0] : best;
   }
 
+  function normalizePage(path) {
+    if (!path) return '';
+    if (path.endsWith('/')) return path + 'index.html';
+    return /\.[^/]+$/.test(path) ? path : path + '.html';
+  }
+
   function resolveLanguageRoute(options) {
     var languages = options.languages || LANGUAGES;
     var target = findLanguage(options.targetLang, languages);
     if (!target) return null;
     var routes = (options.routeIndex && options.routeIndex[target.code]) || [];
     var currentLang = options.currentLang || null;
-    var currentRelative = options.currentRelativePath || '';
+    var currentRelative = normalizePage(options.currentRelativePath);
 
     if (!currentLang) {
       return {
@@ -201,36 +214,34 @@
     };
   }
 
-  function buildTargetUrl(pathname, targetLang, targetPath) {
-    var split = splitPathForLanguage(pathname);
-    var target = String(targetPath || '');
-    if (split.lang) {
-      return split.prefix + targetLang + '/' + target;
-    }
+  function targetUrlFromLocation(pathname, current, targetLang, targetPath) {
+    var suffix = targetLang + '/' + String(targetPath || '');
+    if (current.prefix !== null) return current.prefix + suffix;
     var base = String(pathname || '/');
     if (/index\.html$/.test(base)) {
       base = base.replace(/index\.html$/, '');
     } else if (base.charAt(base.length - 1) !== '/') {
       base += '/';
     }
-    return base + targetLang + '/' + target;
+    return base + suffix;
+  }
+
+  function buildTargetUrl(pathname, targetLang, targetPath, languages) {
+    return targetUrlFromLocation(pathname, splitPathForLanguage(pathname, languages), targetLang, targetPath);
   }
 
   function resolveLanguageSwitch(options) {
     var languages = options.languages || LANGUAGES;
-    var currentLang = detectLanguage(options.pathname, languages);
-    var currentRelative = currentLang
-      ? getRelativePath(options.pathname, currentLang, languages)
-      : '';
+    var current = splitPathForLanguage(options.pathname, languages, options.bookBase);
     var route = resolveLanguageRoute({
-      currentLang: currentLang,
-      currentRelativePath: currentRelative,
+      currentLang: current.lang,
+      currentRelativePath: current.relative,
       targetLang: options.targetLang,
       routeIndex: options.routeIndex,
       languages: languages
     });
     if (!route) return null;
-    var href = buildTargetUrl(options.pathname, route.targetLang, route.targetPath);
+    var href = targetUrlFromLocation(options.pathname, current, route.targetLang, route.targetPath);
     var search = options.search || '';
     if (search) {
       href += search.charAt(0) === '?' ? search : '?' + search;
@@ -239,7 +250,7 @@
       href: href,
       targetPath: route.targetPath,
       resolution: route.resolution,
-      currentLang: currentLang,
+      currentLang: current.lang,
       targetLang: route.targetLang
     };
   }
@@ -253,6 +264,7 @@
     isNeutralRootHref: isNeutralRootHref,
     shouldKeepTocEntry: shouldKeepTocEntry,
     buildRouteIndex: buildRouteIndex,
+    normalizePage: normalizePage,
     resolveLanguageRoute: resolveLanguageRoute,
     buildTargetUrl: buildTargetUrl,
     resolveLanguageSwitch: resolveLanguageSwitch

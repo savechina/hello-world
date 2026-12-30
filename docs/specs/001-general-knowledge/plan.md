@@ -1,16 +1,40 @@
 # Implementation Plan — Bilingual six-path book and Craft migration
 
-**Branch**: `001-general-knowledge` | **Date**: 2026-12-26 | **Spec**: `docs/specs/001-general-knowledge/spec.md`
+**Branch**: `001-general-knowledge` | **Date**: 2026-12-30 | **Spec**: `docs/specs/001-general-knowledge/spec.md`
 **Input**: [Feature specification](spec.md), including the 2026-12-26 Life and Craft clarification.
-**synced-to-spec: 2026-12-26** (FR-001–039, SC-001–032)
+**synced-to-spec: 2026-12-30** (FR-001–043, SC-001–034)
 
-**Status (2026-12-26)**: The 108-chapter bilingual book and its shared guides are available. FR-001–039 and SC-001–032 govern the current plan. T283–T284 are complete with 19 held teaching pairs. T219, T252–T258 and T285–T302 remain open. The reader pilot and 118-chapter release are pending.
+**Status (2026-12-30)**. Maintain the 118-chapter candidate locally under FR-001–043 and SC-001–034. Keep the [54-pair baseline review](independent-review.md) and the corrected M1 revision in quickstart §8 separate from the [59-pair candidate](../../../REVIEW.md). The six reviews test transfer. The other 53 pairs compare models. T253–254, T311, T314, T346 and T350 require separate evidence. T258 is on hold.
 
-**Note**: At the 2026-12-20 full-book baseline the book was implemented and validated with: 108 chapters (math 14 + five non-math paths 8 per language), 12 graphs, 12 frontiers, seven supporting pages per language, 44 Python tests plus 12 Node navigation tests (current: nine support pages per language, 81 Python + 12 Node tests, 0 warnings); and a clean `mdbook build` → `fix_book_urls.py` → `validate_book.py` run. Phases 1–17 (T001–T196 + legacy `TR-01`–`TR-08`) are complete. This plan retains the full-book quality gates and Decision 19 outlines as the shipped baseline record. A **multilingual navigation enhancement** (FR-011/SC-007/US6) was clarified, planned, and implemented on 2026-12-20 (T197–T210); see the section below and `contracts/navigation-contract.md`. On 2026-12-22 a **non-math content reorganization** was planned (FR-031/SC-026): all five non-math paths become 9 chapters per language (8 content modules + 1 path-end review; 118 chapters total), with a value claim and best-fit model evaluation for every module; see the section below and `research.md` Decision 22. This reorganization is **planned, not implemented**; math remains unchanged. A **world-logic, history-of-ideas, and AI-era independent-capability layer** was also planned on 2026-12-22 (FR-032/FR-033/SC-027): two new per-language support pages (`world_logic.md`, `independent_capability.md`; target support pages 9), path-end practice projects, and practice-feedback prompts, with path names/IDs explicitly deferred (no rename) and no new path/chapters/frontmatter/runtime AI; see the section below and `research.md` Decision 23. Decision 24 adds a **minimal generative kernel** (five invariants + one growth/verification loop) and a FR-005 pairs mapping the existing six path IDs inside `world_logic.md` (H3 under `如何使用这张地图`), with no new page/path/rename.
+**Domain review.** Treat chapter numbering as reading order. Use the actual earlier operation needed by a chapter in the graph, chapter and table. Check routes in both languages, including remedies and alternatives. Keep fixed teaching counts and legacy links. Review the sources and problem choices separately from the graph.
+
+**From user need to a working product.** Rehearse the same request on paper as a user, operator and owner. Compare rival rules on the same requests and make the allocation of work visible. Check what survives a move to a second location. Follow FR-038, keep the old path addresses and compare both languages. Use SC-030 for the original pilot and separate observations for revised editions. A local rehearsal of a build switch cannot grant permission to publish.
+
+**One manuscript and two recovery sources.** Use [src/](../../../src/) for every change to the book. The former candidate tools and review material are in the workspace root. Rebuild the [two archives](../../../old/README.md) independently. The existing mdBook workflow delivers only the validated public output.
+
+**Review after a move.** Trace both the setup and the new application from the same original passage. For [the programming example](../../../review/craft-review.md#repeat-rows), rehearse the rules with paper first. Then check the printed programs against an independent count, follow the changed question into another context and ask which facts the formal model assumes. The private comparison page can retrieve these passages even when no long sentence survives.
+
+**Practice and verification.** Build the 59 existing applications twice, once in their chapter and once without a method hint under `build/`. Use [the same number](quickstart.md#local-review-of-the-merged-draft--2026-12-28) for the first attempt, changed case and two separate key disclosures in both languages. Reproduce the question from rendered content, isolate item 3 in Math 12 and withhold earlier examples. Keep these files private and outside the book. Check that a stand-alone case still supplies its data, units, decision rule and constraints. Use HTML with MathML for the candidate's formulas. Check for lost bookmarks and repeated formula text in page headings.
+
+**Note**: At the 2026-12-20 full-book baseline the book was implemented and validated with: 108 chapters (math 14 + five non-math paths 8 per language), 12 graphs, 12 frontiers, seven supporting pages per language, 44 Python tests plus 12 Node navigation tests (Phase 30 later recorded nine support pages per language, 81 Python + 12 Node tests and 0 warnings); and a clean `mdbook build` → `fix_book_urls.py` → `validate_book.py` run. Phases 1–17 (T001–T196 + legacy `TR-01`–`TR-08`) are complete. This plan retains the full-book quality gates and Decision 19 outlines as the local baseline record. A **multilingual navigation enhancement** (FR-011/SC-007/US6) was clarified, planned, and implemented on 2026-12-20 (T197–T210); see the section below and `contracts/navigation-contract.md`. On 2026-12-22 a **non-math content reorganization** was planned (FR-031/SC-026): all five non-math paths become 9 chapters per language (8 content modules + 1 path-end review; 118 chapters total), with a value claim and best-fit model evaluation for every module; see the section below and `research.md` Decision 22. This describes the December 22 plan. The later local candidate implements the reorganization. The root edition retains its original structure. A **world-logic, history-of-ideas, and AI-era independent-capability layer** was also planned on 2026-12-22 (FR-032/FR-033/SC-027): two new per-language support pages (`world_logic.md`, `independent_capability.md`; target support pages 9), path-end practice projects, and practice-feedback prompts, with path names/IDs explicitly deferred (no rename) and no new path/chapters/frontmatter/runtime AI; see the section below and `research.md` Decision 23. Decision 24 adds a **minimal generative kernel** (five invariants + one growth/verification loop) and a FR-005 pairs mapping the existing six path IDs inside `world_logic.md` (H3 under `如何使用这张地图`), with no new page/path/rename.
+
+
+## Main workspace · 2026-12-30
+
+The 59-pair edition has moved to the main `src/` tree. Use `old/m1/` for the registered 54 pairs and `old/published/` for the earlier public site. Preserve the M1 instruments and scores. The workspace move changes no learner outcome or release decision. Earlier references to a separate candidate describe the migration workspace before 2026-12-30.
+
 
 ## Summary
 
-The book is complete as a **full bilingual six-path static book**: 108 chapters (math 14 chapters per language; philosophy, society, life, common-sense, and nature 8 chapters per language), 12 per-path `graph.json` files, 12 `frontier.md` pages, **nine supporting pages per language** (seven baseline + `world_logic` + `independent_capability`), 10 static SVG charts, and a full-book validator with 91 Python tests (including 3 language-navigation built-HTML fixtures, the Phase 21 error-contract/advisory-layer fixtures, Phase 25 kernel-page fixtures, and Phase 30 reading-time-tier/path-project fixtures) plus 12 Node navigation tests. The Chinese math slice was the first vertical slice; Phases 13–17 completed the English mirror, secondary support pages, the five remaining paths, cross-path links, full-book gates, and final validation on 2026-12-20.
+T326–328 add optional session reconciliation to the independent studies and isolate historical test fixtures. The [T311](t311/README.md) and [T314](pilot/reconstruction/README.md) score-only commands remain available. Session checks do not certify reader evidence. The live M1 preflight still requires the registered pilot edition. No migration prerequisite changes.
+
+T321 provides an [offline M1 cross-check](pilot/checks.md) for T253–T254. SC-030 governs baseline replacement.
+
+T315–T320 cover [evidence, rendered exercises and formal checks](evidence-review.md) and [kernel stress cases](kernel-stress.md). Keep reader studies separate.
+
+T313 adds [independent calculus diagnostics](pilot/reconstruction/README.md) and separates transfer from revision in T311. Keep both studies outside M1. Report paired outcomes per skill and missing observations without a combined score.
+
+The M1 archive in `old/m1/` is a **full bilingual six-path static book**: 108 chapters (math 14 chapters per language; philosophy, society, life, common-sense, and nature 8 chapters per language), 12 per-path `graph.json` files, 12 `frontier.md` pages, **nine supporting pages per language** (seven baseline + `world_logic` + `independent_capability`), 10 static SVG charts, and a full-book validator with 137 Python tests (including 3 language-navigation built-HTML fixtures, the Phase 21 error-contract/advisory-layer fixtures, Phase 25 kernel-page fixtures, and Phase 30 reading-time-tier/path-project fixtures) plus 16 Node navigation tests. The Chinese math slice was the first vertical slice; Phases 13–17 completed the English mirror, secondary support pages, the five remaining paths, cross-path links, full-book gates, and final validation on 2026-12-20.
 
 The planned non-math reorganization targets **118 chapters** (59 per language: math 14 + 5 non-math paths × 9), retaining 7 canonical values and introducing FR-031/SC-026 for module value and best-fit model quality. It adds one content module per non-math path, replaces/merges weak or overlapping modules, and expands model vocabulary through each path's graph and `mental_models.md` without new frontmatter fields.
 
@@ -18,9 +42,11 @@ The planned non-math reorganization targets **118 chapters** (59 per language: m
 
 The two shared guides and path projects already ship. Follow [Decision 34](research.md) for target ownership and scoring wherever older decisions differ. The following sequence governs the historical phase records below.
 
+Use the [pre-migration review](pre-migration-review.md) when comparing what would be lost by deleting a lesson. Keep its M1 checks scoped to that edition. The offline Z3 command is an editorial tool. Review changed claims in pairs, including the signs, units and examples in both languages. For target Math 12, distinguish reading a tangent from reconstructing a derivative. For the water example in baseline Nature 01 distinguish a supplied flow rate from a guess based on appearance. For Craft 09 require observable use of the revised work.
+
 1. **Freeze and audit.** Preserve the user-controlled T219 baseline. Record 48 content chapters and six reviews per language against its own revision. Check claims, sources, worked answers and graph criteria before selecting pilot items. Correct or exclude unresolved items before locking the set. Record the exact version tested.
-2. **Pilot.** Run SC-030 as written in quickstart §8. Keep 实践 / Practice and `common-sense` throughout. Missing data leaves the gate pending. A failed rule requires remediation and a documented repeat before migration. Test the US7 wording separately without altering pilot material or thresholds.
-3. **Prepare bilingual changes after passage.** Reconcile 53 content rows and six reviews per language with SC-026. For Math 1–2 test denominators and sampling, 9 discrete counterexamples, 10 optimization under constraints, 12–13 rates, signed change and initial values. For Philosophy 3–4 compare evidence and bias, Nature 7 contrast signal and perception, Society 5 vary roles and rules. Introduce exchange, institutions and historical change before credit. For Society, move market failures to 3 and credit to 6. Rebind Decision 22 examples and links by topic. Preserve Society 5 stage review. Life and Craft follow Decision 34 and the table below.
+2. **Pilot.** Run SC-030 as written in quickstart §8. Keep 实践 / Practice and `common-sense` throughout. Missing data leaves the gate pending. A failed rule requires remediation and a documented repeat before baseline replacement. Test the US7 wording separately without altering pilot material or thresholds.
+3. **Prepare isolated bilingual changes now.** Reconcile 53 content rows and six reviews per language with SC-026. For Math 1–2 test denominators and sampling, 9 discrete counterexamples, 10 optimization under constraints, 12–13 rates, signed change and initial values. For Philosophy 3–4 compare evidence and bias, Nature 7 contrast signal and perception, Society 5 vary roles and rules. Introduce exchange, institutions and historical change before credit. For Society, move market failures to 3 and credit to 6. Rebind Decision 22 examples and links by topic. Preserve Society 5 stage review. Life and Craft follow Decision 34 and the table below.
 4. **Migrate together.** Replace the path in the contents, both source trees, chapter and frontier metadata, graphs, all three schemas (both graph path enums), validator lists, path patterns, label diagnostics and fixtures. Update the nine guides, home pages, links, model vocabulary and diagrams. Generate compatibility pages per navigation contract §5. Keep the current schema enums until this step.
 5. **Release check.** Run quickstart §§5, 9, 10 and 12 on the same candidate. Check SC-031/032 manually alongside automated tests. If navigation, bilingual equivalence or evidence fails, withhold the candidate and keep the tested baseline available. Never publish a mixed edition.
 
@@ -32,14 +58,14 @@ Technical approach is unchanged: mdBook 0.5.4 + `mdbook-katex` 0.10.0 + `mdbook-
 
 **Spec basis**: FR-011, SC-007, User Story 6, Edge Cases (missing target-language page), and the 2026-12-20 clarifications. The book must provide a rust-lang.org/zh-CN/ and wiki-style language menu, show only the active language's sidebar TOC, switch to the equivalent page in the target language, and fall back to the nearest translated page in the same path or the target language home when an equivalent page is missing.
 
-**Implementation record (2026-12-20)**: implemented in `assets/js/language-nav-core.js` + `assets/js/lang-switch.js` + `assets/css/lang-switch.css`, loaded before Mermaid/page-TOC in `book.toml`; `scripts/validate_book.py` checks language-nav assets and built language homes; `tests/test_language_nav.mjs` adds 12 Node tests; `tests/test_validate_book.py` adds 3 built-HTML fixtures (44 Python tests at that 2026-12-20 run; 81 Python tests now). Browser smoke verified active-language-only TOC DOM, menu labels/current marker, exact switch, root selection, Escape/focus, and on-this-page preservation; clean build → `fix_book_urls.py` → validator passed.
+**Implementation record (2026-12-20)**: implemented in `assets/js/language-nav-core.js` + `assets/js/lang-switch.js` + `assets/css/lang-switch.css`, loaded before Mermaid/page-TOC in `book.toml`; `scripts/validate_book.py` checks language-nav assets and built language homes; `tests/test_language_nav.mjs` adds 12 Node tests; `tests/test_validate_book.py` adds 3 built-HTML fixtures (44 Python tests at that 2026-12-20 run; 81 Python tests by Phase 30). Browser smoke verified active-language-only TOC DOM, menu labels/current marker, exact switch, root selection, Escape/focus, and on-this-page preservation; clean build → `fix_book_urls.py` → validator passed.
 
 ### Technical approach
 
 - **Single bilingual SUMMARY, client-side language navigation**: Keep `src/SUMMARY.md` bilingual (mdBook supports one SUMMARY; `validate_book.py` already enforces both language sections). Evolve `assets/js/lang-switch.js` and `assets/css/lang-switch.css` into the language menu + dynamic TOC replacement rather than adding a second mdBook build or a custom preprocessor.
-- **mdBook 0.5 DOM compatibility and dynamic TOC replacement**: The current script targets legacy `#sidebar`, but mdBook 0.5.4 renders `<nav id="mdbook-sidebar">` and populates `<mdbook-sidebar-scrollbox>` from the generated `toc-*.js` custom element. After the TOC is inserted, capture the full rendered `<ol class="chapter">` snapshot and a full-language route index in memory, then on language pages build a new `<ol>` containing only the neutral root overview + the active language's `li.chapter-item` rows and replace the scrollbox content. Preserve/reinitialize mdBook state: cloned links retain processed `path_to_root` hrefs and `.active`; preserve `scrollTop`; reattach `.chapter-fold-toggle` handlers; if mdBook's `.on-this-page` header rows already exist, move them after the new active link (otherwise mdBook's `DOMContentLoaded` handler inserts them into the new DOM). On the bilingual root page keep the full TOC and mark no active language. Keep the full route index for language-switch fallback even after other-language nodes are removed from the DOM.
-- **Language registry and menu**: Define supported languages in a small local registry (`zh` = 简体中文/中文, `en` = English/EN; future languages add one entry). Inject an accessible language menu into the mdBook menu bar listing all supported languages, marking the active language with `aria-current`, and exposing keyboard/focus behavior. The menu is offline and uses no third-party library.
-- **Route resolution**: Derive available target pages from the full route index captured before TOC replacement (no extra fetch/manifest, works on `file://` and GitHub Pages). Resolution order: (1) exact equivalent path in target language; (2) nearest available translated page in the same knowledge path by numeric chapter order; (3) target language home (`/<lang>/introduction.html`, or first available target-language TOC entry). On the bilingual root page, selecting a language opens that language's home/introduction page. Drop localized heading hashes when switching.
+- **Active chapter**. mdBook 0.5.4 inserts the contents into `mdbook-sidebar-scrollbox` under `#mdbook-sidebar`. Capture the full index and current chapter’s visible offset before filtering. Restore the offset where possible, the active link, page-heading rows and fold controls after replacement. Keep both languages on the root page.
+- **Language menu**. Use a local registry with native labels. Check the active language, keyboard access, returned focus and computed sizes under the installed theme.
+- **Switching**. Normalize pretty URLs in both the sidebar and the menu. Use the book base on the error page. Look for an equivalent page, then the nearest entry in the same path and finally the language home. Preserve the query string and forward only the explicitly paired bookmarks defined in the [navigation contract](contracts/navigation-contract.md). Check local files as well as the hosted subdirectory.
 - **Right-side page TOC**: `theme/pagetoc.js` already builds from the current page's headings, so it follows the active language automatically; no language filter is added there.
 - **Accessibility and no-regression**: Menu uses native links/buttons with visible focus, `aria-haspopup`/`aria-expanded`/`aria-current`, Escape closes, and other-language TOC nodes are removed from the DOM on language pages rather than merely hidden. Replacement must not remove the active-language page, mdBook's dynamic `.header-item` page headings, or the root overview; add a short pre-replacement visibility guard/timeout so the TOC does not flash bilingual content.
 - **Out of scope**: filtering mdBook's global search index, remembering a language preference across visits (`localStorage`), server-side redirects, and authoring new language content. These do not block FR-011/SC-007.
@@ -62,7 +88,7 @@ Technical approach is unchanged: mdBook 0.5.4 + `mdbook-katex` 0.10.0 + `mdbook-
 - `.github/workflows/book.yml` (add Node setup + language-nav test step)
 - `scripts/validate_book.py` + `tests/test_validate_book.py` (built-HTML language-nav checks and fixtures)
 - `contracts/navigation-contract.md` (UI/behavior contract), `research.md` Decision 21, `data-model.md` §7, `quickstart.md` §9
-- Navigation shipped in Phases 18–19. T219 and Phases 27–28 remain open. See the current implementation sequence above.
+- Phases 18–19 implemented bilingual navigation. Phase 27 awaits reader observations. The 59-pair candidate is available locally. Replacement remains gated. See the current implementation sequence above.
 
 ## Six-path content reorganization (target edition)
 
@@ -70,7 +96,7 @@ Technical approach is unchanged: mdBook 0.5.4 + `mdbook-katex` 0.10.0 + `mdbook-
 
 ### Why this reorganization
 
-The 2026-12-22 audit confirmed that the shipped five non-math paths match Decision 19 but do not support a strong domain-best-model claim:
+The 2026-12-22 audit confirmed that the five local non-math paths match Decision 19 but do not support a strong domain-best-model claim:
 
 - all 85 non-math model annotations use only the seven canonical IDs; four IDs account for 79% and two appear only four times each;
 - several annotations are label-fitting (e.g., domino physics annotated with `first-principles`; natural-selection content in an epidemics/evolution bundle) and domain-canonical models are missing (opportunity cost, supply/demand, institutions, argument anatomy, ethics, decision under uncertainty, retrieval/spacing, self-determination, natural selection, energy/entropy, tipping points);
@@ -95,7 +121,7 @@ Candidate slugs and models for both languages follow. Require evidence and rival
 | philosophy | 1 | `01-problem-framing.md` | 问题拆解：先把问题问对 | `problem-framing` |
 | philosophy | 2 | `02-arguments-and-reasoning.md` | 论证与推理：让理由支撑结论 | `argument-anatomy` |
 | philosophy | 3 | `03-evidence-and-science.md` | 证据与科学方法：我们怎样知道 | `causal-inference` |
-| philosophy | 4 | `04-cognitive-biases.md` | 认知偏见：大脑的省力捷径 | `heuristics-and-biases` |
+| philosophy | 4 | `04-cognitive-biases.md` | 认知偏见：判断的捷径何时会出错 | `heuristics-and-biases` |
 | philosophy | 5 | `05-knowledge-and-expertise.md` | 知识、证词与专长（含阶段复习） | `epistemic-calibration` |
 | philosophy | 6 | `06-ethics-and-values.md` | 伦理与价值冲突：怎样面对“应该” | `value-pluralism` |
 | philosophy | 7 | `07-decisions-under-uncertainty.md` | 不确定性下的决策 | `expected-value-and-risk` |
@@ -126,7 +152,7 @@ Candidate slugs and models for both languages follow. Require evidence and rival
 | craft | 5 | `05-making-and-engineering.md` | 制作与工程 | `prototype-testing` |
 | craft | 6 | `06-quality-and-taste.md` | 质量与品味 | `multi-criteria-decision` |
 | craft | 7 | `07-collaboration-and-coordination.md` | 协作与协调 | `team-coordination` |
-| craft | 8 | `08-tools-and-ai.md` | 工具与 AI | `automation-bias` |
+| craft | 8 | `08-tools-and-ai.md` | 做产品时，哪些事交给 AI？ | `function-allocation` and `automation-bias` |
 | craft | 9 | `09-deliver-and-review.md` | 作品交付与复盘 | integration review |
 | nature | 1 | `01-systems-and-feedback.md` | 系统与反馈：看见回路、存量与延迟 | `feedback-loops` |
 | nature | 2 | `02-complexity-and-emergence.md` | 复杂性与涌现 | `emergence` |
@@ -238,7 +264,7 @@ Required H2 skeleton (zh/en exact):
 
 ### D2 — SC-030 numeric pre-registered pilot gate (2026-12-24)
 
-SC-030 evaluates one selected path of the frozen 108-chapter edition with the kernel and loop guide. Record the version and keys before enrolling readers. Do not migrate or rename the path until the gate passes.
+SC-030 evaluates one selected path of the frozen 108-chapter edition with the kernel and loop guide. Record the version and keys before enrolling readers. Preserve pilot paths and keep the candidate isolated until the gate passes.
 
 - A strict majority of enrolled readers must each achieve ≥6/8 both immediately and on day 7 on the same fixed eight items from the selected graph.
 - A strict majority must both choose the keyed verification action (accept, reject or defer) and justify it against the written evidence rubric.
@@ -259,8 +285,8 @@ Use `scripts/sync_reading_times.py` after chapter edits. Derive the estimate fro
 
 ### R1 — common-sense naming (2026-12-24)
 
-- **Pilot**: preserve the shipped 实践 / Practice label and routes.
-- **After SC-030 passes**: adopt 创造 / Craft and `craft` in both languages per Decision 34. Keep practice as a shared activity.
+- **Pilot**: preserve the registered 实践 / Practice label and routes.
+- **Isolated candidate**: adopt 创造 / Craft and `craft` in both languages per Decision 34. Keep practice as a shared activity.
 
 ### Kernel boundary decisions (2026-12-24/25)
 
@@ -295,7 +321,7 @@ The DX review's D11 implement order (spec Session 2026-12-25) maps onto the `tas
 | 5. Kernel layer | Phase 25, T241–T248 | **US7** | `world_logic.md` + `independent_capability.md` (D3 budgets), One-Page Kernel Checklist H3 (20 prompts + 7 loop steps + ≤8 misjudgment links, hard cap 35), explicit **7↔5 ownership map** in `mental_models.md`, integration + validator budget/checklist/parity gates |
 | 6. Reviews | Phase 26, T249–T251 | — | Five-lens persona red-team + spec positioning statement; `/plan-eng-review` re-review after Phases 20–25 land |
 | 7. Pilot | Phase 27, T252–T254 | — | SC-030 pre-registered pilot (D2): protocol in quickstart §8, 8–12 初三 readers, four numeric rules, go/no-go recorded in spec + quickstart |
-| 8. Migration | Phase 28, T255–T258 | — | 118/9 migration + common-sense ID rename — **strictly post-pilot per D2** (the R1 display-label fix already landed pre-pilot in Phase 24; T255 locks the migration plan in this file) |
+| 8. Migration | Phase 28, T255–T258 | — | 118/9 migration + common-sense ID rename — **strictly post-pilot per D2** (the R1 display-label fix already landed pre-pilot in Phase 24; T255 inventories old links and T285 locks destinations after ownership review) |
 
 Sequencing constraints (from `tasks.md` Dependencies): Phase 20 files are disjoint (T218 after T215 — same file); Phase 21 is a same-file sequence (T220 → T221 → T222–T228; T228 needs T216/T217 artifacts; T229 needs T220); Phases 22–24 run in parallel per story; Phase 29 executes with the Phase 22 wave; Phase 26 needs Phases 20–25; Phase 27 needs the Phase 25 kernel/loop pages + T252 protocol and the pre-pilot R1 label fix (T237); Phase 28 is strictly post-pilot.
 
@@ -307,7 +333,7 @@ These gates resolve the `/speckit.analyze` findings and apply to Phases 13–17.
 
 1. **Scope**: six paths × two languages (`zh`, `en`); `math` has 14 chapters; each non-math path has 8–10 chapters including an order-5 stage-review section and a path-end comprehensive-review chapter. The planned Decision 22 reorganization targets **9 chapters per non-math path** (8 content + order-9 review) and total **118 chapters**; `frontier.md` is a path companion, not counted in the chapter budget.
 2. **Chapter templates (FR-021)**: math chapters use the dedicated "reinvent from intuition" template; non-math chapters use the 12-section standard cognitive-science template. Both templates apply in both languages.
-3. **Reconstruction gate — every chapter, both languages (FR-016, Constitution VIII)**: every chapter contains 2–3 recommended (at least 2 enforced) stop-and-think blocks, insight naming, a thinking-moves footer, and at least one formula anchor line whenever display formulas (`$$`) appear. Non-math chapters embed these elements inside the standard template. Marker sets are language-specific:
+3. **Reconstruction gate — every chapter, both languages (FR-016, Constitution VIII)**: every chapter contains 2–3 recommended (at least 2 enforced) stop-and-think blocks, insight naming, a thinking-moves footer, and at least one formula anchor line whenever display formulas (`$$`) appear. Non-math chapters embed these elements inside the standard template. Marker sets are language-specific: Review the changed case separately from guided replay under FR-016(d). T299 checks the reasoning and T300 verifies the prompt, corrective feedback and retry in both languages. Record findings per chapter using quickstart §12.
    - `zh`: `停下来想一想`, `你刚才发现了什么`, `这一章你练的思考动作`, `忘了…重新走一遍`
    - `en`: `Stop and Think`, `What did you just discover?`, `Thinking moves you practiced in this chapter`, `If you forget this formula, walk back through … and rebuild it`
 4. **Knowledge-check gate (FR-020/SC-015)**: every chapter ends with a static non-graded knowledge check (collapsible `<details>` allowed); math uses `自己重新发明` / `Reinvent It Yourself`, non-math uses `知识检查` / `Knowledge check`. The old contract wording that made non-math self-checks optional is retired.
@@ -360,15 +386,15 @@ Phases 13–17 are complete as of 2026-12-20. The notes below record the deliver
 
 **Slice deferral note (historical)**: the earlier Chinese math slice deferred FR-011/SC-007, FR-005, the cross-path portions of FR-008/FR-025/SC-006, the post-launch FAQ feedback form (SC-005), and `about-hello`/`faq`/`glossary`; all are now implemented and validated in the shipped full book.
 
-**Outlines**: T151 completed Decision 19, now the **shipped baseline** (8 chapters per non-math path; seven canonical model IDs). The planned post-ship target is **Decision 22** (2026-12-22): 9 chapters per non-math path (8 content + path-end review), order-5 stage review section, and per-module best-fit model evaluation; see the “Non-Math Content Reorganization” section above. The old table below is retained only as the shipped Decision 19 record and is superseded for future authoring.
+**Outlines**: T151 completed Decision 19, now the **local baseline** (8 chapters per non-math path; seven canonical model IDs). The planned post-ship target is **Decision 22** (2026-12-22): 9 chapters per non-math path (8 content + path-end review), order-5 stage review section, and per-module best-fit model evaluation; see the “Non-Math Content Reorganization” section above. The old table below is retained only as the local Decision 19 record and is superseded for future authoring.
 
-### Superseded locked five-path outline summary (Decision 19, shipped baseline; superseded by Decision 22)
+### Superseded locked five-path outline summary (Decision 19, local baseline; superseded by Decision 22)
 
 | Path | Order | Slug | Title | Difficulty | Anchor scene | Timeline | Cross-path targets |
 |---|---|---|---|---|---|---|---|
 | philosophy | 1 | `01-thinking-frameworks.md` | 思维框架：先搭架子再找答案 | foundational | 收拾乱房间 | ch2 | society/01, life/02 |
 | philosophy | 2 | `02-seek-truth-from-facts.md` | 实事求是：从事实出发 | foundational | 争论店好不好吃 | ch2 | society/06, nature/05 |
-| philosophy | 3 | `03-cognitive-biases.md` | 认知偏见：大脑的省力捷径 | intermediate | 标价与折扣 | ch1 | society/06, life/03 |
+| philosophy | 3 | `03-cognitive-biases.md` | 认知偏见：判断的捷径何时会出错 | intermediate | 标价与折扣 | ch1 | society/06, math/02 |
 | philosophy | 4 | `04-mindware.md` | 心件：装在脑子里的工具 | intermediate | 学骑车 | ch1 | life/04, common-sense/02 |
 | philosophy | 5 | `05-stoicism-control.md` | 斯多葛：分清可控与不可控 | intermediate | 堵车迟到 | ch5 | life/07, common-sense/01 |
 | philosophy | 6 | `06-multi-perspective-thinking.md` | 多面共存思维：同时拿住几种视角 | advanced | 家庭争论 | ch1 | society/07, life/05 |
@@ -377,7 +403,7 @@ Phases 13–17 are complete as of 2026-12-20. The notes below record the deliver
 | society | 1 | `01-money-from-where.md` | 货币从哪里来：从物物交换到信用 | foundational | 校园小卖部 | ch2 | philosophy/02, nature/04 |
 | society | 2 | `02-debt-and-promises.md` | 债务：把未来借到今天 | foundational | 借橡皮与借条 | ch1 | philosophy/05, life/01 |
 | society | 3 | `03-financial-cycles.md` | 金融周期：繁荣为什么会转向收缩 | intermediate | 班级积分兑换 | ch3 | nature/06, philosophy/03 |
-| society | 4 | `04-double-entry-bookkeeping.md` | 复式记账：让每一笔账都对得上 | intermediate | 一周零花钱 | ch1 | life/04, common-sense/04 |
+| society | 4 | `04-double-entry-bookkeeping.md` | 复式记账：账平了，还会漏记吗？ | intermediate | 书摊进货后如何查漏记 | ch1 | life/04, common-sense/04 |
 | society | 5 | `05-information-diffusion-history.md` | 信息传播史：从口传到网络 | intermediate | 消息传三遍 | ch5 | philosophy/07, nature/04 |
 | society | 6 | `06-information-literacy.md` | 信息素养：在噪声中判断 | advanced | 家族群健康提醒 | ch1 | philosophy/03, nature/07 |
 | society | 7 | `07-institutions-and-cooperation.md` | 制度与协作：社会如何解决问题 | advanced | 小组作业搭便车 | ch1 | philosophy/06, common-sense/04 |
@@ -393,7 +419,7 @@ Phases 13–17 are complete as of 2026-12-20. The notes below record the deliver
 | common-sense | 1 | `01-balanced-life.md` | 平衡生活：能量、节奏与取舍 | foundational | 一天时间安排 | ch2 | life/07, philosophy/05 |
 | common-sense | 2 | `02-second-brain.md` | 第二大脑：把记忆交给系统 | foundational | 找不到上周资料 | ch1 | life/06, philosophy/04 |
 | common-sense | 3 | `03-writing-to-think.md` | 写作：把想法说清楚 | intermediate | 向同学讲概念 | ch1 | life/04, society/05 |
-| common-sense | 4 | `04-collaboration.md` | 协同办公：让协作可追踪 | intermediate | 小组海报改版 | ch1 | society/07, life/05 |
+| common-sense | 4 | `04-collaboration.md` | 小组协作：让分工可追踪 | intermediate | 小组海报改版 | ch1 | society/07, life/05 |
 | common-sense | 5 | `05-authenticity.md` | 真实性：做自己与值得信赖 | intermediate | 朋友圈里的自己 | ch5 | philosophy/06, life/03 |
 | common-sense | 6 | `06-tools-and-attention.md` | 信息与工具：不被工具牵着走 | advanced | 手机通知 | ch1 | society/06, nature/04 |
 | common-sense | 7 | `07-life-systems.md` | 生活系统：习惯、环境与选择 | advanced | 桌上的水杯 | ch1 | life/01, nature/01 |
@@ -411,8 +437,8 @@ Phases 13–17 are complete as of 2026-12-20. The notes below record the deliver
 
 **Language/Version**: Python 3.11+ for validation tooling (local: 3.14.5); content in Markdown (CommonMark + mdBook extensions), YAML frontmatter, JSON knowledge graph, TOML config
 **Primary Dependencies**: mdBook 0.5.4; `mdbook-katex` 0.10.0, `mdbook-mermaid` 0.17.1, `mdbook-mathpunc` 0.2.0; local `scripts/mdbook_frontmatter.py`, `scripts/mathpunc_compat.py`; PyYAML 6.0.3, jsonschema 4.x
-**Storage**: Repository files only — chapters under `src/<lang>/<path>/`, `graph.json`, `frontier.md`, SVGs under `src/images/`, built HTML in `book/` (gitignored). No database.
-**Testing**: `python3 -m unittest discover -s tests -v` (2026-12-20 baseline: 65 fixture tests at Phase 21; current: 91 Python tests; target adds reorg fixtures) + `python3 scripts/validate_book.py` (content + graph + frontier + frontmatter + cross-path + parity + readability + built-HTML validation) + `node --test tests/test_language_nav.mjs` (baseline 12 tests; dev/test-only core tests for multilingual navigation; no npm dependency)
+**Storage**. Each book builds from a local `src/`, `assets/`, `theme/` and `book.toml`. The working manuscript is in `src/`. See [Project Structure](#project-structure).
+**Testing**. The [verification workflow](../../../review/workflow.md) covers the candidate. Run the root build and tests separately. [Current local results](quickstart.md#edition-decision) distinguish the two editions, the published site, the offline rehearsal and the outstanding reader evidence.
 **Target Platform**: Static site via GitHub Pages (`site-url` `/hello-world/`); fully offline-capable (self-hosted KaTeX 0.16.4 + local Mermaid runtime, lazy-loaded on diagram pages)
 **Project Type**: Static book (mdBook) with local Python validation tooling
 **Performance goals**: Static offline reading with local navigation and diagrams. Retain the existing build and validator budgets.
@@ -436,48 +462,33 @@ Verify the plan aligns with project constitution principles:
 
 ## Project Structure
 
-### Documentation (this feature)
+Keep the registered inputs under `old/m1/` for reproducibility. The [two recovery copies](../../../old/README.md) have different jobs. Only the reviewed candidate website can become the next delivery.
 
 ```text
+./
+├── src/
+│   ├── SUMMARY.md, README.md, 404.md
+│   ├── zh/, en/              # 59 chapters, 6 frontiers, 9 guides per language
+│   │   └── math/, philosophy/, society/, life/, craft/, nature/
+│   └── images/, assets/      # local illustrations and reader dependencies
+├── assets/, theme/, book.toml
+├── scripts/                  # build checks and tests for this edition
+├── review/, REVIEW.md        # local evidence, earlier draft, comparisons, proofs
+├── legacy.json               # old pages to chapter or section destinations
+├── book/                     # generated site, only after approval for publication
+└── build/                    # generated local queues, comparison and exercises
+old/
+├── published/                # public 14-chapter Chinese math edition
+└── m1/                       # registered 108 chapters, separate from the public site
+tests/                        # integration checks, pilot fixtures and study arithmetic
 docs/specs/001-general-knowledge/
-├── plan.md              # This file (T214 sync 2026-12-25; refreshed 2026-12-26: Phase 21 counts + convergence queue; baseline retained)
-├── research.md          # Phase 0 output (Decisions 1–16d + 17 + 18a/18b + 19 (superseded) + 20 + 21 multilingual nav + 22 non-math reorganization + 23 world-logic/capability + 24 minimal kernel + 25–32 review-sync/clarify ledger incl. writing-style, persona/VSI, AI-proofs, derivation-chain receipts)
-├── data-model.md        # Phase 1 output (entities generic; baseline 108 / target 118 after Decision 22; target 9 support pages after Decision 23; ReadingTimeConstants (SC-008 measured time) + validation rules 24–30 (live 2026-12-26, T223–T228) + StyleGuide entity (FR-037))
-├── quickstart.md        # Phase 1 output (full-book gates; §8 SC-030 pre-registered pilot protocol; §10 non-math value/model review; §11 world-logic/capability review; toolchain upgrade runbook (T218); synced-to-spec stamp)
-├── contracts/           # authoring-contract.md v2.7 (§2.8 supporting pages; §2.9 non-math module value/model gate; §2.10 world-logic/minimal-kernel; §2.11 practice-feedback/AI verification/taste; §8.3 reconstruction markers + faded completion; §8.4 style canon — pyramid×reconstruction/Feynman/初三/slop red-lines); navigation-contract.md v1.0; 3 JSON schemas
-└── tasks.md             # Active dependencies in Phases 33–42 coordinate T219 and Phases 27–28.
+├── spec.md, plan.md, tasks.md, data-model.md, research.md
+├── contracts/                # writing, navigation and schemas
+├── quickstart.md             # M1 registration, technical results and T258 decision
+└── pilot/, t311/             # research material kept outside the websites
 ```
 
-### Source Code (repository root)
-
-```text
-src/
-├── SUMMARY.md                     # full-book baseline: both languages, 7 support pages; Decision 23 target: 9 support pages per language
-├── README.md                      # Bilingual entry (updated in Phase 13/17)
-├── zh/
-│   ├── about-hello.md             # Phase 14
-│   ├── faq.md                     # Phase 14
-│   ├── glossary.md                # Phase 14
-│   ├── introduction.md            # four support pages now; six-path full-book expansion in Phase 17
-│   ├── learning_path.md
-│   ├── mental_models.md
-│   ├── values.md
-│   ├── world_logic.md             # Decision 23 target: world-logic/worldview/history-of-ideas map
-│   ├── independent_capability.md  # Decision 23 target: practice-feedback, AI verification, taste, templates
-│   ├── math/                      # 14 chapters + graph.json + frontier.md (complete)
-│   ├── philosophy/                # baseline 8 / Decision 22 target 9 chapters + graph.json + frontier.md
-│   ├── society/                   # baseline 8 / target 9
-│   ├── life/                      # baseline 8 / target 9
-│   ├── common-sense/              # pilot 8, replaced by craft/ with 9 in target
-│   └── nature/                    # baseline 8 / target 9
-├── en/                            # Phase 13/16 mirror of zh layout (baseline 7 support pages / Decision 23 target 9 + six paths)
-├── images/                        # 10 SVGs for the slice; new path diagrams as needed
-└── assets/                        # unchanged offline KaTeX/Mermaid assets
-scripts/                           # validate_book.py extended in T145/T150/T192; fix_book_urls.py; frontmatter/mathpunc
-tests/                             # test_validate_book.py extended with parity/support/full-book fixtures
-```
-
-**Structure Decision**: Single project (mdBook content + local Python validation tooling), matching the existing repo layout. The 14-chapter expansion inserted five new chapters and renumbered the tail; full-book adds `src/en/` mirror and five path directories per language. Decision 22 keeps the same directories but moves each non-math path to 9 chapters and adds model vocabulary via existing graph/`mental_models.md`; no new top-level structures or frontmatter fields are introduced.
+The 118-chapter book uses the two language trees in one mdBook. Each path has its own graph and frontier. Math has 14 chapters in each language. The others have nine, including Craft in place of Practice. Both bilingual editions have nine guides per language. Preserve older incoming links through the [navigation contract](contracts/navigation-contract.md), including links that still point to a file but now need a different heading.
 
 ## Complexity Tracking
 
@@ -494,10 +505,10 @@ All research is consolidated in `research.md`:
 - **Decision 17** (new, 2026-12-20 analyze remediation): full-book validation gates — all-chapter reconstruction gate, knowledge-check gate, cross-path gate, bilingual parity, support pages, path metadata, readability, build invariants.
 - **Decision 18a/18b** (new, 2026-12-20): Chinese/English reconstruction markers for all six paths; embedding rules inside the non-math standard template.
 - **Decision 20** (new, 2026-12-20 analyze pass 2): frontier `reviewed_at` freshness, readability/terminology/supporting-page/cross-refs/Mermaid-match alignments.
-- **Decision 19** (T151 complete; shipped baseline, superseded for future authoring by Decision 22): locked five-path outlines for `philosophy`, `society`, `life`, `common-sense`, `nature` with per-path 8-chapter tables.
+- **Decision 19** (T151 complete; local baseline, superseded for future authoring by Decision 22): locked five-path outlines for `philosophy`, `society`, `life`, `common-sense`, `nature` with per-path 8-chapter tables.
 - **Decision 22** (new, 2026-12-22): non-math content reorganization — evaluation rubric and best-fit model rule, ownership matrix, 9-chapter outlines (8 content + review), evidence/limits guardrails, migration map, validator/test/contract impact, and source list.
-- **Decision 23** (shared guides shipped): world-logic/history-of-ideas and AI-era independent-capability layer — research synthesis, two support pages, capability outcomes, practice-feedback loop, verification protocol, domain cards, taste rubric, path projects, naming deferral (D-N1), sequencing/validator impact, and sources.
-- **Decision 24** (kernel shipped, pairs updated by Decision 34): minimal generative kernel (5 invariants + 1 growth/verification loop) and FR-005 pairs mapping all six edition-specific path IDs; kernel lives as H3s inside `world_logic.md`; no new page/path/rename; coverage gaps logged for future content planning.
+- **Decision 23** (shared guides implemented): world-logic/history-of-ideas and AI-era independent-capability layer — research synthesis, two support pages, capability outcomes, practice-feedback loop, verification protocol, domain cards, taste rubric, path projects, naming deferral (D-N1), sequencing/validator impact, and sources.
+- **Decision 24** (kernel implemented, pairs updated by Decision 34): minimal generative kernel (5 invariants + 1 growth/verification loop) and FR-005 pairs mapping all six edition-specific path IDs; kernel lives as H3s inside `world_logic.md`; no new page/path/rename; coverage gaps logged for future content planning.
 - **Decisions 25–32** (new, 2026-12-24/25 review-sync, recorded in `research.md` by T211): the decision-gate ledger — kernel boundary absorption (microkernel framing, lossy projection, canonical vocabulary), six-path projection verification, slop-removal outcomes, devex DX review, writing-style clarify (pyramid×reconstruction, Feynman/初三, FR-037 style canon), persona/VSI five-lens + AI-proofs mechanism, and derivation-chain/zero-skip receipts with the calculus audit. The plan-side summary is the "Review-Sync Decision Gates" section above; the AI-proof/VSI source list lives in `research.md` alongside Decision 32.
 
 Decision 34 resolves the remaining planning choices. Pilot outcomes and individual model scores require observations during implementation.
@@ -523,3 +534,38 @@ Decision 34 resolves the remaining planning choices. Pilot outcomes and individu
 - [x] **SC-030 protocol design** keeps the four fixed rules, single-path administration and separate transfer diagnostic in quickstart §8. The actual pilot is pending.
 
 **Post-design recheck — PASS for design.** FR-039 requires independent retrieval and correction (I, V). The two worked outcomes share one concrete case and the existing chapter budgets (II, III, VI). SC-032 traces claims to measured outcomes and limitations (IV). Life 8 and Craft 7 expose consequences for others (VII). The authoring contract retains guided discovery and numeric-first reconstruction (VIII). These checks establish design coverage only. Pilot, model and chapter results remain unverified.
+
+### Pre-migration reconstruction review · 2026-12-27
+
+T303–T306 cover the corrected 108-chapter baseline. Review each prediction, evidence and independent application in [the ledger](reconstruction-review.md). T253 and T254 remain prerequisites to migration. The assembly case is an editorial exercise outside M1.
+
+### Phase 45 · Six-domain editorial corrections
+
+[Review and verification boundaries](current-text-review.md) apply to the current 54 bilingual pairs. Compare each chapter’s declared prerequisites with the projection of its path graph. Match each diagram by section, translated label and directed edge with type and multiplicity. Use separate checks for calculus explanation, computation and reconstruction. A solo workflow test leaves external usability open. The registered reader instrument and migration sequence remain unchanged.
+
+## Phase 50 · Candidate teaching audit
+
+FR-040–043 and SC-033–034 apply to the main book. Run `python3 scripts/harness.py` from the repository root. The [workflow](../../../review/workflow.md) separates frozen inputs, source review, changes to editorial records, build checks and independent outcome studies. No deployment or pilot modification.
+
+## Phase 94 · Preserve both drafts and test the learning sequence
+
+1. Keep the registered original, the archived early candidate and the editable candidate distinct. Trace backwards from each proposed revision as well as forwards from each source. Match by premise, argument and purpose before using a phrase match. Resolve a missing or incorrect premise in the teaching passage and its translated example, exercise, key and remediation.
+2. Let the learner choose a question before a name, predict before a suggestion, then check a counterexample, make an artifact and try it with another person. Put the sign example in the learning path and the reusable sheet on the independent-capability page. Keep all six full briefs there. Use the introduction and kernel for entry and dispatch.
+3. Recheck the original publication, version and contrary evidence when a source is disputed. Record the comparison and both boundaries internally. Generate reader questions and citations from those reviewed records. Use the proof replay for formal implications and counterexamples. It cannot validate a translation, observation or historical inference.
+4. Run the offline harness and browser checks in [quickstart §12](quickstart.md). Keep the public baseline, pilot materials and research results unchanged. A separate bilingual audit and observed work by real readers remain necessary for the corresponding claims.
+
+## Phases 191–197 · Reading and edition verification
+
+Trace each path from a first question to a changed condition and a decision or artifact. Keep the domain comparisons and source limitations outside the public site. The [navigation contract](contracts/navigation-contract.md) covers alternate entrances from existing bookmarks, search, a shared link or a missing page. Exercise the built output under the production base, with delayed and interrupted index requests and with scripting disabled. Verify [both older versions](../../../old/README.md) and the candidate in clean macOS and Linux directories before recording the [edition decision](quickstart.md#edition-decision). Retain the checked web identity separately from the manuscript identity. Only the formal decision can allow publication.
+
+Check a saved chapter URL both with and without a section identifier. For a merged chapter, compare the first visible explanation with the subject the reader saved. Where the content has split, preserve the old title and let the reader choose a topic. Check both languages and the offline copy.
+
+## Phase 198 · Promote the approved manuscript once
+
+Prepare the candidate as a complete root mdBook project in a temporary directory. Preserve every source byte, including the chapter metadata and illustrations. Include only the fields that supply public references and bookmarks. Recompute the manuscript identity and compare every website file. The [release procedure](quickstart.md#public-mdbook) keeps the existing build, site path and artifact name. Rehearse the change against the actual public base. Test editorial and public checkouts separately, including a held push and changes after review.
+
+After the approved cutover, each working branch edits the same `src/` layout. Preserve release commits with Git tags. Keep the two special recovery copies local. A later change needs its own reviewed identity. The editing workspace used for migration can then be retained for reproducibility.
+
+## Phase 199 · Main workspace
+
+Edit `src/`, assets and theme directly at the root. Keep `review/`, `scripts/`, `REVIEW.md`, `output/` and the generated comparison material available to local editors. Read historical passages through `old/m1/`. Compare the published recovery copy independently. The [workspace checks](quickstart.md#root-promotion) do not change the formal publication record.

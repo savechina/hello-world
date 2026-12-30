@@ -5,7 +5,10 @@
   if (!core) return;
 
   var LANGUAGES = core.LANGUAGES;
-  var activeLang = core.detectLanguage(window.location.pathname, LANGUAGES);
+  // Only the generated 404 supplies a book root. On chapter pages baseURI
+  // points at the chapter itself, which can be several directories deeper.
+  var bookBase = document.querySelector('base[href]') ? new URL('.', document.baseURI).pathname : null;
+  var activeLang = core.detectLanguage(window.location.pathname, LANGUAGES, bookBase);
   var routeIndex = null;
   var tocProcessed = false;
   var pendingTimer = null;
@@ -62,23 +65,25 @@
   function buildActiveOl(ol, lang) {
     var next = document.createElement('ol');
     next.className = ol.className || 'chapter';
+    // Move the actual links. mdBook retains references to them for folding
+    // and for keyboard access when the sidebar opens and closes.
     var children = Array.prototype.slice.call(ol.children);
     children.forEach(function (item, index) {
       if (isPartTitleItem(item)) {
         var sectionLang = getPartTitleSectionLanguage(children, index);
         if (!sectionLang || sectionLang === lang) {
-          next.appendChild(item.cloneNode(true));
+          next.appendChild(item);
         }
         return;
       }
       var link = item.querySelector('a[href]');
       if (!link) {
-        next.appendChild(item.cloneNode(true));
+        next.appendChild(item);
         return;
       }
       var href = link.getAttribute('href') || '';
       if (core.shouldKeepTocEntry(href, lang, LANGUAGES)) {
-        next.appendChild(item.cloneNode(true));
+        next.appendChild(item);
       }
     });
     return next;
@@ -114,7 +119,7 @@
 
   function markActiveLink(scrollbox) {
     var links = scrollbox.querySelectorAll('a[href]');
-    var currentPath = window.location.pathname.replace(/\/$/, '/index.html');
+    var currentPath = core.normalizePage(window.location.pathname);
     for (var i = 0; i < links.length; i += 1) {
       var link = links[i];
       var href = link.getAttribute('href') || '';
@@ -125,7 +130,7 @@
       } catch (error) {
         continue;
       }
-      var samePath = resolved.pathname.replace(/\/$/, '/index.html') === currentPath;
+      var samePath = core.normalizePage(resolved.pathname) === currentPath;
       link.classList.toggle('active', samePath);
       if (samePath) {
         link.setAttribute('aria-current', 'page');
@@ -133,18 +138,6 @@
         link.removeAttribute('aria-current');
       }
     }
-  }
-
-  function attachFoldHandler(scrollbox) {
-    if (scrollbox.__helloLanguageFoldHandler) return;
-    scrollbox.addEventListener('click', function (event) {
-      var target = event.target;
-      var toggle = target && target.closest ? target.closest('.chapter-fold-toggle') : null;
-      if (!toggle) return;
-      var item = toggle.closest('li');
-      if (item) item.classList.toggle('expanded');
-    });
-    scrollbox.__helloLanguageFoldHandler = true;
   }
 
   function updateMenuLinks() {
@@ -157,6 +150,7 @@
       if (!language) continue;
       var resolved = core.resolveLanguageSwitch({
         pathname: window.location.pathname,
+        bookBase: bookBase,
         search: window.location.search,
         targetLang: code,
         routeIndex: routeIndex,
@@ -283,14 +277,27 @@
 
     captureRoutes(ol);
     if (activeLang) {
-      var savedScrollTop = scrollbox.scrollTop;
+      // On phones mdBook has already scrolled to the saved position and set
+      // display:none. Measure it while the pending guard still hides the TOC.
+      var sidebar = document.getElementById('mdbook-sidebar');
+      var collapsed = sidebar && sidebar.style.display === 'none';
+      if (collapsed) sidebar.style.display = '';
+      var previous = ol.querySelector('a.active');
+      var offset = previous && previous.getBoundingClientRect().top -
+        scrollbox.getBoundingClientRect().top;
       var onThisPageNodes = detachOnThisPage(ol);
       var nextOl = buildActiveOl(ol, activeLang);
       scrollbox.replaceChildren(nextOl);
-      attachFoldHandler(scrollbox);
       markActiveLink(scrollbox);
       restoreOnThisPage(scrollbox, onThisPageNodes);
-      scrollbox.scrollTop = savedScrollTop;
+      var active = nextOl.querySelector('a.active');
+      if (active) {
+        var rect = active.getBoundingClientRect();
+        var limit = scrollbox.clientHeight - rect.height;
+        if (!previous || offset < 0 || offset > limit) offset = limit / 2;
+        scrollbox.scrollTop += rect.top - scrollbox.getBoundingClientRect().top - offset;
+      }
+      if (collapsed) sidebar.style.display = 'none';
     }
 
     document.documentElement.setAttribute('data-active-lang', activeLang || 'root');

@@ -37,7 +37,48 @@ html:not(.js) {
 }
 
 html {
-  scroll-behavior: smooth;
+  /* Deep links should land on the task without sweeping past other answers.
+     Long animated jumps can also go stale as diagrams settle. */
+  scroll-behavior: auto;
+}
+
+#mdbook-searchresults a.section-match {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.search-retry {
+  display: flex;
+  gap: .6em;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: .5em;
+  font-size: 1.6rem;
+}
+
+.search-retry button {
+  font: inherit;
+  color: var(--links);
+  background: var(--searchbar-bg);
+  border: 1px solid currentColor;
+  border-radius: .35em;
+  min-height: 44px;
+  padding: .25em 1em;
+  cursor: pointer;
+}
+
+#mdbook-searchbar-outer:has(.search-retry) .spinner-wrapper {
+  visibility: hidden;
+}
+
+/* A bookmarked title can have several earlier names. */
+#mdbook-content .published-heading {
+  display: block;
+  height: 0;
+  scroll-margin-top: 76px;
 }
 
 #mdbook-content {
@@ -75,7 +116,7 @@ html {
   margin: 0.2em 0 1.35em;
   padding-bottom: 0.55em;
   border-bottom: 2px solid var(--reader-accent-border);
-  font-size: clamp(2rem, 4vw, 2.65rem);
+  font-size: clamp(1.6em, 4vw, 1.9em);
   font-weight: 700;
   line-height: 1.25;
 }
@@ -85,7 +126,7 @@ html {
   margin-bottom: 0.85em;
   padding-bottom: 0.35em;
   border-bottom: 1px solid var(--table-border-color);
-  font-size: 1.45rem;
+  font-size: 1.38em;
   font-weight: 650;
   line-height: 1.35;
 }
@@ -93,7 +134,7 @@ html {
 #mdbook-content h3 {
   margin-top: 1.9em;
   margin-bottom: 0.65em;
-  font-size: 1.16rem;
+  font-size: 1.16em;
   font-weight: 650;
   line-height: 1.4;
 }
@@ -101,7 +142,7 @@ html {
 #mdbook-content h4 {
   margin-top: 1.6em;
   margin-bottom: 0.55em;
-  font-size: 1.03rem;
+  font-size: 1.03em;
   font-weight: 600;
 }
 
@@ -232,6 +273,93 @@ html {
   text-align: center;
 }
 
+#mdbook-content .cite {
+  font-size: .85em;
+  white-space: nowrap;
+  text-decoration: none;
+  padding: .3em .1em;
+}
+
+#mdbook-content .return-cite {
+  display: inline-block;
+  font-size: .94em;
+  margin-left: .5em;
+}
+
+#mdbook-content .chapter-sources li {
+  margin-bottom: .8em;
+  overflow-wrap: anywhere;
+}
+
+@media screen {
+  #mdbook-content .chapter-sources .further-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    max-width: 100%;
+  }
+}
+
+#mdbook-content .chapter-sources li,
+#mdbook-content .cite {
+  scroll-margin-top: 6em;
+}
+
+#mdbook-content .chapter-sources li:target,
+#mdbook-content .cite:target {
+  outline: 2px solid var(--links);
+  outline-offset: 3px;
+}
+
+#mdbook-content .map-reading li {
+  margin: 1.15em 0;
+}
+
+#mdbook-content .map-reading p {
+  margin: .25em 0;
+}
+
+#mdbook-content .map-models {
+  font-size: .94em;
+}
+
+#mdbook-content .map-size {
+  color: var(--links);
+  background: var(--bg);
+  border: 1px solid currentColor;
+  border-radius: .35em;
+  padding: .4em .9em;
+  font: inherit;
+  cursor: pointer;
+  min-height: 44px;
+}
+
+#mdbook-content .map-size[aria-pressed="true"] {
+  color: var(--bg);
+  background: var(--links);
+}
+
+#mdbook-content .path-map {
+  margin: .75em 0 1.5em;
+  overflow: auto;
+  max-height: 65vh;
+}
+
+#mdbook-content .path-map pre.mermaid {
+  margin: 0;
+  overflow: visible;
+}
+
+#mdbook-content .path-map.full-scale pre.mermaid {
+  width: max-content;
+}
+
+#mdbook-content .map-size:focus-visible,
+#mdbook-content .path-map:focus-visible {
+  outline: 2px solid var(--links);
+  outline-offset: 2px;
+}
+
 #mdbook-content hr {
   margin: 2.2em 0;
   border: 0;
@@ -252,9 +380,39 @@ html {
   color: var(--fg);
 }
 
+#mdbook-content .chapter-practice {
+  display: grid;
+  gap: .2em;
+  margin-block: 1.5em;
+  padding-block: 1em;
+  border-block: 1px solid var(--table-border-color);
+}
+
+#mdbook-content .chapter-practice a {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  min-height: 44px;
+  line-height: 1.5;
+}
+
+#mdbook-content details.practice:target {
+  scroll-margin-top: 76px;
+  border-inline-start: 3px solid var(--links);
+  padding-inline-start: .8em;
+}
+
 #mdbook-sidebar,
 .sidebar {
   background: var(--sidebar-bg);
+  /* Keep line breaks stable while mdBook positions the current chapter. */
+  font-family: var(--reader-heading-font);
+}
+
+/* Without scripts the TOC is an iframe. Its default 300px width otherwise
+   protrudes past the closed 80vw sidebar on narrow screens. */
+#mdbook-sidebar .sidebar-iframe-outer {
+  width: 100%;
 }
 
 #mdbook-sidebar .chapter-item a,
@@ -281,24 +439,18 @@ html {
   }
 
   #mdbook-content h1 {
-    font-size: 1.85rem;
+    font-size: 1.55em;
   }
 
   #mdbook-content h2 {
     margin-top: 2em;
-    font-size: 1.3rem;
+    font-size: 1.3em;
   }
 
   #mdbook-content h2[id="开篇"] + p,
   #mdbook-content h2[id="仁言曰"] + p {
     padding-right: 0.85rem;
     padding-left: 0.85rem;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
   }
 }
 

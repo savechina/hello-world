@@ -4,16 +4,34 @@ description: "Hello World bilingual book, six-path audit and Craft migration"
 
 # Tasks — Hello World bilingual book and Craft migration
 
-**synced-to-spec: 2026-12-26**
+**synced-to-spec: 2026-12-30**
 
 **Input**: Design documents from `docs/specs/001-general-knowledge/`
 **Prerequisites**: plan.md (required), spec.md (required), research.md (incl. Decisions 16a–16d, 17, 20), data-model.md, contracts/, quickstart.md
 
-## Current execution order
+
+## Main workspace · 2026-12-30
+
+The 59-pair edition has moved to the main `src/` tree. Use `old/m1/` for the registered 54 pairs and `old/published/` for the earlier public site. Preserve the M1 instruments and scores. The workspace move changes no learner outcome or release decision. Earlier references to a separate candidate describe the migration workspace before 2026-12-30.
+
+
+## Current review status · 2026-12-30
+
+Phases 94–192 record the assembled candidate, the bilingual comparisons, derivations and reader projects. Phases 193–198 cover the [two independent archives](../../../old/README.md), local delivery, recovery, search, incoming links and the [mdBook release procedure](quickstart.md#public-mdbook). The [edition record](quickstart.md#edition-decision) names the exact candidate and the remaining release conditions. Phase 199 promotes the complete book and its tools into the main workspace. The M1 forms remain separate. For T360, T364, T367, T374, T378, T382, T386 and T512, the completed comparisons cover the specified passages, applications and their evidence as editorial judgments. Their earlier counts describe then-open queues. Follow [the 183 original entries](../../../review/attributions.md) to the exact passages, replacements and remaining limits, including old titles and editions that could not be verified. An entire bibliography can have recorded decisions while assertions and source-text questions remain open.
+
+| Outstanding evidence | Where it is required |
+|---|---|
+| First-hand, language-specific review of revised tasks, examples, 53 teaching models and six transfer chapters | T346, T350 |
+| Individual assertions and primary texts beyond the documented checks, including counterevidence and original editions | T354, T358, T371 |
+| Paired immediate and day-seven observations from the approved group on the frozen edition | T253, T254 |
+| Separate, authorized unfamiliar-problem and calculus studies | T311, T314 |
+| Replacement and publication | [T258 on HOLD](quickstart.md#edition-decision). The author requested publication only after the release conditions are met. Keep the M1 materials private. |
+
+## Historical execution order
 
 Use Phases 33–42 below with the existing open checkpoints. Earlier phases preserve the original work and IDs, including TR-01–08 and T069B. Dependencies govern execution across phase numbers. Feature documents below are relative to `docs/specs/001-general-knowledge/`. Source paths are repository-relative. Expand `<lang>` to both zh and en.
 
-**MVP** — T283–T284 and T219, then T252–T254 on one frozen path. Do not apply the target chapter layout or aliases until SC-030 passes. The US7 wording study cannot alter pilot material or scoring.
+**MVP** — T283–T284 and T219, then T252–T254 on one frozen path. Use the active layout and aliases in `src/` while preserving the registered edition in `old/m1/`. The US7 wording study cannot alter pilot material or scoring.
 
 ## Historical delivery record
 
@@ -407,7 +425,7 @@ Every chapter must follow `docs/specs/001-general-knowledge/contracts/authoring-
 - [X] T216 Create `docs/style-guide.md` per FR-037: the six style sources (烧掉数学书 reconstruction kernel, 穷查理 dialogue-friendly tone, blog 仁言曰/five-part pattern, Feynman restatement, slop red-lines, plain-voice jargon budget), the pyramid × reconstruction structure in contributor terms, do/don't examples drawn from the slop-removal receipts, and Feynman restatement worked examples; every section carries `synced-to-spec:` stamps (entity per data-model.md, T213).
 - [X] T217 Regenerate `AGENTS.md`: reference `.specify/memory/constitution.md` (the eight principles, esp. VIII Reconstruction Pedagogy, III Plain Language, VI Reader Enjoyment), present the entry→authority reading chain (AGENTS.md → constitution → spec.md → docs/style-guide.md → contracts/authoring-contract.md), include the canonical vocabulary (spec Session 2026-12-25) and current commands; remove the stale `.spec.md.swp` reference.
 - [X] T218 Add the toolchain upgrade runbook to `docs/specs/001-general-knowledge/quickstart.md` (devex T6): pinned-version policy, known breakage surfaces (mathpunc shim, mdbook #2634/#2142), post-bump verify sequence (after T215 — same file).
-- [ ] T219 Record the user-controlled baseline commit for the book and `plan.md`. Never auto-commit. Identify the tested revision separately if corrections follow.
+- [X] T219 Local baseline for the book and `plan.md` recorded in `45b7f1704f80a41dbf3e8ba6867f21fa65137ab1`. No push. Identify the tested revision separately if corrections follow.
 
 **Checkpoint**: All downstream artifacts agree with spec.md; freshness stamps in place (checked in T228); worktree committed with user approval.
 
@@ -497,19 +515,34 @@ Every chapter must follow `docs/specs/001-general-knowledge/contracts/authoring-
 
 **Purpose** — Test one path of the frozen 108-chapter edition with the shared kernel guide and fixed SC-030 rules.
 
-- [ ] T252 [US1] After T219 and T284, freeze the path, revision, eight keyed questions, verification card, misconception probes, unseen transfer case and scoring sheet in `quickstart.md` §8 (SC-030).
+- [X] T252 [US1] After T219 and T284, freeze the path, revision, eight keyed questions, verification card, misconception probes, unseen transfer case and scoring sheet in `quickstart.md` §8 (SC-030).
+**Editorial follow-up completed** — [Seven simulated perspectives](pilot/simulation.md) and five bilingual math corrections verified before enrollment. Use the updated source fingerprint in §8. Simulated cases do not count toward T253.
+
+**Baseline model reassessment completed** — Of 19 held pairs, 15 passed reassessment. The final four passed after rewriting their core cases and graph criteria. See [Decision 34D](research.md#baseline-judgments--t284) for prior scores and limits. T285 owns their later placement.
+
+**Pre-enrollment self-check review completed** — [FR-016(d) paired ledger](independent-review.md). Math 14 pairs, Philosophy 8, Nature 8, Society 8, Life 8 and Practice 8. M1 forms and scoring are unchanged. Reassess changed target chapters under T299–T300 after the pilot gate.
+
+**Synthetic rehearsal only** — [Paired scoring and calculus counterexamples](pilot/rehearsal.md) exercise the frozen rules. T253 and T254 remain pending real observations.
+
+**M1 checkpoint** — [Administration and scoring](quickstart.md#8-sc-030-pre-registered-reader-pilot-numeric-gate) and [form hashes](pilot/M1.sha256) are frozen. The remaining T253 batches are enrollment with anonymous labels, baseline probes and timed reading, immediate responses, then day-seven retest and separate transfer. Keep the denominator fixed across batches.
+
+**Pre-migration review completed** · [54 deletion tests, seven simulated checks and scope of formal verification](pre-migration-review.md). Repaired Math 09 and Nature 01/03 before distribution. Rebuilt both M1 packages. No enrollment or promotion to the target edition.
+
+Preparation for T253 · `python3 scripts/pack_m1_reader.py` builds the offline reader archive for use after the pre-test. Keep it separate from the [facilitator worksheet](pilot/host.html) for anonymous pairing and per-chapter medians. This optional print aid sits outside the five frozen M1 forms. No observations collected.
+
+- [X] T321 [US1] Add the optional [M1 arithmetic cross-check](pilot/checks.md) with version, pairing, timing, denominator, deviation and simulation tests. This preparation supplies no T253 observations or T254 verdict.
 - [ ] T253 [US1] Administer T252 to 8–12 anonymous 初三 readers. Record paired immediate and day-7 results, observed times and separate transfer in `quickstart.md` §8. Arrange external recruitment only with authorization.
 - [ ] T254 [US1] Apply all four SC-030 rules to T253 in `quickstart.md` §8 and record the verdict in `spec.md`. Missing data means pending. Failure requires correction and repeat under unchanged thresholds.
 
-**Checkpoint**: pilot verdict recorded; the migration gate is decided by data, not opinion.
+**Checkpoint**: pilot verdict recorded; baseline replacement requires a recorded pass.
 
-## Phase 28: 118/9 Migration & ID Rename (post-pilot only)
+## Phase 28: 118/9 Candidate Migration & ID Rename
 
-**Purpose** — Coordinate 118 chapters with nine existing guides per language after SC-030 passes.
+**Purpose** — Coordinate 118 chapters with nine guides per language in `src/`. Keep release pending.
 
-- [ ] T255 After T254 passes, lock old URLs, fragments, successor slugs and dispositions against `plan.md` and `research.md` Decision 34. Include all moved pages beyond the 18 known legacy pages.
-- [ ] T256 Integrate Phases 35–41 into `src/SUMMARY.md`, `src/README.md` and both language trees together after the story checks. Reconcile aliases, labels and counts. Keep the previous edition available.
-- [ ] T257 Verify the candidate with `scripts/validate_book.py`, `tests/test_validate_book.py` and `tests/test_language_nav.mjs`. Include stale labels, missing aliases, cyclic prerequisites, wrong-language redirects and count drift as negative cases.
+- [X] T255 In the isolated candidate, inventory old URLs and fragments. T285 locks successor slugs and dispositions against `plan.md` and `research.md` Decision 34. Include all moved pages beyond the 18 known legacy pages.
+- [X] T256 Integrate Phases 35–41 into `src/SUMMARY.md`, `src/README.md` and both local candidate language trees together after the story checks. Reconcile aliases, labels and counts. Keep the previous edition available.
+- [X] T257 Verify the candidate with `scripts/validate_book.py`, `tests/test_validate_book.py` and `tests/test_language_nav.mjs`. Include stale labels, missing aliases, cyclic prerequisites, wrong-language redirects and count drift as negative cases.
 - [ ] T258 After Phase 42 record release or hold in `quickstart.md`. Sync `AGENTS.md` and `docs/style-guide.md` to the verified edition. Do not imply publication or a pilot pass without evidence.
 
 **Exit condition (pending)**: T258 records evidence for the entire candidate after Phase 42.
@@ -729,11 +762,11 @@ Convergence run 2026-12-26 (after Phases 20–21 completed): gaps found between 
 **Work batches** — Each path has its own evidence, score check and unscored review. The parent task closes after reconciliation.
 
 - ✓ [math](baseline-audit/math.md) · 13 pass, 0 hold per language
-- ✓ [philosophy](baseline-audit/philosophy.md) · 3 pass, 4 hold per language
-- ✓ [nature](baseline-audit/nature.md) · 4 pass, 3 hold per language
-- ✓ [society](baseline-audit/society.md) · 4 pass, 3 hold per language
-- ✓ [life](baseline-audit/life.md) · 2 pass, 5 hold per language
-- ✓ [common-sense](baseline-audit/common-sense.md) · 3 pass, 4 hold per language
+- ✓ [philosophy](baseline-audit/philosophy.md) · 7 pass, 0 hold per language
+- ✓ [nature](baseline-audit/nature.md) · 7 pass, 0 hold per language
+- ✓ [society](baseline-audit/society.md) · 7 pass, 0 hold per language
+- ✓ [life](baseline-audit/life.md) · 7 pass, 0 hold per language
+- ✓ [common-sense](baseline-audit/common-sense.md) · 7 pass, 0 hold per language
 - ✓ Reconcile paired answers and graph criteria, refresh the inventory and verify the build.
 
 - [X] T284 Compare each model with a rival, score the baseline and reconcile examples, sources, answers and graphs. Record failures, repairs and transfer cases in `research.md` §34D. Apply FR-031, SC-026 and `quickstart.md` §12. Freeze the corrected revision before T252. See `data-model.md` `ModuleValueClaim.path`, `ModuleValueClaim.order`, `ModuleValueClaim.slug`, `ModuleValueClaim.value_claim`, `ModuleValueClaim.primary_model_id`, `ModuleValueClaim.secondary_model_ids`, `ModuleValueClaim.named_alternative`, `ModuleValueClaim.evidence_status`, `ModuleValueClaim.scope_limits`, `ModuleValueClaim.failure_mode`, `ModuleValueClaim.disposition`, `ModuleValueClaim.edition`, `ModuleValueClaim.owner`, `ModuleValueClaim.scores`, `ModuleValueClaim.rival_case`, `ModuleValueClaim.source`, `ModuleValueClaim.checks`, `ModuleValueClaim.verdict`, `Review.edition`, `Review.path`, `Review.chapter`, `Review.models`, `Review.transfer_task`, `Review.reasoning`, `Review.remediation`, `Review.project`.
@@ -759,11 +792,11 @@ Keep the existing IDs and dependencies. Record the last verified batch beside it
 
 **Parallel work** — T286–T289 own separate directories after T285.
 
-- [ ] T285 [US1] Lock 53 target model comparisons and six reviews per language in `research.md` §34D. Nominate one teaching home per mechanism and document each old topic’s disposition. FR-001, FR-002, FR-003, FR-005, FR-010, FR-031, SC-001, SC-003, SC-014, SC-026. See `data-model.md` `KnowledgePath.id`, `KnowledgePath.title`, `KnowledgePath.chapters`, `KnowledgePath.difficulty_range`, `KnowledgePath.has_timeline`, `KnowledgePath.has_mid_review`, `KnowledgePath.has_path_end_review`, `KnowledgePath.graph_file`, `KnowledgePath.frontier_page`, `KnowledgePath.mastery_loop`.
-- [ ] T286 [P] [US1] Revise `src/<lang>/math/` within 14 slots. Work through sampling, discrete counterexamples, optimization, signed change and initial costs. Retain numeric reconstruction, offline figures and final transfer. FR-015, FR-016, FR-017, FR-018, FR-019, SC-011, SC-012, SC-013. See `data-model.md` `Formula.delimiter`, `Formula.latex_source`, `Formula.caption`, `ChartDiagram.kind`, `ChartDiagram.source_path`, `ChartDiagram.mermaid_source`, `ChartDiagram.alt_text`, `ChartDiagram.data_source`.
-- [ ] T287 [P] [US1] Rebuild `src/<lang>/philosophy/` per plan.md. In 3–4 contrast predictions, confirmation, bias and causal inference. Separate empirical and ethical premises. FR-039.
-- [ ] T288 [P] [US1] Rebuild `src/<lang>/nature/`. Connect conservation, mechanics, genetics and ecology to cases. In 7 compare signal and perception and test a model limit. FR-039.
-- [ ] T289 [P] [US1] Rebuild `src/<lang>/society/`. Place market failures at 3, institutions and historical change at 5, credit at 6. Vary a group rule without inferring a stable trait. FR-039.
+- [X] T285 [US1] Use the deletion tests to resolve overlaps (Philosophy 04 and Life 06 into Craft 03, Nature 03 into the emergence case). Lock 53 target model comparisons and six reviews per language in `research.md` §34D. Finalize T255 destinations after assigning one teaching home per mechanism and document each old topic’s disposition. FR-001, FR-002, FR-003, FR-005, FR-010, FR-031, SC-001, SC-003, SC-014, SC-026. See `data-model.md` `KnowledgePath.id`, `KnowledgePath.title`, `KnowledgePath.chapters`, `KnowledgePath.difficulty_range`, `KnowledgePath.has_timeline`, `KnowledgePath.has_mid_review`, `KnowledgePath.has_path_end_review`, `KnowledgePath.graph_file`, `KnowledgePath.frontier_page`, `KnowledgePath.mastery_loop`.
+- [X] T286 [P] [US1] Revise `src/<lang>/math/` within 14 slots. Work through sampling, discrete counterexamples, optimization, signed change and initial costs. Retain numeric reconstruction, offline figures and final transfer. Check the domain in 09, distinguish feasible maxima from root counts in 10 and test independent differentiation separately from tangent reading in 12. FR-015, FR-016, FR-017, FR-018, FR-019, SC-011, SC-012, SC-013. See `data-model.md` `Formula.delimiter`, `Formula.latex_source`, `Formula.caption`, `ChartDiagram.kind`, `ChartDiagram.source_path`, `ChartDiagram.mermaid_source`, `ChartDiagram.alt_text`, `ChartDiagram.data_source`.
+- [X] T287 [P] [US1] Rebuild `src/<lang>/philosophy/` per plan.md. In 3–4 contrast predictions, confirmation, bias and causal inference. Separate empirical and ethical premises. FR-039.
+- [X] T288 [P] [US1] Rebuild `src/<lang>/nature/`. Connect conservation, mechanics, genetics and ecology to cases. Preserve the separate cue and passage comparisons from the revised ant case. In 7 compare signal and perception and test a model limit. FR-039.
+- [X] T289 [P] [US1] Rebuild `src/<lang>/society/`. Place market failures at 3, institutions and historical change at 5, credit at 6. Vary a group rule without inferring a stable trait. Check the credit mechanism separately from the equity calculation. FR-039.
 
 ## Phase 36 — US6 · Keep place across languages (P1)
 
@@ -771,10 +804,10 @@ Keep the existing IDs and dependencies. Record the last verified batch beside it
 
 **Independent check** — Old authenticity and collaboration links open Life 1 and Craft 7. Switch language and return offline and under the hosted prefix.
 
-**Parallel work** — T290 and T291 own separate files after T255. Verify against T294.
+**Parallel work** — T290 and T291 own separate files after T285. Verify against T294.
 
-- [ ] T290 [P] [US6] Generate compatibility pages in `scripts/fix_book_urls.py` from T255 per `contracts/navigation-contract.md` §5. Cover fragments, split destinations, relative links, canonical metadata and exclusion from search and counts. FR-011, SC-031. See `data-model.md` `LegacyRoute.language`, `LegacyRoute.old_url`, `LegacyRoute.fragment`, `LegacyRoute.destination`, `LegacyRoute.secondary_links`.
-- [ ] T291 [P] [US6] Adapt `assets/js/language-nav-core.js` and `assets/js/lang-switch.js` using `tests/test_language_nav.mjs`. Verify equivalent, nearest and home routes, keyboard operation and active-only contents. FR-011, SC-007. See `data-model.md` `Language.code`, `Language.label`, `Language.shortLabel`, `Language.htmlLang`, `Language.homePath`, `Language.tocPrefix`, `LanguageRoute.currentLang`, `LanguageRoute.targetLang`, `LanguageRoute.currentRelativePath`, `LanguageRoute.targetPath`, `LanguageRoute.resolution`, `LanguageRoute.query`, `LanguageMenuState.languages`, `LanguageMenuState.activeCode`, `LanguageMenuState.open`, `LanguageMenuState.items`, `TocReplacementRule.activeLang`, `TocReplacementRule.neutralEntries`, `TocReplacementRule.fullTocSnapshot`, `TocReplacementRule.routeIndex`, `TocReplacementRule.removedLanguages`, `TocReplacementRule.preservedState`.
+- [X] T290 [P] [US6] Generate compatibility pages in `scripts/fix_book_urls.py` from the T255 inventory finalized in T285 per `contracts/navigation-contract.md` §5. Cover fragments, split destinations, relative links, canonical metadata and exclusion from search and counts. FR-011, SC-031. See `data-model.md` `LegacyRoute.language`, `LegacyRoute.old_url`, `LegacyRoute.fragment`, `LegacyRoute.destination`, `LegacyRoute.secondary_links`.
+- [X] T291 [P] [US6] Adapt `assets/js/language-nav-core.js` and `assets/js/lang-switch.js` using `tests/test_language_nav.mjs`. Verify equivalent, nearest and home routes, keyboard operation and active-only contents. FR-011, SC-007. See `data-model.md` `Language.code`, `Language.label`, `Language.shortLabel`, `Language.htmlLang`, `Language.homePath`, `Language.tocPrefix`, `LanguageRoute.currentLang`, `LanguageRoute.targetLang`, `LanguageRoute.currentRelativePath`, `LanguageRoute.targetPath`, `LanguageRoute.resolution`, `LanguageRoute.query`, `LanguageMenuState.languages`, `LanguageMenuState.activeCode`, `LanguageMenuState.open`, `LanguageMenuState.items`, `TocReplacementRule.activeLang`, `TocReplacementRule.neutralEntries`, `TocReplacementRule.fullTocSnapshot`, `TocReplacementRule.routeIndex`, `TocReplacementRule.removedLanguages`, `TocReplacementRule.preservedState`.
 
 ## Phase 37 — US7 · Personal judgment and useful work (P1)
 
@@ -784,9 +817,9 @@ Keep the existing IDs and dependencies. Record the last verified batch beside it
 
 **Parallel work** — T292 and T293 own disjoint paths. T294 joins them.
 
-- [ ] T292 [P] [US7] Rewrite `src/<lang>/life/` as four pairs covering self and motivation, emotion and experience, lifespan and relationships, choice and responsibility. Move authenticity and habits here. Require a prediction, observation and revised choice. FR-039, SC-032.
-- [ ] T293 [P] [US7] Build `src/<lang>/craft/` in FR-038 order with one artifact. Cover retrieval in 3, writing in 4, prototype and stage review in 5, quality in 6, negotiation in 7, AI verification in 8 and revision plus retest in 9. Distinguish user and solo trials. FR-033, SC-031. See `data-model.md` `ProjectTrial.path`, `ProjectTrial.question`, `ProjectTrial.output`, `ProjectTrial.observation`, `ProjectTrial.revision`, `ProjectTrial.criterion`, `ProjectTrial.trial_type`, `ProjectTrial.retest`, `PracticeFeedbackPrompt.prediction_or_action`, `PracticeFeedbackPrompt.external_feedback_signal`, `PracticeFeedbackPrompt.internal_feedback_signal`, `PracticeFeedbackPrompt.revise_and_retest`.
-- [ ] T294 [US7] Link projects and entry modes in `src/<lang>/independent_capability.md`, `world_logic.md`, `introduction.md` and `about-hello.md`. Preserve the kernel and offline alternatives. Record US7 results in `quickstart.md` §12. FR-026, FR-032, FR-033, FR-034, SC-021, SC-027, SC-028, SC-031. See `data-model.md` `WorldLogicLensMap.layers`, `WorldLogicLensMap.mechanisms`, `WorldLogicLensMap.kernel`, `WorldLogicLensMap.path_lenses`, `WorldLogicLensMap.history_of_ideas_threads`, `WorldLogicLensMap.reading_paths`, `WorldLogicLensMap.further_reading`, `WorldLogicLensMap.limits_and_position`, `CapabilityFramework.outcomes`, `CapabilityFramework.practice_feedback_loop`, `CapabilityFramework.verification_protocol`, `CapabilityFramework.domain_cards`, `CapabilityFramework.taste_rubric`, `CapabilityFramework.templates`, `CapabilityFramework.limits_safety`, `PathPracticeProject.path`, `PathPracticeProject.project_title`, `PathPracticeProject.goal`, `PathPracticeProject.deliverable`, `PathPracticeProject.constraints`, `PathPracticeProject.success_criteria`, `PathPracticeProject.external_feedback_sources`, `PathPracticeProject.internal_reflection`, `PathPracticeProject.timebox`, `PathPracticeProject.ai_use_rule`, `PathPracticeProject.safety_privacy`, `PathPracticeProject.anchor`.
+- [X] T292 [P] [US7] Rewrite `src/<lang>/life/` as four pairs covering self and motivation, emotion and experience, lifespan and relationships, choice and responsibility. Move authenticity and habits here. Require a prediction, observation and revised choice. FR-039, SC-032.
+- [X] T293 [P] [US7] Build `src/<lang>/craft/` in FR-038 order with one artifact. Cover retrieval in 3, writing in 4, prototype and stage review in 5, quality in 6, negotiation in 7, AI verification in 8 and revision plus retest in 9. Distinguish user and solo trials. FR-033, SC-031. See `data-model.md` `ProjectTrial.path`, `ProjectTrial.question`, `ProjectTrial.output`, `ProjectTrial.observation`, `ProjectTrial.revision`, `ProjectTrial.criterion`, `ProjectTrial.trial_type`, `ProjectTrial.retest`, `PracticeFeedbackPrompt.prediction_or_action`, `PracticeFeedbackPrompt.external_feedback_signal`, `PracticeFeedbackPrompt.internal_feedback_signal`, `PracticeFeedbackPrompt.revise_and_retest`.
+- [X] T294 [US7] Link projects and entry modes in `src/<lang>/independent_capability.md`, `world_logic.md`, `introduction.md` and `about-hello.md`. Preserve the kernel and offline alternatives. Record US7 results in `quickstart.md` §12. FR-026, FR-032, FR-033, FR-034, SC-021, SC-027, SC-028, SC-031. See `data-model.md` `WorldLogicLensMap.layers`, `WorldLogicLensMap.mechanisms`, `WorldLogicLensMap.kernel`, `WorldLogicLensMap.path_lenses`, `WorldLogicLensMap.history_of_ideas_threads`, `WorldLogicLensMap.reading_paths`, `WorldLogicLensMap.further_reading`, `WorldLogicLensMap.limits_and_position`, `CapabilityFramework.outcomes`, `CapabilityFramework.practice_feedback_loop`, `CapabilityFramework.verification_protocol`, `CapabilityFramework.domain_cards`, `CapabilityFramework.taste_rubric`, `CapabilityFramework.templates`, `CapabilityFramework.limits_safety`, `PathPracticeProject.path`, `PathPracticeProject.project_title`, `PathPracticeProject.goal`, `PathPracticeProject.deliverable`, `PathPracticeProject.constraints`, `PathPracticeProject.success_criteria`, `PathPracticeProject.external_feedback_sources`, `PathPracticeProject.internal_reflection`, `PathPracticeProject.timebox`, `PathPracticeProject.ai_use_rule`, `PathPracticeProject.safety_privacy`, `PathPracticeProject.anchor`.
 
 ## Phase 38 — US2 · Evaluate evidence (P2)
 
@@ -796,8 +829,8 @@ Keep the existing IDs and dependencies. Record the last verified batch beside it
 
 **Parallel work** — Compare sources separately before merging T295.
 
-- [ ] T295 [US2] Complete bilingual records in `research.md` §34D. Repair both texts and answer keys. Recheck intention versus planning efficacy and recall versus resumption. FR-004, FR-007, FR-039, SC-004, SC-005, SC-032. See `data-model.md` `EvidenceCheck.row`, `EvidenceCheck.language`, `EvidenceCheck.passage`, `EvidenceCheck.claim`, `EvidenceCheck.source`, `EvidenceCheck.population`, `EvidenceCheck.design`, `EvidenceCheck.outcome`, `EvidenceCheck.alternative`, `EvidenceCheck.limits`, `EvidenceCheck.contrary_findings`, `EvidenceCheck.question`, `EvidenceCheck.answer`, `EvidenceCheck.criterion`, `EvidenceCheck.counterpart`, `Source.citation`, `Source.supports`, `Misconception.statement`, `Misconception.why_it_feels_right`, `Misconception.correct_model`, `Misconception.why_wrong`, `Concept.name`, `Concept.explanation`, `Concept.evidentiary_status`, `Concept.related_concepts`, `Concept.id`.
-- [ ] T296 [US2] Refresh `src/<lang>/<path>/frontier.md` pages. Check primary sources, contrary findings, dates and boundaries between consensus and dispute. FR-028, SC-023. See `data-model.md` `FrontierPerspective.title`, `FrontierPerspective.path`, `FrontierPerspective.lang`, `FrontierPerspective.kind`, `FrontierPerspective.as_of`, `FrontierPerspective.reviewed_at`, `FrontierPerspective.sources`, `FrontierPerspective.historical`, `FrontierPerspective.frontier_questions`, `FrontierPerspective.industry_progress`, `FrontierPerspective.expert_learning`.
+- [X] T295 [US2] Complete bilingual records in `research.md` §34D. Repair both texts and answer keys. Recheck intention versus planning efficacy and recall versus resumption. FR-004, FR-007, FR-039, SC-004, SC-005, SC-032. See `data-model.md` `EvidenceCheck.row`, `EvidenceCheck.language`, `EvidenceCheck.passage`, `EvidenceCheck.claim`, `EvidenceCheck.source`, `EvidenceCheck.population`, `EvidenceCheck.design`, `EvidenceCheck.outcome`, `EvidenceCheck.alternative`, `EvidenceCheck.limits`, `EvidenceCheck.contrary_findings`, `EvidenceCheck.question`, `EvidenceCheck.answer`, `EvidenceCheck.criterion`, `EvidenceCheck.counterpart`, `Source.citation`, `Source.supports`, `Misconception.statement`, `Misconception.why_it_feels_right`, `Misconception.correct_model`, `Misconception.why_wrong`, `Concept.name`, `Concept.explanation`, `Concept.evidentiary_status`, `Concept.related_concepts`, `Concept.id`.
+- [X] T296 [US2] Refresh `src/<lang>/<path>/frontier.md` pages. Check primary sources, contrary findings, dates and boundaries between consensus and dispute. FR-028, SC-023. See `data-model.md` `FrontierPerspective.title`, `FrontierPerspective.path`, `FrontierPerspective.lang`, `FrontierPerspective.kind`, `FrontierPerspective.as_of`, `FrontierPerspective.reviewed_at`, `FrontierPerspective.sources`, `FrontierPerspective.historical`, `FrontierPerspective.frontier_questions`, `FrontierPerspective.industry_progress`, `FrontierPerspective.expert_learning`.
 
 ## Phase 39 — US3 · Navigate across paths (P3)
 
@@ -807,8 +840,8 @@ Keep the existing IDs and dependencies. Record the last verified batch beside it
 
 **Parallel work** — T297 and T298 use the same approved ownership map.
 
-- [ ] T297 [P] [US3] Rebuild `src/<lang>/<path>/graph.json` and corresponding diagrams. Verify endpoints and bilingual IDs. Update all three schemas in `contracts/` and both graph path enums for craft. FR-008, FR-014, FR-027, SC-006, SC-010, SC-022. See `data-model.md` `KnowledgeGraph.path`, `KnowledgeGraph.lang`, `KnowledgeGraph.nodes`, `KnowledgeGraph.edges`, `KnowledgeGraph.updated`, `GraphNode.id`, `GraphNode.type`, `GraphNode.label`, `GraphNode.chapter`, `GraphNode.criteria`, `GraphNode.description`, `GraphEdge.source`, `GraphEdge.target`, `GraphEdge.type`, `GraphEdge.target_path`.
-- [ ] T298 [P] [US3] Reconcile `src/<lang>/mental_models.md`, `values.md`, `faq.md` and `glossary.md`. Link teaching homes, seven lenses and five invariants. Add the incentives model and update `research.md`. FR-009, FR-025, FR-030, FR-035, SC-020, SC-025, SC-029. See `data-model.md` `MentalModel.id`, `MentalModel.name`, `MentalModel.short_definition`, `MentalModel.examples`, `MentalModel.chapter_refs`, `MentalModel.inversion`, `MentalModel.checklist`, `ValuesTheme.slug`, `ValuesTheme.display_name`, `ValuesTheme.description`, `ValuesTheme.cases`, `ValuesTheme.reflection_prompts`.
+- [X] T297 [P] [US3] Rebuild `src/<lang>/<path>/graph.json` and corresponding diagrams. Verify endpoints and bilingual IDs. Update all three schemas in `contracts/` and both graph path enums for craft. FR-008, FR-014, FR-027, SC-006, SC-010, SC-022. See `data-model.md` `KnowledgeGraph.path`, `KnowledgeGraph.lang`, `KnowledgeGraph.nodes`, `KnowledgeGraph.edges`, `KnowledgeGraph.updated`, `GraphNode.id`, `GraphNode.type`, `GraphNode.label`, `GraphNode.chapter`, `GraphNode.criteria`, `GraphNode.description`, `GraphEdge.source`, `GraphEdge.target`, `GraphEdge.type`, `GraphEdge.target_path`.
+- [X] T298 [P] [US3] Reconcile `src/<lang>/mental_models.md`, `values.md`, `faq.md` and `glossary.md`. Link teaching homes, seven lenses and five invariants. Add the incentives model and update `research.md`. FR-009, FR-025, FR-030, FR-035, SC-020, SC-025, SC-029. See `data-model.md` `MentalModel.id`, `MentalModel.name`, `MentalModel.short_definition`, `MentalModel.examples`, `MentalModel.chapter_refs`, `MentalModel.inversion`, `MentalModel.checklist`, `ValuesTheme.slug`, `ValuesTheme.display_name`, `ValuesTheme.description`, `ValuesTheme.cases`, `ValuesTheme.reflection_prompts`.
 
 ## Phase 40 — US4 · Read with understanding (P4)
 
@@ -818,7 +851,7 @@ Keep the existing IDs and dependencies. Record the last verified batch beside it
 
 **Parallel work** — Review languages separately before comparing examples.
 
-- [ ] T299 [US4] Review `src/zh/` and `src/en/` against `docs/style-guide.md` and authoring §§8/11. Repair skipped steps, jargon, unsupported claims and repeated filler. FR-006, FR-012, FR-016, FR-021, FR-024, FR-036, FR-037, SC-002, SC-016, SC-019. See `data-model.md` `Chapter.title`, `Chapter.path`, `Chapter.lang`, `Chapter.difficulty`, `Chapter.order`, `Chapter.misconceptions`, `Chapter.sources`, `Chapter.prerequisites`, `Chapter.estimated_read_minutes`, `Chapter.concepts`, `Chapter.assessment_points`, `Chapter.models`, `Chapter.values`, `Chapter.cross_refs`, `Chapter.self_check`, `Chapter.evidentiary_labels`, `Chapter.recall_hook`, `Chapter.template_sections`, `Chapter.knowledge_check`, `StyleGuide.content`, `StyleGuide.structure_rules`, `StyleGuide.examples`, `StyleGuide.worked_examples`, `StyleGuide.stamp`.
+- [X] T299 [US4] In each bilingual pair, hide the key and test FR-016(d) with the quickstart §12 record. Review `src/zh/` and `src/en/` against `docs/style-guide.md` and authoring §§8/11. Repair skipped steps, jargon, unsupported claims and repeated filler. FR-006, FR-012, FR-016, FR-021, FR-024, FR-036, FR-037, SC-002, SC-016, SC-019. See `data-model.md` `Chapter.title`, `Chapter.path`, `Chapter.lang`, `Chapter.difficulty`, `Chapter.order`, `Chapter.misconceptions`, `Chapter.sources`, `Chapter.prerequisites`, `Chapter.estimated_read_minutes`, `Chapter.concepts`, `Chapter.assessment_points`, `Chapter.models`, `Chapter.values`, `Chapter.cross_refs`, `Chapter.self_check`, `Chapter.evidentiary_labels`, `Chapter.recall_hook`, `Chapter.template_sections`, `Chapter.knowledge_check`, `StyleGuide.content`, `StyleGuide.structure_rules`, `StyleGuide.examples`, `StyleGuide.worked_examples`, `StyleGuide.stamp`.
 
 ## Phase 41 — US5 · Check mastery (P5)
 
@@ -828,8 +861,8 @@ Keep the existing IDs and dependencies. Record the last verified batch beside it
 
 **Parallel work** — Review paths separately before T301 updates both indexes.
 
-- [ ] T300 [US5] Revise `src/<lang>/learning_path.md` and chapter self-checks. Reconcile difficulty, reviews, retrieval prompts, criteria and remediation with prerequisites. FR-013, FR-020, FR-022, FR-023, FR-029, SC-009, SC-015, SC-017, SC-018, SC-024. See `data-model.md` `LearningLevel.level`, `AssessmentPoint.id`, `AssessmentPoint.label`, `AssessmentPoint.chapter`, `AssessmentPoint.criteria`, `AssessmentPoint.prerequisite_ids`, `MasteryLoop.assessment_points`, `MasteryLoop.mastery_criteria`, `MasteryLoop.remediation_routing`, `MasteryLoop.progress_checklist`, `KnowledgeCheck.kind`, `KnowledgeCheck.prompt`, `KnowledgeCheck.reference_points`, `KnowledgeCheck.answer_guidance`.
-- [ ] T301 [US5] Run `python3 scripts/sync_reading_times.py` and verify with `--check`. Compare prose with frozen tiers. Keep observed time separate. FR-012, SC-008, SC-017. See `data-model.md` `ReadingTimeConstants.zh_chars_per_minute`, `ReadingTimeConstants.en_words_per_minute`, `ReadingTimeConstants.math_ceiling_min`, `ReadingTimeConstants.non_math_ceiling_min`.
+- [X] T300 [US5] Recheck formal statements against both texts and keys, including range, signs, units, attainable cases and counterexamples. Verify the independent case, confidence prompt, wrong-turn explanation and retry under FR-016(d) and SC-019. Revise `src/<lang>/learning_path.md` and chapter self-checks. Reconcile difficulty, reviews, retrieval prompts, criteria and remediation with prerequisites. FR-013, FR-020, FR-022, FR-023, FR-029, SC-009, SC-015, SC-017, SC-018, SC-024. See `data-model.md` `LearningLevel.level`, `AssessmentPoint.id`, `AssessmentPoint.label`, `AssessmentPoint.chapter`, `AssessmentPoint.criteria`, `AssessmentPoint.prerequisite_ids`, `MasteryLoop.assessment_points`, `MasteryLoop.mastery_criteria`, `MasteryLoop.remediation_routing`, `MasteryLoop.progress_checklist`, `KnowledgeCheck.kind`, `KnowledgeCheck.prompt`, `KnowledgeCheck.reference_points`, `KnowledgeCheck.answer_guidance`.
+- [X] T301 [US5] Run `python3 scripts/sync_reading_times.py` and verify with `--check`. Compare prose with frozen tiers. Keep observed time separate. FR-012, SC-008, SC-017. See `data-model.md` `ReadingTimeConstants.zh_chars_per_minute`, `ReadingTimeConstants.en_words_per_minute`, `ReadingTimeConstants.math_ceiling_min`, `ReadingTimeConstants.non_math_ceiling_min`.
 
 ## Phase 42 — Polish and release checks
 
@@ -839,11 +872,1104 @@ Keep the existing IDs and dependencies. Record the last verified batch beside it
 
 **Parallel work** — Offline navigation and editorial review can share a fixed build.
 
-- [ ] T302 Stop mdBook watchers. Check estimates, run `mdbook build`, `python3 scripts/fix_book_urls.py`, `python3 scripts/validate_book.py`, Python discovery and Node navigation tests. Verify SC-031 routes, fragments and offline fallback for every move. Record results in `quickstart.md` §12. Hold on unresolved failures.
+- [X] T302 Stop mdBook watchers. Check estimates, run `mdbook build`, `python3 scripts/fix_book_urls.py`, `python3 scripts/validate_book.py`, Python discovery and Node navigation tests. Verify SC-031 routes, fragments and offline fallback for every move. Record results in `quickstart.md` §12. Hold on unresolved failures.
+
+## Pre-migration corrections · 2026-12-27
+
+- [X] T303 [US1] Correct the integral, rebuild its bounds and derivation, and remove unsupported conclusions in both languages.
+- [X] T304 [US4] Test and enforce quoted prompts, answer pairing and order before display formulas.
+- [X] T305 [US1] Compare 54 bilingual chapter pairs and record reconstruction actions and limits in [the review ledger](reconstruction-review.md).
+- [X] T306 [US5] Exercise the kernel on a new assembly problem, check the arithmetic and identify what requires independent observation.
+
+The four editorial tasks do not complete T253 or T254. Distribution is paused. No replacement of pilot paths until SC-030 passes.
+
+## Capability corrections before enrollment
+
+- [X] T307 [US1] Derive outcomes and compare the 54 deletion rows with the independent cases. Correct bilingual discovery, geometry, history, credit and accumulation examples under FR-016/031/036. See reconstruction-review.md.
+- [X] T308 [US4] Validate source and rendered discovery pairs and enforce nonblank assessment criteria under SC-019/022. Cover hidden, malformed and target inventory fixtures.
+- [X] T309 [US6] Preserve the active location, normalize pretty URLs, honor the 404 base and size language controls. Inventory before locking ownership and routes under FR-011.
+- [X] T310 [US7] Align project evidence with chosen actions and record the independent kernel comparison design. No observations or pilot verdict inferred.
+- [X] T311a [US7] Prepare [three staged cases, blinded scoring and local reporting](t311/README.md). Check the editorial predictions and test scripts/kernel_study.py with synthetic records only.
+- [ ] T311 [US7] When a separate reader study is authorized, compare unaided, domain-only and kernel-assisted work per reconstruction-review.md. Report the delayed unfamiliar task separately from SC-030. No change to migration prerequisites.
+
+- [X] T312 [US4] Close T308 gaps for missing chapter HTML, hidden pairs, empty labels and mixed fence delimiters. Reconcile active revision notes without changing M1. Independent of enrollment. Verified on 108 rendered chapters, 103 Python tests and 14 Node tests.
+
+- [X] T313 [US1] Separate M1 Q7/Q8 reporting, [calculus reconstruction](pilot/reconstruction/README.md) and T311 transfer and revision. Synthetic regression only. No change to SC-030.
+- [ ] T314 [US1] After separate authorization, pretest and lock the two calculus forms, collect independent paired observations and report by concept and order. Keep outside T253–254 and T311.
+- [X] T315 [US2] Check 96 teaching records against source names and positions. Repair the bilingual flock model, survey, logic examples and linked review. See [evidence and limits](evidence-review.md).
+- [X] T316 [US7] Run [five omissions and six cross-domain cases](kernel-stress.md) as editorial counterexamples only.
+- [X] T317 [US4] Verify two bilingual ledgers and 108 rendered independent exercises via scripts/check_independent.py. Check visible prompts, confidence cues and closed keys.
+- [X] T318 [US5] Extend scripts/verify_claims.py to 95 scoped cases covering all 54 chapter IDs and T313 X/Y. Verify source revision and reject missing chapter models.
+- [X] T319 [US2] Recheck anchoring, bias training, replication outcomes and network examples against [primary reports and review evidence](evidence-review.md). Align bilingual Philosophy 03/05/08, its frontier and Nature 04. Test conditional counts and synchronous forwarding with tests/test_reasoning_examples.py. This baseline repair does not close T296.
+- [X] T320 [US2] Correct bilingual Society 04 and adjacent reviews, Life 05/08 and Practice 04. Reconcile source records, graph labels, navigation and [evidence boundaries](evidence-review.md). Add five scoped solver checks and inspect six rendered pages.
 
 ## Active dependencies and delivery strategy
 
-- Baseline MVP → T283 → T284 and T219 (both required) → T252 → T253 → T254. A failed or incomplete pilot leaves migration closed.
-- Only after PASS → T255 → T285 → T286–T289 and T292–T293 → T294. T290–T291 can start from T255 and must be exercised after T294.
+- Baseline MVP → T283 → T284 and T219 (both required) → T252 → T253 → T254. A failed or incomplete pilot keeps the baseline in place.
+- Candidate only → T255 → T285 → T286–T289 and T292–T293 → T294. T290–T291 can start from T285 and must be exercised after T294.
 - T294 → T295 → T296 → T297 and T298 → T299 → T300 → T301. Merge after US6 checks and all seven story increments. Use a candidate workspace to avoid a mixed edition.
 - T256 → T257 → T302 → T258. A failed release check keeps the prior edition available. Commit and publication remain user-controlled.
+
+## Phase 43: Convergence
+
+- [X] T322 [US4] HIGH F1. In `scripts/check_independent.py` check visible case text separately from the marker, confidence question and summary. Extend `tests/test_independent.py` with missing and hidden case text in both languages, retain the Math 12 variant and recheck all 108 rendered chapters. Leave semantic adequacy to editorial review per FR-016(d), T317 (partial)
+- [X] T323 [US6] HIGH F2. Resolve the language relative to the explicit book root on error pages in `assets/js/lang-switch.js` and `assets/js/language-nav-core.js`. In `tests/test_language_nav.mjs` verify that switching to English from `/hello-world/lost/zh/missing.html` with base `/hello-world/` reaches `/hello-world/en/introduction.html`. Retain valid language-prefixed paths, local files and pretty URLs per FR-011, SC-007, T309 (partial)
+- [X] T324 [US6] MEDIUM F3. Use the supplied language registry consistently through URL construction in `assets/js/language-nav-core.js`. Extend `tests/test_language_nav.mjs` with a test-only third language. Switching from `/hello-world/fr/learning_path.html` to English must resolve to `/hello-world/en/learning_path.html` without adding a published language per FR-011, plan: Language registry and menu (partial)
+- [X] T325 [US1] MEDIUM F4. Enforce the YYYY-MM-DD input contract for finished, now and later in `scripts/check_m1.py`. Extend `tests/test_check_m1.py` to reject compact and ISO week dates as input errors, preserve valid calendar dates and keep missing observations pending. Keep the frozen instrument, thresholds, manual verdict and migration order unchanged per SC-030, T321 and pilot/checks.md (partial)
+
+## Phase 44: Offline study checks
+
+- [X] T326 [US7] Reconcile T311 assignments, scores and optional [session records](t311/README.md) by arm and phase. Test wrong dates, excluded answers, missing entries and mixed declared data kinds. Synthetic checks only.
+- [X] T327 [US1] Check T314 [session records](pilot/reconstruction/README.md) by concept and order. Distinguish a valid blank answer from a missing or assisted response. Test inconsistent dates and keep M1 separate.
+- [X] T328 [US5] Test pilot and target inventories in temporary fixtures, reject mixed paths, and isolate archived M1 material-drift tests while retaining the live source check. No T255 inventory, candidate migration or release work.
+
+T311 and T314 remain open for independent observations. T253–254 govern replacement at T258. No research results or migration approval follow from these offline checks.
+
+## Phase 45 — Pre-enrollment corrections and graph checks
+
+- [X] T329 [US1] Preserve initial values and signed changes through Math 13–14. Separate rectangle estimates from exact amounts. Correct the historical example and distinguish calculus checks on the learning map.
+- [X] T330 [US2] Correct the two Society 03 inferences and leverage assumptions. Replace the unsupported Philosophy 04 comparison with a test on a fresh notice.
+- [X] T331 [US7] Separate Nature 06 measurement, Life 06 fallback decisions and Practice 08 handoff tests. Align both languages and supporting briefs without renaming paths.
+- [X] T332 [US3] Validate node ownership, prerequisite chapter routes, directed typed edges and multiplicity in each learning map. Test mutations in both languages.
+- [X] T333 [US5] Update translated claims and the [review record](current-text-review.md), reconcile the two ledgers, and refresh the corrected source fingerprint before enrollment. Keep the M1 instrument frozen.
+
+T253–254, T311 and T314 still require reader evidence. The release decision remains conditional on SC-030.
+
+## Phase 46 — Candidate first
+
+- [X] T334 Isolate the local target under `candidate/`. Preserve the frozen baseline and the M1 registration. T255 inventory in `legacy.json`.
+- [X] T335 Assemble 14 + 5 × 9 per language with local graphs, support routes, project briefs and reading estimates. This is a review draft. Keep model acceptance and outcome evidence open.
+- [X] T336 Check bilingual slug coverage, HTML, navigation and earlier disclosure of verbatim answers in the new non-math cases. Run `python3 scripts/check_candidate.py` after building.
+- [X] T337 Review the [assembled text](../../../REVIEW.md) for loss of explanatory depth, rival models, evidence, missing mechanisms, translation and independent transfer. Complete T285–T302 on the candidate. Resolve nonmatching anchors by topic before T258. Keep SC-030 and all real reader findings distinct.
+
+## Phase 47 — Candidate depth and independent reasoning
+
+- [X] T338 Restore worked reasoning and counterexamples across 45 non-math pairs and selected math chains. Record coverage and remaining omissions in the [edition comparison](../../../REVIEW.md). Sync both candidate reading indexes and check estimates separately from reader observations.
+- [X] T339 Separate 53 unlabelled [prompts](../../../review/questions.md) from the [model comparisons](../../../review/models.md). Record limits on the five decision frameworks.
+- [X] T340 Walk through six review chapters, seven simulated perspectives and two new [transfer cases](../../../review/transfer.md). Exclude these exposed cases from unseen reader studies.
+- [X] T341 Bind review results to the 118 chapter files. Run scripts/check_review.py and scripts/test_review.py after the candidate build.
+- [X] T342 Separate P08 action feasibility from L06 comparison across time. Reassess five conditional tasks under FR-031 in the [model ledger](../../../review/models.md). Independent acceptance stays open.
+
+## Phase 48 — Repair migration omissions
+
+- [X] T343 Reconcile the [old sections](../../../review/sections.md) with bilingual destinations. Recover missing reasoning and counterexamples in the candidate. Refresh estimates and edition fingerprints.
+- [X] T344 Replace heading-name guesses with reviewed routes. Check 82 old pages and 1,380 fragments with the rendered pages and offline navigation scripts. Verify representative routes at 390 and 1536 pixels.
+- [X] T345 Separate the five rule-dependent problems from the other 48. Preserve the prior decision on predicting values. Add checks for unsupported promotion, missing fragments and wrong language.
+- [ ] T346 Independently audit the new conditional tasks, merged examples, historical evidence and remediation coverage under T337. Exclude exposed questions from all unseen transfer studies. SC-030 and release remain pending.
+
+## Phase 49 — Reconstruct and retry
+
+- [X] T347 Review [history and exercise coverage](../../../review/history.md) for all 40 original non-math pairs. Restore selected primary examples and preserve explicit reasons for consolidation. Add a nonuniform probability derivation to S07.
+- [X] T348 Give all 59 bilingual chapters a distinct second attempt with a separately hidden answer. Derive [Chinese](../../../review/retry-zh.md) and [English](../../../review/retry-en.md) practice sheets without chapter cues. Keep solutions in separate files.
+- [X] T349 Test selected countermodels and arithmetic for the five conditional tasks and technical examples. Guard prompts, collapsed answers and sheet drift with scripts/check_reconstruction.py. Review the rendered calculus and entropy examples at two widths.
+- [ ] T350 Obtain independent evidence under T346 for the revised edition. Exclude the exposed exercises from reader outcome tests. No authorization for distribution or substitution of the baseline is implied.
+
+## Phase 50 — Teaching and evidence harness
+
+- [X] T351 Rewrite learning goals, summary claims, retrieval tasks and thinking moves in 45 non-math pairs. Supply C03 materials, split P02 inferences, bound L04 arithmetic and preserve alternate L05 motives.
+- [X] T352 Revisit Nature and Life frontier overclaims, reconcile Society and Nature chapter counts, and guard 12 frontier dates and fingerprints.
+- [X] T353 Introduce FR-040–043 and SC-033–034, six sample claims, negative fixtures and the offline [workflow](../../../review/workflow.md).
+- [X] T355 Rework the bilingual M12 speed comparison and M13 continuous output example. Screen inline formulas for stray escapes and run the local browser check on both widths.
+- [ ] T354 Extend claim-level source and preservation records beyond the six samples, including linked keys and contrary evidence. Record independent language-specific outcomes under T346/T350 and the unresolved cases in T337. Retain the existing study and release decisions.
+
+## Phase 51 — T354 evidence accounting
+
+- [X] T356 Link [59 second-attempt records](../../../review/checks.md) to bilingual questions and keys with separate calculations, conditional inferences, value premises or proposed tests. Add negative fixtures for stale translations, missing rivals and mislinked answers.
+- [X] T357 Inventory both editions, record [nine external checks](../../../review/sources.json), restore three empirical contrasts and document [open units](../../../review/workflow.md).
+- [ ] T358 Continue T354. Split the remaining passages into individual assertions, reconcile first attempts and source differences, review contrary evidence and record retention or justified loss. Separate language-specific independent judgments under T346/T350. No learner evidence supplied.
+
+## Phase 52 — T358 mathematics review
+
+- [X] T359 Recompute the first application cases for 14 math pairs. Repair logarithmic axes and domain, derive the rectangle bounds and connect the accumulation quotient to the instantaneous rate. Record [warrants and exceptions](../../../review/math-evidence.md). Check printed numerical tables and the four plotted rectangles in the offline suite.
+- [X] T360 Continue T358 with the remaining mathematical assertions, historical sources, five other paths and support pages. Distinguish the 14 reviewed application cases from unreviewed conceptual questions and independent assessments.
+
+## Phase 53 — T360 applied cases and natural science evidence
+
+- [X] T361 Review [45 non-math first applications](../../../review/applications.md) across both languages. Complete the R1 inventory alongside 14 math cases. Check for sufficient premises, competing explanations and explicit limits.
+- [X] T362 Check both rounds of closed solutions in source and HTML. Reconcile 90 non-math graph criteria, add negative fixtures for stage reviews and wrong-language links, and exercise both solutions at two widths in ten pairs.
+- [X] T363 Add eight scoped natural science [source records](../../../review/sources.json) alongside two earlier N02 records. Reconcile the tank example, observation windows, carbon stores, perception comparisons and domino gaps.
+- [X] T364 Continue T360 with the outstanding paragraph-level evidence and conceptual questions, original citation differences, contrary findings, and multilingual support pages. Track independent expert and learner evidence separately.
+
+## Phase 54 — T364 bibliography differences
+
+- [X] T365 Classify the [105 differing references per language](../../../review/citations.tsv). Check occurrence counts and cited destinations separately for each language. Keep raw queue export available on ledger drift.
+- [X] T366 Restore bounded bilingual examples in N02, C04 and S06. Link the three sources to the claims and add negative fixtures for missing, duplicate and unrelated records.
+- [X] T367 Continue T364 with the 59 unresolved references and 16 uncertain or related items per language. Compare original claims against successor passages even for the 27 likely same works and exact matches. Review contrary evidence, conceptual questions and supporting pages separately.
+
+## Phase 55 — T367 editorial dispositions and evidence boundaries
+
+- [X] T368 Record bilingual section destinations and separate editorial actions for all [105 changed occurrences](../../../review/citations.tsv) per language. Verify the designated destinations of [78 exact occurrences](../../../review/exact-citations.tsv) per language. Keep source identity separate from argument preservation.
+- [X] T369 Restore six additional source-backed examples across C03, L01, L02, N06 and P03. Check the original matching experiment, conditions on a power law and the scope of research on adult performance.
+- [X] T370 Repair evidence labels, inference cards, model assumptions and unsupported learning guarantees in five paired support pages. Add negative fixtures for stale bilingual sections, related editions and misplaced exact citations.
+- [ ] T371 Finish T367 at claim level. Check the original passages and missing counterarguments behind the 55 unmatched sources and 14 related items per language. Audit rewritten and exact matches against source texts, remaining conceptual questions and support passages. Independent expert and learner outcomes remain separate.
+
+## Phase 56 — T371 mathematics questions
+
+- [X] T372 Review 55 numbered end questions and 12 stage questions per language in [the math ledger](../../../review/math-evidence.md). Repair circular keys, missing conditions, continuous versus discrete time, and bounded growth examples.
+- [X] T373 Recheck Malthus and Verhulst in M03. Add two source records and regression checks for ordered questions, hidden answers, sampled numbers and rendered stage keys.
+- [X] T374 Continue T371 with the non-math stage questions, remaining supporting pages and original-to-successor claim comparisons. Verify the M03 OECD chapter attribution. Keep unreviewed citations and independent outcomes open.
+
+## Phase 57 — T374 stage questions and compounding
+
+- [X] T375 Review [60 non-math question pairs](../../../review/stages.md). Replace the 20 repeated pairs with changed cases. Check linked chapter order, bilingual alignment and folded answers.
+- [X] T376 Check the M03 OECD attribution against the original volume, withdraw the unsupported chapter reference and reconcile both bibliographies. Repair the compounding examples in the graph, mental models and values.
+- [X] T377 Add negative fixtures for repeated prompts, repeated answers, missing folds and misdirected links. Exercise both stage reviews of all six paths in the local browser check.
+- [X] T378 Continue T374 with remaining support claims, particularly world logic and learning paths. Compare original and successor arguments for all citation groups. The M03 withdrawal increases unmatched references to 56 per language, including that documented withdrawal. Keep expert and reader outcomes separate.
+
+## Phase 58 — T378 local checkpoints and kernel evidence
+
+- [X] T379 Replace vague checkpoints and missing context with 59 paired tasks and six folded keys per language. Compare the table, chapter metadata, checklist and answer order. Test derivative and accumulation calculations.
+- [X] T380 Revise the five layers and eight mechanisms. Separate three attempts from their keys and check the queue, grouped rates and alternative token rules. Exercise both support pages at two browser widths.
+- [X] T381 Compare the original society 07 and 08 claims on North and Ostrom with S05, S09 and world logic. Record limits in [the audit](../../../review/kernel-paths.md). Two North occurrences move from open to work. Unmatched references now number 54 per language.
+- [X] T382 Continue T378 on the remaining original-to-candidate arguments, counterevidence, support claims and sources, including the other citation groups. The 54 unmatched and 14 related references per language are only part of the audit. Independent review and reader gates remain separate.
+
+## Phase 59 — T382 open textbook checks
+
+- [X] T383 Compare eight bilingual chapter pairs against ten OpenStax sections, ProbabilityCourse and the Cambridge chapter record. Revise M01, P02, S02, L03, C03 and N04. Record the limits of M12 and M13 in [the audit](../../../review/open-texts.md).
+- [X] T384 Bind twelve additional claims to both passages and source URLs. Recalculate the coin tails, test the two-to-three-flip counterexample and distinguish individual and gene-copy counts. Reject a mismatched source URL.
+- [X] T385 Check 25 chapter pairs at 390 and 1536 pixels, rerun the candidate harness and verify frozen M1 checksums.
+- [X] T386 Continue T382 with the remaining claims and original citations. Prioritize causal claims and real-world outcomes requiring research beyond textbook definitions. Track independent audit and reader evidence separately.
+
+## Phase 60 — T386 inference checks and original sources
+
+- [X] T387 Revise M02 in both languages. Separate observed scores from teaching effects, test equal summaries with different pass counts, derive both screening fractions and check the historical claims on regression, Fisher and frequency formats.
+- [X] T388 Restore two original references in L07 and C07. Distinguish the company account from the proposed tests. Link eight new records in [the second audit](../../../review/open-texts.md). Per language 52 references remain unmatched and 14 related.
+- [X] T389 Recompute M02 examples in the candidate harness and include all three pairs in the 28-pair browser sample at both widths. Verify the unchanged M1 files.
+- [X] T390 Continue T386. Compare learning and memory claims with original experiments, especially the gap between remembering an intention, resuming a task and performing it independently. Keep the broader citation audit and reader gates open.
+
+## Phase 61 — T390 learning evidence
+
+- [X] T391 Compare five research claims with reported tasks, cues and outcomes. Restore L07.intent, use the English Zeigarnik text with its translation limit, update C03 and C03.resume and add C03.transfer. Record [the evidence and limits](../../../review/memory-evidence.md). Per language 51 original references remain unmatched and 14 related.
+- [X] T392 Separate field recognition from copying errors. Add the incomplete racket identifier and folded check in both languages. Check the five inference limits, negative fixtures and both browser widths. M1 files unchanged.
+- [X] T393 Continue T386 on motivation and feedback. Trace the original mindset claim to its candidate passage, compare achievement outcomes and competing reviews, and distinguish class averages from individual recommendations. Keep the broader T382 audit and reader gates open.
+
+## Phase 62 — T393 motivation and feedback
+
+- [X] T394 Trace original life 03 to C03. Recover the definition and time constraint, compare the trial and competing reviews and distinguish a group estimate from an individual promise. Record the publisher match as work, with first-edition verification outstanding. Per language 50 references remain unmatched and 14 related.
+- [X] T395 Revise L02 and C03 in both languages. Separate autonomy from song selection, intention from action, and feedback from subsequent unaided performance. Add [six bounded claims](../../../review/motivation-evidence.md).
+- [X] T396 Reject swapped review identifiers, check 29 chapter pairs at both widths, run the candidate harness and verify M1 files.
+- [X] T397 Continue T382 on the original society 01–03 sources. Separate historical accounts of money from accounting mechanisms and check what gold convertibility and corporate bankruptcy examples establish. Keep independent and reader gates open.
+
+## Phase 63 — T397 money, credit and financial cycles
+
+- [X] T398 Compare the original society 01–03 examples with S06 and S08. Separate credit before coins from a universal origin claim. Restore the scope of gold conversion and US public company bankruptcy. Record [five new claims and one recheck](../../../review/money-evidence.md). Per language 45 references remain unmatched and 14 related.
+- [X] T399 Require inference limits for all five new claims and test missing limits. Check the two revised pairs at both browser widths.
+- [X] T400 Run the candidate harness and verify the M1 checksums. Keep independent review and reader results open.
+- [X] T401 Continue T382 on the remaining society 02–03 works. Trace Mishkin, Kindleberger, Minsky and the Financial Crisis Inquiry Commission to specific claims. Distinguish an illustrative sequence from historical evidence and competing accounts of the crisis.
+
+## Phase 64 — T401 crisis evidence
+
+- [X] T402 Trace the four original references in [the financial evidence review](../../../review/money-evidence.md). Keep the later Kindleberger excerpt classified as related. Per language 42 references remain unmatched and 14 related.
+- [X] T403 Revise S06 and S08 in both languages. Compare promised and received amounts, identify refinancing needs, and contrast the majority report with a specific dissent.
+- [X] T404 Require four inference limits, recompute both examples and run the harness, both browser widths and M1 checksum checks. Independent and reader gates remain open.
+- [X] T405 Continue T382 on society 05–06 and candidate S07. Check the media history editions, Shannon’s scope, and whether readers can distinguish multiple reports from independent evidence.
+
+## Phase 65 — T405 media and independent evidence
+
+- [X] T406 Trace the four society 05–06 references in [the media review](../../../review/media-evidence.md). Keep the ambiguous edition related. Per language 41 references remain unmatched and 14 related.
+- [X] T407 Revise both versions of S07. Separate selection from truth and belief from sharing. Add a library case with a hidden answer requiring a source check and a possible counterexample.
+- [X] T408 Guard four inference limits and recompute question costs and entropy. Run the candidate harness, both browser widths and M1 checksums. Reader performance and independent review remain open.
+- [X] T409 Continue T382 on nature 01–03. Check Senge, Holland, Strogatz, Couzin and the ant-mill references against N01–02. Distinguish simulation rules, observations, experiments and competing explanations for collective behavior.
+
+## Phase 66 — T409 systems and collective behavior
+
+- [X] T410 Check the original nature 01–03 references and add [seven evidence records and three rechecks](../../../review/collective-evidence.md). Keep the 1936 citation unresolved. Per language 37 references remain unmatched and 14 related.
+- [X] T411 Revise both languages of N01 and N02. Compare valve and vehicle rules. Reveal the moving circle after a prediction. Distinguish the outcomes measured in the firefly and fish experiments.
+- [X] T412 Guard ten inference limits. Recompute both examples and run the candidate harness, both browser widths and M1 checksum checks. Independent review and reader studies remain open.
+- [X] T413 Continue T382 on nature 04–06. Trace network evidence, maps and prediction, and the conflicting domino references. Separate observed scaling from modelling assumptions and distinguish the two Walker attributions.
+
+## Phase 67 — T413 networks and prediction
+
+- [X] T414 Audit the eleven original references in [the network review](../../../review/network-evidence.md). Record the Walker misattribution and replace the unconfirmed Epstein title. Per language 34 references remain unmatched and 13 related.
+- [X] T415 Revise N06, N07 and S07 in both languages. Recheck P05. Add nine bounded records and recheck N06.degree. Separate a conditional scaling prediction from direct measurements.
+- [X] T416 Recompute bridge counts and domino scaling, run the harness and check 33 pairs at both browser widths. Verify M1 checksums. Independent review and reader studies remain open.
+- [X] T417 Continue T382 on nature 07–08 and their successor chapters. Audit the explanatory scope of evolution and network analogies, the original bibliographic attributions and what the cumulative review actually tests. Keep independent and reader gates open.
+
+## Phase 68 — T417 evolution and cumulative review
+
+- [X] T418 Trace original nature 07–08 references and document [what the eight review items test](../../../review/evolution-review.md). Per language 33 old references remain unmatched and 12 related.
+- [X] T419 Revise N04, N06 and N09 in both languages. Add the beetle photo and garden comparisons before their folded solutions. Clarify the limits of population averages. Keep the original eight items unchanged.
+- [X] T420 Check seven claim limits, enumerate copy counts and recompute the garden totals. Run the candidate harness, both browser widths and M1 checksums. Independent review and reader studies remain open.
+- [X] T421 Continue T382 on original philosophy 01–03. Check the Kahneman and Daston/Galison references and compare candidate claims about fast judgment, bias and objectivity against the scope and replication evidence of the studies they rely on.
+
+## Phase 69 — T421 judgment and objectivity
+
+- [X] T422 Trace four old references per language to two works. Document [evidence and limits](../../../review/judgment-evidence.md). 29 unmatched and 12 related references remain per language.
+- [X] T423 Revise bilingual P01, P02 and P04. Restore the jacket comparison and distinguish accuracy from anchoring. Preserve the original study questions and grading.
+- [X] T424 Check four claim boundaries, recompute jacket errors, run the candidate harness, test 35 pairs at two widths and verify M1 checksums. Independent review and reader studies remain open.
+- [X] T425 Continue T382 on original philosophy 04–05. Check claims about deliberate practice and transfer against the cited research. Compare the control distinction in Epictetus with its modern adaptations and identify which practical advice needs separate evidence.
+
+## Phase 70 — T425 practice, transfer and control
+
+- [X] T426 Trace original philosophy 04–05 through C03, C04 and P08. Record [the formal correction and interpretive limits](../../../review/practice-evidence.md). Per language 28 unmatched and 12 related references remain.
+- [X] T427 Correct both practice estimates and distinguish practice definitions. Add a fresh-reader comparison and an execution check. Separate Epictetus §§1 and 5, Irvine’s adaptation and the classroom exercise.
+- [X] T428 Check the corrected correlations and reader denominators. Run the candidate harness, both browser widths on 37 pairs and M1 checksums. Independent review and reader studies remain open.
+- [X] T429 Continue T382 on original philosophy 06–07. Check the move from multiple viewpoints to fairness in Rawls, and distinguish falsifiability, confirmation, auxiliary assumptions and model-dependent claims about published findings. Trace the Kuhn, Lakatos and argument references before deciding what to restore.
+
+## Phase 71 — T429 fairness and scientific inference
+
+- [X] T430 Trace the original philosophy 06–07 references. Document [inference limits and the 2022 correction](../../../review/fairness-evidence.md). Per language 25 references remain unmatched and 12 related.
+- [X] T431 Restore the argument reference and distinguish the roles of anomalies and new predictions in Kuhn and Lakatos. Add bilingual clock, base-rate and reservation comparisons to P03 and P06.
+- [X] T432 Check nine claim limits, recompute expected hits, run the candidate harness, test 39 pairs at two widths and verify M1 checksums. Independent review and reader studies remain open.
+- [X] T433 Continue T382 on original philosophy 08 and its successor review. Trace the Russell and Nisbett references, compare cumulative tasks with the reasoning taught across the path and check which independent transfer claims the existing items can support. Preserve study questions and grading.
+
+## Phase 72 — T433 cumulative reasoning
+
+- [X] T434 Trace Russell and Nisbett in original philosophy 08. Record [the scope of all eight prompts](../../../review/philosophy-review.md) and differences from the old review. Per language 23 references remain unmatched and 12 related.
+- [X] T435 Add the bilingual library reply before instruction. Separate length and familiarity in the reading comparison. Check four source boundaries and the reversal in remaining work.
+- [X] T436 Run the candidate harness, browser checks on 39 pairs at two widths and M1 checksums. Keep reader and independent studies open.
+- [X] T437 Continue T382 on original common-sense 01–03 and their successors. Trace energy management, note-taking and writing advice to sources. Distinguish personal routines from tested effects on recall, reasoning and finished work.
+
+## Phase 73 — T437 learning and writing
+
+- [X] T438 Trace original common-sense 01–03. Record [the source and transfer limits](../../../review/craft-learning.md) of claims on breaks, note-taking and writing. Per language 19 references remain unmatched and 11 related.
+- [X] T439 Check eight new records and the existing chronotype boundary. Recompute proofreading totals in C03 and distinguish writer recall from reader action in C04.
+- [X] T440 Run the candidate harness, test 39 pairs at two widths and verify M1 checksums. Reader studies and independent review remain open.
+- [X] T441 Continue T382 on original common-sense 04–05. Check division of labour and coordination costs, the scope of company anecdotes, and the distinctions among self-presentation, privacy, indifference to truth and deception in the successor chapters.
+
+## Phase 74 — T441 coordination and privacy
+
+- [X] T442 Trace original common-sense 04–05. Record [the evidence and limits](../../../review/coordination-privacy.md), including the five parameters in Nissenbaum (2022). Per language 17 references remain unmatched and 10 related.
+- [X] T443 Check seven new records and the memo boundary. Recompute serial and parallel cases in C07 and contrast privacy, mistakes, deception and indifference in L08.
+- [X] T444 Run the candidate harness, test 40 bilingual pairs at two widths and verify M1 checksums. Reader studies and independent review remain open.
+- [X] T445 Continue T382 on original common-sense 06–07. Trace Simon, Newport, Clear and Duhigg. Compare the attention and habit advice with empirical evidence on interruptions, context cues and time to automaticity. Distinguish personal routines from tested findings.
+
+## Phase 75 — T445 energy, leadership, attention and habits
+
+- [X] T446 Revisit original common-sense 01, 06–07, its frontier references and life 05. Document [the evidence and limits](../../../review/energy-leadership.md). Per language eight references remain unmatched and ten related.
+- [X] T447 Restore bilingual energy and leadership exercises, test competing explanations and separate advice from empirical claims in L02, L05, L07 and C08. Check eleven new claim records and two existing limits.
+- [X] T448 Run the candidate harness, exercise 41 pairs and the six learning-path links per language at both widths, and verify M1 checksums. Keep independent and reader gates open.
+- [X] T449 Continue T382 on original common-sense 08 and the craft review. Trace Allen and Csikszentmihalyi. Compare task capture, focused work, flow and quality of delivery. Check whether the original attention, leadership and energy exercises have usable transfer opportunities without changing study questions or scoring.
+
+## Phase 76 — T449 craft review
+
+- [X] T450 Trace Allen and Csikszentmihalyi and document [the original and successor review limits](../../../review/craft-review.md). Per language six references remain unmatched and ten related.
+- [X] T451 Check six bounded claims. Add the bilingual radio handoff, a false completion signal and a two-version record while preserving the formal questions and scoring.
+- [X] T452 Run the candidate harness, exercise 41 pairs at both widths and verify M1 checksums. Independent review and reader studies remain open.
+- [X] T453 Continue T382 on original life 02 and its successors. Trace Ecochallenge, Meadows and Kahneman. Check the iceberg model against rival explanations and evidence needed to infer motives, patterns and structural causes.
+
+## Phase 77 — T453 iceberg reasoning
+
+- [X] T454 Trace Ecochallenge, Meadows and Kahneman. Record [the scope of each source](../../../review/iceberg-evidence.md), including two OpenStax sections. Per language four references remain unmatched and ten related.
+- [X] T455 Correct the bilingual reversal of the conditional. Check five new claim records, one existing limit and both meeting denominators. Add a second case separating authorship and submission.
+- [X] T456 Run the candidate harness, exercise 41 pairs and eight learning-path links per language at both widths, and verify M1 checksums. Keep independent and reader gates open.
+- [X] T457 Continue T382 on original life 04 and 06. Trace the cited after-action review manual and Nonaka and Takeuchi. Compare reflection, testing a revised assumption, sharing an explanation and demonstrating a skill without prompts.
+
+## Phase 78 — T457 reflection and handoff
+
+- [X] T458 Record [the two source checks](../../../review/reflection-evidence.md). FM 6-0 is related and the OUP book matches. Two unmatched references and eleven related references remain per language.
+- [X] T459 Separate elapsed time from deadline changes in L04 and explanation from unaided simulation in C03. Bind both claims to local inference limits.
+- [X] T460 Run the candidate harness, check 42 bilingual chapter pairs at both widths and verify M1 checksums. Independent and reader gates remain open.
+- [X] T461 Continue T382 with the two unmatched references. Check the Nisbett subtitle in original philosophy 04 and the OECD chapter attribution in original math 03. Verify the arguments independently of bibliographic similarity.
+
+## Phase 79 — T461 attribution and growth
+
+- [X] T462 Document [two replacement sources](../../../review/attribution-evidence.md). All 106 differences per language have dispositions. Thirteen related entries do not establish the original references.
+- [X] T463 Correct the attribution of mindware in P09 and test spontaneous comparison. Derive growth of the gain in M03, distinguish the first daily advantage from overtaking, and check both examples independently.
+- [X] T464 Run the candidate harness, 42 browser pairs at both widths and M1 checksums. Reader and independent gates stay open.
+- [X] T465 Continue T382 and T386 with the related nature references. Recheck the original Schneirla, Epstein and Walker attributions and distinguish observed ant movement, predictive model tests and idealized domino calculations from broader claims.
+
+## Phase 80 — T465 nature evidence
+
+- [X] T466 [Recheck three attributions](../../../review/nature-recheck.md). Keep all three related. Document the differing maze results, fixed pivot assumption and holdout comparison.
+- [X] T467 Add bilingual exercises in N02, N06 and N07, bind four sources to inference limits and test the comparisons.
+- [X] T468 Run 87 candidate Python and 16 Node tests, check 42 pairs at both widths and verify M1 checksums. Independent review and reader studies remain open.
+- [X] T469 Continue T382 and T386 on the two related society references. Check Kindleberger and Briggs & Burke edition claims. Compare a historical credit narrative with competing mechanisms and separate media chronology from evidence of diffusion.
+
+## Phase 81 — T469 credit and media evidence
+
+- [X] T470 [Check the two edition discrepancies](../../../review/society-recheck.md). Keep both related. Separate historical context from the three new bounded claims.
+- [X] T471 Add bilingual tests of alternative explanations for fewer approvals and a later broadcast. Recompute the approval mix and check the independent script in both languages.
+- [X] T472 Run 89 candidate Python and 16 Node tests, check 42 pairs at both widths and verify M1 checksums. Keep reader and independent gates open.
+- [X] T473 Continue T382 and T386 on the related frontier sources. Trace Barabási’s Network Science and the Lean reference. Check which conclusions follow from network statistics and what a formal proof checker can certify about a real-world claim.
+
+## Phase 82 — T473 formal and empirical checks
+
+- [X] T474 [Restore the Lean source and check Network Science](../../../review/frontier-proof.md). Keep the old network title related. Extend claim checks to the two frontier pairs.
+- [X] T475 Restore the integer example, add two school population completions and test the frontier link. Enumerate the six contact orders and all 401 possible counts of additional supporters.
+- [X] T476 Run 92 candidate Python and 16 Node tests, check 42 chapter pairs and two frontier pairs at both widths and verify M1 checksums. No Lean execution or reader study.
+- [X] T477 Continue T382 and T386 with the candidate’s cross-page references. Check whether linked examples exist and still match the claims in all six frontier pairs and the world kernel pages. Prioritize missing examples and changed assumptions after migration.
+
+## Phase 83 — T477 cross-page references
+
+- [X] T478 [Review six frontier pairs and both kernel pages](../../../review/cross-references.md). Replace obsolete society chapter references, restore the fare exercise and qualify the Twitter finding.
+- [X] T479 Check 12 exercise targets per language, the 34 kernel prompts and six project return links. Test example content in its linked section and recompute the fare.
+- [X] T480 Run 97 candidate Python and 16 Node tests, 42 chapter pairs and six frontier pairs at both widths, and M1 checksums. Leave independent and reader gates open.
+- [X] T481 Continue T382 and T386 on the society frontier. Verify claims of consensus and forecasts about digital currencies, media regulation and inequality. Distinguish dated observations, competing mechanisms and judgments. Recheck both languages before refreshing the page date.
+
+## Phase 84 — T481 society frontier
+
+- [X] T482 [Review the society frontier pair](../../../review/society-frontier.md). Check the survey population, scope of the elections guidance and income definitions. Correct the publisher and separate forecasts from observations.
+- [X] T483 Add five evidence records and check both languages against the 104-bank survey and the two-household example.
+- [X] T484 Verify 98 Python and 16 Node tests, browser checks at 390 and 1536 px, M1 checksums and temporary local preview. Keep independent review and reader gates open.
+- [X] T485 Continue T382 and T386 on the mathematics frontier. Check PISA and AI education sources, especially what students can do after tools are withdrawn. Review both languages before refreshing the date.
+
+## Phase 85 — Craft context and original examples
+
+- [X] T486 Compare five sections in each of 54 original chapter pairs with registered destinations. [Index rewritten sections](../../../review/context-diff.md) separately from semantic verdicts.
+- [X] T487 [Revisit the eight original Practice chapters](../../../review/craft-context.md) and repair the nine bilingual Craft chapters. Reconcile the locked bin, book code, duty card and second handoff draft. Restore background, transfer examples and seven bounded source records.
+- [X] T488 Check the new sequence and sources, run 100 candidate Python tests and 16 Node tests, browser widths 390 and 1536, M1 checksums and 18 local preview pages. Independent and reader gates remain open.
+- [X] T489 Continue T486 in the other five paths. Compare the actual prerequisites, examples and applications in both languages, starting with the changed mathematics examples. Document lost reasoning separately from editorial corrections and changed wording.
+
+## Phase 86 — Version roles and mathematics
+
+- [X] T490 Record the read-only registered original and the candidate as the sole editorial target. Verify the 162-file baseline and M1 forms without resetting the working tree.
+- [X] T491 [Review changes in mathematics](../../../review/math-context.md), add a cubic rate example and reconstruct a curved-rate integral. Preserve the assessed exercises. Check T485 claims against the trial, review and OECD framework.
+- [X] T492 Verify 102 Python and 16 Node tests, 390 and 1536 px browser checks and six local preview pages. Keep T489 open for remaining semantic review and all independent reader gates open.
+
+## Phase 87 — Philosophy migration review
+
+- [X] T493 [Compare the eight original philosophy chapters with nine candidate pairs](../../../review/philosophy-context.md). Revisit the missing historical context and daily exercises. Record six sources and their inference limits.
+- [X] T494 Clarify the game reset, switching and qualification rules. Recalculate four strategies and distinguish matching frequencies from separating risk. Restore the argument map and job-change example.
+- [X] T495 Verify 105 Python tests and 16 Node tests, browser widths 390 and 1536 with the two new folded examples, 18 preview pages and M1 preflight. No reader outcomes inferred.
+- [X] T496 Continue T489 with Nature. Compare the original and candidate mechanisms, units, diagrams and experiments. Reconstruct missing conditions before updating bilingual pages. Society, Life and remaining cross-path review stay open.
+
+## Phase 88 — Nature mechanisms
+
+- [X] T497 Recover reinforcing feedback and compare changing the clock with changing the water level. Replay ice, carbon, signal and stability examples. See the [nine paired cases](../../../review/nature-context.md).
+- [X] T498 Verify quantities, diagrams, 110 Python tests and 16 Node tests at this stage. Check both languages at 390 and 1536 px.
+
+## Phase 89 — Candidate preservation and missing premises
+
+- [X] T499 Document how topic merges can lose reasoning under T335–T336. Connect FR-041 to the [migration review procedure](../../../review/workflow.md) and the separate claim audit.
+- [X] T500 [Compare Society and Life](../../../review/social-life-context.md) against the old eight chapters each. Restore the scoring, exam and future-letter cases with alternative explanations. Recalculate trade, leverage and deposits. Add negotiation to Craft 07.
+- [X] T501 Move or restate premises in 29 pairs. Check the 108 original chapter entries, 118 candidate openings and 11 paired reasoning examples separately from edition fingerprints. Test missing steps, ordering, footer leakage and stale migration data.
+- [X] T502 Record local checks in [quickstart §12](quickstart.md). Reconcile implementation tasks with candidate evidence. T489 covered editorial comparisons across six paths. Independent claim coverage and reader effectiveness remain open under T337, T346, T350 and T354.
+
+## Phase 90–91 — Carry forward reviewed text
+
+- [X] T503 Restore five paired sets of retrieval exercises, mastery checks and remediation. Restore 20 learning-path headings and 14 renamed bookmarks. Check 844 retained and 1,380 moved headings, including 144 offline destination links.
+- [X] T504 Separate unaided recall from reopening a draft and recognizing a venue from verifying a trip. Recheck C03.resume and L07.intent against the sources in [memory evidence](../../../review/memory-evidence.md).
+- [X] T505 Carry forward [65 original blocks in nine paired examples](../../../review/reused.json). Verify their order within the destination sections and provide a private comparison of original blocks and successor sections. T337 and independent outcomes stay open.
+- [X] T506 Merge seven further bilingual cases into existing chapters. Preserve 40 source blocks and connect them to changed conditions, worked comparisons and counterexamples. Verify all 14 local pages and the [original passages in their new sections](../../../review/reused.json).
+- [X] T507 Reuse 42 original passages across five more bilingual examples on sorting, starting work, lending, permission and network reach. Preserve the old opening links and distinguish the observations from the conclusions they support.
+- [X] T508 Organize the [Chinese](../../../src/zh/learning_path.md) and [English](../../../src/en/learning_path.md) checklists around 19 questions across six paths. Connect related examples through nine starting points while retaining chapter order, prerequisites and practice keys.
+
+## Phase 92 — FR-041 bilingual passage and counterexample review
+
+- [X] T509 Trace selected derivations and cases from all 54 original chapter pairs in the [passage register](../../../review/reused.json). Compare the discrete item bill and continuous rate calculation in Math 13. Distinguish existing matches from new prose.
+- [X] T510 Reconnect one application per former practice chapter and [56 misconception prompts](../../../review/misconceptions.md) from 40 original non-math chapters with counterexamples in both languages. Check the legacy section routes.
+- [X] T511 Search all 6,329 original blocks within language, separate repeated text and markup, and surface split passages in the private comparison. Keep semantic review open. See [workflow](../../../review/workflow.md).
+- [X] T512 Continue T337 and T354 by comparing the remaining source claims, evidence, worked examples and keys with their full bilingual destinations. Record the exact premise, counterexample and teaching effect before accepting a correction or removal. Text matches and sample coverage cannot close T346 or T350.
+
+## Phase 93 — FR-041 bilingual checks and worked examples
+
+- [X] T513 Map the [40 pairs of non-math checks](../../../review/practice-transfer.md) to the learning paths. Keep the 129 foundation questions and 40 transfer prompts per language separate from their answers. Document corrections and leave M1 unchanged.
+- [X] T514 Reconnect [40 pairs of example sections](../../../review/worked-transfer.md) to specific headings. Add 36 bilingual examples or groups and use four existing explanations. Restore the tank calculation and compare the balance sheets after two equal payments.
+- [X] T515 Check legacy links, nested answer visibility, reading times, both viewport sizes and the candidate text against the pre-edit snapshot. Record the [scope of comparison](../../../review/workflow.md). T512 remains open for individual claims and supporting material beyond these examples.
+
+## Phase 94 — FR-041 · Compare the three texts
+
+- [X] T516 Freeze the [earlier candidate](../../../review/early.json) independently of the 54-pair original. Trace the original, early and current passages in both directions through the [reading tables](../../../review/reading/README.md). Keep splits, moves and new material identifiable.
+- [X] T517 Check all 688 original groups against the 1,045 groups of the merged text, including the 406 that lead to several destinations. Use [the local comparison](../../../review/workflow.md) to reproduce the links. Keep the 759 registered verbatim blocks separate from editorial judgments about an argument. T256, T337, T512.
+- [X] T518 Compare the [original citation groups](../../../review/attributions.md), [early citation changes](../../../review/early-sources.md), [non-math stage questions](../../../review/stages.md), [mathematical cases](../../../review/math-evidence.md) and [nine supporting pages](../../../review/reading/guides.md). Record evidence limits for T360–386 including the withdrawn OECD chapter and mismatched attributions. T371 remains open for source-text work.
+- [X] T519 Build reproducible, reversible excerpts for each language and version. Locate evidence and limitations separately. Preserve open individual and independent reviews when the evidence does not decide them. Verify all 677 linked reference positions and their questions against the rendered text.
+
+## Phase 95 — FR-016, FR-041 · Restore the reader's reasoning
+
+- [X] T520 Recover missing conditions, numerical steps, rival explanations and changed cases. Use the [first and second attempts](../../../review/attempts.md) and [model comparisons](../../../review/models.md) for T299, T300 and T337. Distinguish practice from results.
+- [X] T521 Recompute signed rates and bounds, supply the endpoint argument and test what fails without it. Replay the [136 named formal claims](../../../review/proofs/claims.md) with their assumptions. Check the [empirical corrections](research.md#decision-34d--three-versions-and-five-observations--2026-12-28) by checking the affected comparison and its limits.
+- [X] T522 Provide optional reading pauses, the one-card decision, the paper trial and the photography task. Connect the handoff, revision and later re-test to the printable project sheet in both languages. Keep exposed [simulations](../../../review/transfer.md) separate from SC-030, T311 and T314.
+- [X] T523 Reconcile worked cases and separate criteria, recovery routes, cross-path links, prerequisites and estimates. Preserve the [five fields of each project brief](contracts/authoring-contract.md). Check that the next reader can locate the project from its chapter and scenario.
+
+## Phase 96 — Local practice and access
+
+- [X] T524 Recheck the 59 applications and their 59 changed cases outside the surrounding paragraphs. Supply missing premises such as the bus counts, reprint rule, common scale, delivery time and trial criterion. Generate method-free numbering, separate question files and keys outside the book. Keep both languages in the same order. See [practice instructions](quickstart.md#local-review-of-the-merged-draft--2026-12-28).
+- [X] T525 Supply MathML with visual equations, preserve bookmarks and check single-case printing, keyboard access, small screens, source links and the isolated build. Verify the M1 fingerprint and record the [hold](quickstart.md#local-review-of-the-merged-draft--2026-12-28).
+
+## Phase 97 — Publication changes and counterevidence
+
+- [X] T526 Reconcile explicit DOI, PubMed and PMC references across the three drafts with an [offline publication index](../../../review/notices.tsv). Distinguish duplicate identifiers, linked corrections, in-place corrections and title searches. Record the scope of the CSV comparison in the [editorial notes](../../../review/notices.md).
+- [X] T527 Separate the two outcomes in the coin study, the two publication notices in the feed study and the two comparison groups in the diffusion study. Provide a bilingual exercise in changing one observation and defending both answers. Keep source-level limitations open under T371.
+- [X] T528 Check local identity links in the candidate harness. Exercise reordered references, malformed data, DOI aliases, duplicate notices and missing identifiers. Keep the optional CSV input outside the ordinary offline build.
+
+## Phase 98 — Independent attempts before explanations
+
+- [X] T529 Give readers a chance to separate rival logarithm rules, reconstruct a missing corner, compare ribbon with cloth and test an inverse relation. Preserve existing bookmarks. Check the new numerical cases in each language.
+- [X] T530 Replace leading prompts with observable decisions in the original group assignment, barter, family discussion, weekend, rehearsal and planning cases. Revisit the hypotheses and limits in the first attempt and the explanation.
+- [X] T531 Record [reasons for revising 55 previously registered passages](../../../review/rewritten.tsv). Keep them separate from literal reuse. Match the original line to the revised same-language excerpt in the local comparison and test missing, duplicate and misdirected records.
+
+## Phase 99 — What a cited section actually supports
+
+- [X] T532 Compare 99 bilingual OpenStax positions to 81 current source pages. Preserve the reasons for two other section choices in the [comparison](../../../review/openstax.md). Narrow the development claim and give precise sources for testimony, soundness and the moment arm.
+- [X] T533 Add two independent bilingual attempts before revealing the solution. In N03 recalculate the same observation with two rounded constants. In P02 construct a counterexample with both premises true. Preserve the original explanations and further exercises.
+- [X] T534 Check one-to-one coverage of source positions and exact section links in the comparison. Recompute the threshold case and enumerate all four schedules. Check that the reader can attempt each before the answer opens. Record source support separately from independent review and study outcomes.
+
+## Phase 100 — Reconstruct what a view count measures
+
+- [X] T535 Read the two published corrections to the feed study, identify the affected figures and columns and distinguish a conditional estimate from recovered observations. Keep the authors' expectations separate from independent replication. See [publication changes](../../../review/notices.md).
+- [X] T536 In both [Chinese](../../../src/zh/society/frontier.md) and [English](../../../src/en/society/frontier.md), reconstruct three counts, correct a proposed AI summary and give two histories consistent with one aggregate. Check both references and the hidden answer.
+
+## Phase 101 — Derive a bound with incomplete records
+
+- [X] T537 Keep the [five worked readings](../../../src/zh/world_logic.md#最小内核五个不变量与一个成长循环) behind the reader's first attempt. Route the next shift through the bilingual learning paths. Ask for a form before supplying the time slips.
+- [X] T538 In [statistics](../../../src/zh/math/02-statistics-judgment.md#lunch-log) compare two possible histories, change the deadline, and ask another person to use the form. Recompute the totals and bounds in both languages. An exercise about handoff provides no evidence of an actual handoff.
+- [X] T539 Check both directions of the waiting-time bounds, the alternate publication schedule, the non-unique view count and the heat estimates. Replay all [143 statements](../../../review/proofs/claims.md) and inspect the axiom reports. Keep realistic inputs, original sources and reader outcomes outside the formal result.
+
+## Phase 102 — Read further with a question
+
+- [X] T540 Compare chapter and frontier bibliographies against local evidence bindings in both languages. Preserve the inherited titles. Check [other editions and available material](../../../review/workflow.md#从一条阅读建议查到原书).
+- [X] T541 Supply [65 chapter prompts](../../../review/further.json) and six frontier prompts in each language. Make the question specific to the local problem. Keep suggestions out of the numbered evidence list.
+- [X] T542 Check bilingual coverage, the rendered links, labels, questions and reader controls. Include the extra publication identifiers in the [offline check](../../../review/notices.md). No new independent evidence or learner outcomes follow from a link.
+
+## Phase 103 — Recovery of a missing step
+
+- [X] T543 Check diagram descriptions, show the half-chord construction and restore the intermediate square in both languages. Record [the two further wording changes](../../../review/rewritten.tsv) separately from the 759 literal passages.
+- [X] T544 In [rates](../../../src/zh/math/12-calculus-rates.md) ask which interval the reading belongs to. Compare a rising speed with a constant speed and a shifted initial reading. In [accumulation](../../../src/zh/math/13-calculus-accumulation.md) derive the endpoint bound from the actual pipe. Recompute both cases.
+- [X] T545 In [cooperation](../../../src/zh/society/05-institutions-and-cooperation.md) distinguish merging report entries from changing how people earn points. Check two authors with the same idea. Follow the change into the local exercise, graph, answer and comparison.
+
+## Phase 104 — Look behind the summary
+
+- [X] T546 Revisit [the ant observations](../../../review/nature-recheck.md#用原文校正摘要) in the 1944 paper. Distinguish the displacement from the duration and the observed deaths from a complete count. Keep the abstract available for comparison and test both languages.
+- [X] T547 Compare the published lecture and the older title. In N07 keep two journeys compatible with the new records even after one prediction wins. In P08 separate the historical aim in the bathing example from the proposed classroom decision.
+- [X] T548 In C03 apply the stopping rule from [the English account](../../../review/memory-evidence.md) to a recall list. Distinguish reporting an activity from recalling its details and resuming it. Preserve the edition qualification.
+
+## Phase 105 — Recreate the comparison
+
+- [X] T549 In N04 return to [the recorded observations](../../../review/nature-recheck.md#n04-蛾不见了观察者看到了什么). Account for six years of releases, distinguish a disappearance from a witnessed event, and compare the group proportions in two different seasons. Recompute each in the bilingual questions.
+- [X] T550 Give the reader enough information to construct two trajectories from the same endpoint speeds. Test both answers. In M01, M03, M04 and M10 align the bilingual checks on relative frequency, the unit conversion, the position on the rule and the real square root.
+- [X] T551 Recheck the changed chapter, source questions, application, graph and local navigation. Preserve the limits on independent review, testing and release.
+
+## Phase 106 — Ask for something the reader can inspect
+
+- [X] T552 In C05 and C07 ask for a pair of sightlines and two honest completion messages. In L06 and L08 separate a prior commitment from an invitation and an access right from the timing of a handoff. In P04 define which measure counts before choosing a queue.
+- [X] T553 Retain the original four bilingual paragraphs from the slow motion example. Ask for two measurements with units before showing the example. In [N09](../../../src/zh/nature/09-comprehensive-review.md) produce two sets of visits and misses for the same observations. Recompute the two changes before allowing repeat sightings.
+
+## Phase 107 — Restore a thread split across paths
+
+- [X] T554 Connect the original mindware cases across P05, C04 and P09. Test telling, doing, adopting a practice on a fresh task, and choosing another tool when no method was required. Keep the [original placements](../../../review/reading/philosophy.md) in view.
+- [X] T555 Restore [the original book and the authors' account](../../../review/practice-evidence.md#三份稿子哪条反馈对下一稿有用) alongside the separate music research. Add a bilingual check on turning feedback into a revision. Reconcile the bibliography and verify that the original entry points to both meanings of practice.
+
+## Phase 108 — Check what each question gives the reader
+
+- [X] T556 Review the 220 paired thinking stops. In N02 let the driver continue through the first round in which the last car can move. In N09 distinguish a device controlled by its sensor from one controlled by a timer.
+- [X] T557 In P06 count setup time for each group that must assemble its own equipment. In P08 promise an update only where opening is still uncertain. In L08 check custody and authority separately from physical possession of the key.
+
+## Phase 109 — Let the reader choose a second test
+
+- [X] T558 Add a [different meter](../../../src/zh/learning_path.md#meter-retry) and [the same check in English](../../../src/en/learning_path.md#meter-retry). Ask for a prediction, a new interval and a log that another cyclist can fill out before opening the check. Connect M12 to the exercise and the worked check back to the proof.
+- [X] T559 Extend [the formal checks](../../../review/proofs/claims.md) to the two sighting histories in N09, the two speed curves in M10, accidental agreement in M12, the new meter and the short-window bound in M13. Replay all 151 named theorems against the pinned Mathlib. Preserve the distinction between a model and a physical measurement.
+- [X] T560 Recompute the example with rational arithmetic, test the closed answer and return link in both languages, and recheck passage locations, derivative steps and both builds. Keep exposed exercises out of unseen tests. T346, T350 and the study and release decisions remain open.
+
+## Phase 110 — Keep a question and its insight in view together
+
+- [X] T561 Repair the editorial links to the support-page list, feedback, the flashlight, news outside the group, stages of a crisis and handoff. Check all 759 registered passages on the right page and inside a linked scope. Test a misplaced but still intact paragraph.
+- [X] T562 In both languages compare each of the 116 original prompt and insight pairs. Keep the exact locations of 259 blocks and record the changed examples and reasons for the other 205, including 32 already reviewed. Make both halves searchable together in [the local comparison](../../../build/passages.html).
+- [X] T563 Restore the open choice of tools in M05 and let the reader test a third shape before viewing the counterexample in M06. In L07 and C04 restore the student's own time comparison and article recall. In P03, P08 and L06 recover a reason to change one's mind, an everyday concern and a delayed second judgment. In S07 and S08 distinguish records from outcomes and connect a fee to the separate comparison with compounding.
+- [X] T564 Exercise the links, negative cases, uncovered and folded explanations, and same-language retrieval at both viewport sizes. Check both versions of each affected page. Independent verification remains separate.
+
+## Phase 111 — Trace the earlier candidate from its own questions
+
+- [X] T565 Repair the L03 attachment, L07 rental and L09 attendance entries. Trace each language's 195 earlier pairs to the current exercises. Show the two destinations of the mismatched P01 exercise and the combined forecast questions in P05. Check question order, language and the destination of the insight separately.
+- [X] T566 Start a second project on the [back of the card](../../../src/zh/craft/01-choosing-problems.md#own-problem). Keep the worked example and take the personal prediction to C09. Ask for a first attempt, an observed action, one change and a new trial. Keep failed and unassisted trials distinguishable.
+- [X] T567 Test the local [three-edition comparison](../../../build/comparison.html) and the C01 → C09 → learning path → C01 route in both languages. Verify that redirecting the earlier L07 prompt to the background fails. Keep assessment material private and the release on hold.
+
+## Phase 112 — Does the same total imply the same people?
+
+- [X] T568 Restore the earlier deposit question in [Society 9](../../../src/zh/society/09-comprehensive-review.md#押金让人更守约了吗) and [its English counterpart](../../../src/en/society/09-comprehensive-review.md#did-a-deposit-change-behavior). Link the early prompt and insight to S09.claim. Keep the five-minute rule and the question about an individual’s attendance separate.
+- [X] T569 Ask the reader to disprove the AI claim with names before showing the table. Check all 2,025 pairs of absence lists and all three overlap counts. Compare the two waiting lists by both admissions and success rate. Check the limits of each inference.
+- [X] T570 Replay the three [S09 theorems](../../../review/proofs/claims.md) and test both folded answers in both languages. Recheck the 221 stops per language and keep this exposed case outside the reader studies.
+
+## Phase 113 — Can a reader build and challenge a measuring rule?
+
+- [X] T571 Keep the [original rate project](../../../src/zh/independent_capability.md#路径实践项目简报数学) and extend the M12 rounding problem with an optional [two-photo card](../../../src/zh/learning_path.md#speed-card) and [English exercise](../../../src/en/learning_path.md#speed-card). Take a prediction before supplying the motion model. Let the reader choose and collect only one pair, build the card and state when it must be withheld.
+- [X] T572 Independently recompute the examples and prove the general rule and its limits in [Calculus](../../../review/proofs/real/Calculus.lean). Show why the other pair cannot supply the guarantee. Check the added observation, the cubic alternative and the changed time stamp. Self-checks may not supply the next volunteer’s response.
+- [X] T573 Check the two language routes and the six independently closed parts of the project, small screens and project-only printing. Retain the M1 release hold and study exclusions.
+
+## Phase 114 — Recover the question, the solution and a way to check it
+
+- [X] T574 Check the 55 numbered math questions and 13 changes of conditions per language through the [old and new chapter ends](../../../review/math-context.md#核对数学章末的问题和答案). Preserve 45 prompts as written and document the ten changes. Trace all substantive blocks in the first exercises and keys. Add the 74 missing explanations to the private comparison without counting the two previously documented chord solutions twice.
+- [X] T575 Show which long-run result the dice argument misuses. Work the mirror ratio in the fifth geometry question. In the last math chapter use actual ordered lists to reverse a prediction and return the expanded numerator to the derivative definition. Check both languages against the relevant sources and recalculate.
+- [X] T576 Test the original and revised question numbers, changed cases, folded keys, counterexamples and same-language destinations. Keep the reinvention tasks distinct from the 59 new retry exercises per language, the frozen M1 pilot and any unseen study.
+
+## Phase 115 — Does a moved question still have the right answer?
+
+- [X] T577 Review [40 non-math practice sets](../../../review/practice-transfer.md) per language. Compare all 129 questions, including the old unnumbered review. Record which language required the missing interest convention and why a reader still has to provide an example.
+- [X] T578 Connect all four parts of each set to the original. Keep 68 same-slot blocks per language, follow one old brush example to both destinations, and record the remaining 91 changes per language in [the comparison](../../../review/rewritten.tsv). Count a list of answers as one block even when several questions are answered.
+- [X] T579 Test the destination and role of each revised block in each language. Check both local preview links against their source headings before building. Verify the compiled sites and the private comparison. Keep published pages, exposed tasks and independent outcomes separate.
+
+## Phase 116 — Can the reader start without seeing the solution?
+
+- [X] T580 Separate prompts from names, answer links and worked results in the two introductions and all six path reviews. State what a reader should produce before checking. Exercise open and closed states in both languages.
+- [X] T581 Restore an independent step before the differential quotient in M12 and test an answer against a constraint in L05 and N05. Check that the changed question is still answerable with the key folded.
+- [X] T582 Check M02, N01 and S06 against the earlier reasoning and the [history of credit](../../../review/money-evidence.md). Supply an alternative distribution, a second flow measurement and another same-day entry. Separate records of credit from claims about the origin of money.
+- [X] T583 Trace 56 additional source blocks and their reasons in [the comparison](../../../review/rewritten.tsv), update the chapter records, and retest the local questions and answer visibility.
+
+## Phase 117 — Can the reader check the claim against the source?
+
+- [X] T584 Read the two-language questions and keys for 680 records and revise 159 entries across the six paths and guides. Record the [scope and examples](../../../review/workflow.md#查证题能否自己复算). Check the original reporting period, release date, costs, denominators and units where they affect the answer.
+- [X] T585 Return to the primary tables and figures for M02 and the learning path. Distinguish Galton’s prose count from Table I, grouped medians from individual forecasts, and intermediaries from transfers on completed chains. Keep the discrepant counts visible.
+- [X] T586 Reconstruct contact with a tile of finite thickness in N06. Add a scale drawing, check the force arm at first contact in the stated model and give a gap the diagonal alone cannot settle.
+- [X] T587 Replay the five additional [math and nature proofs](../../../review/proofs/claims.md), check their assumptions against the bilingual paragraphs and exercise the built pages on narrow and wide screens. Keep external evidence, formal deductions and observed reader outcomes separate.
+
+## Phase 118 — Which conclusion survives a different source?
+
+- [X] T588 Trace [eleven related occurrences per language](../../../review/related-editions.md) to the original passages and present evidence. Preserve the original distinction between a model and a later investigation in S08. Add 48 same-language block decisions. Do not count a duplicate attribution as independent support.
+- [X] T589 Restore the question left in a draft in C03. Compare two different summary measures. Separate who received a message from who read it in L04. Test a reversed comparison in P09 and a competing explanation in P08, N07, S07 and S08.
+- [X] T590 Ask for a rule that grows forever without taking the lead. Prove a daily gain bound, eventual overtaking, two counterexamples and a sufficient lower bound in M03. Replay all 172 named Lean results with their reported dependencies.
+- [X] T591 Recount the endpoints in the network example independently of a conflicting sentence. Add checks for the mistaken endpoint, the task summary, the roster reversal and the folded examples. Distinguish the book’s constructed examples from the research.
+
+## Phase 119 — Where did the second example go?
+
+- [X] T592 Follow the 19 restored bibliography items in each language back to their uses. Compare the bank deposit and inherited variation examples in place. Add 34 [specific revision reasons](../../../review/rewritten.tsv) for the other seventeen pairs. Keep original observations distinct from new exercises.
+- [X] T593 Recheck both predicted counts against the [published table](../../../review/philosophy-context.md) and leave the answer closed. Count outcomes for an independent small trial. Supply two competing predictions for the unobserved degree in [the network exercise](../../../review/network-evidence.md).
+- [X] T594 Fix destinations for the feedback, traffic, extra interest and retrieval examples and the earlier candidate’s timed work, outcome prediction, melting, lateral reading and glossary links. Recount 1,379 links across 688 original groups. Recheck both languages.
+- [X] T595 Test that unique retained sentences lead to a corresponding passage from both input editions. Exercise omitted, repeated, changed and language-specific examples. Document [which omissions still need individual review](../../../review/reading/README.md). This detects some misdirected comparisons and never decides truth.
+
+## Phase 120 — Can another person use the result?
+
+- [X] T596 Connect both introductions and learning paths to the stage photo problem. Keep the next board layout under a separate cover. Ask for a trial, a revised promise and an original problem. Verify the change from fixed marks to reusable stickers by enumeration and [Lean](../../../review/proofs/Applied.lean).
+- [X] T597 Check the units in Graunt’s argument against chapter XI and index item 74. Compare a death count with a count of families losing someone, reproduce two estimates and construct a case in which both agree and both fail.
+- [X] T598 Preserve the old five-score example verbatim, test how much a maximum can tell us, make each of the growth challenges available without its predecessor’s solution, and let the slide rule run out of room. Check the physical alignment against the figure.
+- [X] T599 Trace the remaining distinct changed or relocated blocks from M01–04 in both languages. Add 251 individual editorial explanations and a filter for missing ones. Keep exact copies, repeated passages, evidence quality and independent review separate.
+
+## Phase 121 — Can a reader reject both models and design a better test?
+
+- [X] T600 Keep the tower and tile constructions and the original circle argument. Ask which measurement is independent. Separate silhouette, column count, maximum height and layers in the seven-cube design, with and without an upper gap.
+- [X] T601 Move the factor hint after the conjecture. Compare two predicted heights with a third reading. Explicitly separate the units of interval and speed error. Work out the endpoint jump counterexample, then let a reader request a clue without opening the entire antiderivative calculation.
+- [X] T602 Let the reader construct a triangle where either piece works, and state who picked the initial triangle. Add eight proofs covering shared assumptions, projections, integer examples, measurement and the two branches. Replay 181 named theorems with Lean 4.24.0 and check their axiom reports.
+- [X] T603 Trace another 670 original blocks in M05–14 and the mathematics frontier. Including earlier rounds, 1,135 entries have location-specific reasons, 841 blocks have exact text on their routed page and nine recurring fragments require separate handling. This inventory does not give a semantic or a learner verdict.
+
+## Phase 122 — Can a new editor use the work and defend the claim?
+
+- [X] T604 Connect the energy log, a searchable note, proofreading, deadlines and the conditions on a promise across Life and Craft. Keep the examples of courage and food distinct in the account of Aristotle’s mean. Test which words still identify a form after a second blue form moves beside it.
+- [X] T605 Recover the joint review of the first five practical abilities. Give a new editor two versions and five walks. Ask for an accurate, permitted caption, a half-hour plan and an independent reconstruction. A change in the people as well as the drawing limits attribution.
+- [X] T606 Keep the observation that would contradict a predicted drop in clips. Compare a closed book and an open one, and link the test from the frontier. Require a fresh return procedure before the loan slip appears. Check its disclosure order and the destination of the trial links in both languages.
+- [X] T607 Record 474 further location-specific reasons across the eight original Practice chapters and their frontier. Of 788 blocks, 556 now have explanations, 164 have exact matches on the routed page and the other 68 are recurring material or layout. Keep separate the old daily exercise, the new product test and the requirement for real users.
+
+## Phase 123 — Can you tell the histories apart?
+
+- [X] T608 Restore the painted markings and invite a designated critic. Use a second history and a request for evidence in both versions of the traffic task. Cover the states of all four cars under simultaneous updates.
+- [X] T609 Distinguish a projection from the path of a tipping corner and give the floor bound. Separate the 1931 conference from the later publication of the map analogy. Clarify when rotational energy is excluded in the speed examples.
+- [X] T610 Replay the seven additional named Lean theorems on traffic, sequence limits and two-day probability scores with the full proof set. Keep their assumptions available in the index.
+- [X] T611 Trace 377 changed or moved passages from the original Nature chapters and frontier in both languages to the revised explanations, cases and exercises. Record editorial reasons and limits separately from expert decisions.
+
+## Phase 124 — Which mistake would change your decision?
+
+- [X] T612 Preserve rehearsal, framing, questioning, checking for bias and executable promises in a single paper task. Check both binding directions by enumeration. Check the concealed solution and the order of the pages in both languages.
+- [X] T613 Add a separate student perspective to the teacher and test evidence on classroom discussion. Contrast two votes in favor of a prize. Check whether more submissions imply more writers and distinguish a count from its cause.
+- [X] T614 Clarify the unit of estimation error, the admission rule versus actual attendance and the cost of delayed transition to future generations. Replay seven further Lean theorems including the 150-second crossover in clearing return slips, the counterexample and binding cases.
+- [X] T615 Trace 328 distinct original locations across both languages of Philosophy to the revised material and document the limits of each editorial decision. Retain the conditions on independent retrieval, adjudication and pilot evidence.
+
+## Phase 125 — Who took the action, and what evidence distinguishes the accounts?
+
+- [X] T616 Separate the token holder, payer, and recipient. Restore the supplier obligation and test two times on the same date. Reinstate the finding and participant limits of the lateral reading comparison.
+- [X] T617 Construct the two-slip case and test a change in detection or penalty. Restore the privacy and access questions with fictional records and the competing price, quantity and cost explanations with receipts.
+- [X] T618 Prove eleven additional statements for the Society exercises. Replay all 206 named Lean statements and check the dependencies. Narrow the wording of the one-change exercise to one message in one size group.
+- [X] T619 Trace 372 revised or moved passages in the two languages from the original Society chapters and frontier. Check receipt counts and income cases with the keys closed and open. Record the editorial limits separately from outcomes.
+
+## Phase 126 — Help someone take over without guessing their motives
+
+- [X] T620 Connect checking the cause and planning the next move in one deadline problem. Check the remaining time, the shared connection, hand delivery and timing with a different cutoff. Verify both chapter links and concealed answers.
+- [X] T621 Distinguish an unrecognized exception from lack of delegated authority. Extend the display trial to ask what the person can do, what they prefer and what the back row can actually see. Revisit the controlled leadership comparison and feedback studies.
+- [X] T622 Compare a missing score with an unchanged average and a mean that must rise. Enumerate 1,331 possible triples. Replay the eleven new Lean results on these exercises and their supporting calculations, 217 in all.
+- [X] T623 Trace 365 original Life passages across both languages into their current examples, the restored links and the alternative explanations. Keep self-reports, demonstrations and editorial judgments separate from evidence about readers.
+
+## Phase 127 — Reconstruct a rule, then try to disprove it
+
+- [X] T624 Keep the initial prediction, restore a way back from a forgotten growth formula to repeated multiplication, and check a delayed ribbon example. Keep whole dots distinct from continuous length.
+- [X] T625 Retain the origins, readings and earlier subject links. Reconstruct both trends among newcomers, add an explicit unknown category and trace the change from practice to Craft.
+- [X] T626 Rebuild average rates on either side of five seconds and the nonzero difference quotient. Preserve identical readings in two counterexamples. Check monotonicity, a fourth reading and rounding. Replay all 227 Lean results with axiom checks.
+- [X] T627 Trace 162 changed bilingual passages across the introduction, About and FAQ. Check both language builds and the concealed explanations in both viewport sizes. Leave unaided reader outcomes open.
+
+## Phase 128 — Make the record and the action depend on the question
+
+- [X] T628 Recheck the published toss protocol and counts, then keep the paper and preprint linked as one study. Construct the largest possible separation in four catches. Rebuild a lunch count using one switch of lines.
+- [X] T629 Keep all seven cross-domain entries and all 48 model links. Add two testable route predictions, a deadline and a changed destination to the school map. Clarify negative scores and unfilled demand.
+- [X] T630 Disambiguate the postal scale reading, start of lunch and correction frequencies. Ask for a written instruction that handles the order of weighing. Replay 239 Lean results, including the limits of what the scale can guarantee.
+- [X] T631 Trace 156 bilingual glossary, model and values passages including corrected inferences. Check the worked examples, hidden answers, tables and both viewports. Keep reported measurements and decisions separate from evidence of learning.
+
+## Phase 129 — Recover a second question, a delayed observation and a usable design
+
+- [X] T632 Restore all three calculus remediation links, correct the unnecessary positive-integer restriction and distinguish the historical visual theory from the role of photoreceptors. Keep both independent sources and the original optic problem.
+- [X] T633 Construct alternative beginner rosters. Check all 2,025 unrestricted and 81 stratified pairs of assignments. Preserve the difference between a comparison compatible with counts and an actual causal conclusion.
+- [X] T634 Trace initial, displayed and delayed counts, predict divergence, test a card across starts and add eight formal claims. Replay all 247 Lean results. Reconnect the five levels to a woodland task with 1,296 allocation checks and evidence for the limits of inferring interaction from proximity.
+- [X] T635 Trace 141 changed guide passages with bilingual destinations. Check offline builds, the four new reveals and the nested woodland questions at both widths. Preserve the guide limits, six paths and locked reader instruments.
+
+## Phase 130 — Put the independent attempt ahead of the draft and the retry key
+
+- [X] T636 Move the AI draft after the reader’s title and invented rosters, restore the missing class-size argument with its assumptions, remove the later visible answer and retain the distinction between independent checking and repeated agreement.
+- [X] T637 Ask for four-strip designs compatible with the same two-strip record. Compare the school paper’s claims to the original reference, the formal statement and its preconditions. Keep the research paper and preprint separate.
+- [X] T638 Derive both average speeds and the exact numerical gap at three seconds. Hide the four-second calculation separately. Preserve six project briefs, a concrete end point for the library log, everyday use and the resolution limit for observation rates.
+- [X] T639 Record 199 changed independent-capability passages across the two languages. Verify 336 Python tests, 16 navigation tests, both viewport sizes in Chromium and the original and early edition links. No pilot, transfer or independent expert verdict follows.
+
+## Phase 131 — Require a distinct destination or an explanation for each original paragraph
+
+- [X] T640 Account for 152 frequently repeated introductions and other recurring passages in context. Compare the statements that follow each template, including the two uses in the quadratic calculation.
+- [X] T641 Distinguish eight same-page collisions in the two languages. Connect the hidden exponent to the logarithmic notation, the triangle criteria to their proofs and the Pythagorean conjecture to the numerical trials.
+- [X] T642 Bind each original prose passage to one retained position or to an explained revision. Follow all 142 original disclosures through their contents. Expose the corresponding filters in the local comparison.
+- [X] T643 Reject missing answers, heading-only replacements, a reused position and a misplaced formula. Verify 340 Python tests, 16 Node tests and desktop and narrow-screen reading. Keep the study instruments unchanged.
+
+## Phase 132 — Read both drafts through the eyes of the person running the desk
+
+- [X] T644 Normalize the seven English chapter labels for Life, Society and Nature across links, tables of contents and graph labels. Preserve the page paths and the archived labels.
+- [X] T645 Trace the 361 changed passages at this checkpoint across all nine Craft chapters and the frontier. Include the wrong-box situation, alternate entry, card mistaken for a receipt, missing order IDs and consent to try the umbrella task.
+- [X] T646 Restore the queue and single-card constraint, retain both uses of a link in the note exercise, test a third sign design, distinguish fixing a register to a desk from understanding the instructions and ask whom to consult before passing an item on.
+- [X] T647 Add contextual matches, bilingual explanations, destination highlights and negative tests for ambiguous, repeated and heading-only lookups. Verify the separated C08 caption key, 344 Python tests, 16 navigation tests and reading at both widths. Keep the formal pilot separate.
+
+## Phase 133 — Edit a plausible AI draft against the evidence after writing independently
+
+- [X] T648 Read the 2026 essay and planted-error experiments alongside the existing professional-writing and mathematics evidence. Check the original methods, exclusions, corrections metadata and shared authorship in the [research notes](../../../review/frontier-questions.md).
+- [X] T649 Add a bilingual editorial exercise that preserves the true opening sentence while testing the time, scale, reference group and outcome. Keep two separate disclosures. Continue to the delayed brush task without supplying the loan slip.
+- [X] T650 Repair the preconditions in the payment example and update the application graph, key, reference ledger, publication records and cross-edition comparison. Replay the six new claims about projections, hypotheses, group contrasts and denominators with Lean, 253 in total.
+- [X] T651 Build and check both languages, including 344 tests, 16 navigation tests and the two-step editing exercise at both widths. These studies and formal results cannot replace any local reader observations.
+
+## Phase 134 — Distinguish a rule from the observations that fit it
+
+- [X] T652 Trace the early candidate through both rebuilt calculus chapters and the introduction to probability. Distinguish hypotheses about the coin from the claim that it owes a tail.
+- [X] T653 Keep the conversion and both speed bounds visible. Check the readings at a corner and what survives rounding.
+- [X] T654 Preserve the integral sandwich, add the twelve-liter discrepancy when only the last two minutes are refined and check the jump at the endpoint. Link the calculus reference and record both new formal checks.
+- [X] T655 Replay all 255 Lean results and run the offline suite. Keep student outcomes, external assessment and promotion open.
+
+## Phase 135 — Carry one numerical question across statistics, growth and logarithms
+
+- [X] T656 Account for changed questions and examples across the three chapter pairs, including the table totals, the increment after the crossover and the repeated introduction to a formula.
+- [X] T657 Give the two rules shared first observations, recover the comparison after the crossover and check division by zero in the test for a multiplier.
+- [X] T658 Compute the first posting date twice and test a rounding proposal. Qualify the evenly spaced samples used to estimate effective sound pressure.
+- [X] T659 Recheck both builds for the candidate languages, the 6,329 original positions and the changes against the early candidate. Keep the independent decisions open.
+
+## Phase 136 — Check the geometry behind three drawings and one new measurement
+
+- [X] T660 Locate the changed examples and prompts in both languages of M05–07, including the anomalous drawing scale, the missing measurement and the conjecture before the proof.
+- [X] T661 Distinguish the eye and the tree, the initial and resized rectangle, the pivot and the moving edge. Keep the conjecture separate from what a reader actually guessed.
+- [X] T662 Add a subtractive case of the angle theorem and an annulus problem. Use two disk areas to quantify the error rather than using that check as proof of the input formula.
+- [X] T663 Replay 259 Lean results including the two balances, the error on one ring, the sum for n rings and the tolerance condition. Run both candidate language checks and keep the independent gates open.
+
+## Phase 137 — Keep an independent attempt ahead of the key
+
+- [X] T664 Align the two starting drawings and ask for the missing view before editing a draft. Trace chapters 8–11, with one physical copy of the duplicated sum-versus-product explanation and both earlier groups accounted for.
+- [X] T665 Use the possible inputs to the prime claim to explain the choice of a factor. Keep the truth-table questions outside the answer and the counterexample rows inside.
+- [X] T666 Build a root bound digit by digit. Compare two possible arches using different rulers, then try two shorter equal steps of the cooling model with an explicitly limited intermediate reading.
+- [X] T667 Replay all 262 formal results including the common-reading criterion, the numerical arch cases and the decimal checks. Run the offline suite and retain separate human judgments.
+
+## Phase 138 — Recover the calculations a review presupposes
+
+- [X] T668 Finish locating changes across the 15 mathematical page pairs. Separate retrieval, pairing by preference, assisted performance and independent work.
+- [X] T669 Replace an instruction to differentiate with a numerical trial, the nonzero quotient, a limit and a proposed fourth rule. Keep the discovery visible outside the first bus log.
+- [X] T670 Write the press exercise in both languages. Separate an estimate of 192 sheets from the condition on downtime. Provide a changed booking for the next day.
+- [X] T671 Replay 266 formal results including three display claims and both press limits. Check both widths, hides and reveals, 344 candidate Python tests and 16 navigation tests. Keep reader studies open.
+
+## Phase 139 — Keep a way back to the question that motivated a concept
+
+- [X] T672 Check the bilingual changes in P01 and P02. Distinguish the time on a clock at the bell from the eventual total and keep the reader free to reject either inference.
+- [X] T673 Restore the links in C05 through the rehearsal example, including the order of rest, taking notes and handling a promise.
+- [X] T674 Compare source and destination pages across the early and merged texts, counting repeated destinations once per source. Include tests for a dropped route and the wrong language.
+- [X] T675 Check 533 Chinese and 539 English earlier destinations, chapter links and the new argument prompts. Record remaining semantic questions separately.
+
+## Phase 140 — Connect questions, evidence and further practice in both directions
+
+- [X] T676 Check the P03 and P04 edits against the two earlier books. Distinguish queue time and service, the assumed change without reading and the observed scores, and timing from cause.
+- [X] T677 Restore paths into money, practice and cost comparisons at the relevant examples. Check incoming reading links across both languages.
+- [X] T678 Use each practice card’s return links to offer further attempts at chapter ends. Include the path checklist for all nonmath chapters and a route from each final review to its frontier.
+- [X] T679 Check 42 chapter and card connections per language and test the two shared cases, including a delayed diagram render. Keep the question visible and the answer closed.
+
+## Phase 141 — Ask when an earlier decision ceases to work
+
+- [X] T680 Locate P05–07 changes. Restore the forecast timing and the distinction between a shared rule and the outcome of an actual draw.
+- [X] T681 Ask for the fewest changed slips. Retain the neighboring losing case and a further question with a new threshold.
+- [X] T682 Replay 275 formal results. Include countermodels for the earlier judgments, both possible forecast records and all six boxes at two thresholds. Keep these model checks separate from claims about observations.
+- [X] T683 Enumerate pairs of slips independently in the test suite. Test the bilingual task with its key closed and review the reveal. Retain the reader checks.
+
+## Phase 142 — Check a changed mind against real figures and a real objection
+
+- [X] T684 Trace the remaining philosophy changes in the chapter, review and frontier. Preserve current actions, the effect of an added condition and the reason for revising a proposal.
+- [X] T685 Recover 72.2% and 58.8% from the results section. Disclose the old abstract and the correction without treating the mirror as a second study.
+- [X] T686 Calculate both the point difference and the relative reduction. Add a bilingual question about checking a quotation and verify that the printed fractions stay in the key.
+- [X] T687 Check the source binding, publication record, bilingual paths and both practice sheets. Leave independent audit and learning outcomes open.
+
+## Phase 143 — Carry a reasoning step to another setting
+
+- [X] T688 Reconnect the Craft examples to the relevant reasoning in both languages. Preserve the original problem and the opportunity to make something.
+- [X] T689 In philosophy, give the reader a destination with a specific follow-up question about the claim or the evidence.
+- [X] T690 Keep the first seven mathematics lenses usable for a second attempt in another field. Hide each follow-up with the first worked case.
+- [X] T691 Check bilingual destinations against the previous page map and verify that the anchors exist in the rendered book.
+
+## Phase 144 — Test the conditions behind prices, choices and production
+
+- [X] T692 Recover the two uses of a work period and compare hand-feeding to automatic operation. Recheck both language versions of the example.
+- [X] T693 Ask what a sale count omits at closing. Test smaller price steps, overshooting and two different queue lengths with identical receipts.
+- [X] T694 Check consent and the price of lost practice time. Distinguish the adjacent booking and listening comparisons. Replace the obsolete economics department link with the relevant page of Coase’s paper.
+- [X] T695 Verify the change in the production limit at both endpoints and two intermediate quantities. Replay the 283 indexed Lean results including the philosophy correction arithmetic.
+
+## Phase 145 — Give the reader a second way to check a social claim
+
+- [X] T696 Trace the group-work comparison and the receipts in S05 and S06. Keep unknown motives open and construct a stall that still sells the same goods.
+- [X] T697 Check the alternative broadcast sequence, the audience overlap, and the question path for uneven probabilities. Preserve the opportunity to revise a real notice.
+- [X] T698 In S08 and S09 check the equity denominator, refinancing, permission to enter and a missing group. Map the anonymous court log to the deliverable itself.
+- [X] T699 Check the hidden second mean and source scope in the frontier. Replace two failed source destinations for the bamboo text and hypotenuse drawing and recheck the reader questions.
+
+## Phase 146 — Check opportunity, readiness and consent separately
+
+- [X] T700 Trace L01 and L02 to both versions. Test two records with zero questions and distinguish the cue, a start and a finished performance. Recheck the habit estimates against the research.
+- [X] T701 Restore the alternatives for an unanswered message and for a replay of a lost match in L03–04. Verify which observations can actually settle a disagreement.
+- [X] T702 In L05 give peers a way to record changed minds. Distinguish ability to take over from consent, and build the latest departure backwards including time to board.
+- [X] T703 Exercise hidden answers for the race report, stall, production and waiting-time cases in both languages. Check the assessment examples and revision records.
+
+## Phase 147 — Preserve the reason to change a choice in the Life path
+
+- [X] T704 Trace the concert and changed-tour cases in both languages. Ask what a second rating would have to measure before inferring a reversal.
+- [X] T705 Recheck the two resale comparisons and the time assumed by the exit offer in L07. Keep the limits of the sleep study next to the comparison. In L08 write two replies that fail for different reasons.
+- [X] T706 Retain ordinary days and compare two sequences of waiting times. Explain the break-even point for organising materials. Check that time alone cannot establish absorption.
+- [X] T707 Separate the later scale-floor answer from the first attempt. Run the arithmetic and disclosure tests in both languages. Extend the proof index for rental and drawing time.
+
+## Phase 148 — Expose the measurement that distinguishes two mechanisms in Nature
+
+- [X] T708 Compare the valve at the same initial level with and without a delay, then compare a timer to a working level sensor at a second level.
+- [X] T709 Read pages 8 and 12 of Schneirla separately. Distinguish duration, displacement and observation of individual ants. Restore the test of cue persistence and both controls for following.
+- [X] T710 In N03 distinguish outside moisture from melted ice. Check the 333 and 334 estimates and contrast the hot-water comparison with a mixture of two portions of liquid. In N04 preserve the family and arrival counts and distinguish the sample behind 26%.
+- [X] T711 In N05 check both starting stocks before and after replacing the internal transfer with an export. Separate the mass of carbon in a leaf from the woodland budget and the two tests of nutrient balance.
+
+## Phase 149 — Keep a second model alive until observations separate it
+
+- [X] T712 Check the difference between a proportion threshold and a count in N06. Recompute the two-round reach of the liaison and a group member from the edges.
+- [X] T713 In N07 retain the possible error in each column. Record judgments independently and separate a repeated reading, calibration at one point and a prediction at the next.
+- [X] T714 Separate an energy shortfall, equality and a surplus in N08. Try two starts and three rounds after changing just the removal threshold. Recalculate the same cases outside the prose.
+- [X] T715 In N09 recover the observer handover, check fixed routes against the 2015 report and preserve the other field’s tests. In the frontier vary both the strength and delay of feedback and reproduce the reversal.
+
+## Phase 150 — Preserve the question behind a reading link
+
+- [X] T716 Keep the two percentage calculations apart. Restore a concrete glossary entry for each scenario using the same records. Link the kernel question to that example.
+- [X] T717 In the kernel, keep missed time apart from improvement, include reversal of feedback and assumptions about choice, and retain the test on a different day. Verify the scope of the optical and governance examples.
+- [X] T718 Restore direct routes for split topics including external notes, habit backup, broadcast permission, network diffusion and severity. Test the links in each language after building.
+- [X] T719 Reject substitutions by a sidebar, a wrong language or a self-reference when a distinct route exists. Record checks and limitations and replace stale block references in the guide rationale with the current section mapping.
+
+## Phase 151 — What can the same record establish?
+
+- [X] T720 Compare the four dated accounts on the author’s page. Preserve their approximate counts and incomplete works. Have readers vary the overlap while keeping the annual totals fixed.
+- [X] T721 On the FAQ page, fix the common time in the limit argument. Compare the two smooth predictions on both sides of a rounding boundary and repeat with a small bias. Verify the arithmetic with exact fractions.
+- [X] T722 Use the introduction to separate a statement about a mean, a change for each student and a causal effect. Keep the four paths into the book and the seven steps distinct.
+- [X] T723 Have an editor distinguish the two denominators for a majority. For the correction slip give both a safe cutoff and an upper cutoff for uncertainty, then check the endpoints in both languages.
+
+## Phase 152 — Recover the conditions of each test
+
+- [X] T724 Restore the connection from the earlier seven steps to the two attendance bounds and the next-day three-event count. Confirm that an alternative signature does not verify the original assertion.
+- [X] T725 Check the introductory definition of confounding against the two effects of a new teacher. Separate a missed day’s cost from the average for days that actually met. Recheck both languages and the source questions.
+- [X] T726 On the model page keep selection and lasting changes separate after a program ends. In the forecast exercise distinguish the observation from the stated probability, and specify which cards move in the visual test.
+- [X] T727 Verify both competing motion laws remain forward on the required interval. Check the velocity guarantee with a changed time, and preserve the nonzero increment in each language.
+
+## Phase 153 — Ask for a rule another person can use
+
+- [X] T728 Reconsider the same two-page draw from the other author’s side, derive the limit for any single inspection at the given penalty and leave room for a new rule. Check the payoff sums.
+- [X] T729 Give the forest desk five staggered loans. Find a feasible typed assignment and a plausible first loan that blocks the last. Restore feasibility by changing a return time and test the inspection delay. Enumerate the possible assignments independently.
+- [X] T730 Finish the same-language passage explanations for the six paths, frontiers and nine guides. Reconcile the 10,906 earlier blocks with 3,504 same-text matches, 4,245 editorial links and 3,157 labels. Keep 6,329 original blocks under their own checks.
+- [X] T731 Make missing earlier explanations an error even for a whole missing page. Show category counts per page and verify search, one prior split and the last guide edits. State the distinction between traceability, truth and learner evidence.
+
+## Phase 154 — Test the limit written on a handoff note
+
+- [X] T732 Fix the inspection lottery before either author acts. At the forest desk keep every loan fifteen minutes and ask for a maximum tolerable inspection and the first failing request. Compare both language versions and enumerate allowed assignments.
+- [X] T733 For arbitrary finite positive-duration requests prove the exact capacity condition with half-open intervals. For typed loans check ten pairs and the changed return time. Keep the two hypotheses separate.
+- [X] T734 Check both incentive calculations, strict increase of both competing distance laws and centimetre rounding with and without a common bias. Run Lean and inspect the full axiom report for the 292 named propositions at this stage.
+- [X] T735 Preserve the original IFRS link and provide the open paragraph in the Australian compilation. Identify eight parallel destinations by their actual roles in each language and check the bindings offline.
+
+## Phase 155 — Keep the misconception and the response together
+
+- [X] T736 Recover the precise early English N06 misconception. Give the four-person result after six transmissions and state the missing link assumption. Limit the N09 conclusion to communication between teams. Recount 3,505 earlier same-text blocks and 4,244 edited blocks.
+- [X] T737 Use a known reference to name measurement error after the reader calculates. Add the VIM definition and a signed cancellation case to N07 in both languages. Keep all previous source IDs.
+- [X] T738 Align C03’s recognition, recall and performance claim with both chapters. Check all 77 declared misconceptions per language for their place in the section and a separate response. Exercise missing, displaced and mathematical cases.
+- [X] T739 Recheck the candidate reading budgets, anchored models and bilingual explanations. Keep explanations subject to editorial review regardless of the structural result.
+
+## Phase 156 — Follow each half of a relocated argument
+
+- [X] T740 Recover exact later destinations for the shop, editing, weather and log examples. Separate three earlier English transfer questions from unrelated ranges in chapter openings and history.
+- [X] T741 In each language identify supplementary positions for 34 earlier candidate passages and five original blocks. Trace the integral sign, the price example, the upload example and the proofreading comparison across their local explanations.
+- [X] T742 Use the same positions for the private HTML review and the sentence export. Check the destination block for a uniquely retained sentence. Reject a missing secondary explanation, a header or an unrelated block.
+- [X] T743 Replay both directions. Verify positions across 31,757 blocks and 94,149 review excerpts at this stage. Preserve all authorship, independent judgment and reader-outcome distinctions.
+
+## Phase 157 — Give the reader enough evidence to disagree
+
+- [X] T744 Reconstruct the card position, hand and viewing angle for C05. In C06 retain a seven-second withdrawal separately from correct response times. Check completion with and without help at the path frontier.
+- [X] T745 Restore the 127-viewer denominator and all seven withdrawals from Gross’s footnote 4. Keep his two findings on the same paper with two distinct questions. Validate source order, paragraph markers, return links and individual checks.
+- [X] T746 Correct the zero-transition test for growth, require a width and scale before area conversion and make the general altitude proof independent of knowing the numerical hypotenuse. Supply S05’s counts before revealing deductions.
+- [X] T747 Compare group and person weights in S03 against Rondeau et al. Table 2. Test a new gap choice at the Nature frontier and a time-order rebuttal at the Philosophy frontier. Preserve the distinction between proposed observations, existing research and actual reader work.
+
+## Phase 158 — Let learners discover the limit of a rule
+
+- [X] T748 Provide four bilingual problem entries, access to the data before evaluating an AI draft, and a paper check for the reversed booklet. Check targets at mobile and desktop widths. Keep answer and citation return counts distinct when multiple questions refer to one passage.
+- [X] T749 Remove the magnification clue from the independent counterexample. Check the timing for simultaneous starts and reuse. Specify a single photographic beat, both endpoints and which allowance may change. Give a definite prediction to refute in the paper-strip task.
+- [X] T750 Revisit misconception explanations, including hypotenuse selection, impossible heights, the location of a rotation, the interval of a rate and a dry day under an 80% forecast. Restore a same-hours comparison for production and a test of payment eligibility. Track the specific reason for changing the old M06 passage in both drafts.
+- [X] T751 Prove when two ways of averaging coincide for two positive benefits. Construct two three-person records with the same totals and both reported averages. Check both directions of the calculation, enumerate feasible examples and replay the 298 named Lean results with axiom reports. Keep independent evidence open.
+
+## Phase 159 — Connect the reference to the decision it can change
+
+- [X] T752 Locate the two dimensions of goods in the lecture, monitoring and participation in the original table and the fishing rotation in the case. Correct the source destination in both Society chapters and retain the qualification on the facing page.
+- [X] T753 Identify the 1984 appraisal distinction and its scope separately from the film study. Supply both languages with a way to test whether a later deadline addresses the stakes for each writer.
+- [X] T754 Restore the conditional transition after the rejected flight predictions. Compute the two possible exposure times and give the reader a way to change the verdict with a better clock. Verify both intervals with exact arithmetic and Lean.
+- [X] T755 Distinguish fixed requirements per batch from fixed total hours. Derive a case in which a combined saving cannot be divided as whole years, give a half-year alternative and verify the boundary with enumeration and Lean. Keep the new cases out of held-out tests.
+
+## Phase 160 — Let the learner decide what would count as a test
+
+- [X] T756 Keep the four method lists in both languages, remove the timing hint from the visible promise and test closed, keyboard and rereading behavior. Preserve cross-edition mappings to the lists and all subsequent reasoning.
+- [X] T757 In the existing source records and local comparison, connect selected premises, calculations and limits to exact sentences. Retain separate pointers for direct citation cues. Reject ambiguous matches, missing translations and unrecognized roles.
+- [X] T758 Recheck the unit counts in the matching study. Ask the reader to choose between 21 studies, 42 outcomes and 101 estimates. Recalculate the 11 positive crossover patterns with the right denominator.
+- [X] T759 Let the reader choose a more precise thermometer or a later observation. Bound the multiplier before rounding and check both predictions including a reading that fits neither. Recheck the arithmetic, Lean propositions and local manuscript comparisons.
+
+## Phase 161 — Handing a real question across paths
+
+- [X] T760 Keep the return, donation and desk log identifiable from the first report through handoff. Require a check against the physical book before dropping it and a separate end-of-shift check. Keep the independent work option.
+- [X] T761 Test an initially lucky card by changing only the intended return. Separate author hints from new evidence. Show why no fixed choice on the old inputs always works, including the analogy with counting visitors.
+- [X] T762 Design a short card for four books. Challenge the same limit with five, distinguish two missing-answer cases and construct twelve rows. Check the exact minimum, the printed examples and whole-round link with Lean and bilingual exercises.
+- [X] T763 Review the main Craft examples against their sources. Carry the experimental groups, excluded cases and scale through both readings. Keep applications and inferences separate from what the sources report.
+
+## Phase 162 — What survives a disagreement inside one source
+
+- [X] T764 Compare a claim about the gorilla with the two events combined, agree on the actual denominator and distinguish the article’s wording from our calculation.
+- [X] T765 Rebuild all sixteen cells of the original attention paper. Find two possible group breakdowns consistent with the same pooled result. Let the reader draft a headline, disclose the disagreement and say what to request next.
+- [X] T766 Check the calculations independently with Lean and exact intervals, preserving uncertainty about the experiment itself. Restore chapter links to the specific section and test both closed answers.
+- [X] T767 Bind key steps across the nine Philosophy chapters. Keep the tennis adaptation separate from a new example and check what the rain threshold and chunk limits imply. Keep quoted questions, times and inline labels with their correct excerpts in the local comparison.
+
+## Phase 163 — Check who improved and what actually changed
+
+- [X] T768 Check the main Society examples in both languages against their references. Distinguish a two-page inventory of resources and debts from the debit and credit sides of an account.
+- [X] T769 Check the Life examples and the conditions around outcome bias, team leadership, sleepiness and observed performance. Let learners reverse the final team rankings while preserving the gains.
+- [X] T770 Compare the published discussion with the 57 sets of scores in the public workbook, recalculate the four components and group changes, and let a reader edit the claim. Test ties, missing attempts and the separate assessment. Keep the discrepancy open.
+- [X] T771 Check the comparison involving 47 couples against the method and sample. Distinguish interviews offered from interviews completed. Reverse the order of hours and shares in a constructed case. Keep all learning and release decisions separate.
+
+## Phase 164 — Keep the unit of observation intact
+
+- [X] T772 Recover the original comparison across trips and branches in the Nature reading. Check trial design, missing responses and chemical cues against the two papers. Distinguish agreement of separate totals from agreement within a single trip.
+- [X] T773 Recount the seventh open run from the supplementary workbook. Ask for bounds on the joint count and a transfer to one desk shift. Prove feasibility at and between the endpoints and the reversal under the stated denominators. Keep the original data outside the build.
+- [X] T774 Compare the melting calculation against Table 19 and the scale of standard uncertainty in Table 7 at nearby conditions. Try measuring heat at a different boundary. Separate computed margin, uncertainty and independent observation.
+- [X] T775 Trace the first five Nature chapters in both languages. Retain the denominator for direct observations of predation and the local comparisons that could go either way. Check the article and the bilingual source notes at reading width.
+
+## Phase 165 — Give the second reader a way to check the first
+
+- [X] T776 Check the stationary pivot in the domino diagram, the equilibrium and initial motion at a ridge. Keep Euler’s historical crossings distinct from a present-day map and a publication’s title with its surrounding attribution.
+- [X] T777 Let the reader choose one occasion to measure after two identical beginnings. Keep the common endpoint in the one-week comparison. Find the interval that rejects both models after two weeks. Review the monitoring and forecast sources and both readings.
+- [X] T778 Compare three years of field counts with the deposited share, using the same denominator as the public analysis. Preserve six disagreements in the complete table, including three total differences. Document exactly which question each archive and calculation can answer.
+- [X] T779 Stage the independent plot, a plausible submission and the calculation in that order. Check both languages and preserve lineage to earlier pages. Require the learner to design a record that can be checked against a new drawing.
+
+## Phase 166 — When is the cut forced
+
+- [X] T780 Trace the rules to the contest and distinguish the one-turn question. Label both halves of the cut. Rule out a new angle on the line only where the exclusion holds.
+- [X] T781 Change the target, test the failed step and let readers design two puzzles. Check the angle argument and its assumptions in Lean, separately from the diagram, geometric existence and the full contest.
+- [X] T782 Compare practice and examination denominators with the primary table and the supplementary design. Check review counts and the limits of claims about individual transfer. Carry the result through the relevant chapter and guide links.
+- [X] T783 Check the two languages, the visible diagram, the order of answers and the paper comparisons. Keep exposed work outside efficacy judgments.
+
+## Phase 167 — Will someone else check the same entries
+
+- [X] T784 Distinguish a two-week intervention, abstinence, preselection and reported habit formation. Compare the terms in the article, plan draft and public code. Keep the daily records and executed version unresolved.
+- [X] T785 Give the next editor a sheet that handles duplicate dates and incomplete logs. Verify which extra dates change the decision for every synthetic pattern without making claims about the trial.
+- [X] T786 Correct the timing of training in both languages. Track the case from enrollment through voluntary attendance and the analysis filter. Recover the six cells in the deposited table and calculate the corrected comparison.
+- [X] T787 Design two selections of the same size. Bound and then recount the overlap. Verify both answer sequences, distinguish a training example from a study of transfer and link the evidence to the earlier and current readings.
+
+## Phase 168 — Can a reader make a guarantee and test it
+
+- [X] T788 Separate a counterexample to an inference from a claim about real scores. Keep the earlier pair and causal comparisons available after the first attempt. Challenge the learner to construct a three-person case.
+- [X] T789 Derive the threshold for any positive number of pupils under the stated assumptions. Check realizability, whole numbers and both sides of the cutoff. Keep the effect of instruction out of the proof.
+- [X] T790 Find all the possible post counts under the corrected view rule. Keep the response and the handoff test separate. Verify both sets in Lean and independently enumerate the small examples.
+- [X] T791 Join the six paths through a story another person can check. Keep the original record, proposed claim, revised draft and limits on what the proof sheet records. Review the language links and reading order in both editions.
+
+## Phase 169 — Can another reader reconstruct a comparison
+
+- [X] T792 Keep the six assignment entries self-contained. Move the reported exam percentage and hypothetical example behind the denominator question. Check direct navigation, task visibility and source links in Chinese and English.
+- [X] T793 Ask the reader to make and minimize a reversal, to add a difficulty level and to try matching group sizes. Enumerate the two small cases and prove the minimum for any number of levels from two up.
+- [X] T794 Use first attempts to reconstruct the limits on a change across the same people. Compare all 1,024 completions with the formal bounds. Test a guarantee and two orders of assignment separately.
+- [X] T795 Check the guide evidence, including the unit of comparison in the school example and the scope of the open process kit. Preserve link destinations with their titles in sentence review. Keep the revised pages traceable to both earlier editions.
+
+## Phase 170 — What a table can tell the reader
+
+- [X] T796 Recount the published toss cells and compare the two exports and grouped starts. Preserve the protocol and its exceptions. Construct a minimum rearrangement and two calendars under one rule for the total.
+- [X] T797 Disaggregate the original geometry sources. Rebuild the task and problem totals, bound both extremes, compare with the figure and test the limits of an invented scoring rule. Check conditional results in Lean.
+- [X] T798 Locate history events separately and ignore hidden URL and tag matches. Distinguish source text, conditions and editorial applications in both languages. Retain a full-context view and test it on a phone and desktop.
+- [X] T799 Recheck the book's origins and the distinction between inherited and individual changes. Separate handoffs from intermediaries and shortest paths. Recount the delivery table and try every five-person network under the stated rules.
+
+## Phase 171 — Can the learner choose the next observation
+
+- [X] T800 Reconcile both versions of the original domino timing task with the distinction between the whole run and individual stages. Account for the updated bilingual practice records, including the pivot and collision assumptions.
+- [X] T801 Keep measurement, lightness, inheritance and detection distinct in the lookup guide. Review linked passage reasoning for the calculus FAQ, the practice guide and the nature and life examples.
+- [X] T802 Connect the flock question to two synchronous paper rules. Test the complete forward run, the reverse condition on initial gaps and the separation of both answers. Distinguish the invented rule from the cited model and field observation.
+- [X] T803 Require a visible character in an editorial locator even when it spans adjacent tags. Check both readings and preserve original and earlier candidate accounting. No independent assessments or distribution.
+
+## Phase 172 — A usable object and an independent check
+
+- [X] T804 Link personal projects to the original observation about directions. Ask what would make another sign unnecessary, then fold a single sheet, test two seats and redesign setup after a half turn. Check both SVGs and independently folded hints.
+- [X] T805 Mark twelve question sets for direct entry in both languages. Test initial navigation, same-page links including after a manual close and unmarked hints, keys and follow-up records. Retain the forty practice sets.
+- [X] T806 Compare the four conditions after a correct response in the original retrieval study. Connect that comparison to the four handoff slips. Hold access to files and approval information constant. Revisit the Craft source passages and preserve both editions’ reasons for keeping or changing them.
+- [X] T807 Separate the seven-point scale from four attention probes and event counts. Check the 73 to 69 exclusion and the author manuscript’s conflicting denominators. Recompute both tail areas under stated assumptions. Keep the conflict open and make no correction on behalf of the authors.
+
+## Phase 173 — When the same records allow different answers
+
+- [X] T808 Check the P03 survey and absence assumptions against both language versions. Construct reversals and a tie, verify sharp bounds, and synchronize only the associated local explanations. Preserve the pilot, exercises and rubrics.
+- [X] T809 Separate disagreement about staffing from attendance in P06. Verify both the strongest argument and the risk of distortion against Govier. Keep the speaker correction as an editorial exercise. Review the reasoning attached to the remaining Philosophy entries.
+- [X] T810 Calculate the S03 target after rebates, the complete S04 work frontier for both tools and the S05 cost thresholds. Check Lean statements, discrete cases and the two hidden diagrams. Preserve both older editions and the link to each revised passage.
+- [X] T811 Distinguish historical table columns and dated timeline events in the review tools. Require complete cells, adjacent qualifications on the same row and intact events. Check both directions of the S07 message, S06 records and the L01 book date. Preserve the raw unit and the independent audit state.
+
+## Phase 174 — Change the assumption and rebuild the calculation
+
+- [X] T812 Recompute S08 ceilings and leverage in the two languages. Vary collateral and borrowing capacity independently. Preserve the original debt and check the separate simple-interest and real-return assumptions.
+- [X] T813 Reconstruct the M01 tail bound with cards and retain the expansion. Check the 101-flip threshold and contrast fixed and shrinking margins. Verify both cases in Lean, including multiplicity, the arbitrary positive tolerance and the odd-count counterexample.
+- [X] T814 Let readers build two M02 towns before seeing either outside count. Check both simplified methods on both towns, including a question to separate them. Preserve the original account of the historical approximations.
+- [X] T815 Separate growth per person from total net growth in M03. Distinguish a zero starting amount from a measured growth rate. Check the two 47-square snapshots, elapsed-time fractions and mean judgments against the paper. Distinguish published and invented records in M01–03 in both languages.
+
+## Phase 175 — From paper scales to two possible triangles
+
+- [X] T816 Check the old table methods, historical dates and definition of pH against the cited passages. Replace unavailable links with verifiable locators and state the physical qualification.
+- [X] T817 Give readers two identical scales to finish, swap and test against a known mark. Explain why exchanging factors can miss a shared error.
+- [X] T818 Build eight bilingual A4 practice sheets for local use and verify the lengths, labels and page boundaries. Keep the reader study separate.
+- [X] T819 Restore the ambiguous triangle construction in both languages. Test the tangent and missing intersections, recalculate both rows of Biber’s Table 2, bound the number of perfect responses and show every attainable total.
+
+## Phase 176 — Checking what a proof actually certifies
+
+- [X] T820 Show why the same rounded gap can describe a pass or a failure. Give the reader two arguments that calculate ten and require independent evidence before using the converse.
+- [X] T821 Use the two recorded bounds to compare the fraction with the table entry for Viète. Preserve the sector derivation and state what has already been cut.
+- [X] T822 Separate the OpenStax references for sine and cosine from the tangent quotient. Multiply back at all four axes and repeat after a half turn.
+- [X] T823 Check the two translations of the lamp claim against all sixteen assignments. Prove the two weaker certificates and make the missing observation explicit. Separate the two 1936 timeline events in both evidence views.
+
+## Phase 177 — Which reading could change a conclusion?
+
+- [X] T824 Program two half-second segments from a requested distance. Use the allowable midpoint speeds to rule out impossible requests.
+- [X] T825 Predict which of twenty receipts could distinguish two fare rules with a tolerance of two. Check the shared boundary and all integer waiting times.
+- [X] T826 Retain both directions of the difference quotient and the algebra behind the square. Fit the corner and test a reading beyond impact. Separate the equal-strip formula from the condition for unequal widths and trace the endpoint jump.
+- [X] T827 Reject the old triangle using the new log, choose a further measurement and construct three compatible finishes. Verify the arithmetic and the linear-segment assumption. Map the evidence for all fourteen mathematics chapters to the two texts.
+
+## Phase 178 — Recover, challenge and design from the same observations
+
+- [X] T828 Check the remaining citation steps and separate the bilingual simple-interest calculation from the change of contract. Keep each pair traceable across sections and in the local review export. Reject a missing or repeated step and a misaligned topic.
+- [X] T829 Restore the arithmetic behind the velocity, bounds, residual and endpoint examples. Expose the two texts together for spot checks on phones and larger screens.
+- [X] T830 Offer the four tank cards and a reverse-design challenge in both languages. Preserve first attempts and leave calculation checks closed. Compare three flow graphs and test a checklist against an allowed measuring error.
+- [X] T831 Provide independent printable work space, check all ten A4 pages and verify the rate, integral, counterexamples, feasible schedules and reading thresholds under their stated assumptions.
+
+## Phase 179 — Reach an exercise before seeing the answer
+
+- [X] T832 Link six paths, practice and project locations and check at phone and desktop sizes without relying on scripts for navigation.
+- [X] T833 Give the illustration handoff eight practice routes. Test the destinations, folded solutions and return trip in both languages.
+- [X] T834 Restore the one-line writing constraint, three independent readings of the time boundary and the next-day change in circumstances. Clarify the English handoff roles.
+- [X] T835 Ask who joined even with the same teacher. Recover what could be lost by missing the event and change the use of the remaining coins before accepting a strategy.
+
+## Phase 180 — Two people need the same money at different times
+
+- [X] T836 Trace the original role of the friend’s repayment in S06, restore the linked two-person problem and keep both deadlines in view. Specify the allowed vouchers in S02.
+- [X] T837 Check the unique split, the delayed unit and the unchanged joint amount in Lean. Bind the additional comparison to the original passage.
+- [X] T838 Distinguish a missing question from a missing opportunity. Have readers predict both a total and a particular day’s wait before comparing weeks with the same maximum.
+- [X] T839 Vary the exit and trail separately in N02. Distinguish a fair choice each time from an exact count over six trials.
+
+## Phase 181 — Protect the step that makes the conclusion possible
+
+- [X] T840 Restore the paper prediction and construction in M06 before presenting the arithmetic. Check the outer and inner angles.
+- [X] T841 Reconstruct a zero symmetric quotient and two incompatible one-sided rates in M12. Audit the printed data in both languages and prove the counterexample under the stated model.
+- [X] T842 Replace freehand cross-references to shifting block numbers with registered reading topics. Flag stale references in all three editorial ledgers.
+- [X] T843 Extend ordered reasoning checks to all 59 chapter pairs with four additional examples. Remove each of 646 snippets in isolation to check that no other occurrence can stand in for it.
+
+## Phase 182 — From a worked solution to a handoff someone can try
+
+- [X] T844 Make every intermediate class count in M05 constructible. Count partial grid squares in M06. Derive the middle speed from a target in M14 and check an unequal split against both a counterexample and a surviving case.
+- [X] T845 Create three local images. Check that dimensions alone and a count alone each leave two candidates. Provide a separate route to the recipient’s files.
+- [X] T846 Use the actual files to test a suggested shortcut. Introduce two indistinguishable receipts. Have readers design a new pair, check the choice and the intended meaning separately and repeat with a fresh case.
+- [X] T847 Add bilingual detachable paper slips, recipient cards, records and drawing space. Verify eight A4 pages, answer boundaries, image dimensions and mobile access in both languages.
+
+## Phase 183 — Make competing explanations testable with finite evidence
+
+- [X] T848 Restore an independent prediction before the group comparison. Connect the question to World Kernel and the source of the randomization assumption.
+- [X] T849 Hold outcomes fixed for each person under a specified assignment rule. Enumerate the signed and absolute gaps, including ties and extremes.
+- [X] T850 Construct an alternative that preserves the group mean while changing individual outcomes. Keep the inferential limit with the calculation.
+- [X] T851 Verify both languages, physical instructions, reveal order and the finite implications in Lean and Python.
+
+## Phase 184 — Distinguish a repeated calculation from independent evidence
+
+- [X] T852 Check historical rows in both languages, separating the compilation and the content of a work and distinguishing writers who treated related questions.
+- [X] T853 Require sources for every historical event, preserve split dates and detect misplaced evidence across translations. Keep simulated minute-by-minute exercises separate.
+- [X] T854 Derive both 157 ratios, show how uncertainty carries through and ask whether a separate measurement could discriminate between proposed values.
+- [X] T855 Restore the bound needed for the polygon limit. Verify the real-number implications, the reading budgets and both closed attempts in the two editions of the lesson.
+
+## Phase 185 — Recover the denominator hidden from a search result
+
+- [X] T856 Narrow the claim about how researchers handle failures. Keep the principle of reporting a failed prediction without asserting that researchers routinely publish it.
+- [X] T857 Compare both published tables. Check eligibility, row and column totals, category definitions, the counterargument and the indexed comment.
+- [X] T858 Provide two constructed lists and a separate source check, followed by a handoff exercise. Test the arithmetic, the two reveals and both language versions.
+- [X] T859 Recount groups that draw on one edition, both or neither, and cross-page moves. Detect stale totals even if page and topic counts match.
+
+## Phase 186 — From a sentence back to the source
+
+- [X] T860 Return from further reading to the two one-sided averages, 5.9 and 6.1, and the argument for a rate at an instant. Keep the original question in both languages. Clarify the nature review route.
+- [X] T861 Locate the roles of historical dates, observed results, proposed tests and calculations in additional bilingual passages. Keep claims about scope separate from the examples that illustrate them.
+- [X] T862 Retain the 34-issue intake and identify the later post by date. Have readers make a passable route for one strip but not the other, then mark the difference between a model and what they have actually checked.
+- [X] T863 Check 159 in-text links per language against the exact source and statement, including 13 specific destinations. Check 101 reading-list links separately per language. Offer direct comparison links and exercise them on narrow and wide screens. At this checkpoint the candidate suite passed 469 Python and 16 Node tests.
+
+## Phase 187 — Choose the measurement and keep the question in view
+
+- [X] T864 Restore both height calculations in M10, the two individual shares and pooled denominator in S03, the accuracy claim in M02 and the date on the cue in C03. Keep the sources and stages linked.
+- [X] T865 Ask for an observation time and a note for a second person before the worked answer. Vary precision and duration. Prove the maximum separation, the strict precision condition and the touching example. Replay all 413 Lean declarations with the axiom reports.
+- [X] T866 Keep the 30 directory links and original bookmarks on the shared home page. Restore the missing English reading instructions. Give each of the four goals a direct exercise with its solution initially hidden.
+- [X] T867 Preserve 124 explicitly paired bookmarks only on matching pages, without altering M1. Exercise all four routes at 320, 390 and 1536 pixels, including the query, pretty URLs, stale fragments and answer exclusions. Candidate suite at this point passed 473 Python and 16 Node tests.
+
+## Phase 188 — From a known result to a test someone else can use
+
+- [X] T868 Recalculate the reported degrees of freedom, probability and partial effect size in C09.rating under explicit assumptions. Preserve the author copy and two candidate denominators. Keep the discrepancy open.
+- [X] T869 Recover the programming practice in OP04.cases through C03 and C06. Preserve a paper solution, two readable Python examples, a lookup for a counting fault and a change of specification. Compare both functions with a prefix count over 1,093 sheets.
+- [X] T870 Use the same counting rule for three talks, then four. Separate a possible attendance list from an observed list. Test the questions under all short code assignments. Prove the count identity, shortest test bound, reply conditions and comparison of total questions. Replay 420 named claims with their stated limits.
+- [X] T871 Link the original programming passage to both destinations. Recalculate the wording search from the current edition, rank specific passages before related context, and exercise both language routes on narrow screens. Keep all exposed tasks outside unassisted studies.
+
+## Phase 189 — Check who is in the table
+
+- [X] T872 Compare the initial cognitive assessment with the group counts in the first reading analysis. Correct the cohort, the timing and the description of the two-month estimate in both languages.
+- [X] T873 Check the second trial’s primary outcome, interval and secondary comparisons against the full report. Have the reader examine the simulated submission before reading the suggested headline.
+- [X] T874 Restore the within-school basis and subgroup size of the grade-point estimate in C03. Preserve the randomized comparison, unit, subsequent reviews and limits on personal predictions.
+- [X] T875 Record both corrections and their earlier wording. Check that the paired bookmark keeps the count behind the fold, that links go to the specific report pages and that the supporting claims and limitations remain traceable in both languages.
+
+## Phase 190 — Check what the screen actually reports
+
+- [X] T876 Follow the average-score question from both editions to a new editorial decision. Distinguish exact averages, rounded displays and integer-only grades. Keep the six project briefs separate from later exercises and preserve the D3 budgets.
+- [X] T877 Show a failed test and build the closest distinguishing pair. Enumerate all 1,002,001 ordered pairs on the tenths grid. Test whether the direction can reverse with three scores. Replay the eight formal claims with their hypotheses and recompute the full 428-theorem index and axiom reports.
+- [X] T878 Recover the source and application steps for the named follow-ups across the six paths. Prevent excerpts from counting the same sentence twice. In both languages, review the original context, scope, question and answer alongside each trace.
+- [X] T879 Verify numbered blocks and independent expansion in the two texts. Exercise the return jump in a long page and retain the heading and language controls. Keep the tested root and candidate totals separate.
+
+## Phase 191 — Will the product keep a promise to its user?
+
+- [X] T880 Reassess the Craft model and the claims supported by current research on product teams. Retain attention and independent checking. Synchronize FR-038 and the authoring rules.
+- [X] T881 Build a bilingual product case from an observed problem to two designs, a concrete handoff and a changed condition. Give the reader the first decision.
+- [X] T882 Teach human–automation function allocation in C08. Test a helpful and a misleading proposal, one shared resource, offline recovery and the cost of checking. Preserve earlier cases and retarget both reading maps.
+- [X] T883 Connect the nine Craft chapters, the model guide, graph and frontier to the working service. Check a different use context, access, cost and who can stop expansion.
+- [X] T884 Reassess the six paths and 53 teaching choices against credible alternatives, current evidence and the value of the examples. Record limits and correct confirmed gaps in both languages.
+- [X] T885 Distinguish the stimulus edition, exposed forms and outcomes for the three research protocols. Rehearse replacement and rollback locally. Keep missing external results open under the existing tasks.
+- [X] T886 Rebuild, recheck the bilingual cases and compare the frozen and staged editions. Record the release decision and the remaining independent evidence.
+
+## Phase 192 — Can a reader rebuild the reasoning in each domain?
+
+- [X] T887 Trace the foundations, evidence type, applicable result, alternative, counterexample and unaided output through Math and Nature. Test the real prerequisites.
+- [X] T888 Apply the same checks to Philosophy and Society. Separate deductions and rules from empirical predictions or causal effects.
+- [X] T889 Apply the checks to Life and Craft. Separate norms, observed behavior and operating decisions. Test what someone else can do with the work.
+- [X] T890 Rebuild matching chapter prerequisites, graph projections and learning maps in two languages. Check remedy paths and all twelve reviews.
+- [X] T891 Verify the revised text, source trails, support pages and frontier examples. Rehearse the candidate at the normal book base after all content changes. Keep independent outcomes separate.
+
+## Phase 193 — Edition boundaries and recovery
+
+- [X] T892 Keep a self-contained [M1 copy](../../../old/m1/inventory.json), separate from the root M1 source and the edited candidate. Resolve `--target` from the location of the tool. Separate the candidate assets and theme from the frozen inputs. Detect links and input drift before building. Check both sites with the same language tests against their own assets.
+- [X] T893 Test a missing bookmark with and without scripts. Check the narrow contents frame, the four book-relative destinations and the rendered home links. Preserve the frozen snapshot independently of the candidate fix.
+- [X] T894 Rebuild with no cached outputs. Compare the manuscript and web identifiers, exercise all three local deliveries, record outstanding studies and keep public replacement conditional on T258.
+
+## Phase 194 — Reach the reasoning from a search term
+
+- [X] T895 Restore Chinese search using the existing lazy index. Prefer sections that teach a term and retain the English results when the stemmer returns related words.
+- [X] T896 Check every indexed destination in the built book. Exercise typing, clearing, input methods, direct URLs, mixed queries, keyboard landing and English alternatives on a narrow and a wide screen.
+
+## Phase 195 — Recover the site readers actually use
+
+- [X] T897 Identify the live site and compare its public files to the corresponding revision. Preserve it under `old/published/` separately from the registered `old/m1/` copy and the editable candidate. Maintain reproducibility without network access.
+- [X] T898 Follow the published table of contents and every section bookmark into the candidate. Repair moved sections at their corresponding explanation. Recheck the 108-chapter links independently.
+- [X] T899 Validate archive isolation, reconstruction, publication contents and the actual public-to-candidate-to-public rollback locally. Document the revision and correct the recovery procedure. No changes to the hosted edition or the study.
+- [X] T900 Keep the existing publication and download paths closed on HOLD. Check the manually recorded T258 decision, the SC-030 result, required independent reviews and the exact candidate and site identifiers before allowing an upload. Exercise the guard offline, including failures. No live operations.
+
+## Phase 196 — Reach the right chapter after an interruption or a shared link
+
+- [X] T901 Reproduce an interrupted search download. Keep the query and allow a localized, keyboard-accessible retry or a fresh request on reopening. Verify both languages with a delayed index.
+- [X] T902 Correct the inherited math-only page descriptions. Check individual page titles, languages, task descriptions and destinations against all six paths, supporting pages and frontiers. Preserve canonical URLs, the older two sites and their links. Inspect Chinese quotation marks in the built book and index without changing the reviewed manuscript.
+- [X] T903 Rebuild and check clean copies on macOS and Linux. Rehearse again with the revised web output, refresh the HOLD record and keep the registered observations separate.
+
+## Phase 197 — Find a topic after its chapter was merged
+
+- [X] T904 Compare the bare filenames, original titles and primary destinations for the 41 moved pages in each language. Repair misleading chapter starts and separate personal energy management from work scheduling. Keep section-specific routes.
+- [X] T905 Check the rendered location or topic choices for bare saved URLs as well as all prior section IDs. Exercise the split with scripts off, offline and under the production base. Recheck both archives, the revised site identity, local rollback and HOLD.
+
+## Phase 198 — One root book after the migration
+
+- [X] T906 Use the existing [mdBook workflow](../../../.github/workflows/book.yml) for checks and delivery. Isolate PR and manual runs from the deployment queue. Keep the registered editing checkout in verification mode even on a push.
+- [X] T907 Prepare a standalone root project with identical candidate sources, the active schemas, navigation and reader reference data. Verify that no study documents, private judgments or second manuscript are needed for the build.
+- [X] T908 Recompute the promoted manuscript, project inputs and site. Exercise changed sources, replaced HTML, a missing decision, check-only events, a held push and an approved fixture. Keep the real decision on HOLD.
+- [X] T909 Rehearse the promotion locally against the current public base and compare the files before and after the move. Document [the one-time switch, later updates and recovery](quickstart.md#public-mdbook). These tasks do not authorize or perform T258.
+
+## Phase 199 — Make the merged manuscript the working book
+
+- [X] T910 Move all 59 pairs, assets, theme, review material, scripts, schemas, book configuration and bookmark map to the repository root. Retire the separate candidate directory. Check the full set of 249 original source files and preserve the local comparison snapshot.
+- [X] T911 Point original-edition evidence, archive tests, trial preparation and comparisons to `old/m1/`. Keep the first public website in `old/published/`. Preserve the study instruments, score key, manifests and public recovery instructions.
+- [X] T912 Run the root mdBook build, metadata correction, validator, test suites and mobile, desktop and offline reading checks. Compare every generated reader file against the candidate before promotion.
+- [X] T913 Exercise the existing Pages workflow locally on a clean public checkout. Compare the current online files with the rollback copy and check the local reading ZIP. See the [verification record](quickstart.md#root-promotion). The production switch remains tracked separately by T258.

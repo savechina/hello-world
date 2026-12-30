@@ -27,7 +27,7 @@
     },
     "path": {
       "type": "string",
-      "enum": ["philosophy", "society", "life", "common-sense", "nature", "math"],
+      "enum": ["philosophy", "society", "life", "craft", "nature", "math"],
       "description": "Knowledge path id; must match the directory name."
     },
     "lang": {

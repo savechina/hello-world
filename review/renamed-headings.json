@@ -1,0 +1,140 @@
+{
+  "zh/independent_capability.md": [
+    [
+      "路径实践项目简报实践",
+      "#### 路径实践项目简报：创造",
+      "路径实践项目简报创造"
+    ]
+  ],
+  "zh/learning_path.md": [
+    [
+      "实践",
+      "## 创造",
+      "创造"
+    ]
+  ],
+  "zh/math/03-exponential-growth.md": [
+    [
+      "复利属于一切会累积的事",
+      "### 新增的钱也会产生利息吗？",
+      "新增的钱也会产生利息吗"
+    ]
+  ],
+  "zh/math/13-calculus-accumulation.md": [
+    [
+      "曲边图形的面积要用窄条逼近",
+      "### 两排矩形怎样夹住真实水量？",
+      "两排矩形怎样夹住真实水量"
+    ]
+  ],
+  "zh/society/frontier.md": [
+    [
+      "问题一数字货币会取代传统货币吗",
+      "### 用手机付款，现金就要消失了吗？",
+      "用手机付款现金就要消失了吗"
+    ],
+    [
+      "问题二信息时代民主制度还能有效运转吗",
+      "### 更正传得快，投票判断就会更准吗？",
+      "更正传得快投票判断就会更准吗"
+    ],
+    [
+      "问题三不平等是制度的结果还是自然的产物",
+      "### 一座城市变富，居民的收入差距会缩小吗？",
+      "一座城市变富居民的收入差距会缩小吗"
+    ]
+  ],
+  "en/independent_capability.md": [
+    [
+      "path-practice-project-brief-practice",
+      "#### Path Practice Project Brief: Craft",
+      "path-practice-project-brief-craft"
+    ]
+  ],
+  "en/learning_path.md": [
+    [
+      "practice",
+      "## Craft",
+      "craft"
+    ]
+  ],
+  "en/math/03-exponential-growth.md": [
+    [
+      "exponential-growth-overtakes-linear-growth-once-the-gap-turns",
+      "### When does doubling take the lead?",
+      "when-does-doubling-take-the-lead"
+    ],
+    [
+      "compound-interest-belongs-to-everything-that-accumulates",
+      "### Does the interest earn interest too?",
+      "does-the-interest-earn-interest-too"
+    ]
+  ],
+  "en/math/13-calculus-accumulation.md": [
+    [
+      "a-curved-shapes-area-must-be-approached-with-narrow-strips",
+      "### How do two sets of rectangles bound the volume?",
+      "how-do-two-sets-of-rectangles-bound-the-volume"
+    ]
+  ],
+  "en/society/frontier.md": [
+    [
+      "question-1-will-digital-currency-replace-traditional-money",
+      "### Does paying by phone mean cash is disappearing?",
+      "does-paying-by-phone-mean-cash-is-disappearing"
+    ],
+    [
+      "question-2-can-democratic-institutions-still-function-effectively-in-the-information-age",
+      "### Do faster corrections help voters judge claims?",
+      "do-faster-corrections-help-voters-judge-claims"
+    ],
+    [
+      "question-3-is-inequality-a-result-of-institutions-or-a-natural-product",
+      "### If a city grows richer, do incomes become more equal?",
+      "if-a-city-grows-richer-do-incomes-become-more-equal"
+    ]
+  ],
+  "zh/math/05-similar-triangles.md": [
+    [
+      "黄金分割把一条线段分成最匀称的比例",
+      "### 黄金分割中谁除以谁",
+      "黄金分割中谁除以谁"
+    ]
+  ],
+  "en/math/06-pythagorean-theorem.md": [
+    [
+      "pythagorean-triples-lead-to-irrational-lengths-on-the-number-line",
+      "### Which triangles have integer side lengths?",
+      "which-triangles-have-integer-side-lengths"
+    ]
+  ],
+  "en/math/08-rotation-projection.md": [
+    [
+      "a-circles-rotational-symmetry-is-unmatched-among-shapes",
+      "### Which turns preserve a regular polygon?",
+      "which-turns-preserve-a-regular-polygon"
+    ],
+    [
+      "parallel-projection-preserves-proportions-while-central-projection-does-not",
+      "### When can you reuse a shadow ratio?",
+      "when-can-you-reuse-a-shadow-ratio"
+    ]
+  ],
+  "zh/math/11-functions-modeling.md": [
+    [
+      "一个模型就是一条简化后的关系",
+      "### 车费模型省略了哪些因素",
+      "车费模型省略了哪些因素"
+    ],
+    [
+      "地图不是领土",
+      "### 地图不是疆域",
+      "地图不是疆域"
+    ],
+    [
+      "反比例描述两个量乘积不变时的此消彼长",
+      "### 反比例函数保持什么不变",
+      "反比例函数保持什么不变"
+    ]
+  ]
+}

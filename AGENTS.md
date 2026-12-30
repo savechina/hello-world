@@ -1,8 +1,8 @@
 # hello-world Development Guidelines
 
-**synced-to-spec: 2026-12-26**
+**synced-to-spec: 2026-12-30**
 
-Auto-generated from all feature plans. Last updated: 2026-12-26 (spec/Phase 30 sync Session 2026-12-26; base T217 + Phase 30 T264–T269; per FR-037(d))
+Last synchronized with the feature specification on 2026-12-30, Phases 191–199, FR-037(d).
 
 ## Reading Chain (entry → authority)
 
@@ -21,6 +21,8 @@ All content MUST follow `.specify/memory/constitution.md` (v1.1.1) — its eight
 - **VIII Reconstruction Pedagogy (重建式发现)**: quantitative/logical/formal content is taught by guided reconstruction — the reader discovers the pattern from a concrete scene before any formula or term is named (stop-and-think → insight naming 你刚才发现了什么 → formula as "what you just found" + anchor line → thinking-moves footer).
 - **III Plain Language**: write for comprehension, not for impressing — connected explanatory paragraphs (2–5 sentences each), terms defined in-line on first use, concrete examples before abstractions, NO rigid sentence-length cap, and never performative intimacy or empty aphorisms.
 - **VI Reader Enjoyment**: reading must be pleasant, not painful — smooth transitions, varied rhythm, breathing room, no walls of text; if the reader quits, nothing was taught.
+
+For every teaching chapter, separate the guided replay from a changed case readers can solve without seeing the method. Check the key, a likely error and a retry in both languages (FR-016(d), SC-019).
 
 The remaining principles plus Content Standards, Writing Workflow, and Governance sections live in the constitution itself; it supersedes all other writing practices for this project.
 
@@ -46,40 +48,43 @@ Use the book's business language for layering; OS words are annotations only (th
 ## Project Structure
 
 ```text
-src/                     # mdBook content: SUMMARY.md (bilingual H1 Part Titles), README.md, zh/ and en/ six paths, support pages, images/, assets/css/fonts/, assets/js/mermaid.min.js
-assets/                  # css/reader-theme.css + lang-switch.css + KaTeX CSS; js/language-nav-core.js + lang-switch.js + mermaid-init.js (lazy loader)
-theme/                   # head.hbs SEO metadata; pagetoc.css + pagetoc.js (right-side page TOC >=1440px)
-scripts/                 # validate_book.py (full-book validator), mdbook_frontmatter.py, mathpunc_compat.py, fix_book_urls.py
-tests/                   # Python validation and reading-material tests (91 tests) + language-nav Node tests (tests/test_language_nav.mjs, 12 tests)
-docs/style-guide.md      # derived contributor style handbook (T216, created in parallel; per FR-037(b))
-docs/specs/001-general-knowledge/   # spec (sole authority), plan, research, data-model, contracts, quickstart, tasks
-docs/designs/            # approved design doc
-.agents/skills/          # Spec Kit Agent Skills: speckit-{analyze,checklist,clarify,constitution,converge,implement,plan,specify,tasks}/SKILL.md
-.specify/                # Spec Kit 1.5.2.dev0 project config: constitution (memory/constitution.md), templates, scripts, feature.json
+src/                     # One editable book, 59 chapter pairs, 12 graphs and 12 frontiers
+book.toml, assets/, theme/  # Active mdBook configuration, language menu, search and reading tools
+scripts/                 # Book checks, migration comparisons, local harness and release tools
+tests/                   # Integration tests and M1 validator fixtures
+review/, REVIEW.md       # Editorial evidence and practice materials, local only
+legacy.json              # Bookmarks for moved or renamed pages
+old/published/           # Recovery copy of the previous 14-chapter Chinese mathematics site
+old/m1/                  # Frozen registered 108 chapters, independent of src/
+book/                    # Generated reader website
+build/, output/          # Local review pages, worklists and print material
+docs/specs/001-general-knowledge/   # Feature authority, contracts, evidence and release decision
+.github/workflows/book.yml  # Single mdBook build and GitHub Pages workflow
 ```
 
-**Shipped state (2026-12-26)**: six knowledge paths (`math`, `philosophy`, `society`, `life`, `common-sense`, `nature`) in both `zh` and `en`; 108 chapters (math 14 per language, non-math 8 per language); 12 `graph.json` files; 12 `frontier.md` pages; nine supporting pages per language (`introduction`, `learning_path`, `world_logic`, `independent_capability`, `mental_models`, `values`, `about-hello`, `faq`, `glossary`); 10 static SVG charts; language menu + dynamic active-language TOC replacement (only the active language's TOC is in the DOM, with equivalent-page switching and nearest-path/home fallback) — multilingual navigation (Phases 18–19, T197–T210) is complete, and the world-logic / independent-capability kernel layer (Phase 25, T241–T248) plus path-end practice project blocks (Phase 30, T265) are shipped. The former Chinese math slice is the first vertical slice and is superseded by the full book.
+Edit the 118-chapter bilingual Craft edition in [src/](src/). Work on a branch in this layout. The former candidate directory was retired. Use [the archives](old/README.md) for comparisons and recovery. Neither M1 nor the previously hosted book may be revised to match current output.
 
-**Open work**: `tasks.md` Phases 33–34 are complete. Exclude the 19 held pairs in research Decision 34D. T219 is the user-controlled commit, followed by the single-path SC-030 pilot (T252–T254) and, on PASS, migration (T255–T258 and T285–T302). Keep 实践 / Practice and `common-sense` until the pilot passes. The target uses 创造 / Craft and `craft`. Life owns the psychology sequence. Follow FR-038/039, Decision 34 and the active dependencies at the end of tasks.md.
+Use the [three manuscript comparison](review/reading/README.md), [six domain comparisons](review/domains.md) and [review workflow](review/workflow.md) under FR-041–043. T253–254 need paired M1 observations. T346, T350, T354, T358 and T371 require independent review. Keep study instruments, scoring and records local. Follow [the publication record](docs/specs/001-general-knowledge/quickstart.md#edition-decision) and [public handoff](docs/specs/001-general-knowledge/quickstart.md#public-mdbook). Public sources contain only reader reference fields. PRs and manual actions only verify.
 
 ## Commands
 
+Stop live `mdbook serve` watchers before rebuilding. They can overwrite the production base and URL corrections. Use the root working directory.
+
 ```bash
-# Canonical pipeline — MANDATORY after any content edit:
-#   1. Stop every live `mdbook serve` watcher FIRST. A running watcher rebuilds
-#      book/ with a wrong site-url (404 base + canonical .md signature) and
-#      corrupts the output (observed twice, 2026-12-25).
-#   2. Run python3 scripts/sync_reading_times.py after chapter prose edits.
-#   3. Always finish with this sequence:
-#        mdbook build → python3 scripts/fix_book_urls.py → python3 scripts/validate_book.py
-mdbook build                             # build static HTML into book/
-python3 scripts/fix_book_urls.py         # rewrite canonical/OG .md URLs and per-language metadata
-python3 scripts/validate_book.py         # full-book content + graph + frontier + frontmatter + parity + readability + built-HTML validation
-mdbook serve                             # local preview ONLY (does NOT run fix_book_urls.py; stop it before content edits — see warning above)
-mdbook-mermaid install .                 # copy Mermaid JS locally (offline)
-python3 -m unittest discover -s tests -v # Python validation and reading-material tests (91 tests)
-node --test tests/test_language_nav.mjs  # language detection / route resolution / TOC replacement model (12 tests, no npm deps)
-python3 -m pip install --user pyyaml jsonschema   # validation dependencies
+python3 scripts/sync_reading_times.py  # after chapter edits
+mdbook build
+python3 scripts/fix_book_urls.py
+python3 scripts/validate_book.py
+python3 scripts/harness.py             # local evidence checks, 511 tests, build and routes
+python3 -m unittest discover -s tests  # archive, pilot and project tests
+node --test tests/test_language_nav.mjs
+node scripts/test_reader.cjs           # browser checks with Playwright and Chromium
+python3 scripts/audit_baseline.py      # archived M1, 54 pairs
+python3 scripts/audit_baseline.py --target  # root edition, 59 pairs
+python3 scripts/editions.py verify
+python3 scripts/editions.py rehearse
+python3 scripts/editions.py publication
+python3 -m http.server 3000 --bind 127.0.0.1 --directory book
 ```
 
 ## Code Style
@@ -87,7 +92,7 @@ python3 -m pip install --user pyyaml jsonschema   # validation dependencies
 Markdown (CommonMark + mdBook extensions), YAML frontmatter, JSON knowledge graphs, TOML config, Python 3.11+ validation tooling. The style canon is FR-037: normative source is this repo's spec (FR-016/FR-024/SC-019 + reference models), delivered to contributors through `docs/style-guide.md` (derived handbook; where it and the spec disagree, the spec wins). Operational detail — chapter templates, frontmatter fields, natural plain-language prose/voice rules, reconstruction markers, graph/frontier requirements, supporting-page contract — is in `docs/specs/001-general-knowledge/contracts/authoring-contract.md`. The old Chinese ≤20-character sentence cap is retired; write connected explanatory paragraphs, avoid staccato fragments, performative intimacy, and empty slogans. Reader-facing pages must not include curriculum/textbook/alignment references.
 
 ## Recent Changes
-- 2026-12-26 review: synchronized the design and six-path contracts, corrected bilingual examples across nine chapter pairs, and separated SC-008 estimates from SC-030 observations. Current suites include 91 Python and 12 Node tests.
+- 2026-12-26 review: synchronized the design and six-path contracts, corrected bilingual examples across nine chapter pairs, and separated SC-008 estimates from SC-030 observations. At that revision the suites included 91 Python and 12 Node tests.
 - Phase 32 Phase-26 review remediation (2026-12-26): T275 reconciled stale counters/labels (81 Python + 12 Node at Phase 32; historical baselines labeled); T276 added the third required `world_logic.md` H3 to contract v2.10; T277 fixed attribution/off-by-one/source defects (Reynolds/Potts/Bialek, van Leeuwen/Sun scaling, FCIC 2011, math/03 idealization); T278 removed unsupported evidence boilerplate and Taleb-on-Graunt overclaim; T279 fixed model-tag/boundary integrity (life/02, society/03, common-sense/07); T280 added 初三 term glosses and walkthroughs; T281 completed decision/reconstruction loops; T282 cleaned duplicate prompts, units, overloaded paragraphs, and projection wording.
 - Phase 31 Hamming methodology intake (2026-12-26): T270 named representation shifts in math/04, math/08, nature/04, nature/05 + one linked kernel-check item (34 total; 7 misjudgments); T271 added prepared-mind/failure narratives in six chapter pairs + world_logic threads; T272 added three retrieval hooks to all six stage self-tests and learning_path checkpoints; T273 extended independent_capability with worth-solving, model/simulation validity + internal redundancy, and measurement caution; T274 reviewed Decision 33 dispositions and added the label rules to contract §8.5/style-guide §7.2.
 - Phase 30 Convergence (2026-12-26): T264 recorded the SC-008 one-time tiered reading-time re-baseline (non-math ≤12 min, math ≤20 min; 108 measured-reading-time advisories retired); T265 added compact `路径实践项目` / `Path Practice Project` blocks to all 12 path-end review chapters and project checklists to `learning_path.md`; T266 recorded the canonical Content Ownership Map + SC-029 PASS verdict (research Decision 33); T267 added the gated path-project heading check (+3 tests); T268 extended `about-hello.md` zh/en with the four-level progression and six-path/nine-support-page framing; T269 reconciled stale status labels. Verification: validator `OK — 0 errors, 0 warnings (advisory)`, 81 Python + 12 Node tests green.
@@ -97,9 +102,11 @@ Markdown (CommonMark + mdBook extensions), YAML frontmatter, JSON knowledge grap
 - Three clarify rounds (2026-12-25): **writing style / pyramid** — pyramid × reconstruction unified chapter structure (SCQA opening, two sanctioned section shapes, claim headings, Feynman plain-voice restatement of every taught term); **derivation chain / zero-skip** — FR-016 zero-skipped-step rule (numeric-first worked chains before symbolic form, named algebra moves, chain re-walk self-checks; math chapters every display formula, non-math core formulas only, expertise-reversal relaxation for review chapters); **style canon FR-037** — spec as sole authority plus derived `docs/style-guide.md` handbook with `synced-to-spec:` stamps, and FR-037(d) mandating this document's constitution reference and reading chain.
 - tasks.md regenerated (2026-12-25): Phases 20–29 (T211–T263) opened as the consolidated review queue (CEO/Eng/Devex/slop/style/derivation rounds) with the D11 implement order; Phases 1–19 (T001–T210) remain complete.
 - Multilingual navigation (2026-12-20): shipped language menu (`assets/js/lang-switch.js` + `assets/js/language-nav-core.js`), dynamic active-language TOC replacement compatible with mdBook 0.5 (`#mdbook-sidebar` / `mdbook-sidebar-scrollbox`), exact → nearest-path → home fallback, root-page language selection, and `tests/test_language_nav.mjs` (12 Node tests); validator now checks language-nav assets and built homes (44 Python tests). Phases 18–19 (T197–T210) complete.
-- Full-book completion (2026-12-20): shipped 108 chapters across six paths in Chinese and English, 12 graphs, 12 frontiers, seven support pages per language, bilingual SUMMARY/lang-switch/per-language metadata, full-book validator + 41 tests, clean build/validate (0 warnings), readability metrics (Chinese FR-024: mean 27.8 chars, <=12 16.9%, >60 4.7%; English FK: 54/54 chapters pass <=12, mean 8.5).
+- Full-book completion (2026-12-20): prepared 108 chapters locally across six paths in Chinese and English, 12 graphs, 12 frontiers, seven support pages per language, bilingual SUMMARY/lang-switch/per-language metadata, full-book validator + 41 tests, clean build/validate (0 warnings), readability metrics (Chinese FR-024: mean 27.8 chars, <=12 16.9%, >60 4.7%; English FK: 54/54 chapters pass <=12, mean 8.5).
 - T151 locked five-path outlines in `research.md` Decision 19 and `plan.md`; Phases 13–17 (T140–T196) complete.
 - Earlier: Chinese math vertical slice expanded to 14 chapters, 10 SVGs, 41 nodes / 49 edges, 32 tests; spec-kit migrated to `.agents/skills`; `TODOS.md` retired and migrated into `tasks.md` Phases 13–17.
 
 <!-- MANUAL ADDITIONS START -->
+
+**Edition scope (T490, Phase 199).** Use the root `src/` for all book edits. The registered edition is frozen under `old/m1/`. Use the pinned inventory for [comparisons](review/math-context.md). No trial instruments or private reviewer judgments may enter the website or public Git history.
 <!-- MANUAL ADDITIONS END -->

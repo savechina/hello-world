@@ -5,8 +5,8 @@ lang: en
 difficulty: intermediate
 order: 3
 prerequisites:
-  - 02-statistics-judgment.md
-estimated_read_minutes: 10
+  - "02-statistics-judgment.md"
+estimated_read_minutes: 16
 concepts:
   - exponential-growth
 assessment_points:
@@ -19,59 +19,78 @@ values:
 self_check: true
 misconceptions:
   - "Growth is the same every day, so the total rises in a straight line"
-  - "Compound interest only applies to money"
+  - "Any accumulation counts as compounding"
 sources:
-  - "OECD, Understanding Financial Accounts (2017), chapter on compound growth"
+  - "Chelsea Green, Thinking in Systems. https://www.chelseagreen.com/product/thinking-in-systems/"
+  - "Donella Meadows, Leverage Points, positive feedback loops. https://donellameadows.org/wp-content/userfiles/Leverage_Points.pdf"
+  - "Wagenaar and Timmers (1979), The pond-and-duckweed problem, pp. 241–244. https://pure.tue.nl/ws/files/4404317/734532.pdf"
+  - "Club of Rome, A short history of a ground-breaking publication, The Limits to Growth. https://www.clubofrome.org/wp-content/uploads/2022/02/CoR-LtG-ShortHistory.pdf"
+  - "Dangol et al., Measurement of Height of Mt. Sagarmatha, Nepalese Journal on Geoinformatics. https://giwmscdntwo.gov.np/media/pdf_upload/sd%20journal%202078_yvrpebb.pdf"
+  - "OpenStax, College Algebra 2e, §6.1, Applying the Compound-Interest Formula. https://openstax.org/books/college-algebra-2e/pages/6-1-exponential-functions"
   - "Meadows, Thinking in Systems (2008)"
+  - "Malthus, An Essay on the Principle of Population (1798), ch. I. https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/311/Malthus_0195_EBk_v6.0.pdf"
+  - "Bacaër, Verhulst et l’équation logistique (1838). https://ummisco.pages.ird.fr/france/bacaer/Verhulst_fr.pdf"
 ---
 
 # Exponential Growth: Why Intuition Underestimates Change
 
 ## Who This Is For
 
-You have probably heard the phrase "interest on interest." It shows up most often with money, but anything that accumulates by a fixed proportion — populations, water plants, information — follows the same path. This chapter lets you discover for yourself how exponential growth behaves: it stays quiet at first, almost easy to ignore, then explodes past anything you imagined. No formulas needed ahead of time. If you can multiply, you can read the whole chapter.
+A plant in a pot of water grew one new leaf yesterday and two today. Will it grow three or four tomorrow? Make a guess and write down the rule behind each prediction.
 
 ## What You Will Learn
 
-By the end of this chapter, you will be able to distinguish linear from exponential growth, use $y=a(1+r)^t$ to compare future amounts, and spot compound growth outside money.
+You can propose a growth rule from three consecutive numbers and test it against a fourth. By the end of the chapter, try these three tasks.
 
-- Tell linear growth from exponential growth and recognize when each pattern appears.
-- Use the growth formula $y=a(1+r)^t$ to compare a compounding path with a linear one.
-- Explain why anything that feeds on its own accumulated amount, not money alone, follows compound growth.
+- Find the first day two rules predict different values and design an observation that can tell them apart.
+- Rebuild a formula for growth by a fixed percentage from paper folds. Find out how long it takes a larger daily gain to close a gap in the totals.
+- Compare regular deposits with reinvested interest and identify when the balances first differ.
 
 ## Prerequisites
 
-Read the previous chapter, [Statistics: From Averages to Judgment](02-statistics-judgment.md). Knowing how to multiply is enough. You have seen powers of numbers in early math — $2^3=8$, $10^2=100$ — and this chapter is what happens when you keep multiplying many times. Estimated reading time: 10 minutes.
+Multiplication is enough to start. For a reminder of why daily observations matter, revisit [what averages hide](02-statistics-judgment.md). For $2×2×2=8$ we write $2^3=8$. Likewise, $10^2$ means $10×10$. Estimated reading time: 16 minutes.
 
 ## Opening
 
-Take an ordinary piece of paper. Fold it once and the thickness doubles. Fold it twice and it is four times the original. Fold it three times and it is eight times. Each fold doubles the thickness.
+Take a sheet of paper. Fold the whole stack in half each time. Count two, four and then eight layers. Assume the layers have equal thickness with no gaps or compression. Thickness then grows in step with the number of layers.
 
-> **Stop and Think**: How many folds until the paper reaches your knee? Answer from intuition before reading on.
+> **Stop and Think**: Start with paper 0.1 mm thick. Suppose each fold exactly doubles the thickness. How many folds would first reach 40 cm? Use one unit throughout.
 
-One possible answer is "dozens of times" — after all, your knee is over half a meter high and a sheet of paper is a fraction of a millimeter. It must take many folds.
+One centimeter is ten millimeters, so 40 cm is 400 mm. You need 400 ÷ 0.1 = 4,000 layers. Count the original sheet as fold zero and double at each step.
 
-In fact, a sheet of paper (about 0.1 mm thick) folded 7 or 8 times passes 1 cm. Fold it about 12 times and it passes 40 cm, close to your knee. This is an idealization of pure thickness doubling; real paper becomes too thick to fold after about 7–8 folds, so later figures extrapolate the same idealization.
+| Folds | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Layers | 1 | 2 | 4 | 8 | 16 | 32 | 64 |
 
-**What did you just discover?** Your intuition used addition to estimate a multiplication process. Each fold does not "add one sheet's thickness." It "doubles the thickness you already have."
+Keep going through 128, 256, 512, 1,024, 2,048 and 4,096 layers. Fold 11 gives only 2,048 layers. Fold 12 gives 4,096. Multiply by the thickness of one layer to get 4,096 × 0.1 = 409.6 mm.
 
-Not done yet. Here is an even more extreme one:
+**What did you just discover?** Each round doubles the layers already present. Twelve is the answer in the ideal model. The size of the sheet and the difficulty of bending it limit real folds.
 
-> **Stop and Think**: Guess again — how many folds until the paper reaches the top of Mount Everest (8848 meters)? Give a number from your gut.
+Try a new target. The height announced in 2020 for the snow summit of Everest was 8,848.86 meters. Guess how many ideal folds would take our stack past that height. Write the guess down.
 
-One possible answer is "at least 100 times" — Everest is so high and paper is so thin, it must take many folds.
+> **Stop and Think**: The target is 8,848.86 meters. After 26 folds there are 67,108,864 layers. How many more doublings do you need?
 
-In fact, 27 folds are enough. 0.1 mm times $2^{27}$ is about 13,421 meters, already past Everest.
+One layer measures 0.1 mm or 0.0001 meter. Fold 26 gives 67,108,864 × 0.0001 = 6,710.8864 meters. Double that to get 13,421.7728 meters.
 
-**What did you just discover?** The late stage of multiplication growth far exceeds intuition. Your intuition is used to the rhythm of "add the same amount each day" — linear growth. When it meets "multiply by the same amount each day" — exponential growth — it badly underestimates the late explosion.
+**What did you just discover?** Fold 26 falls short by over two thousand meters. Fold 27 passes the target. Since the stack keeps growing, check both neighboring rounds to identify the first crossing.
 
-> Recall: The last chapter said the average can hide differences. This time, intuition hides time.
+> Recall the two classes. Write down two sets of scores with the same mean and different minima. How many rules could fit the first two daily counts of new leaves, 1 and 2?
 
 ## Historical Context
 
-The debate over runaway growth began with a warning that population could outrun food. In 1798, Malthus wrote *An Essay on the Principle of Population*, worried that population would grow by geometric ratio — each generation a fixed proportion larger than the last — while food supply could only grow by arithmetic ratio. In 1838, Verhulst supplied the missing half: when resources are limited, growth slows as it approaches the ceiling. This is logistic growth. In 1972, *The Limits to Growth* used computer simulation to bring similar growth debates to the whole planet. In 2008, Meadows explained in *Thinking in Systems* how accumulation amplifies small changes into large results.
+In Chapter 1 of his 1798 essay, Malthus compared two patterns. His hypothesis was that an unchecked population would grow by a fixed proportion while the means of subsistence would grow by a fixed amount. He treated limited food as a check on population growth. Drop the word “unchecked” and a conditional argument starts to sound like a forecast.
 
-Malthus already had the tools of arithmetic and geometric ratio, and population-versus-food data for England, before he wrote the population question as a race between two ratios. But he saw only the geometric side, treating growth as pure exponential with no ceiling, and so underestimated resource limits — that oversimplified forecast was corrected in 1838 by Verhulst's logistic curve, which added a carrying capacity. The Limits to Growth in 1972 scaled the same question up to the whole planet, but many of its specific predictions were criticized for oversimplified assumptions; it is a contested model, not a proven prophecy.
+How could a limit enter the calculation? In an equation Verhulst proposed in 1838, the growth rate per person falls as population rises. As a population approaches the limit from below, growth slows toward zero. This is called logistic growth.
+
+Try an invented rule. At 100 residents the town is gaining 10 people per hundred per year. For each extra hundred residents, take two off that rate per hundred. Is the town growing more slowly at 200? At what size would the rate be zero?
+
+<details><summary>Go from the rate per hundred to the whole town</summary>
+
+At 200, each hundred gains only eight a year, but the town gains 2 × 8 = 16, faster than ten. Five steps of two take ten down to zero, at 100 + 5 × 100 = 600 residents. These are rates at particular moments. They change as the population changes.
+
+</details>
+
+In 1972, *The Limits to Growth* used computer simulations to explore interactions between population, resources and other factors. Changing assumptions produced different scenarios. When reading a simulation, ask which quantities stay fixed and which can change.
 
 ```mermaid
 timeline
@@ -82,15 +101,17 @@ timeline
     2008 : Meadows, Thinking in Systems
 ```
 
-The questions this history left behind are what we now work through.
+For the plant in our pot, are we tracking the number of new leaves each day or all the leaves already there? Settle what to count before trying to distinguish growth rules.
 
 ## Core Concepts
 
 ### Linear Growth Adds the Same Amount Each Period
 
-Adding the same amount each day is linear growth. You save 10 dollars today, 10 more tomorrow, and on day $t$ the total is the starting amount plus $10t$. Drawn on a graph, this is a straight line. The straight line is what we deal with most growing up, and intuition favors it for that reason.
+Start with 100 dollars and deposit 10 each day without interest. Over three days you see 110, 120 and 130. Subtract 120 from 130 and 110 from 120. Each difference is 10. By day t you have made t deposits, so the balance is $100+10t$. Adding a fixed amount each day gives a straight line on a graph. This is linear growth.
 
-Addition is the rhythm we know best, but paper folding and water plants do not follow the path of addition.
+Return to the daily count of new leaves. Adding one gives 1, 2, 3. Doubling gives 1, 2, 4. Both rules fit the first two observations. If day three brings four new leaves, that rules out the first pattern. Yet another rule fits 1, 2, 4. Increase the daily count by one, then two, then three. When would that rule and doubling disagree?
+
+On day four the new rule predicts 4 + 3 = 7 leaves. Doubling predicts 4 × 2 = 8. Two predictions tell you what to count tomorrow.
 
 ### Exponential Growth Multiplies by the Same Factor Each Period
 
@@ -98,7 +119,7 @@ Exponential growth repeats the same multiplication each period, exactly as paper
 
 Fold 0: thickness is $a$. Fold 1: thickness becomes $a \times 2$. Fold 2: $a \times 2 \times 2 = a \times 2^2$. Fold 3: $a \times 2^3$. ... Fold $t$: thickness is $a \times 2^t$.
 
-More generally, if each period grows by a proportion $r$ instead of doubling, the amount at period $t$ is:
+Start at 100 and grow by 10% each period. The first step gives 100 + 100 × 0.1 = 100 × 1.1 = 110. The next gives 110 × 1.1 = 121. Factoring out the starting amount leaves one plus the growth rate. Replace 0.1 with a fixed rate $r$. Start at $a$ and multiply by $1+r$ for each of $t$ periods.
 
 $$y=a(1+r)^t$$
 
@@ -106,13 +127,57 @@ Here $a$ is the starting amount, $r$ is the growth rate per period, and $t$ is t
 
 If you forget this formula, walk back through the paper folding and rebuild it: each time double the current thickness, and doubling $t$ times means multiplying by $2^t$.
 
-As long as the growth rate stays fixed, exponential growth will eventually overtake any straight line — this is an established fact. The OECD uses it in *Understanding Financial Accounts* to explain many long-run economic data series.
+Suppose a rival adds 12 a day. You start at 100 and grow by 10% daily. On which day do you first gain more than your rival? Are you ahead by then if you both started at 100? Keep going to find your first day ahead in total.
 
-Now let us look at the numbers side by side to see how the gap opens.
+<details><summary>Check the daily gains</summary>
 
-### Exponential Growth Overtakes Linear Growth Once the Gap Turns
+Your first three gains are 10, 11 and 12.1. On day three you have 121 + 12.1 = 133.1. Your rival has 100 + 3 × 12 = 136. You gained 0.1 more that day but still trail by 2.9.
 
-A small exponential lead can stay invisible for days and then overtake a steady linear gain all at once. You might think adding a fixed 100 each day cannot be caught by something that started doubling. The first few days it is not caught. Let both kinds of growth start from the same point of 1. Linear adds 100 each day: $y=1+100t$. Exponential doubles each day: $y=2^t$.
+On day four, 133.1 × 1.1 = 146.41 against 148. On day five, 146.41 × 1.1 = 161.051 against 160. On end-of-day totals, you first lead on day five.
+
+Why must your daily gain eventually beat any fixed number? The total multiplies by 1.1 each day. A tenth of that total, your next gain, also multiplies by 1.1. Since the gain starts at 10, it rises by at least 10 × 0.1 = 1 each day. Keep adding at least one and you will pass any fixed number.
+
+For any positive start and fixed positive rate, the first gain is positive. Each later gain exceeds the previous one by at least the first gain times the rate. That minimum increase is positive. Once your daily gain beats your rival’s, you close the gap by at least that first margin each day. Any finite lead will disappear given enough time and no cap.
+
+What if both players start at zero and you keep multiplying by 1.1? A tenth of zero is still zero. A rival gaining 12 daily will stay ahead. You can set the multiplier, but dividing the zero gain by the zero start gives no growth rate.
+
+</details>
+
+What if the rate is positive every day but can change? You start at 1 point. A rival starts at 2 and gains 1 a day. Keep fractional points without rounding. Can you invent a rule that leaves you behind forever? Write the first three scores and explain why it works every day after that.
+
+<details><summary>One hint if you need it</summary>
+
+If you gain the same number of points each day, is the percentage gain always the same?
+
+</details>
+
+<details><summary>Compare your rule with this one</summary>
+
+Add half a point a day. You have 1.5, 2, then 2.5. Your rival has 3, 4, then 5. The gap widens by half a point each day. Your rate changes from 0.5 ÷ 1 = 50% to 0.5 ÷ 1.5 = 1/3. It stays positive because half a point divided by any positive score is positive.
+
+</details>
+
+Start over. Your rival stays at 2. You start at 1 and gain points every day. Must you reach 2? Give a reason that still works after day three.
+
+<details><summary>Check a second rule</summary>
+
+Each day, close half the gap to 2. From 1 you reach 1.5, then 1.75, then 1.875. If any gap remained yesterday, you gain something today and half the gap still remains. The rate is 50% on day one and 0.25 ÷ 1.5 = 1/6 on day two.
+
+</details>
+
+Play once more. Your rival starts at 2 and adds 1 a day. You start at 1. Your daily rate can vary but never drops below 10%. Must you take the lead?
+
+<details><summary>Compare the scores day by day</summary>
+
+Start a third player at 1 point with a steady 10% rate. If you were at least level yesterday and your multiplier today is at least as large, you stay at least level. That player will pass the rival who adds 1 a day. By then, you will have passed that rival too.
+
+</details>
+
+### When does doubling take the lead?
+
+Both plans start at 1. A adds 100 each day. B doubles. Record the totals each evening. On what day does B first lead? Compare the daily gains, then check the gap in the totals.
+
+On day zero they tie at 1. On day one the totals are 101 and 2. After t days, A has $y=1+100t$ and B has $y=2^t$. Try it on paper until B pulls ahead. Then check the table.
 
 | Day $t$ | Linear (add 100/day) | Exponential (double/day) |
 | --- | --- | --- |
@@ -122,61 +187,105 @@ A small exponential lead can stay invisible for days and then overtake a steady 
 | 10 | 1001 | 1024 |
 | 20 | 2001 | 1048576 |
 
-For the first nine days, linear leads. On day 10, it is 1001 versus 1024, and exponential overtakes. By day 20, the gap is 2001 versus 1,048,576. That small early lag became a chasm.
+On day 10 the totals are 1001 and 1024. By day 20 they are 2001 and 1,048,576. The table skips several days. How can we tell whether day 10 was really the first time B led?
 
-Now look back at the paper folding: you guessed wrong both times because your intuition used a linear rhythm to estimate an exponential process. The first few folds look like nothing, but the late explosion is beyond imagination.
+On day nine B trails by 901−512 = 389. The next day B gains 512 while A adds 100. B closes the gap by 412 and takes a lead of 23.
 
-Now let us stretch from math to life: compound interest does not belong to money alone.
+B gains only 64 on day seven and 128 on day eight. So the gap widens for seven days and then starts to shrink. Since B still trails on day nine, it cannot have led earlier.
 
-### Compound Interest Belongs to Everything That Accumulates
+![From a start of one, adding 100 leads doubling by 901 to 512 on day nine, then trails 1001 to 1024 on day ten](../../images/exponential-growth.svg)
 
-[Compound interest](../mental_models.md#compounding-compounding-and-accumulation) means: the result of one period becomes the starting point of the next. Saving money is compound interest. Knowledge is too. Learn a bit today and new things come faster tomorrow. Any system where "the current amount determines how much is added" is experiencing compound interest. Reinforcing loops in a system amplify themselves and produce nonlinear results — this is a scientific theory, and Meadows treats it as one of the core concepts in *Thinking in Systems*.
+Read days t across and totals y up. Blue circles mark A and orange squares mark B. Both start at 1, which looks close to zero. Lines connect the daily readings. Use the dots to decide who leads. Change the scale if needed and extend the graph one more day. A adds 100. How much does B add?
 
-Water plants in a pond follow the same path. The area they cover doubles each day. On day 10 they cover half the pond. One more day and the whole pond is covered — from half to full in a single day. This is exactly where exponential growth fools people most.
+B ends day ten at 1,024 and doubles on day eleven, gaining 1,024 in a single day. Suppose a bank balance rises each day. Does that tell you which rule it follows?
+
+### Does the interest earn interest too?
+
+Consider two imaginary accounts. Start with 100 dollars and add 10 each period without interest. The balances are 110 and 120. Now start over and leave the money alone at 10% interest per period. Keep the interest in the account. The first balance is again 110. The next interest payment is 110 × 10% = 11, giving 121. That extra dollar comes from earning interest on interest. This is [compounding](../mental_models.md#compounding-compounding-and-accumulation). You cannot infer compounding from 110 and 121 alone. Deposits of 10 and then 11 without interest would give the same balances.
+
+Now try the target of 200 from the last chapter. After two periods the balances already differ, 120 and 121. Adding 10 each time takes ten periods to gain 100. Starting at 121, keep multiplying by 1.1 without rounding along the way. At the end of period seven the balance is about 194.87 and at the end of period eight about 214.36. It reaches or passes 200 two periods sooner.
+
+Suppose the area covered by pond plants doubles each day until the pond fills. Half on day 10 becomes full on day 11. With only the photo from day 10, daily doubling still needs checking. Which other day’s photo would help you check it?
+
+If you can get the photo from day nine, doubling predicts a quarter of the pond covered. A match tells you the rule fits that pair of days. Will the same rule hold through day eleven?
 
 ## Common Misconceptions
 
 **Misconception 1: Growth is the same every day, so the total rises in a straight line.**
 
-What goes wrong? It reads "the same percentage each day" as "the same amount each day." Why does it feel right? Addition is the first operation we learn, so we picture all growth as addition. The correct model is: the percentage acts on a larger and larger base. As the base grows, the same proportion brings a larger and larger increase.
+If “the same” means ten dollars a day, the graph is a line. If it means 10% a day, the first two gains are ten and eleven dollars. Drawing ten for day two leaves out the dollar earned on yesterday’s interest.
 
-**Misconception 2: Compound interest only applies to money.**
+<a id="pond-clock"></a>
 
-Treating money as the only stage for compound interest comes from money having the most visible numbers and the easiest calculations. But any self-accumulating system compounds: skills, reputation, rumor spreading — all follow the same rhythm. Their "interest rates" are harder to measure.
+Draw two ponds as 16 × 16 grids. Shade 47 squares in each to mark the duckweed. Has the same fraction of the time to fill the pond elapsed in both? Write a guess beside each picture. What other part of the record might help?
+
+<details><summary>Compare two ponds and check what you estimated</summary>
+
+In 1979 Wagenaar and Timmers simulated duckweed filling a pond on a screen. People watched squares appear. When the display stopped, they estimated what fraction of the filling time had passed.
+
+In Experiment 1 the authors compared two growth settings. Both stopped at a reported 47 squares, or 47 ÷ 256 ≈ 18.4% of the area. But 50% of the time had passed in one and about 67% in the other. The mean marks for elapsed time were 41% and 50% respectively. A snapshot leaves out the growth leading up to it.
+
+On average people underestimated growth in some conditions of Experiment 1 and overestimated it in another. Look back at your guess about the folds. Which way did your estimate miss, if at all?
+
+</details>
+
+**Misconception 2. Any accumulation counts as compounding.**
+
+Ten pages a day add up to fifty pages in five days. Yesterday’s pages do not produce new pages. To look for a reinforcing loop, as in Meadows’s *Thinking in Systems*, ask how earlier gains might help produce later ones. Learning new words might speed up reading. Time yourself on a fresh passage of similar difficulty and check how much you understood.
+
+We can build the same arithmetic outside a bank. You show a design to one person. Each round, everyone who has seen it shows it to one new person. Count the audience, leaving yourself out. If all the new people are distinct, the count goes from 1 to 2 to 4. If in round three everyone shows it to the same newcomer, the total goes from 4 to 5. Can you still count on doubling?
 
 ## Examples
 
-One dollar at a daily rate of 1%. After 365 days, it becomes $1.01^{365}\approx 37.8$ dollars. If you add 1% linearly each day, after a year you have only $1+3.65=4.65$ dollars. The two differ by more than eight times. All the difference comes from growth acting on a larger and larger base. Source: OECD, *Understanding Financial Accounts* (2017), chapter on compound growth.
+Try a game that allows fractional points. Start with one point and add 1% of each day’s starting balance without rounding. After two days you have $1.01×1.01=1.0201$ points. After 365 days you have $1.01^{365}≈37.8$. Adding 1% of the original point each day gives a fixed increment of 0.01, so you finish with $1+365×0.01=1+3.65=4.65$ points.
 
-![Exponential growth versus linear growth](../../images/exponential-growth.svg)
-
-Figure: Starting from the same point, the exponential curve ends far above the straight line (illustrative data).
+Compare the scores at 30 days. Starting at 1 and multiplying by 1.01 thirty times gives about 1.348. Adding 0.01 each day gives 1.30. The difference is less than 0.05 points. By day 365 the first score is about 8.1 times the second.
 
 ## A Word from the Author
 
-The hardest part about exponential growth is that the early stage is too quiet — so quiet you think nothing is happening. Quiet at the start does not mean quiet later. By the time you see it with your own eyes, it is often too late. So things worth doing in the long run are worth starting early, because compound interest needs time. At the same time, keep a measure of doubt: in the real world, the growth rate does not stay fixed forever. Resources, competition, and surprises all push it down. Enter with patience, leave with doubt. That is using long-term thinking in the right way.
+I like to write the condition beside my prediction. “The pond will be full tomorrow if the covered area doubles again.” If I find only three quarters covered, I need to check the doubling assumption and whether I measured the same patch of water both days. Writing the prediction a day earlier gives me a chance to check the rule.
 
 ## Practical Takeaways
 
-When you see slogans like "improve 1% every day," do not get swept up right away. Work it out. Plug 30 days or 365 days into $y=a(1+r)^t$ and get a concrete number. Then compare it with the linear result of "add the same amount each day." Finally ask: can this $r$ really hold? Most slogans answer the first question but cannot answer the second. For a deeper look at how systems amplify small changes, see [Systems Beauty](../nature/01-systems-beauty.md). For a method of reviewing whether your own growth is on track, see [After Action Review](../life/04-after-action-review.md).
+Turn “improve 1% a day” into a record you could check. In the first box say what you count. Suppose you can copy 100 words correctly in ten minutes. At that rate of improvement, after 30 days you should manage about 135 in the same time. What if you add only one word a day? In 30 days check the record against both predictions, 135 and 130.
+
+Use the second box to describe a check. Pick fresh text with a similar share of unfamiliar words. Keep the time fixed and exclude errors. Leave the last box for the result. If speed rises along with mistakes, count again using the original standard. Before projecting a year ahead, ask how long speed and accuracy could keep up.
 
 ## Summary & Next Steps
 
-Linear growth adds a fixed amount each period, while exponential growth multiplies by a fixed factor, so exponential change hides its lead until the late explosion. Human intuition knows the additive rhythm best and therefore keeps underestimating the multiplicative one.
+To check for a fixed addition, compare consecutive differences. To check for a fixed multiplier, compare ratios of consecutive nonzero terms.
 
-Next, we learn a tool built to reverse-engineer exponential growth: when you already know how many times something has doubled, how do you work backward to find how many rounds it took?
+Divide the next term by the previous one. Try 3, 6, 0, 0. First you multiply by 2. What is zero divided by six? Skipping every pair containing zero would hide that twice six cannot be zero. When the previous term is zero, test by multiplication. Can any multiplier turn zero into 1?
+
+Next, work backward from a target. Given the start and the growth rate, how many rounds will it take to get there?
+
+## Cross-Path Connections
+
+Follow the interest back into the balance in [Systems and Feedback](../nature/01-systems-and-feedback.md). In [Financial Cycles](../society/08-financial-cycles.md), what happens if the rate changes? Take the copying card to [Motivation, Goals and Habits](../life/02-motivation-goals-and-habits.md) and [Learning from Experience](../life/04-learning-from-experience.md). Separate doing the exercise from doing it better.
 
 ## Reinvent It Yourself
 
 Close the book. Work out the answers on paper before looking at the reference points. No score. If you cannot answer, flip back and reread.
 
-1. Water plants cover half the pond on day 10. Work out the day the pond is full and explain why.
+1. On day 10 plants cover half a pond. Does that observation tell you when the pond will be covered? Predict a date under each of two possible growth rules.
 2. Use $y=a(1+r)^t$ to estimate: 1000 dollars growing at 10% per year for 10 years becomes about how much? Then point out how this differs from "add 100 dollars each year."
+
+**Try a new case** Team A starts with 12 badges and gains 6 per round. Team B starts with 2 and doubles each round. When does B first lead? Give your reasoning and mark how sure you are.
 
 <details><summary>Reference points</summary>
 
-- Question 1: Under doubling growth, one day after covering half fills the pond, so day 11.
+- Question 1: Start on day 10. If the covered area doubles daily, the pond fills on day 11. If plants cover an extra quarter of the pond each day, coverage reaches three quarters on day 11 and the whole pond on day 12.
 - Question 2: $1000\times1.1^{10}\approx2594$ dollars. The linear plan gives 2000 dollars. The difference comes from growth acting on a larger and larger base.
+
+**Check and retry** Count the start as round zero. A has 12, 18, 24, 30, 36, 42 and B has 2, 4, 8, 16, 32, 64. B first leads in round five. Check the initial count if you chose four. Try B starting at 3. It has 24 in round three and wins in round four with 48.
+
+</details>
+
+**Try again** Model each fold as doubling the number of layers in a stack of thin sheets. At eight layers remove four, then fold the rest twice. How many layers remain? What if you can only remove four at the end?
+
+<details><summary>Check the second attempt</summary>
+
+Eight drops to four, then doubles to eight and sixteen. The missing four would also have doubled twice. Subtracting four at the end would miss that effect. Wait until the end and 8 × 2 × 2 gives 32. Removing four then leaves 28 layers. To finish with sixteen you would have to remove sixteen at the end.
 
 </details>
 
@@ -184,7 +293,7 @@ Close the book. Work out the answers on paper before looking at the reference po
 
 **Thinking moves you practiced in this chapter**: Guess first, then verify + push to the extreme
 
-You guessed wrong twice on paper folding — to your knee, to Everest — because intuition used addition. Pushing "double every day" to the extreme of 27 folds is what finally exposed the power of multiplication growth.
+Replace doubling with adding one layer per round. When do the answers first differ?
 
 ---
 

@@ -2,9 +2,15 @@
 
 **Feature**: `001-general-knowledge` | **Date**: 2026-12-20
 
-**synced-to-spec: 2026-12-26**
+**synced-to-spec: 2026-12-30**
 
 For the target edition apply Decision 34 first. Decisions 19 and 33 document shipped material. Decision 22 supplies candidates subject to the corrections below.
+
+
+## Main workspace · 2026-12-30
+
+The 59-pair edition has moved to the main `src/` tree. Use `old/m1/` for the registered 54 pairs and `old/published/` for the earlier public site. Preserve the M1 instruments and scores. The workspace move changes no learner outcome or release decision. Earlier references to a separate candidate describe the migration workspace before 2026-12-30.
+
 
 ## Decision 1: Book engine — mdBook static HTML
 
@@ -353,7 +359,7 @@ Conditional additions: `## 阶段复习：…` inserted before `## 自己重新�
 |---|---|---|---|---|---|---|---|
 | 1 | `01-thinking-frameworks.md` 思维框架：先搭架子再找答案 | foundational | 框架、问题分解、假设；误区“想得多就是会思考” | 收拾一间乱房间：先分类还是先买收纳盒 | ch2 | `first-principles`, `map-is-not-territory` / `curiosity`, `rationality` | society/01, life/02 |
 | 2 | `02-seek-truth-from-facts.md` 实事求是：从事实出发 | foundational | 事实与观点、可检验陈述、确认偏误；误区“我看到的当然就是事实” | 两人争论“这家店好不好吃” | ch2 Mermaid timeline | `probabilistic-thinking`, `first-principles` / `integrity`, `rationality` | society/06, nature/05 |
-| 3 | `03-cognitive-biases.md` 认知偏见：大脑的省力捷径 | intermediate | 锚定、可得性、代表性；误区“知道偏见就不会再犯” | 先看标价再看折扣，判断贵不贵 | ch1 | `probabilistic-thinking`, `inversion` / `critical-thinking`, `prudence` | society/06, life/03 |
+| 3 | `03-cognitive-biases.md` 认知偏见：判断的捷径何时会出错 | intermediate | 锚定、可得性、代表性；误区“知道偏见就不会再犯” | 先看标价再看折扣，判断贵不贵 | ch1 | `probabilistic-thinking`, `inversion` / `critical-thinking`, `prudence` | society/06, math/02 |
 | 4 | `04-mindware.md` 心件：装在脑子里的工具 | intermediate | 心件、程序性知识、刻意练习；误区“懂了原理就自然会做” | 第一次学骑车：知道平衡不等于会骑 | ch1 | `first-principles`, `compounding` / `curiosity`, `long-termism` | life/04, common-sense/02 |
 | 5 | `05-stoicism-control.md` 斯多葛：分清可控与不可控 | intermediate | 控制二分、判断与情绪、逆境练习；误区“斯多葛就是忍着不说” | 堵车迟到：哪些事还能改变 | ch5 stage review | `inversion`, `first-principles` / `prudence`, `rationality` | life/07, common-sense/01 |
 | 6 | `06-multi-perspective-thinking.md` 多面共存思维：同时拿住几种视角 | advanced | 多视角、钢人论证、价值冲突；误区“换位思考就是放弃立场” | 一场家庭争论里每个人的理由 | ch1 | `inversion`, `map-is-not-territory` / `empathy`, `critical-thinking` | society/07, life/05 |
@@ -367,7 +373,7 @@ Conditional additions: `## 阶段复习：…` inserted before `## 自己重新�
 | 1 | `01-money-from-where.md` 货币从哪里来：从物物交换到信用 | foundational | 货币起源、信用、交易成本；误区“货币天然就是金银” | 校园小卖部：没有零钱怎么交易 | ch2 Mermaid timeline | `map-is-not-territory`, `first-principles` / `curiosity`, `rationality` | philosophy/02, nature/04 |
 | 2 | `02-debt-and-promises.md` 债务：把未来借到今天 | foundational | 债务、利息、承诺、违约；误区“借来的钱不是收入” | 同学借橡皮：什么时候该写借条 | ch1 | `compounding`, `probabilistic-thinking` / `integrity`, `prudence` | philosophy/05, life/01 |
 | 3 | `03-financial-cycles.md` 金融周期：繁荣为什么会转向收缩 | intermediate | 信贷周期、杠杆、预期、泡沫；误区“涨了就会一直涨” | 班级积分兑换：先宽松后收紧 | ch3 | `compounding`, `inversion` / `prudence`, `long-termism` | nature/06, philosophy/03 |
-| 4 | `04-double-entry-bookkeeping.md` 复式记账：让每一笔账都对得上 | intermediate | 资产=负债+权益、借贷、复式记账；误区“记账就是记流水” | 记一周零花钱：为什么总额对不上 | ch1 | `first-principles`, `map-is-not-territory` / `integrity`, `rationality` | life/04, common-sense/04 |
+| 4 | `04-double-entry-bookkeeping.md` 复式记账：账平了，还会漏记吗？ | intermediate | 资产=负债+权益、借贷、复式记账；误区“记账就是记流水” | 书摊进货：为什么借贷平衡仍可能漏记 | ch1 | `first-principles`, `map-is-not-territory` / `integrity`, `rationality` | life/04, common-sense/04 |
 | 5 | `05-information-diffusion-history.md` 信息传播史：从口传到网络 | intermediate | 口传、印刷、广播、互联网、算法分发；误区“信息越多越接近真相” | 一条消息在班级里传三遍 | ch5 stage review + Mermaid timeline | `scale-thinking`, `map-is-not-territory` / `curiosity`, `critical-thinking` | philosophy/07, nature/04 |
 | 6 | `06-information-literacy.md` 信息素养：在噪声中判断 | advanced | 来源、交叉验证、基础比率、 misinformation；误区“转发多就是真的” | 家族群里的一条“健康提醒” | ch1 | `probabilistic-thinking`, `inversion` / `critical-thinking`, `prudence` | philosophy/03, nature/07 |
 | 7 | `07-institutions-and-cooperation.md` 制度与协作：社会如何解决问题 | advanced | 制度、激励、公共品、信任、博弈；误区“靠道德就能解决所有协作问题” | 小组作业里谁都想搭便车 | ch1 | `first-principles`, `inversion` / `empathy`, `integrity` | philosophy/06, common-sense/04 |
@@ -393,7 +399,7 @@ Conditional additions: `## 阶段复习：…` inserted before `## 自己重新�
 | 1 | `01-balanced-life.md` 平衡生活：能量、节奏与取舍 | foundational | 能量管理、节奏、取舍、恢复；误区“平衡就是每件事都做一半” | 一天里学习、运动、休息怎么排 | ch2 | `marginal-thinking`, `map-is-not-territory` / `prudence`, `long-termism` | life/07, philosophy/05 |
 | 2 | `02-second-brain.md` 第二大脑：把记忆交给系统 | foundational | 外部记忆、收集-整理-表达、检索；误区“记在脑子里才叫记住” | 找一份上周存的资料却找不到 | ch1 | `map-is-not-territory`, `compounding` / `curiosity`, `rationality` | life/06, philosophy/04 |
 | 3 | `03-writing-to-think.md` 写作：把想法说清楚 | intermediate | 写作即思考、结构、例子、修改；误区“写不好是因为文笔差” | 向同学解释一个刚学会的概念 | ch1 | `first-principles`, `inversion` / `critical-thinking`, `integrity` | life/04, society/05 |
-| 4 | `04-collaboration.md` 协同办公：让协作可追踪 | intermediate | 分工、接口、记录、反馈；误区“开会就是协作” | 小组做海报：谁来改最后一版 | ch1 | `first-principles`, `map-is-not-territory` / `empathy`, `integrity` | society/07, life/05 |
+| 4 | `04-collaboration.md` 小组协作：让分工可追踪 | intermediate | 分工、接口、记录、反馈；误区“开会就是协作” | 小组做海报：谁来改最后一版 | ch1 | `first-principles`, `map-is-not-territory` / `empathy`, `integrity` | society/07, life/05 |
 | 5 | `05-authenticity.md` 真实性：做自己与值得信赖 | intermediate | 真实性、一致性、边界、信任；误区“真实就是想到什么说什么” | 朋友圈里该展示哪一个自己 | ch5 stage review | `inversion`, `map-is-not-territory` / `integrity`, `empathy` | philosophy/06, life/03 |
 | 6 | `06-tools-and-attention.md` 信息与工具：不被工具牵着走 | advanced | 注意力、默认设置、工具边界、数字环境；误区“工具越多效率越高” | 手机通知如何切走一下午 | ch1 | `marginal-thinking`, `inversion` / `prudence`, `critical-thinking` | society/06, nature/04 |
 | 7 | `07-life-systems.md` 生活系统：习惯、环境与选择 | advanced | 习惯回路、环境设计、反馈、复利；误区“改变靠意志力就行” | 把水杯放在桌上，多喝水 | ch1 | `compounding`, `first-principles` / `long-termism`, `rationality` | life/01, nature/01 |
@@ -521,7 +527,7 @@ The tables below are the authoritative value/model evaluation. `Bridge` means th
 | 1 | `01-problem-framing.md` 问题拆解：先把问题问对 / Problem Framing | Turn a vague worry into an answerable question; surface assumptions and decompose before answering | `problem-framing` (`first-principles`) | Normative problem-solving practice; not an empirical law. Limits: framing heuristics can oversimplify; alternative: answer-first with iterative revision | reshape old `01-thinking-frameworks`; stop treating “first principles” as automatic label |
 | 2 | `02-arguments-and-reasoning.md` 论证与推理 / Arguments and Reasoning | Evaluate everyday/public arguments: claim–reason–assumption, validity vs soundness, steelmanning, hidden assumptions | `argument-anatomy` (`steelmanning`) | Logic/argumentation consensus; formal-logic-only far transfer is weak (Nisbett 1987; Moore 2004; Monteiro 2019). Limits: generic “critical thinking” transfer is contested; teach situated examples | new + partial old `06-multi-perspective` and logic portions of old `07`; boundary with `math/09` |
 | 3 | `03-evidence-and-science.md` 证据与科学方法：我们怎样知道 / Evidence and Scientific Method | Judge evidence quality, causal vs correlational claims, replication, uncertainty; read “a study says” critically | `causal-inference` (`evidence-evaluation`, `probabilistic-thinking`) | Strong methodological consensus; evidence hierarchies are context-dependent. Limits: not a single recipe; alternative: testimony/consensus when direct evaluation is impractical | merge old `02-seek-truth-from-facts` + old `07-scientific-method-evidence` (evidence half); boundary with `nature/07` |
-| 4 | `04-cognitive-biases.md` 认知偏见：大脑的省力捷径 / Cognitive Biases | Recognize systematic intuitive shortcuts and when they fail; knowing biases does not immunize you | `heuristics-and-biases` (`probabilistic-thinking`, `inversion`) | Strong but replication-limited in places; heuristics are often ecologically rational (Gigerenzer 2010/2022). Limits: bias blind spot; avoid a pop list. Alternative: heuristics-first ecological rationality | keep old `03-cognitive-biases`; reframe from “bias list” to heuristics-and-biases |
+| 4 | `04-cognitive-biases.md` 认知偏见：判断的捷径何时会出错 / Cognitive Biases | Recognize systematic intuitive shortcuts and when they fail; knowing biases does not immunize you | `heuristics-and-biases` (`probabilistic-thinking`, `inversion`) | Strong but replication-limited in places; heuristics are often ecologically rational (Gigerenzer 2010/2022). Limits: bias blind spot; avoid a pop list. Alternative: heuristics-first ecological rationality | keep old `03-cognitive-biases`; reframe from “bias list” to heuristics-and-biases |
 | 5 | `05-knowledge-and-expertise.md` 知识、证词与专长 / Knowledge and Expertise | Decide when to trust testimony/experts, how to weigh disagreement, and calibrate confidence; **contains order-5 stage review + remediation** | `epistemic-calibration` (`testimony-and-expertise`, `map-is-not-territory`) | Philosophical/epistemic consensus; calibration training effects are modest. Limits: expertise is domain-specific; alternative: institutional verification | new; absorbs “mindware/procedural gap” material only where it serves calibration; stage review covers 1–5 |
 | 6 | `06-ethics-and-values.md` 伦理与价值冲突：怎样面对“应该” / Ethics and Value Pluralism | Reason about right/wrong and competing values; understand consequentialist, duty, virtue lenses; steelman moral disagreement | `value-pluralism` (`moral-frameworks`, `steelmanning`) | Normative/practical philosophy, not empirical law; disciplinary consensus on frameworks. Limits: frameworks are lenses, not algorithms; alternative: single-rule moralism | merge old `06-multi-perspective-thinking` with new ethics core; retire its standalone slot |
 | 7 | `07-decisions-under-uncertainty.md` 不确定性下的决策 / Decisions Under Uncertainty | Use expected value, base rates, risk, and reversibility to choose; distinguish normative decision theory from psychological bias | `expected-value-and-risk` (`decision-reversibility`, `probabilistic-thinking`) | Decision theory normative; descriptive biases well documented. Limits: EV ignores distribution/values; alternative: precautionary rule where catastrophic/irreversible; boundary with `life/07` | new; cross-link `society/01` opportunity cost and `life/07` personal strategy |
@@ -1211,7 +1217,7 @@ Material for the three intake channels recorded in Decision 31 (in-text anchor e
 - **Problem selection + craft notes (FR-033(a); editorial)** — worth-solving check (important, testable, durable) inside problem framing; research-craft habits (important problems, long horizon/compound gains, prepared mind, communication, open-door collaboration) recorded as editorial notes, never ambition preaching; "You get what you measure" keeps numeric gates paired with the four-layer acceptance chain (SC-030 unchanged).
 - **Not absorbed**: lecture-style looseness/repetition/length; graduate-level technical prerequisites (coding theory, digital filters, quantum mechanics as optional illustrations only); dated 1997 hardware/AI claims as fact (date/status labels required per FR-004); lone-genius/insider Bell Labs authority voice; fixed canon/booklists (further reading stays optional).
 
-**Downstream sync (same day)**: `spec.md` Updated 2026-12-26 (+ Session 2026-12-26 block; FR-016/021/029/032/033/035/037 + Key Entities + SC-027/029), contract v2.9 §8.5, `docs/style-guide.md` §7, quickstart §11 checklist, AGENTS.md Recent Changes, plan/data-model notes, all freshness stamps refreshed to `synced-to-spec: 2026-12-26`, tests freshness literals updated; tasks.md Phase 31 T270–T274 queued (open set: T219 + T249–T258 + T264–T269 + T270–T274).
+**Downstream sync (same day)**: `spec.md` Updated 2026-12-26 (+ Session 2026-12-26 block; FR-016/021/029/032/033/035/037 + Key Entities + SC-027/029), contract v2.9 §8.5, `docs/style-guide.md` §7, quickstart §11 checklist, AGENTS.md Recent Changes, plan/data-model notes, all freshness stamps refreshed to `synced-to-spec: 2026-12-30`, tests freshness literals updated; tasks.md Phase 31 T270–T274 queued (open set: T219 + T249–T258 + T264–T269 + T270–T274).
 
 
 ---
@@ -1404,7 +1410,7 @@ Preamble: per-row prerequisite cites the incoming `graph.json` edge; all five sh
 |---|---|---|---|---|---|---|---|
 | 01 | `01-thinking-frameworks.md` | 思维框架：先搭架子再找答案 / Thinking Frameworks: Build the Frame First | `framework-thinking` | none (entry) | first-principles, map-is-not-territory | Heuristic framing toolkit; planned reshape to `problem-framing` (22c #1) — decomposition ownership moves there | vocabulary/reference (reshape planned) |
 | 02 | `02-seek-truth-from-facts.md` | 实事求是：从事实出发 / Seek Truth from Facts: Start from Evidence | `fact-vs-opinion` | framework-thinking → fact-vs-opinion | probabilistic-thinking, first-principles | Fact-vs-checkable-claim distinction; full evidence theory planned → philosophy/03 (22c #3); shipped co-host of verification split | fundamental |
-| 03 | `03-cognitive-biases.md` | 认知偏见：大脑的省力捷径 / Cognitive Biases: The Brain's Energy-Saving Shortcuts | `cognitive-biases` | fact-vs-opinion → cognitive-biases | probabilistic-thinking, inversion | Bias catalog; planned reframe to `heuristics-and-biases` (22c #4); no second bias taxonomy anywhere | fundamental |
+| 03 | `03-cognitive-biases.md` | 认知偏见：判断的捷径何时会出错 / Cognitive Biases: When Shortcuts Fail | `cognitive-biases` | fact-vs-opinion → cognitive-biases | probabilistic-thinking, inversion | Bias catalog; planned reframe to `heuristics-and-biases` (22c #4); no second bias taxonomy anywhere | fundamental |
 | 04 | `04-mindware.md` | 心件：装在脑子里的工具 / Mindware: Tools Installed in Your Brain | `mindware` | cognitive-biases → mindware | first-principles, compounding | Procedural-thinking tools; procedural-learning material planned → common-sense/01 (22e); slot planned → 04-cognitive-biases renumber | vocabulary/reference (reshape planned) |
 | 05 | `05-stoicism-control.md` | 斯多葛：分清可控与不可控 / Stoicism: Sorting the Controllable from the Uncontrollable | `stoic-dichotomy-control` | mindware → stoic-dichotomy-control | inversion, first-principles | Control dichotomy as practical philosophy (22d guard: not outcome-validated therapy); planned keep/renumber to 08 with `dichotomy-of-control` primary | fundamental |
 | 06 | `06-multi-perspective-thinking.md` | 多面共存思维：同时拿住几种视角 / Multi-Perspective Thinking: Holding Several Views at Once | `multi-perspective-thinking` | stoic-dichotomy-control → multi-perspective-thinking | inversion, map-is-not-territory | Perspective-taking; planned merge: ethics core → 06-ethics-and-values, argument portions → 02 (22e) | vocabulary/reference (merge planned) |
@@ -1418,7 +1424,7 @@ Preamble: per-row prerequisite cites the incoming `graph.json` edge; all five sh
 | 01 | `01-money-from-where.md` | 货币从哪里来：从物物交换到信用 / Where Money Comes From: From Barter to Credit | `money-origin`, `transaction-costs` | none (entry) | map-is-not-territory, first-principles | Money/credit origin; opportunity-cost anchor planned → society/01 scarcity-and-choice (22c); debt detail in 02 | fundamental |
 | 02 | `02-debt-and-promises.md` | 债务：把未来借到今天 / Debt: Borrowing from the Future | `debt-and-interest`, `promise-and-default` | transaction-costs → debt-and-interest | compounding, probabilistic-thinking | Interest as time price, default/credit; accounting record in 04; cycles in 03; term-gloss sweep queued T281 | fundamental |
 | 03 | `03-financial-cycles.md` | 金融周期：繁荣为什么会转向收缩 / Financial Cycles: Why Booms Turn to Busts | `credit-cycles`, `leverage-and-bubbles` | debt-and-interest → credit-cycles | compounding, inversion | Systemic credit cycles; no timing prediction; EMH/random-walk counter-model note queued T279; zh L48 typo queued T277 | fundamental |
-| 04 | `04-double-entry-bookkeeping.md` | 复式记账：让每一笔账都对得上 / Double-Entry Bookkeeping: Making Every Account Balance | `double-entry-bookkeeping`, `accounting-equation` | credit-cycles → double-entry-bookkeeping | first-principles, map-is-not-territory | Stock-flow record tool (22d: tool, not a law); planned merge into society/03 money-credit-and-debt (22e) | vocabulary/reference (merge planned) |
+| 04 | `04-double-entry-bookkeeping.md` | 复式记账：账平了，还会漏记吗？ / Double-Entry Bookkeeping: What Can Balanced Books Miss? | `double-entry-bookkeeping`, `accounting-equation` | credit-cycles → double-entry-bookkeeping | first-principles, map-is-not-territory | Stock-flow record tool (22d: tool, not a law); planned merge into society/03 money-credit-and-debt (22e) | vocabulary/reference (merge planned) |
 | 05 | `05-information-diffusion-history.md` | 信息传播史：从口传到网络 / A History of Information Diffusion: From Word of Mouth to Networks | `information-diffusion`, `media-evolution` | double-entry-bookkeeping → information-diffusion | scale-thinking, map-is-not-territory | Media history narrative (22 finding: thin model fit); planned merge into society/07 (22c #7) | vocabulary/reference (merge planned) |
 | 06 | `06-information-literacy.md` | 信息素养：在噪声中判断 / Information Literacy: Judging in the Noise | `information-literacy`, `source-verification` | information-diffusion → information-literacy | probabilistic-thinking, inversion | Shipped nearest home of the verification split's media/info application slot (planned society/07); 2008 source fix queued T277 | fundamental |
 | 07 | `07-institutions-and-cooperation.md` | 制度与协作：社会如何解决问题 / Institutions and Cooperation: How Societies Solve Problems | `institutions`, `cooperation-and-trust` | information-literacy → institutions | first-principles, inversion | Collective action / institutions / cooperation; incentives-and-games hooks this content at migration; market-failure split planned → society/06 | fundamental |
@@ -1681,23 +1687,23 @@ Initial working revision `b97fed26a2106ae2052b346056f93767a9da9fbc3a5024e9ca3765
 
 #### Baseline judgments · T284
 
-Corrected pilot input revision `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68454`. This freezes the source inventory only. T219 controls the Git checkpoint. T252 will select and freeze a single path and its questions.
+Archived T219 input `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68454`. Active pre-enrollment revision `5d69619b1782a9e47fae2f01a9f39bffc0c53b1b456b689f8f6e620d886b0bfc`. Both use the same M1 items and scoring rules.
 
 The six linked records form part of Decision 34D. Each count applies separately to zh and en. Each path also has one unscored transfer review per language. Its four lines give a new task, expected reasoning, remediation and project. These are editorial examples. Keep them out of unseen reader tests.
 
 | Baseline path | PASS | HOLD | Teaching chapters on hold |
 |---|---:|---:|---|
 | [math](baseline-audit/math.md) | 13 | 0 | — |
-| [philosophy](baseline-audit/philosophy.md) | 3 | 4 | 1, 4, 5, 6 |
-| [nature](baseline-audit/nature.md) | 4 | 3 | 3, 5, 7 |
-| [society](baseline-audit/society.md) | 4 | 3 | 1, 5, 7 |
-| [life](baseline-audit/life.md) | 2 | 5 | 2, 3, 5, 6, 7 |
-| [common-sense](baseline-audit/common-sense.md) | 3 | 4 | 1, 2, 5, 7 |
-| Total per language | 29 | 19 | 48 assessed |
+| [philosophy](baseline-audit/philosophy.md) | 7 | 0 | — |
+| [nature](baseline-audit/nature.md) | 7 | 0 | — |
+| [society](baseline-audit/society.md) | 7 | 0 | — |
+| [life](baseline-audit/life.md) | 7 | 0 | — |
+| [common-sense](baseline-audit/common-sense.md) | 7 | 0 | — |
+| Total per language | 48 | 0 | 48 assessed |
 
 Each language link identifies the owner, path, order and slug. The heading names the primary mechanism. The paired paragraph gives its reader outcome, rival, discriminating case and failure condition. Join the file path to [the inventory](baseline-inventory.json) for graph criteria, supplementary model tags and the complete source list. The same model-level judgment is shared across equivalent translations. The two rows are linked judgments, not independent replications. The source letter rates support for the core claim only. S means strong, M moderate, C contested and N normative or practical. The number selects a source in the linked chapter, counting from one. The cases are editorial applications, not findings attributed to those authors.
 
-Read the seven digits in §22a order. Add C2 and C3 again. The five bits record simulation, counterfactual leverage, structural correspondence, limits and generativity. Zero marks missing support in the current lesson even where an editor can propose a better example. Require at least 20/27, no zero criterion and 11111. For example, Philosophy 04 earns 19 even though it passes the five checks. Hold all disputed items and every HOLD chapter out of the pilot. A move or merge describes future placement independently of the score. Long-term transfer is a hypothesis. This review neither replicates every cited study nor measures reader performance.
+Read the seven digits in §22a order. Add C2 and C3 again. The five bits record simulation, counterfactual leverage, structural correspondence, limits and generativity. Zero marks missing support in the current lesson even where an editor can propose a better example. Require at least 20/27, no zero criterion and 11111. For example, Philosophy 04 initially earned 19 despite passing the five checks. A new editing task now distinguishes the practice needed for a missed cut from the practice needed for a missing explanation. Hold all disputed items and every HOLD chapter out of the pilot. A move or merge describes future placement independently of the score. Long-term transfer is a hypothesis. This review neither replicates every cited study nor measures reader performance.
 
 **Corrections before freezing**
 
@@ -1705,3 +1711,128 @@ Read the seven digits in §22a order. Add C2 and C3 again. The five bits record 
 - Nature 01 now starts both tank problems at 10 L. After 10 and 20 minutes the two cases give 15/20 L and 22.5/35 L. Society 03 states the financing assumptions behind 25% and Society 04 restores the borrowing question. Adding 50 to both assets and liabilities leaves equity unchanged.
 - Society 01 separates a function from a unique historical origin. Society 07 distinguishes shared lighting from a fish stock and tests when a rule helps cooperation. Both graph pairs now match these limits. A better criterion alone does not settle the rival cases.
 - Life 06 separates articulation from independent performance using [Polanyi](https://press.uchicago.edu/ucp/books/book/chicago/T/bo6035368.html). Practice 04 tests the handoff after a meeting. Practice 06 corrects the title of [Simon’s 1971 essay](https://gwern.net/doc/design/1971-simon.pdf). These changes leave the current path names intact.
+
+#### Seven simulated perspectives · 2026-12-26
+
+[Seven worked simulations](pilot/simulation.md) extend the five T249 lenses with secondary and university prerequisites. A reader reported difficulty computing a derivative. That observation triggered the review. The seven hypothetical reasoning paths are editorial tests only.
+
+Rechecked both languages against Math 01, 02, 11, 12 and 13 and their graph criteria. The revised examples preserve the assessed mechanisms, including the distinction between a tangent slope and a finite change. Chapter 12 adds a left-hand check, a counterexample and an independent inflow-rate exercise. This first pass retained the projected model scores. See the later reassessment below. The subsequent [independent task review](independent-review.md) covers the 48 teaching pairs and six review pairs. Its unit of review is the changed exercise. Placement decisions remain separate from model fit. Reader comprehension and reading load remain unmeasured. All other decisions carry forward unchanged. T219 preserves the former book, and no reader was enrolled before correction.
+
+#### Reassessment of the 19 held pairs · 2026-12-26
+
+The first pass recorded 29 PASS and 19 HOLD per language. Each of the 19 sections above links to the paired chapters and retains its original score, checks and a reason for the revised decision. The recalculation accepts 15 more pairs for their limited teaching outcomes. Score changes are editorial judgments. The independent self-check and SC-030 remain separate tests. No model revision changes the Math pilot materials.
+
+At that stage four cases remained on hold. Philosophy 06 teaches fair reconstruction of an argument. Life 03 raises a question about a possible competing goal. Life 07 helps a reader inspect priorities. Practice 05 works through consent and disclosure. The four exercises alone did not earn primary model status. T285 still owns placement. No claim about a person's motive, trust or well-being follows from completing these exercises.
+
+##### Scope of the evidence used in reassessment
+
+| Passage | Evidence used | What remains to test |
+|---|---|---|
+| Philosophy 04 | [Macnamara et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24986855/) synthesized studies across five domains. Practice explained different shares of performance variance. | The audio exercise tests a specific operation. The review does not isolate the cause of a particular pupil’s mistake. |
+| Practice 01 | The [2025 review of time of day and performance](https://pubmed.ncbi.nlm.nih.gov/40293205/) covers healthy adults and multiple tasks. | The classroom example uses hypothetical counts. It cannot establish an optimal study hour for adolescents. |
+| Practice 02 | [Karpicke and Roediger, 2008](https://pubmed.ncbi.nlm.nih.gov/18276894/) studied vocabulary learning and delayed recall. | Finding a source quickly and reasoning from memory need separate checks. Neither measure here compares software. |
+| Practice 07 | [Wood and Rünger, 2016](https://pubmed.ncbi.nlm.nih.gov/26361052/) reviewed repeated behavior in recurring contexts. | An open book may prompt a start without improving completion. Compare both outcomes and note workload. |
+| Life 02 | The [Ecochallenge iceberg exercise](https://ecochallenge.org/iceberg-model/) supplies the four questions. | A schedule comparison can weaken a proposed explanation. It cannot directly observe a belief. |
+| Nature 05 | The [NWS glossary](https://forecast.weather.gov/glossary.php?word=probability+of+precipitation) defines the location and time window of a precipitation forecast. | A single dry outcome cannot establish calibration. Compare repeated forecasts in the same probability band. |
+| Society 01 | [Federal Reserve History](https://www.federalreservehistory.org/essays/gold-convertibility-ends) documents the 1971 change. The [Bank of England](https://www.bankofengland.co.uk/explainers/how-is-money-created) describes loan-created deposits. | Neither source establishes which exchange arrangement came first in any ancient society. |
+
+#### Four revised outcomes · 2026-12-26
+
+The second review left 44 eligible pairs and four holds. The following replacements meet the same §22a threshold for a narrower question in each chapter. Each paired record retains both earlier scores. The original claims about motives, trust, happiness and the power of fair restatement remain unsupported as standalone predictive models.
+
+- Philosophy 06 (21/27) uses [defeasible reasoning](https://plato.stanford.edu/entries/reasoning-defeasible/). An irrelevant gate count leaves the conclusion open. A complete count may contradict it. The exercise tests how reasons change, leaving the funding decision open.
+- Life 03 (22/27) uses [COM-B](https://pmc.ncbi.nlm.nih.gov/articles/PMC3096582/). A permission change makes one action possible. File format can still prevent submission. The framework guides a comparison and cannot establish a hidden motive.
+- Life 07 (20/27) draws on [Wilson et al., studies 1–3](https://pubmed.ncbi.nlm.nih.gov/10821192/). Compare forecasts for the same time and check either guess against a later report. The student exercise checks mood, without isolating the event's effect or assigning PERMA weights.
+- Practice 05 (21/27) applies [Nissenbaum, section C](https://nissenbaum.tech.cornell.edu/papers/Stewardship_of_privacy.pdf#page=14). A public link can violate a private delivery promise even with the same addressee. The verdict concerns conformity to an explicit agreement. It makes no prediction about trust.
+
+The resulting 48 editorial passes per language exclude the six transfer reviews. No editor case enters M1. No score establishes a best model for an entire field, changes the planned placement review or supplies evidence for SC-030.
+
+#### Pre-migration review and pre-distribution errata · 2026-12-26
+
+[Full ledger](pre-migration-review.md) covers all 54 bilingual pairs, including six transfer reviews. Previous PASS labels concern limited outcomes, not every sentence. Math 09 retained its argument criterion after repair of quantifiers, premises, causal wording and the negation in the invalid inference. Nature 01 now states measured outflow. Nature 03 compares two explanations with separate changes to available routes and signals. Both source trees, the inventory and printed revision agree. Historical T219 and the five M1 forms remain unchanged.
+
+For the corrected baseline the editorial solver checked 65 consequences and 39 counterexamples, including exercises, pilot calculations and a separate derivative example. A solver result applies only to the translated premises. The [cross-domain review](evidence-review.md) supplements the ledger of two empirical source checks and the limits of applying them. Reassess target models independently at T285.
+
+## Decision 34D — Candidate editorial evidence
+
+The [chapter comparison](../../../REVIEW.md) tracks the old text, first migration and revised candidate. The [model ledger](../../../review/models.md) retains 48 choices for bounded tasks and limits five to decisions under stated values. P08 and L06 score 19 against a threshold of 20. Keep ownership open. The [walkthroughs](../../../review/transfer.md) use constructed answers, so they cannot establish reader gains, independent reconstruction or an advantage over AI assistance. SC-030 remains pending.
+
+### Candidate reassessment after section recovery
+
+The Phase 47 scores above describe the original tasks. The [revised ledger](../../../review/models.md) asks five narrower questions about the consequences of a stated rule, available action, observable comparison, handoff or threshold. P08 owns possible actions given the resources and permissions. L06 owns comparisons of the same wellbeing dimension across occasions. Neither predicts what people should value. Their revised editorial scores apply only to these new problems. Retain the distinction between 48 bounded choices and five conditional exercises pending independent review.
+
+The [section index](../../../review/sections.md) records consolidation, including topic splits across paths. A working link is insufficient evidence of preserved reasoning. A future edit must separately check the claim, assumptions, intermediate steps, counterexample and an unaided task. Delayed use and handoff still require reader evidence.
+
+### Candidate exercise review after the second attempt
+
+The [history table](../../../review/history.md) separates retained explanations from omitted timelines and superseded examples. The [practice sheets](../../../REVIEW.md) draw from all 59 chapters in each language. They are exposed practice material. Immediate and delayed performance remain unobserved.
+
+The local check enumerates possible choices consistent with the same two L06 observations, tests published priorities in P06, distinguishes resource feasibility in P08 from handoff coverage in L08 and applies an inclusive threshold before ranking in C06. These calculations check editorial translations of the premises. They do not independently establish the assumptions, authorial values, model optimality or learning effects. The historical records and M1 are unchanged.
+
+### Decision 34D follow-up · distinguishing a move from a preserved argument
+
+T335 and T336 can succeed when two sections merge but one explanatory step disappears. See the [five-section inventory](../../../review/context-diff.md) and the [case comparisons](../../../review/social-life-context.md). A missing mechanism, an unsupported inference and a different example require different dispositions. Content checks now run separately from edition fingerprints. The [53 comparisons](../../../review/models.md) are editorial. Independent evaluation remains open.
+
+The candidate `incentives` entry dispatches to Society 05. Byline credit changes the relative reward for writing versus checking scores. Count both activities and check whether the number of matches changed. Chair rotation illustrates a change in opportunity or obligation. It does not isolate a change in motivation. The original seven lenses and five invariants keep their existing roles.
+
+### Decision 34D · T295 paired evidence and answer checks
+
+The [FR-039 record](../../../review/psychology.md) pairs nine teaching contexts with the Chinese and English questions, alternatives and scoring limits. The Life sequence is self-contained. The intervention for a missed cue depends on access and intention. Changing a reminder cannot make a twelve-minute walk fit a ten-minute window. A voluntary return to a file, naming the task and recalling its reasons have separate scores. The Nature question now varies the background while checking the instrument. Mathematics carries through the two possible attendance tables introduced in Philosophy. These are editorial exercises, excluded from unseen tasks and M1.
+
+### Decision 34D · Three versions and five observations · 2026-12-28
+
+Use the [original, early candidate and present text](../../../review/reading/README.md) together. The original supplied stories and intermediate steps. The early candidate added rival explanations, retries and tests by someone else. Keep both contributions where they serve the reader. Follow one argument across sections and both languages. A successful redirect, a word match, a citation and a valid calculation each answer a different question.
+
+| Where the answer can change | What the reader can check | Editorial consequence |
+|---|---|---|
+| [M12](../../../src/zh/math/12-calculus-rates.md) | A step of −0.1 takes the secant back to the left. The change is −0.59, so the quotient is positive 5.9. The right-hand quotient is 6.1. | Keep the two finite calculations and the argument for a limit. Agreement to one decimal place alone would never establish a derivative. |
+| [M13](../../../src/zh/math/13-calculus-accumulation.md) | Two readings can have identical rates inside an interval and disagree at the endpoint. Compare a constant meter with one that jumps by five there. | Supply a bound on a short added strip up to either endpoint before using the equal-increments argument. The [formal account](../../../review/proofs/README.md) checks specified hypotheses. It cannot establish which meter a person observed. |
+| [P04](../../../src/en/philosophy/04-cognitive-biases.md) | Compare the [distance item in table 2](https://stanford.edu/~knutson/jdm/klein14.pdf#page=7) with the [publisher's correction](https://doi.org/10.1027/1864-9335/a000373). Sample size changes from 5,362 to 5,372. The direction survives. A separate wording task required another analysis. | Follow the correction to the affected item. Recompute or limit that conclusion before generalizing to other results. |
+| [Pfr](../../../src/zh/philosophy/frontier.md) | Compare the [2019 decision study](https://pubmed.ncbi.nlm.nih.gov/31347444/) with its [2020 correction](https://journals.sagepub.com/doi/10.1177/0956797620930211). In a constructed class, 19% fewer than 100 of 200 gives 81 of 200, down 9.5 percentage points. Subtracting 19 points would give 62 of 200. | Keep the two denominators visible. The class is invented. The study involved 290 graduate students, with an outcome on a particular case. |
+| [C03](../../../src/en/craft/03-learning-and-mastery.md) | In the [word-pair experiment](https://web.mit.edu/jbelcher/www/learner/retrieval.pdf#page=3) the cue was Swahili, the requested word English. After first success, continued recall practice affected a delayed cued test. [Two reviews](https://pubmed.ncbi.nlm.nih.gov/36326645/) of [mindset interventions](https://pubmed.ncbi.nlm.nih.gov/36227318/) selected different studies and subgroups. | Correct the direction of recall. Ask whether the learner can operate unfamiliar equipment separately. Preserve the distinction between the six highest-rated studies in one review and the other review’s target groups under high fidelity. |
+| [Sfr](../../../src/en/society/frontier.md) | The [2025 BIS survey](https://www.bis.org/publications/cpmi-brief-14-setting-foundation-results-2025-bis-survey-tokenisation-retail-central-bank-digital.pdf) counts 82 of 104 central banks investigating one or both forms of digital money. | Distinguish ongoing work on retail and wholesale uses from issuance and everyday payment. Keep the survey year separate from the publication year. |
+| [N06](../../../src/en/nature/06-networks-and-contagion.md) | Both a six-person ring and two triangles have six people with two neighbors each. If each person relays to both neighbors, one seed can reach six or three including the seed. | Specify the rule before inferring reach. Reuse the old example when evaluating what a degree distribution leaves out. The [duplicate Walker attribution](../../../review/attributions.md) was combined, while the pivot calculation and its conditions stayed. |
+
+For the reader-facing test use the [five observations in the specification](spec.md#what-counts-as-a-successful-merge--2026-12-28). Keep the first attempt before showing an example, record what would change an answer, then let a second person use the artifact and record the first place they stop. Try a different setting later. These exposed examples support practice only. The pilot, transfer study, calculus study and independent judgments have separate evidence requirements.
+
+### Decision 34e · Who can make a promise in a product? · 2026-12-30
+
+The earlier C08 checked unsupported summaries well. That explains one failure after someone receives advice, but cannot by itself decide which work to delegate or who can authorize a reservation. Retain the comparison of suggestions and both earlier exercises. Use the [four functions of automation](https://www.cs.uml.edu/~holly/91.550/papers/sheridan-autonomy.pdf#page=4) to separate acquisition, analysis, choice and execution. Give every choice a recoverable consequence. The service example lets a reader shorten an exchange without promising the same machine to two people. Function allocation owns these choices, while functional decomposition in C02 defines the work even without automation.
+
+The [UK service standard](https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem) asks teams to solve a whole problem with other organizations where needed. Its [completion measure](https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate) concerns started digital transactions. In this case we also count people who never get to start one, and look beyond pickup to the actual screening. The [team roles](https://www.gov.uk/service-manual/the-team/what-each-role-does-in-service-team) are guidance for a government service, not a staffing rule for a neighborhood or evidence of product demand.
+
+Dell’Acqua et al., [Organization Science, published online June 12, 2026](https://doi.org/10.1287/orsc.2025.20702), §4.2, [Table 2](https://pubsonline.informs.org/doi/pdf/10.1287/orsc.2025.20702#page=10), note 8. Distinguish 791 workshop completers, 776 with complete data including the post-task survey, and 550 observations in the quality regression. Blinded judges scored proposals. The condition coefficients in column 1 compare each group with unaided individuals. Team plus AI minus team without AI gives 0.392 − 0.245 = 0.147 in control standard deviations using rounded values. The authors report p = 0.242 for this team contrast. It does not establish equality or a gain for all teams. No inference about launch, market demand or sales follows from quality scores. Keep this example separate from the hypothetical community record.
+
+A simulated test can reject a faulty product rule. Actual uptake, cost, benefit and an unaided handoff need independent observations. The frozen root edition, pilot forms, research permissions, thresholds and release decision are unchanged.
+
+### Decision 34f · What survives a change of route? · 2026-12-30
+
+A reader coming straight from a problem may need a missing operation rather than the previous chapter. The [six route comparisons](../../../review/domains.md) give a specific alternative and a new use for each position. Follow a chapter back to the needed operation, forward to its final case and across to the other language. The 53 teaching choices and six final applications have different purposes. The [C08 comparison](../../../review/domains.md#function-allocation-trial) checks assignment of authority on two notices. The earlier four-scan question is still useful for testing unjustified advice. Its score cannot settle who may act.
+
+In Math the same three observations permit different instantaneous velocities. Changing the next observation can distinguish *these* predictions without proving one trajectory unique. In Nature a proposed mechanism needs a measurement that might contradict it. In Philosophy let the reader assign twenty volunteers before explaining random allocation. In Society count teams separately from bookings. A waiting list triggered by cancellations cannot remedy a slot that never had a booking. In Life distinguish a team’s change in performance from its final rank. [Lorinkova et al.](https://leeds-faculty.colorado.edu/dahe7472/Lorinkova%20573.full.pdf#page=8), pp. 580, 586, describe 60 teams of five, performance in the first five rounds and improvement over the later rounds. The two invented score histories in the book illustrate the distinction. In Craft a handoff is tested by a second person trying the actual task. A message in a group chat alone does not show it arrived.
+
+A common exercise in the [cross-path check](../../../review/domains.md#检验能否离开例题) changes the number of recipients while leaving the recorded number of pickups fixed. A useful path changes what one would measure, infer, decide or make. Forcing every lens into every example obscures which one changed the decision. These cases have been seen by the editors. Keep the [three study protocols](quickstart.md#study-editions) and the [decision to replace the live book](quickstart.md#edition-decision) distinct.
+
+### Decision 34g · Which previous book must a rollback restore? · 2026-12-30
+
+A local inventory had been treated as the production reference. The [public contents](https://savechina.github.io/hello-world/toc.html) point to 14 Chinese math chapters, four supporting pages, one frontier and the home page. Rebuilding the [corresponding commit](https://github.com/savechina/hello-world/blob/20daef9228efaf013813a8ef0f061a35c565580f/src/SUMMARY.md) reproduced the live root and all 133 known public files byte for byte. The remaining file in the 134-file build is the local `.nojekyll` marker. The [public inventory](../../../old/published/inventory.json) covers the files produced at that revision. It cannot detect an unknown hosted URL or guarantee that production will stay unchanged.
+
+The 108-chapter bilingual M1 draft has its own review history, original question forms and [source fingerprint](../../../old/m1/inventory.json). Treating it as the live site missed 50 of the 294 published heading IDs. The [new links](../../../review/published-headings.json) preserve the different questions a reader might have asked. For example, the two integration bookmarks open a rectangle bound and the accuracy of a single rectangle respectively. The former introduction distinguished a thinking move, a model and an ethical choice. The current score example makes all three concrete. Keep that distinction separate from the four levels of progress.
+
+Recover public URLs without reinstating known mistakes. The published integral chapter points readers looking for rates to chapter 7, on circles. The candidate points to chapter 12. Its section on the physical meaning of area distinguishes a finite endpoint estimate from accumulation. Check the explanation and the original address together. These editorial comparisons leave the three-manuscript passage counts unchanged in scope. Public bookmark coverage cannot decide claim preservation.
+
+### Decision 34h · What does a shared lesson promise? · 2026-12-30
+
+A link to Craft 08 previously advertised Chinese mathematics even on the English page. Two descriptions and two viewport declarations appeared in ordinary HTML heads. One book-wide description was presented as the subject of every page. Follow the [Open Graph description and address fields](https://ogp.me/), [page-specific descriptions](https://developers.google.com/search/docs/appearance/snippet) and [LearningResource](https://schema.org/LearningResource). Use the opening situation to invite an attempt, then identify the visible learning task separately. A link to the English Craft example now asks whether the projectionist should leave home. No answer is extracted from the exercise. A search or social service may choose its own text.
+
+In the Chinese preview, straight double quotes around Han words could turn into two opening marks. A scan initially located 89 affected lines across 28 pages. On the input side, 109 pairs in 94 lines use this notation. Normalize paired Chinese prose at the presentation step, after assembling reader sections and before building the search index. Keep the three manuscripts, code snippets, diagrams, chapter IDs and mathematical expressions available for comparison.
+
+A simulated interrupted index request left an unusable search control. The browser kept the failed script and mdBook saw the existing ID on reopening. Removing just that failed script makes the native action usable again. For a direct search link and a manual search, check that a retry uses the last query typed, including edits made while the download is pending. This exercise measures navigation and recovery. It cannot validate learner outcomes.
+
+### Decision 34i · Where should a saved chapter open? · 2026-12-30
+
+A saved filename often records a reader’s question. Two earlier chapters now share Society 06. A reader returning to interest needs to see a loan of ten and a repayment of eleven. A reader returning to bookkeeping needs the entries on both sides of a transaction. Sending both to the chapter opening would pass a check for missing pages and fail to recover either example.
+
+Use the [reviewed sections](../../../review/sections.md) and [bilingual routes](../../../legacy.json) for this edition. These supersede the proposed starting pages in Decision 34 where the completed text differs. In particular, Life 08 examines what honesty requires. Life 07 asks whether the reader can sustain a rehearsal schedule. Craft 03 asks how to compare proofreading results within a fixed hour. A reader with a saved link to the former balanced-life chapter can choose between those last two questions. A link to an individual section keeps its own destination.
+
+Of 41 moved pages in each language, 20 now use specific section starts in one or more destinations. The other 21 offer whole chapters or frontier pages. Check the section in context and retain the earlier text in the archive. An address that reaches an example establishes access only. Independent readers still need to check the retained premises and qualifications.

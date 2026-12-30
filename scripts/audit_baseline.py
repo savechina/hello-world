@@ -3,12 +3,14 @@ import argparse
 import hashlib
 import json
 import re
+import sys
 from collections import Counter
 from pathlib import Path
 
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
+M1 = ROOT / "old/m1"
 DOCS = ROOT / "docs/specs/001-general-knowledge"
 PATHS = ("math", "philosophy", "nature", "society", "life", "common-sense")
 
@@ -17,14 +19,15 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def inventory(root):
+def inventory(root, *, target=False):
     source = root / "src"
+    paths = (*PATHS[:-1], "craft") if target else PATHS
     records = {}
     for lang in ("zh", "en"):
         base = source / lang
-        if {p.parent.name for p in base.glob("*/graph.json")} != set(PATHS):
-            raise ValueError(f"{base}: expected the six baseline paths")
-        for domain in PATHS:
+        if {p.parent.name for p in base.glob("*/graph.json")} != set(paths):
+            raise ValueError(f"{base}: expected paths {paths}")
+        for domain in paths:
             folder = base / domain
             graph = folder / "graph.json"
             data = json.loads(graph.read_text())
@@ -33,11 +36,16 @@ def inventory(root):
             if len(nodes) != len(index) or (data["lang"], data["path"]) != (lang, domain):
                 raise ValueError(f"{graph}: duplicate assessment or wrong graph identity")
             files = sorted(folder.glob("[0-9][0-9]-*.md"))
-            if len(files) != (14 if domain == "math" else 8):
+            if len(files) != (14 if domain == "math" else (9 if target else 8)):
                 raise ValueError(f"{folder}: wrong chapter count")
             seen = set()
             for number, path in enumerate(files, 1):
-                _, header, body = path.read_text().split("---", 2)
+                # A source URL can contain "---". Only a delimiter line
+                # ends the YAML header of a chapter.
+                text = path.read_text()
+                header, end, body = text.removeprefix("---\n").partition("\n---\n")
+                if not text.startswith("---\n") or not end:
+                    raise ValueError(f"{path}: missing frontmatter delimiter")
                 meta = yaml.safe_load(header)
                 if (meta["lang"], meta["path"], meta["order"], path.name[:2]) != (
                     lang, domain, number, f"{number:02d}"
@@ -62,10 +70,13 @@ def inventory(root):
     for key, row in records.items():
         if not {"zh", "en"} <= row.keys() or row["zh"]["criteria"].keys() != row["en"]["criteria"].keys():
             raise ValueError(f"{key}: missing counterpart or unequal assessment IDs")
+    # The registered M1 inventory is immutable. The candidate also uses
+    # raster figures as problem inputs (e.g. the three field photographs).
     hashes = {str(p.relative_to(root)): digest(p) for p in sorted(source.rglob("*"))
-              if p.is_file() and p.suffix in {".md", ".json", ".svg"}}
+              if p.is_file() and (p.suffix in {".md", ".json", ".svg"} or
+                                  (target and p.is_relative_to(source / "images")))}
     revision = hashlib.sha256(json.dumps(hashes, sort_keys=True).encode()).hexdigest()
-    return {"stage": "pilot-baseline", "revision": revision, "files": hashes, "chapters": records}
+    return {"stage": "target" if target else "pilot-baseline", "revision": revision, "files": hashes, "chapters": records}
 
 
 def verify_judgments(book, directory):
@@ -89,7 +100,7 @@ def verify_judgments(book, directory):
                 if len(parts) != 2 or "| PASS |" in section or "| HOLD |" in section:
                     raise ValueError(f"{key}: expected two unscored reviews")
                 for lang, part in zip(("zh", "en"), parts):
-                    if (not part.startswith(f"[{lang}](../../../../src/{lang}/{key})\n")
+                    if (not part.startswith(f"[{lang}](../../../../old/m1/src/{lang}/{key})\n")
                             or len(re.findall(r"^- \S", part, re.M)) != 4):
                         raise ValueError(f"{key}: incomplete {lang} transfer review")
                     counts[lang, "review"] += 1
@@ -101,10 +112,11 @@ def verify_judgments(book, directory):
                 link, scores, total, checks, source, verdict, action = (
                     cell.strip() for cell in line.strip("|").split("|")
                 )
-                expected = f"[{lang} · {chapter[lang]['title']}](../../../../src/{lang}/{key})"
-                evidence = re.fullmatch(r"[SMCN]([1-9][0-9]*) .+", source)
+                expected = f"[{lang} · {chapter[lang]['title']}](../../../../old/m1/src/{lang}/{key})"
+                evidence = re.fullmatch(r"[SMCN]([1-9][0-9]*) (.+)", source)
                 if (link != expected or not evidence
                         or int(evidence[1]) > len(chapter[lang]["sources"])
+                        or evidence[2].casefold() not in chapter[lang]["sources"][int(evidence[1])-1].casefold()
                         or action not in {"keep", "reshape", "merge", "move", "retire", "new"}
                         or not re.fullmatch("[0-3]{7}", scores)
                         or not re.fullmatch("[01]{5}", checks)):
@@ -119,9 +131,15 @@ def verify_judgments(book, directory):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--write", action="store_true", help="replace inventory after editorial review")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--target", action="store_true", help="read src without touching the pilot")
+    mode.add_argument("--write", action="store_true", help="replace inventory after editorial review")
     args = parser.parse_args()
-    result = inventory(ROOT)
+    if args.target:
+        result = inventory(ROOT, target=True)
+        print(result["revision"], len(result["chapters"]), "target pairs (inventory only)")
+        sys.exit(0)
+    result = inventory(M1)
     target = DOCS / "baseline-inventory.json"
     if args.write:
         target.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")

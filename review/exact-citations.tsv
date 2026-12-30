@@ -1,0 +1,29 @@
+original	destination	count	scope
+common-sense/02-second-brain.md	craft/03-learning-and-mastery.md	1	回忆与续做分别记录，保留新汇总对旧结论的修正。
+life/01-abz-planning.md	life/frontier.md	1	同名书目在前沿。正文 L07 比较试用成本、转卖条件与退出日期。
+life/07-happiness-relationships-meaning.md	life/frontier.md	2	两书在前沿，正文 L06 另以聚焦偏差限制单次获奖的推断。
+life/08-comprehensive-review.md	life/frontier.md	3	三条阅读线索在前沿，不能据此认定旧综合题也保留。
+life/frontier.md	life/frontier.md	3	书目保留。主观感受的测量还需核查调查口径和样本。
+math/01-probability-intuition.md	math/01-probability-intuition.md	2	同章保留书目。M01.proof 对第二矩界，M01.small 核 1982 文集篇名，年表分别见 M01.pascal 至 M01.heuristics。
+math/02-statistics-judgment.md	math/02-statistics-judgment.md	3	同章保留书目。格朗特见 M02.graunt，频数实验据 M02.format 原论文。另两种通读书目不承担实验归因。
+math/03-exponential-growth.md	math/03-exponential-growth.md	1	M03.feedback、thinking 核增强回路和 2008 出版年。OECD 归因撤回，另见差异表。
+math/04-logarithms.md	math/04-logarithms.md	2	同章保留书目。Stewart 和 West 为通读书目。早期计算史查 M04.before、tables、independent、napier、slide、hp，公式依据见 M04.domain、rules。
+math/05-similar-triangles.md	math/05-similar-triangles.md	2	同章保留书目。M05.euclid 核第六卷，M05.thales、plutarch、pliny、island 分开核影长和视线。户型图例自算，不归给 Stewart。
+math/06-pythagorean-theorem.md	math/06-pythagorean-theorem.md	3	同章保留书目。M06.text、date、diagram 区分古文、编年推测和弦图复原，M06.imo 记录分数。Stewart 为通读书目，例题自算。
+math/07-circles.md	math/07-circles.md	3	同章保留书目。M07.liu、sui 读注及史书，另对正多边形法、后世计算和符号。Stewart 作通读书目，拱桥为算例。
+math/08-rotation-projection.md	math/08-rotation-projection.md	2	同章保留书目。M08.monge、planes 查出版和投影面，另核透视、ISO、CAD、单位圆与投影。Stewart 作通读书目。
+math/09-logic-argumentation.md	math/09-logic-argumentation.md	5	同章保留书目。M09 及 M09.kernel 核形式化的分工，M09.goldbach 核范围，M09.incomplete 核罗瑟改进。Copi 和 Pólya 作通读书目。
+math/10-quadratic-families.md	math/10-quadratic-families.md	2	两书保留为延伸阅读。移除未定位的原书措辞及例题归属。M10.conic、algebra、ramp、projectile 分查古今模型，M10.solve 和 math-evidence.md 复算精确根与小数。
+math/11-functions-modeling.md	math/11-functions-modeling.md	3	M11.history 查早期函数史，box、strogatz 核两书基本信息。删去未经证实的全体共识和科学理论归属。M11.sign、cooling 分查反比例与冷却假设。
+math/12-calculus-rates.md	math/12-calculus-rates.md	2	同章保留书目。M12.history 等另查年代，M12.limit、gravity 与 marginal 分别核极限、落体假设及边际模型。斯托加茨著作仅作史话线索。
+math/13-calculus-accumulation.md	math/13-calculus-accumulation.md	3	同章保留书目。M13.edition 核 Wiley 版次，M13.arch 核阿基米德构造，M13.sums、ftc 与 constant 区分直线实例和一般结论。
+math/14-comprehensive-self-check.md	math/14-comprehensive-self-check.md	3	同章保留书目。M14.polya 对四步，M14.stock 对存量流量，M14.strogatz 只支持微积分史话，分赌注与对照课堂分别见 M14.pascal 及 M14.tutors。
+math/frontier.md	math/frontier.md	6	六条书目保留。另五条校正作者或补齐作品与任务边界，见差异表。
+nature/01-systems-beauty.md	nature/frontier.md	1	书目移至前沿，正文 N01 另按分钟复算存量和延迟。
+nature/02-complexity.md	nature/02-complexity-and-emergence.md	1	信鸽观察保留，与模拟鸟、椋鸟不同，不能混算。
+nature/08-comprehensive-review.md	nature/frontier.md	1	原复习的系统来源在前沿，反馈机制另看 N01。
+nature/frontier.md	nature/frontier.md	2	保留系统与传播书目，预测范围仍取决于模型条件。
+philosophy/06-multi-perspective-thinking.md	philosophy/06-ethics-and-values.md	1	可撤销理由仍用例外条件检验，另与公平问题分开。
+philosophy/frontier.md	philosophy/frontier.md	7	保留偏差、复现、教育与形式化相关研究，预印本仍需追踪版本。
+society/04-double-entry-bookkeeping.md	society/06-money-credit-and-debt.md	4	四项转入 S06，区分首次印刷描述与发明，另查平账也可能漏记。
+society/frontier.md	society/frontier.md	1	传播研究仍保留，另两部书见差异表。

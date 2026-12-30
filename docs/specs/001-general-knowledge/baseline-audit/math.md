@@ -1,6 +1,6 @@
 # math · T284
 
-pilot-baseline · `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68454` · [评分与出处规则](../research.md#baseline-judgments--t284)
+pilot-baseline · `5d69619b1782a9e47fae2f01a9f39bffc0c53b1b456b689f8f6e620d886b0bfc` · [评分与出处规则](../research.md#baseline-judgments--t284)
 
 ## 01 独立试验
 
@@ -10,8 +10,8 @@ pilot-baseline · `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68
 
 | 教学位置 | C1–C7 | 加权 | 五项检验 | 依据 | 判定 | 处置 |
 |---|---|---:|---|---|---|---|
-| [zh · 概率：从直觉到数数](../../../../src/zh/math/01-probability-intuition.md) | 3333333 | 27 | 11111 | S1 Grinstead & Snell | PASS | keep |
-| [en · Probability: From Intuition to Counting](../../../../src/en/math/01-probability-intuition.md) | 3333333 | 27 | 11111 | S1 Grinstead & Snell | PASS | keep |
+| [zh · 概率：从直觉到数数](../../../../old/m1/src/zh/math/01-probability-intuition.md) | 3333333 | 27 | 11111 | S1 Grinstead & Snell | PASS | keep |
+| [en · Probability: From Intuition to Counting](../../../../old/m1/src/en/math/01-probability-intuition.md) | 3333333 | 27 | 11111 | S1 Grinstead & Snell | PASS | keep |
 
 ## 02 分布与基率
 
@@ -21,8 +21,8 @@ pilot-baseline · `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68
 
 | 教学位置 | C1–C7 | 加权 | 五项检验 | 依据 | 判定 | 处置 |
 |---|---|---:|---|---|---|---|
-| [zh · 统计：从平均数到判断力](../../../../src/zh/math/02-statistics-judgment.md) | 3333332 | 26 | 11111 | S1 Gigerenzer | PASS | keep |
-| [en · Statistics: From Averages to Judgment](../../../../src/en/math/02-statistics-judgment.md) | 3333332 | 26 | 11111 | S1 Gigerenzer | PASS | keep |
+| [zh · 统计：从平均数到判断力](../../../../old/m1/src/zh/math/02-statistics-judgment.md) | 3333332 | 26 | 11111 | S1 Gigerenzer | PASS | keep |
+| [en · Statistics: From Averages to Judgment](../../../../old/m1/src/en/math/02-statistics-judgment.md) | 3333332 | 26 | 11111 | S1 Gigerenzer | PASS | keep |
 
 ## 03 等比递推
 
@@ -32,8 +32,8 @@ pilot-baseline · `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68
 
 | 教学位置 | C1–C7 | 加权 | 五项检验 | 依据 | 判定 | 处置 |
 |---|---|---:|---|---|---|---|
-| [zh · 指数增长：为什么直觉会低估变化](../../../../src/zh/math/03-exponential-growth.md) | 3333333 | 27 | 11111 | S2 Meadows | PASS | keep |
-| [en · Exponential Growth: Why Intuition Underestimates Change](../../../../src/en/math/03-exponential-growth.md) | 3333333 | 27 | 11111 | S2 Meadows | PASS | keep |
+| [zh · 指数增长：为什么直觉会低估变化](../../../../old/m1/src/zh/math/03-exponential-growth.md) | 3333333 | 27 | 11111 | S2 Meadows | PASS | keep |
+| [en · Exponential Growth: Why Intuition Underestimates Change](../../../../old/m1/src/en/math/03-exponential-growth.md) | 3333333 | 27 | 11111 | S2 Meadows | PASS | keep |
 
 ## 04 指数的逆运算
 
@@ -43,8 +43,8 @@ pilot-baseline · `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68
 
 | 教学位置 | C1–C7 | 加权 | 五项检验 | 依据 | 判定 | 处置 |
 |---|---|---:|---|---|---|---|
-| [zh · 对数：把乘法世界压成加法](../../../../src/zh/math/04-logarithms.md) | 3323333 | 25 | 11111 | S1 Stewart | PASS | keep |
-| [en · Logarithms: Turning Multiplication into Addition](../../../../src/en/math/04-logarithms.md) | 3323333 | 25 | 11111 | S1 Stewart | PASS | keep |
+| [zh · 对数：把乘法世界压成加法](../../../../old/m1/src/zh/math/04-logarithms.md) | 3323333 | 25 | 11111 | S1 Stewart | PASS | keep |
+| [en · Logarithms: Turning Multiplication into Addition](../../../../old/m1/src/en/math/04-logarithms.md) | 3323333 | 25 | 11111 | S1 Stewart | PASS | keep |
 
 ## 05 相似比例
 
@@ -54,8 +54,8 @@ pilot-baseline · `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68
 
 | 教学位置 | C1–C7 | 加权 | 五项检验 | 依据 | 判定 | 处置 |
 |---|---|---:|---|---|---|---|
-| [zh · 相似：从影子测出塔高](../../../../src/zh/math/05-similar-triangles.md) | 3333333 | 27 | 11111 | S2 Euclid | PASS | keep |
-| [en · Similarity: Measuring a Tower from Its Shadow](../../../../src/en/math/05-similar-triangles.md) | 3333333 | 27 | 11111 | S2 Euclid | PASS | keep |
+| [zh · 相似：从影子测出塔高](../../../../old/m1/src/zh/math/05-similar-triangles.md) | 3333333 | 27 | 11111 | S2 Euclid | PASS | keep |
+| [en · Similarity: Measuring a Tower from Its Shadow](../../../../old/m1/src/en/math/05-similar-triangles.md) | 3333333 | 27 | 11111 | S2 Euclid | PASS | keep |
 
 ## 06 勾股关系及逆命题
 
@@ -65,8 +65,8 @@ pilot-baseline · `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68
 
 | 教学位置 | C1–C7 | 加权 | 五项检验 | 依据 | 判定 | 处置 |
 |---|---|---:|---|---|---|---|
-| [zh · 勾股定理：从走对角线说起](../../../../src/zh/math/06-pythagorean-theorem.md) | 3333333 | 27 | 11111 | S2 Stewart | PASS | keep |
-| [en · The Pythagorean Theorem: Starting from the Diagonal](../../../../src/en/math/06-pythagorean-theorem.md) | 3333333 | 27 | 11111 | S2 Stewart | PASS | keep |
+| [zh · 勾股定理：从走对角线说起](../../../../old/m1/src/zh/math/06-pythagorean-theorem.md) | 3333333 | 27 | 11111 | S2 Stewart | PASS | keep |
+| [en · The Pythagorean Theorem: Starting from the Diagonal](../../../../old/m1/src/en/math/06-pythagorean-theorem.md) | 3333333 | 27 | 11111 | S2 Stewart | PASS | keep |
 
 ## 07 垂径与圆心角
 
@@ -76,8 +76,8 @@ pilot-baseline · `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68
 
 | 教学位置 | C1–C7 | 加权 | 五项检验 | 依据 | 判定 | 处置 |
 |---|---|---:|---|---|---|---|
-| [zh · 圆：为什么车轮是圆的](../../../../src/zh/math/07-circles.md) | 3323332 | 24 | 11111 | S3 Stewart | PASS | keep |
-| [en · Circles: Why Wheels Are Round](../../../../src/en/math/07-circles.md) | 3323332 | 24 | 11111 | S3 Stewart | PASS | keep |
+| [zh · 圆：为什么车轮是圆的](../../../../old/m1/src/zh/math/07-circles.md) | 3323332 | 24 | 11111 | S3 Stewart | PASS | keep |
+| [en · Circles: Why Wheels Are Round](../../../../old/m1/src/en/math/07-circles.md) | 3323332 | 24 | 11111 | S3 Stewart | PASS | keep |
 
 ## 08 旋转与正投影
 
@@ -87,8 +87,8 @@ pilot-baseline · `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68
 
 | 教学位置 | C1–C7 | 加权 | 五项检验 | 依据 | 判定 | 处置 |
 |---|---|---:|---|---|---|---|
-| [zh · 旋转与投影：转着看世界](../../../../src/zh/math/08-rotation-projection.md) | 3323322 | 23 | 11111 | S1 Monge | PASS | keep |
-| [en · Rotation and Projection: Seeing the World by Turning It](../../../../src/en/math/08-rotation-projection.md) | 3323322 | 23 | 11111 | S1 Monge | PASS | keep |
+| [zh · 旋转与投影：转着看世界](../../../../old/m1/src/zh/math/08-rotation-projection.md) | 3323322 | 23 | 11111 | S1 Monge | PASS | keep |
+| [en · Rotation and Projection: Seeing the World by Turning It](../../../../old/m1/src/en/math/08-rotation-projection.md) | 3323322 | 23 | 11111 | S1 Monge | PASS | keep |
 
 ## 09 演绎有效性
 
@@ -98,8 +98,8 @@ pilot-baseline · `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68
 
 | 教学位置 | C1–C7 | 加权 | 五项检验 | 依据 | 判定 | 处置 |
 |---|---|---:|---|---|---|---|
-| [zh · 逻辑与论证：让结论经得起反问](../../../../src/zh/math/09-logic-argumentation.md) | 3333333 | 27 | 11111 | S1 Copi | PASS | keep |
-| [en · Logic and Argument: Making Conclusions Hold Up to Questions](../../../../src/en/math/09-logic-argumentation.md) | 3333333 | 27 | 11111 | S1 Copi | PASS | keep |
+| [zh · 逻辑与论证：让结论经得起反问](../../../../old/m1/src/zh/math/09-logic-argumentation.md) | 3333333 | 27 | 11111 | S1 Copi | PASS | keep |
+| [en · Logic and Argument: Making Conclusions Hold Up to Questions](../../../../old/m1/src/en/math/09-logic-argumentation.md) | 3333333 | 27 | 11111 | S1 Copi | PASS | keep |
 
 ## 10 二次函数顶点与根
 
@@ -109,8 +109,8 @@ pilot-baseline · `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68
 
 | 教学位置 | C1–C7 | 加权 | 五项检验 | 依据 | 判定 | 处置 |
 |---|---|---:|---|---|---|---|
-| [zh · 二次：平方关系的三个面孔](../../../../src/zh/math/10-quadratic-families.md) | 3333332 | 26 | 11111 | S1 Stewart | PASS | keep |
-| [en · Quadratics: Three Faces of Squared Relationships](../../../../src/en/math/10-quadratic-families.md) | 3333332 | 26 | 11111 | S1 Stewart | PASS | keep |
+| [zh · 二次：平方关系的三个面孔](../../../../old/m1/src/zh/math/10-quadratic-families.md) | 3333332 | 26 | 11111 | S1 Stewart | PASS | keep |
+| [en · Quadratics: Three Faces of Squared Relationships](../../../../old/m1/src/en/math/10-quadratic-families.md) | 3333332 | 26 | 11111 | S1 Stewart | PASS | keep |
 
 ## 11 定义域约束下的函数
 
@@ -120,19 +120,19 @@ pilot-baseline · `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68
 
 | 教学位置 | C1–C7 | 加权 | 五项检验 | 依据 | 判定 | 处置 |
 |---|---|---:|---|---|---|---|
-| [zh · 函数与建模：把现实装进关系里](../../../../src/zh/math/11-functions-modeling.md) | 3333333 | 27 | 11111 | S2 Box & Draper | PASS | keep |
-| [en · Functions and Modeling: Putting Reality into Relationships](../../../../src/en/math/11-functions-modeling.md) | 3333333 | 27 | 11111 | S2 Box & Draper | PASS | keep |
+| [zh · 函数与建模：把现实装进关系里](../../../../old/m1/src/zh/math/11-functions-modeling.md) | 3333333 | 27 | 11111 | S2 Box & Draper | PASS | keep |
+| [en · Functions and Modeling: Putting Reality into Relationships](../../../../old/m1/src/en/math/11-functions-modeling.md) | 3333333 | 27 | 11111 | S2 Box & Draper | PASS | keep |
 
 ## 12 差商极限
 
-读者应能从平均变化率逼近局部变化率。对照解释为“固定窗口平均”。平方函数在三处右差商为六加步长，一步给七，缩小后趋六。
+读者应能从平均变化率逼近局部变化率。对照解释为“固定窗口平均”。平方函数在 3 处的差商是 6 加步长。步长为 1 时得到 7，步长从两侧趋近 0 时得到 6。
 
 适用边界与误判风险。尖点两侧极限不同。
 
 | 教学位置 | C1–C7 | 加权 | 五项检验 | 依据 | 判定 | 处置 |
 |---|---|---:|---|---|---|---|
-| [zh · 微积分（上）：变化率是什么](../../../../src/zh/math/12-calculus-rates.md) | 3333332 | 26 | 11111 | S2 Stewart | PASS | keep |
-| [en · Calculus (Part 1): What Is a Rate of Change?](../../../../src/en/math/12-calculus-rates.md) | 3333332 | 26 | 11111 | S2 Stewart | PASS | keep |
+| [zh · 微积分（上）：变化率是什么](../../../../old/m1/src/zh/math/12-calculus-rates.md) | 3333332 | 26 | 11111 | S2 Stewart | PASS | keep |
+| [en · Calculus (Part 1): What Is a Rate of Change?](../../../../old/m1/src/en/math/12-calculus-rates.md) | 3333332 | 26 | 11111 | S2 Stewart | PASS | keep |
 
 ## 13 有符号累积
 
@@ -142,21 +142,21 @@ pilot-baseline · `50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68
 
 | 教学位置 | C1–C7 | 加权 | 五项检验 | 依据 | 判定 | 处置 |
 |---|---|---:|---|---|---|---|
-| [zh · 微积分（下）：累积与面积](../../../../src/zh/math/13-calculus-accumulation.md) | 3333332 | 26 | 11111 | S2 Apostol | PASS | keep |
-| [en · Calculus (Part 2): Accumulation and Area](../../../../src/en/math/13-calculus-accumulation.md) | 3333332 | 26 | 11111 | S2 Apostol | PASS | keep |
+| [zh · 微积分（下）：累积与面积](../../../../old/m1/src/zh/math/13-calculus-accumulation.md) | 3333332 | 26 | 11111 | S2 Apostol | PASS | keep |
+| [en · Calculus (Part 2): Accumulation and Area](../../../../old/m1/src/en/math/13-calculus-accumulation.md) | 3333332 | 26 | 11111 | S2 Apostol | PASS | keep |
 
 ## 14 迁移复习
 
 调用本路径 03、11、13 的主模型。
 
-### [zh](../../../../src/zh/math/14-comprehensive-self-check.md)
+### [zh](../../../../old/m1/src/zh/math/14-comprehensive-self-check.md)
 
 - 书架原有 18 本，每天借出 5 本、归还 2 本。有人说第七天还可照常借，如何核对？
 - 按每日先还后借计算，净减 3 本，第六天结束时为零，第七天仅有 2 本可借。
 - 11、13，画出每日余量，标出递推失效处。
 - 独立推导后核查另一份解答的定义域。
 
-### [en](../../../../src/en/math/14-comprehensive-self-check.md)
+### [en](../../../../old/m1/src/en/math/14-comprehensive-self-check.md)
 
 - A shelf starts with 18 books. Five leave and two return each day. Can that continue on day seven?
 - With returns first, the stock falls by three daily. Day six ends at zero. Only two are available on day seven.

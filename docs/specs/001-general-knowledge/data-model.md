@@ -2,7 +2,7 @@
 
 **Feature**: `001-general-knowledge` | **Date**: 2026-12-20 (baseline) / 2026-12-22 (Decision 22 plan) / 2026-12-25 (T213 sync) | **Spec**: [spec.md](./spec.md)
 
-**Freshness**: `synced-to-spec: 2026-12-26` (matches spec.md `Updated` date; stamp format codified in §5)
+**Freshness**: `synced-to-spec: 2026-12-30` (matches spec.md `Updated` date; stamp format codified in §5)
 
 This is a content/static-site project (no database). The data model covers the file layout, YAML frontmatter, per-path knowledge graphs, frontier metadata, supporting pages, and editorial module evaluation that must stay machine-readable (FR-014, FR-027, SC-010, SC-022).
 
@@ -10,9 +10,17 @@ This is a content/static-site project (no database). The data model covers the f
 
 **Planned non-math reorganization (Decision 22, 2026-12-22; not yet implemented)**: target **118 chapters** — math 14 per language; each non-math path 9 per language (8 content modules + 1 order-9 comprehensive review), 45 non-math + 14 math = 59 per language. The order-5 content chapter also carries the `## 阶段复习` / `## Stage review` section. The seven canonical values remain; **no new chapter frontmatter fields** are added. Model vocabulary expands through per-path `graph.json` `mental_model` nodes and `mental_models.md`; the module value/model matrix is editorial in `research.md` Decision 22.
 
+**Edition identity (2026-12-30).** The public archive records a Git revision, a map of source inputs, a map of site files and the published heading IDs. The M1 archive records its registered manuscript revision and build inputs. The [publication record](quickstart.md#edition-decision) distinguishes the M1 manuscript, candidate manuscript and complete candidate site. A theme change may affect only the last of these. A matching identity says nothing about independent evidence.
+
 **Current shared guides**: Both editions include nine supporting pages per language, including `world_logic.md` and `independent_capability.md`.
 
 **Target reading map**: FR-005 pairs Math/Philosophy, Nature/Society and Life/Craft. A pair is a navigation aid with no prerequisite edge.
+
+
+## Main workspace · 2026-12-30
+
+The 59-pair edition has moved to the main `src/` tree. Use `old/m1/` for the registered 54 pairs and `old/published/` for the earlier public site. Preserve the M1 instruments and scores. The workspace move changes no learner outcome or release decision. Earlier references to a separate candidate describe the migration workspace before 2026-12-30.
+
 
 ## 1. File and Directory Model
 
@@ -130,7 +138,7 @@ src/
 | `type` | enum | yes | `concept` \| `mental_model` \| `assessment_point` |
 | `label` | string | yes | Human-readable name |
 | `chapter` | string | yes | File name (e.g., `01-probability-intuition.md`) |
-| `criteria` | string | optional | For `assessment_point`: mastery criterion (explain/re-derive/example) |
+| `criteria` | string | required and nonblank for `assessment_point` | For `assessment_point`: mastery criterion (explain/re-derive/example) |
 | `description` | string | optional | Plain-language note |
 
 ### GraphEdge
@@ -421,4 +429,19 @@ Use these names to refer to the records above. They describe editorial observati
 - ProjectTrial — `path`, `question`, `output`, `observation`, `revision`, `criterion`, `trial_type`, `retest`. Apply the path-specific requirements above.
 - LegacyRoute — `language`, `old_url`, optional `fragment`, `destination`, `secondary_links`.
 
-**Transitions.** A model candidate moves from proposed to compared to accepted only after evidence and tests pass. A failure returns it to revision or records retirement and a successor. A frozen pilot remains pending with incomplete observations. Failure returns to remediation. Only a recorded SC-030 pass permits migration. A target candidate reaches release after bilingual audit, route checks and validation. Preserve the previous edition for rollback.
+**Transitions.** A model candidate moves from proposed to compared to accepted only after evidence and tests pass. A failure returns it to revision or records retirement and a successor. A frozen pilot remains pending with incomplete observations. Failure returns to remediation. Only a recorded SC-030 pass permits replacing the baseline. A target candidate reaches release after bilingual audit, route checks and validation. Preserve the previous edition for rollback.
+
+## 9. Candidate traceability · FR-041–043
+
+These records live in [review](../../../review/). No reader profile or new chapter metadata is required.
+
+| Record | Identity and meaning | Check |
+|---|---|---|
+| Source edition | Registered `old/m1/` tree, `early.json` snapshot or current candidate, page, language | Reject a missing page, changed archive or single-language omission. Keep the working copy of the earlier candidate distinct from the first migration estimate. |
+| Argument | Bilingual group ID, original start lines or edition-specific block ranges, conditions, decision, boundary, successors or earlier locations | Check the ranges against each language. Many-to-many links permit moves, splits and merges. Absence of a source is explicit. |
+| Wording search | An original block, literal match on the routed page, search class and optional alternatives | Recompute with each comparison. Keep the editorial destination, reason and extra locations available even when a sentence search returns no hit. The counts overlap with the editorial classifications. |
+| Excerpt | Edition, language, page, block, character span, text and links to groups and evidence | Reassemble exactly, preserving diagrams, calculations and table rows. Independent judgment stays open. A single span may contain several propositions. |
+| Citation | Original bibliography position, work, scope, disposition, destination, evidence IDs, reason | Reused wording and a reused citation do not establish that the claim follows. Preserve changed-edition notes. |
+| Evidence | Stable ID, source, URL, Chinese and English anchors and limits, check, boundary, `reader.kind` and two question/answer pairs | Bind each anchor and its limit to the same passage. Compare the per-page digests after reviewing source and contrary findings. |
+| Practice | Language, chapter, initial attempt, changed problem, separate keys and editorial attempt | Check the problem and answer together, preserve the visible inputs and withhold the solution until requested. Editorial attempts are exposed. |
+| Project sheet | One static sheet per language, eight prompts and two blank dates | Use paper for the learner's own record. Hand over only the work. The application stores no entries or observations. |

@@ -1,168 +1,367 @@
 {
   "path": "philosophy",
   "lang": "en",
-  "updated": "2026-12-20",
+  "updated": "2026-12-30",
   "nodes": [
     {
-      "id": "framework-thinking",
-      "type": "concept",
-      "label": "Framework Thinking: Build the Frame First",
-      "chapter": "01-thinking-frameworks.md"
-    },
-    {
-      "id": "decompose-problem",
-      "type": "assessment_point",
-      "label": "Decompose a Problem with First Principles",
-      "chapter": "01-thinking-frameworks.md",
-      "criteria": "Can break a complex problem into independently solvable sub-problems and explain the decomposition logic"
-    },
-    {
-      "id": "first-principles",
+      "id": "problem-framing",
       "type": "mental_model",
-      "label": "First Principles",
-      "chapter": "01-thinking-frameworks.md",
-      "description": "Return to definitions and constraints, then rebuild the conclusion"
+      "label": "problem framing",
+      "chapter": "01-problem-framing.md",
+      "description": "Timing from entry includes browsing. To measure queuing, start when someone joins the line and stop when service begins."
     },
     {
-      "id": "map-is-not-territory",
+      "id": "philosophy-case-1",
+      "type": "concept",
+      "label": "Problem Framing",
+      "chapter": "01-problem-framing.md",
+      "description": "For total waiting include the time outside. Define whose wait, the endpoints and comparable hours before counting."
+    },
+    {
+      "id": "check-philosophy-case-1",
+      "type": "assessment_point",
+      "label": "Check 1 · problem framing",
+      "chapter": "01-problem-framing.md",
+      "criteria": "Specify better for whom, at what task and under which conditions. Choose a comparison in advance. Defend a tradeoff if speed and errors point different ways.",
+      "worked_case": "How could you test whether the new map is easier to use than the old one? Agree on what counts as a wrong turn and how long to wait before recording a failed arrival. Randomly give first-time visitors either map, using the same start and destination. Record time, wrong turns and failures to arrive. If the new map prevents mistakes but takes longer, use the priority agreed on before the walk."
+    },
+    {
+      "id": "argument-anatomy",
       "type": "mental_model",
-      "label": "The Map Is Not the Territory",
-      "chapter": "01-thinking-frameworks.md",
-      "description": "A model only keeps the relationships useful to its purpose; it cannot replace reality itself"
+      "label": "argument anatomy",
+      "chapter": "02-arguments-and-reasoning.md",
+      "description": "A coach might wear a badge. An example where both premises hold but the conclusion fails defeats the inference."
     },
     {
-      "id": "fact-vs-opinion",
+      "id": "philosophy-case-2",
       "type": "concept",
-      "label": "Facts vs Opinions: Distinguishing Testable Statements",
-      "chapter": "02-seek-truth-from-facts.md"
+      "label": "Arguments and Reasoning",
+      "chapter": "02-arguments-and-reasoning.md",
+      "description": "Check whether it was issued to Lin and membership is current. Connect each premise to the actual conclusion."
     },
     {
-      "id": "identify-testable-claims",
+      "id": "check-philosophy-case-2",
       "type": "assessment_point",
-      "label": "Identify Testable Claims",
-      "chapter": "02-seek-truth-from-facts.md",
-      "criteria": "Can judge whether a statement is fact or opinion and describe how to test it"
+      "label": "Check 2 · argument anatomy",
+      "chapter": "02-arguments-and-reasoning.md",
+      "criteria": "Draw what follows from the premises. Reverse the rule and test your new conclusion against a case that satisfies it.",
+      "worked_case": "Every product meeting the standard has a label. A sample certainly has no label. Can you rule out its meeting the standard? Suppose it meets the standard. The rule requires a label now, contradicting the observation. So if the rule holds and the label really is absent, the sample cannot meet the standard. Going from “meets the standard implies a label” to “no label implies it falls short” gives the contrapositive. A rule about labeling at the factory would leave room for a label to fall off later."
     },
     {
-      "id": "probabilistic-thinking",
+      "id": "causal-inference",
       "type": "mental_model",
-      "label": "Probabilistic Thinking",
-      "chapter": "02-seek-truth-from-facts.md",
-      "description": "Express uncertainty as a distribution, not a single answer"
+      "label": "causal inference",
+      "chapter": "03-evidence-and-science.md",
+      "description": "Keen readers may volunteer more often. A common cause can link two observations."
     },
     {
-      "id": "cognitive-biases",
+      "id": "philosophy-case-3",
       "type": "concept",
-      "label": "Cognitive Biases: The Brain's Energy-Saving Shortcuts",
-      "chapter": "03-cognitive-biases.md"
+      "label": "Evidence and Science",
+      "chapter": "03-evidence-and-science.md",
+      "description": "Draw lots for start dates among volunteers. Compare changes over the same weeks and track withdrawals. Results may differ for nonvolunteers."
     },
     {
-      "id": "identify-anchoring-availability",
+      "id": "check-philosophy-case-3",
       "type": "assessment_point",
-      "label": "Identify Anchoring and Availability Biases",
-      "chapter": "03-cognitive-biases.md",
-      "criteria": "Can point out anchoring or availability heuristic in everyday judgments and describe countermeasures"
+      "label": "Check 3 · causal inference",
+      "chapter": "03-evidence-and-science.md",
+      "criteria": "Give two causal accounts of one observation. Design a comparison and show how missing outcomes could affect your judgment.",
+      "worked_case": "People who take notes remember more in a survey. Should the school require everyone to take notes? More engaged readers might also take more notes. Randomly assign willing participants to take notes or read without taking notes. Use the same material and time. Test both groups several days later without notes. Even a higher score for note takers leaves the costs and freedom of choice to consider."
     },
     {
-      "id": "inversion",
+      "id": "heuristics-and-biases",
       "type": "mental_model",
-      "label": "Inversion",
-      "chapter": "03-cognitive-biases.md",
-      "description": "Examine arguments from the opposite direction or from failure conditions"
+      "label": "heuristics and biases",
+      "chapter": "04-cognitive-biases.md",
+      "description": "Keeping only favourable evidence hides losses. This can signal confirmation bias."
     },
     {
-      "id": "mindware",
+      "id": "philosophy-case-4",
       "type": "concept",
-      "label": "Mindware: Tools Installed in the Brain",
-      "chapter": "04-mindware.md"
+      "label": "Cognitive Biases",
+      "chapter": "04-cognitive-biases.md",
+      "description": "It won three times in ten. Total time also depends on the size of each win and loss."
     },
     {
-      "id": "distinguish-declarative-procedural",
+      "id": "check-philosophy-case-4",
       "type": "assessment_point",
-      "label": "Distinguish Declarative from Procedural Knowledge",
-      "chapter": "04-mindware.md",
-      "criteria": "Can give examples showing the difference between declarative and procedural knowledge and design a deliberate practice plan"
+      "label": "Check 4 · heuristics and biases",
+      "chapter": "04-cognitive-biases.md",
+      "criteria": "Trace how the examples in front of you were selected. Change the denominator, recalculate and identify whose outcomes are still missing.",
+      "worked_case": "A poster shows five glowing reviews. Can you infer the share of satisfied customers? The five may be all the responses, so 5 ÷ 5 = 100% are positive. Or they could be the only positive ones among a hundred, giving 5 ÷ 100 = 5%. Check the period, repeat reviewers and nonrespondents. Did the question even measure satisfaction?"
     },
     {
-      "id": "compounding",
+      "id": "epistemic-calibration",
       "type": "mental_model",
-      "label": "Compounding",
-      "chapter": "04-mindware.md",
-      "description": "Small sustained changes, repeated, produce nonlinear results"
+      "label": "epistemic calibration",
+      "chapter": "05-knowledge-and-expertise.md",
+      "description": "Fix the event, place, period and lead time. Group forecasts by probability and compare with observed frequencies."
     },
     {
-      "id": "stoic-dichotomy-control",
+      "id": "philosophy-case-5",
       "type": "concept",
-      "label": "Stoic Dichotomy of Control",
-      "chapter": "05-stoicism-control.md"
+      "label": "Knowledge and Expertise",
+      "chapter": "05-knowledge-and-expertise.md",
+      "description": "Check for luck, relevant expertise and a shared source behind separate claims."
     },
     {
-      "id": "apply-control-dichotomy",
+      "id": "check-philosophy-case-5",
       "type": "assessment_point",
-      "label": "Apply the Dichotomy of Control",
-      "chapter": "05-stoicism-control.md",
-      "criteria": "Can sort controllable from uncontrollable in a life scenario and describe an energy allocation strategy"
+      "label": "Check 5 · epistemic calibration",
+      "chapter": "05-knowledge-and-expertise.md",
+      "criteria": "Trace three opinions back to their records. Distinguish the errors you could detect by recalculating, obtaining independent records or checking a forecast.",
+      "worked_case": "Three experts cite one faulty table. Each of fifteen buses had an 80 percent chance of arriving on time according to the forecast. The table lists twelve as punctual. Which step can you check? How many independent sources of arrival data are there? Using the table, 12 ÷ 15 = 80%. That group matches on paper. There is only one source. Correct arithmetic cannot rule out omissions. Look for independent arrival records."
     },
     {
-      "id": "multi-perspective-thinking",
+      "id": "value-pluralism",
+      "type": "mental_model",
+      "label": "value pluralism",
+      "chapter": "06-ethics-and-values.md",
+      "description": "Honouring a promise and meeting an urgent need can pull in different directions even with an agreed timetable."
+    },
+    {
+      "id": "philosophy-case-6",
       "type": "concept",
-      "label": "Multi-Perspective Thinking",
-      "chapter": "06-multi-perspective-thinking.md"
+      "label": "Ethics and Values",
+      "chapter": "06-ethics-and-values.md",
+      "description": "A now bears an extra loss. Ask before changing plans and explore compensation or sharing. Identify any remaining burden."
     },
     {
-      "id": "steelman-opposing-view",
+      "id": "check-philosophy-case-6",
       "type": "assessment_point",
-      "label": "Steelman an Opposing View",
-      "chapter": "06-multi-perspective-thinking.md",
-      "criteria": "Can strengthen the other side's argument to its strongest version before responding and describe how to balance value conflicts"
+      "label": "Check 6 · value pluralism",
+      "chapter": "06-ethics-and-values.md",
+      "criteria": "Say whose interests your proposal protects. Give the strongest objection someone affected could raise. Reconsider when the proposed use changes.",
+      "worked_case": "Someone wants to read a private letter to the whole class. The class plans to vote. Who should make this decision? State the principle behind your answer. Start from the view that people should control who sees their private letters. A vote tells us what the class prefers. Ask the writer and recipient who may read it and whether it exposes someone else’s privacy. Withhold it while consent is missing."
     },
     {
-      "id": "scientific-method",
+      "id": "expected-value-and-risk",
+      "type": "mental_model",
+      "label": "expected value and risk",
+      "chapter": "07-decisions-under-uncertainty.md",
+      "description": "Weighting both outcomes gives five per draw, one above four. A hundred draws need not give exactly fifty wins."
+    },
+    {
+      "id": "philosophy-case-7",
       "type": "concept",
-      "label": "Scientific Method and Evidence",
-      "chapter": "07-scientific-method-evidence.md"
+      "label": "Decisions Under Uncertainty",
+      "chapter": "07-decisions-under-uncertainty.md",
+      "description": "Four guarantees survival. If you need six, only the draw gives a chance. Spell out the cost of failure."
     },
     {
-      "id": "evaluate-research-claim",
+      "id": "check-philosophy-case-7",
       "type": "assessment_point",
-      "label": "Evaluate a Research Claim",
-      "chapter": "07-scientific-method-evidence.md",
-      "criteria": "Can evaluate a research finding along four dimensions: sample, control group, correlation vs causation, and reproducibility"
+      "label": "Check 7 · expected value and risk",
+      "chapter": "07-decisions-under-uncertainty.md",
+      "criteria": "Compare outcomes using one endpoint and unit. Calculate the average cost and explain which worst case could change your choice.",
+      "worked_case": "A shortcut saves two minutes on average, but you sometimes miss the bus. How would you choose a route? First ask where timing started and stopped. If it ended at the stop, check the chance of missing the bus and how long you would wait. If it already includes arrival at your destination, adding that wait again counts it twice. Check whether the alternative gets you there on time. If missing the last bus is unacceptable and a reliable route exists, protect that connection."
     },
     {
-      "id": "philosophy-synthesis",
+      "id": "dichotomy-of-control",
+      "type": "mental_model",
+      "label": "dichotomy of control",
+      "chapter": "08-stoicism-and-practical-wisdom.md",
+      "description": "Distinguish judgments and choices from results you cannot decide. Check what the action requires."
+    },
+    {
+      "id": "philosophy-case-8",
       "type": "concept",
-      "label": "Philosophy Synthesis: Infrastructure of Thinking",
-      "chapter": "08-comprehensive-review.md"
+      "label": "Stoicism and Practical Wisdom",
+      "chapter": "08-stoicism-and-practical-wisdom.md",
+      "description": "You can pause the talk. Switching rooms requires permission and a key."
     },
     {
-      "id": "philosophy-path-mastery",
+      "id": "check-philosophy-case-8",
       "type": "assessment_point",
-      "label": "Philosophy Path Mastery",
-      "chapter": "08-comprehensive-review.md",
-      "criteria": "Can restate the core moves of all eight chapters without notes and give an example of applying all eight moves to one life problem"
+      "label": "Check 8 · dichotomy of control",
+      "chapter": "08-stoicism-and-practical-wisdom.md",
+      "criteria": "Break a plan into an action you can take today, the trace it leaves and an outcome still pending. Use new information at an agreed time to choose the next step.",
+      "worked_case": "A teammate has not replied. What next? Check delivery and send a question with a deadline and a fallback. If there is still no reply, start with reversible work you can do yourself. Silence establishes neither refusal nor agreement."
+    },
+    {
+      "id": "philosophy-case-9",
+      "type": "concept",
+      "label": "Comprehensive Review",
+      "chapter": "09-comprehensive-review.md",
+      "description": "Skim for the time, then check for mistakes. For the explanation, check which reasons readers missed. Keep both options and check groups and text difficulty."
+    },
+    {
+      "id": "check-philosophy-case-9",
+      "type": "assessment_point",
+      "label": "Check 9 · problem framing",
+      "chapter": "09-comprehensive-review.md",
+      "criteria": "Work back from a proposal to the facts and value judgments it needs. Try a rival account and name an observation that would make you withdraw the proposal.",
+      "worked_case": "All prize winners rise early. Someone proposes an earlier school start. What would you check? If everyone else also rises early, that habit cannot distinguish the groups. Compare practice time and travel costs. Even a benefit from waking early would leave the effect of changing school hours unresolved. Write down a comparison that would change your recommendation and ask a critic to check it."
     }
   ],
   "edges": [
-    {"source": "framework-thinking", "target": "fact-vs-opinion", "type": "prerequisite"},
-    {"source": "fact-vs-opinion", "target": "cognitive-biases", "type": "prerequisite"},
-    {"source": "cognitive-biases", "target": "mindware", "type": "prerequisite"},
-    {"source": "mindware", "target": "stoic-dichotomy-control", "type": "prerequisite"},
-    {"source": "stoic-dichotomy-control", "target": "multi-perspective-thinking", "type": "prerequisite"},
-    {"source": "multi-perspective-thinking", "target": "scientific-method", "type": "prerequisite"},
-    {"source": "scientific-method", "target": "philosophy-synthesis", "type": "prerequisite"},
-    {"source": "framework-thinking", "target": "decompose-problem", "type": "related"},
-    {"source": "framework-thinking", "target": "first-principles", "type": "related"},
-    {"source": "framework-thinking", "target": "map-is-not-territory", "type": "related"},
-    {"source": "fact-vs-opinion", "target": "identify-testable-claims", "type": "related"},
-    {"source": "fact-vs-opinion", "target": "probabilistic-thinking", "type": "related"},
-    {"source": "cognitive-biases", "target": "identify-anchoring-availability", "type": "related"},
-    {"source": "cognitive-biases", "target": "inversion", "type": "related"},
-    {"source": "mindware", "target": "distinguish-declarative-procedural", "type": "related"},
-    {"source": "mindware", "target": "compounding", "type": "related"},
-    {"source": "stoic-dichotomy-control", "target": "apply-control-dichotomy", "type": "related"},
-    {"source": "multi-perspective-thinking", "target": "steelman-opposing-view", "type": "related"},
-    {"source": "scientific-method", "target": "evaluate-research-claim", "type": "related"},
-    {"source": "philosophy-synthesis", "target": "philosophy-path-mastery", "type": "related"}
+    {
+      "source": "problem-framing",
+      "target": "philosophy-case-1",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-1",
+      "target": "philosophy-case-1",
+      "type": "related"
+    },
+    {
+      "source": "argument-anatomy",
+      "target": "philosophy-case-2",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-2",
+      "target": "philosophy-case-2",
+      "type": "related"
+    },
+    {
+      "source": "philosophy-case-1",
+      "target": "philosophy-case-2",
+      "type": "prerequisite"
+    },
+    {
+      "source": "causal-inference",
+      "target": "philosophy-case-3",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-3",
+      "target": "philosophy-case-3",
+      "type": "related"
+    },
+    {
+      "source": "philosophy-case-2",
+      "target": "philosophy-case-3",
+      "type": "prerequisite"
+    },
+    {
+      "source": "heuristics-and-biases",
+      "target": "philosophy-case-4",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-4",
+      "target": "philosophy-case-4",
+      "type": "related"
+    },
+    {
+      "source": "epistemic-calibration",
+      "target": "philosophy-case-5",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-5",
+      "target": "philosophy-case-5",
+      "type": "related"
+    },
+    {
+      "source": "philosophy-case-4",
+      "target": "philosophy-case-5",
+      "type": "prerequisite"
+    },
+    {
+      "source": "value-pluralism",
+      "target": "philosophy-case-6",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-6",
+      "target": "philosophy-case-6",
+      "type": "related"
+    },
+    {
+      "source": "expected-value-and-risk",
+      "target": "philosophy-case-7",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-7",
+      "target": "philosophy-case-7",
+      "type": "related"
+    },
+    {
+      "source": "philosophy-case-6",
+      "target": "philosophy-case-7",
+      "type": "prerequisite"
+    },
+    {
+      "source": "dichotomy-of-control",
+      "target": "philosophy-case-8",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-8",
+      "target": "philosophy-case-8",
+      "type": "related"
+    },
+    {
+      "source": "problem-framing",
+      "target": "philosophy-case-9",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-9",
+      "target": "philosophy-case-9",
+      "type": "related"
+    },
+    {
+      "source": "philosophy-case-8",
+      "target": "philosophy-case-9",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-7",
+      "target": "life-case-7",
+      "type": "cross_path",
+      "target_path": "life"
+    },
+    {
+      "source": "philosophy-case-5",
+      "target": "life-case-1",
+      "type": "cross_path",
+      "target_path": "life"
+    },
+    {
+      "source": "philosophy-case-2",
+      "target": "philosophy-case-4",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-3",
+      "target": "philosophy-case-5",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-2",
+      "target": "philosophy-case-6",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-3",
+      "target": "philosophy-case-7",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-1",
+      "target": "philosophy-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-6",
+      "target": "philosophy-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-5",
+      "target": "philosophy-case-9",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-7",
+      "target": "philosophy-case-9",
+      "type": "prerequisite"
+    }
   ]
 }

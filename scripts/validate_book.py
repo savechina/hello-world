@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 import argparse
+from collections import Counter
+from html.parser import HTMLParser
 import json
 import math
 import re
@@ -21,7 +23,7 @@ except ImportError as exc:
     sys.exit(2)
 
 LANGS = ("zh", "en")
-PATHS = ("math", "philosophy", "society", "life", "common-sense", "nature")
+PATHS = ("math", "philosophy", "society", "life", "craft", "nature")
 
 MATH_CHAPTERS = (
     "01-probability-intuition.md",
@@ -40,58 +42,7 @@ MATH_CHAPTERS = (
     "14-comprehensive-self-check.md",
 )
 
-NON_MATH_CHAPTERS = {
-    "philosophy": (
-        "01-thinking-frameworks.md",
-        "02-seek-truth-from-facts.md",
-        "03-cognitive-biases.md",
-        "04-mindware.md",
-        "05-stoicism-control.md",
-        "06-multi-perspective-thinking.md",
-        "07-scientific-method-evidence.md",
-        "08-comprehensive-review.md",
-    ),
-    "society": (
-        "01-money-from-where.md",
-        "02-debt-and-promises.md",
-        "03-financial-cycles.md",
-        "04-double-entry-bookkeeping.md",
-        "05-information-diffusion-history.md",
-        "06-information-literacy.md",
-        "07-institutions-and-cooperation.md",
-        "08-comprehensive-review.md",
-    ),
-    "life": (
-        "01-abz-planning.md",
-        "02-iceberg-model.md",
-        "03-cognitive-breakthrough.md",
-        "04-after-action-review.md",
-        "05-leadership.md",
-        "06-knowledge-types-and-gaps.md",
-        "07-happiness-relationships-meaning.md",
-        "08-comprehensive-review.md",
-    ),
-    "common-sense": (
-        "01-balanced-life.md",
-        "02-second-brain.md",
-        "03-writing-to-think.md",
-        "04-collaboration.md",
-        "05-authenticity.md",
-        "06-tools-and-attention.md",
-        "07-life-systems.md",
-        "08-comprehensive-review.md",
-    ),
-    "nature": (
-        "01-systems-beauty.md",
-        "02-complexity.md",
-        "03-ant-mill.md",
-        "04-network-science.md",
-        "05-map-is-not-territory.md",
-        "06-domino-effect-physics.md",
-        "07-epidemics-evolution-biology.md",
-        "08-comprehensive-review.md",
-    ),
-}
+NON_MATH_CHAPTERS = {'philosophy': ('01-problem-framing.md', '02-arguments-and-reasoning.md', '03-evidence-and-science.md', '04-cognitive-biases.md', '05-knowledge-and-expertise.md', '06-ethics-and-values.md', '07-decisions-under-uncertainty.md', '08-stoicism-and-practical-wisdom.md', '09-comprehensive-review.md'), 'society': ('01-scarcity-and-choice.md', '02-markets-and-prices.md', '03-market-failures.md', '04-trade-and-growth.md', '05-institutions-and-cooperation.md', '06-money-credit-and-debt.md', '07-information-media-and-networks.md', '08-financial-cycles.md', '09-comprehensive-review.md'), 'life': ('01-self-knowledge-and-calibration.md', '02-motivation-goals-and-habits.md', '03-emotions-stress-and-resilience.md', '04-learning-from-experience.md', '05-relationships-and-communication.md', '06-meaning-values-and-wellbeing.md', '07-life-strategy-under-uncertainty.md', '08-choices-and-responsibility.md', '09-comprehensive-review.md'), 'craft': ('01-choosing-problems.md', '02-design-and-abstraction.md', '03-learning-and-mastery.md', '04-writing-and-communication.md', '05-making-and-engineering.md', '06-quality-and-taste.md', '07-collaboration-and-coordination.md', '08-tools-and-ai.md', '09-deliver-and-review.md'), 'nature': ('01-systems-and-feedback.md', '02-complexity-and-emergence.md', '03-energy-matter-and-transformation.md', '04-evolution-and-genetics.md', '05-ecology-and-earth-systems.md', '06-networks-and-contagion.md', '07-models-and-uncertainty.md', '08-tipping-points-and-stability.md', '09-comprehensive-review.md')}
 
 ALL_CHAPTERS = {"math": MATH_CHAPTERS, **NON_MATH_CHAPTERS}
 
@@ -197,8 +148,8 @@ SUPPORT_PAGE_BUDGETS = {
     "independent_capability.md": {"zh": 7000, "en": 4500},
 }
 PATH_BRIEF_HEADING = {
-    "zh": ("路径实践项目简报", ("数学", "思想", "社会", "人生", "实践", "自然")),
-    "en": ("Path Practice Project Brief", ("Math", "Philosophy", "Society", "Life", "Practice", "Nature")),
+    "zh": ("路径实践项目简报", ("数学", "思想", "社会", "人生", "创造", "自然")),
+    "en": ("Path Practice Project Brief", ("Math", "Philosophy", "Society", "Life", "Craft", "Nature")),
 }
 PATH_BRIEF_MAX_EN_WORDS = 300
 # T267 (FR-033/SC-027; contract §2.11 L159): path-end project block presence.
@@ -207,8 +158,8 @@ PATH_BRIEF_MAX_EN_WORDS = 300
 PATH_PROJECT_HEADING = {"zh": "路径实践项目", "en": "Path Practice Project"}
 PATH_PROJECT_FINAL_ORDER = {"math": 14, "non-math": 9}
 SIX_PATH_DISPLAY_NAMES = {
-    "zh": ("数学", "思想", "社会", "人生", "实践", "自然"),
-    "en": ("Math", "Philosophy", "Society", "Life", "Practice", "Nature"),
+    "zh": ("数学", "思想", "社会", "人生", "创造", "自然"),
+    "en": ("Math", "Philosophy", "Society", "Life", "Craft", "Nature"),
 }
 FOUR_LEVEL_PROGRESSION = {
     "zh": ("了解世界", "认知世界", "理解世界", "独立判断与行动"),
@@ -220,7 +171,7 @@ FOUR_LEVEL_PROGRESSION = {
     ),
 }
 WORLD_LOGIC_CHAPTER_LINK_RE = re.compile(
-    r"\]\((?:math|philosophy|society|life|common-sense|nature)/\d{2}-[^)]*\)"
+    r"\]\((?:math|philosophy|society|life|craft|nature)/\d{2}-[^)]*\)"
 )
 
 PART_LABELS = {
@@ -230,7 +181,7 @@ PART_LABELS = {
         "philosophy": "中文 · 思想路径",
         "society": "中文 · 社会路径",
         "life": "中文 · 人生路径",
-        "common-sense": "中文 · 实践路径",
+        "craft": "中文 · 创造路径",
         "nature": "中文 · 自然路径",
     },
     "en": {
@@ -239,7 +190,7 @@ PART_LABELS = {
         "philosophy": "English · Philosophy Path",
         "society": "English · Society Path",
         "life": "English · Life Path",
-        "common-sense": "English · Practice Path",
+        "craft": "English · Craft Path",
         "nature": "English · Nature Path",
     },
 }
@@ -287,8 +238,8 @@ FRESHNESS_CARRIERS = (
 )
 
 # T226 (pyramid advisory subset, FR-021(d)) heuristics — advisory only.
-ZH_APEX_PROMISE_RE = re.compile(r"(读完你能|你将能够|重新推导出)")
-EN_APEX_PROMISE_RE = re.compile(r"(you will be able to|re-derive)", re.IGNORECASE)
+ZH_APEX_PROMISE_RE = re.compile(r"(读完你能|你将能够|重新推导出|找出|画|试着|试做|记录|数一数|比较|检验|检查|写|设计|选出|指出|追踪|核对|查查|算一算|算进|记下|列出|给自己|追到|回查|复查|估计|判断|查过|区分|解释|查哪些|照着做)")
+EN_APEX_PROMISE_RE = re.compile(r"(you will be able to|re-derive|\b(?:watch|sketch|count|try|identify|ask|test|rule out|design|check|trace|record|write|invent|compare|choose|defend|predict|circle|track|draw|swap|work out|decide|agree|plan|make a prediction|give two|list|find|allocate|calculate|match)\b)", re.IGNORECASE)
 ZH_TOPIC_MARKERS_RE = re.compile(
     r"(如何|为什么|什么|怎样|怎么|哪|吗|呢|能|会|是|有|要|可|用|做|想|看|算|推|证|变|出|来|去|给|把|让|知|懂|明|白)"
 )
@@ -351,7 +302,7 @@ EVIDENCE_EN_RE = re.compile(
     re.IGNORECASE,
 )
 CITATION_HINT_RE = re.compile(
-    r"(来源|参考|References?|Source|[A-Z][a-z]+|《[^》]+》|(?:19|20)\d{2})"
+    r"(来源|参考|\b(?:References?|Sources?)\b|《[^》]+》|\b(?:1[0-9]|20)\d{2}\b)", re.IGNORECASE
 )
 CURRICULUM_REFERENCE_RE = re.compile(
     r"(课标|教材对照|课程对照|人教版|北师大版|苏科版|苏教版|沪教版|中考|初三|考纲)"
@@ -372,7 +323,7 @@ VISIBLE_FRONTMATTER_RE = re.compile(
 )
 VISIBLE_YAML_FIELD_RES = (
     re.compile(r"<p>\s*title\s*:", re.IGNORECASE),
-    re.compile(r"<p>\s*path\s*:\s*(?:math|philosophy|society|life|common-sense|nature)\b", re.IGNORECASE),
+    re.compile(r"<p>\s*path\s*:\s*(?:math|philosophy|society|life|craft|nature)\b", re.IGNORECASE),
     re.compile(r"<p>\s*kind\s*:\s*frontier\b", re.IGNORECASE),
     re.compile(r"<p>\s*as_of\s*:", re.IGNORECASE),
 )
@@ -446,6 +397,16 @@ def json_edge_line(text, source, target, default=1):
                 if re.search(target_re, lines[offset]):
                     return index + 1
     return default
+
+
+def frontmatter_parts(text):
+    """Return the raw YAML and body. Only a fence on its own line closes the YAML."""
+    match = FRONTMATTER_RE.match(text)
+    if not match:
+        raise ValueError("expected a leading YAML block delimited by --- lines")
+    # Preserve surrounding whitespace so joining with the two fences is lossless.
+    close = text.rindex("---", 3, match.end())
+    return text[3:close], text[close+3:]
 
 
 def parse_frontmatter(path, errors):
@@ -599,13 +560,27 @@ def collect_image_targets(path, body):
     return targets
 
 
-def evidence_label_near_source(body, lang):
-    sentences = extract_prose_sentences(body)
+def cited_prose(body, sources):
+    """Keep a marker only where an inline link is in this chapter's bibliography."""
+    def mark(match):
+        label, url = match[0][1:].split("](", 1)[0], match[1]
+        if url.startswith("https://") and any(url in str(source).split() for source in sources):
+            return label + " (Source)"
+        return label
+    return LINK_RE.sub(mark, strip_code(body))
+
+
+def evidence_label_near_source(body, lang, sources=()):
+    sentences = extract_prose_sentences(cited_prose(body, sources))
+    # A surname, publication or organisation also present in a reference can be a
+    # cue. Capitalising an arbitrary English sentence must not manufacture one.
+    names = {t for s in sources for t in re.findall(r"\b[A-Z][A-Za-zÀ-ž]{3,}\b", str(s))
+             if t not in {"From", "With", "Where", "What", "When", "Which", "That", "This", "Book", "Chapter", "Volume"}}
     pattern = EVIDENCE_ZH_RE if lang == "zh" else EVIDENCE_EN_RE
     for index, sentence in enumerate(sentences):
         if pattern.search(sentence):
             window = " ".join(sentences[max(0, index - 2):index + 3])
-            if CITATION_HINT_RE.search(window):
+            if CITATION_HINT_RE.search(window) or names.intersection(re.findall(r"\b\w+\b", window)):
                 return True
     return False
 
@@ -730,37 +705,57 @@ def check_chapter_body(path, meta, body, errors, warnings):
     evidence_re = EVIDENCE_ZH_RE if lang == "zh" else EVIDENCE_EN_RE
     if not evidence_re.search(body):
         errors.append(f"{path}: missing evidentiary label")
-    elif not evidence_label_near_source(body, lang):
+    elif not evidence_label_near_source(body, lang, meta.get("sources") or []):
         errors.append(
             f"{path}: evidentiary label is not near a source citation "
             "(label term must appear within 2 sentences of a source/year/author/book mention)"
         )
     discovery_marker = "停下来想一想" if lang == "zh" else "Stop and Think"
-    discovery_blocks = len(re.findall(re.escape(discovery_marker), body, re.IGNORECASE))
-    if discovery_blocks < 2:
+    insight = "你刚才发现了什么" if lang == "zh" else "What did you just discover?"
+    # Preserve source positions. A reminder in prose is not a prompt.
+    searchable = _blank_fences(body)
+    prompt_re = _prompt_pattern(lang)
+    insight_re = re.compile(rf"^ {{0,3}}\*\*{re.escape(insight)}\*\*[：: \t　]*[^\s：:]", re.I | re.M)
+    prompts = list(prompt_re.finditer(searchable))
+    if len(list(insight_re.finditer(searchable))) > len(prompts):
+        errors.append(f"{path}:{h1_line}: unmatched discovery explanation "
+                      "→ fix: pair each insight with a question or label it as a follow-up")
+    if len(prompts) < 2:
         errors.append(
             f"{path}:{h1_line}: missing discovery block ({discovery_marker}): "
-            f"need at least 2, found {discovery_blocks} "
-            f"→ fix: add two '{discovery_marker}' blocks"
+            f"need at least 2, found {len(prompts)} "
+            f"→ fix: add two quoted '{discovery_marker}' blocks"
         )
-    insight = "你刚才发现了什么" if lang == "zh" else "What did you just discover?"
-    if insight.lower() not in body.lower():
-        errors.append(
-            f"{path}:{h1_line}: missing insight naming ({insight}) "
-            f"→ fix: add the '{insight}' line"
-        )
+    # Each prompt opens a new discovery. A previous insight cannot authorize
+    # a display before the current answer, nor can two prompts share an answer.
+    boundaries = [0, *(p.start() for p in prompts), len(searchable)]
+    for index, (begin, end) in enumerate(zip(boundaries, boundaries[1:])):
+        answer = insight_re.search(searchable, begin, end) if index else None
+        if index and not answer:
+            line = start_line + searchable.count("\n", 0, begin)
+            errors.append(
+                f"{path}:{line}: missing insight naming ({insight}) "
+                f"→ fix: explain the result of this prompt before the next prompt"
+            )
+        early = DISPLAY_FORMULA_RE.search(searchable, begin, answer.start() if answer else end)
+        if early:
+            line = start_line + searchable.count("\n", 0, early.start())
+            errors.append(
+                f"{path}:{line}: formula before discovery "
+                "→ fix: elicit and explain the pattern before displaying the formula"
+            )
     footer = "这一章你练的思考动作" if lang == "zh" else "Thinking moves you practiced in this chapter"
-    if footer.lower() not in body.lower():
+    if footer.lower() not in searchable.lower():
         errors.append(
             f"{path}:{h1_line}: missing thinking-moves footer ({footer}) "
             f"→ fix: add the '{footer}' footer"
         )
-    display_match = DISPLAY_FORMULA_RE.search(body)
+    display_match = DISPLAY_FORMULA_RE.search(searchable)
     if display_match:
         anchor = (
-            re.search(r"忘了.*重新走一遍", body, re.DOTALL)
+            re.search(r"忘了.*重新走一遍", searchable, re.DOTALL)
             if lang == "zh"
-            else re.search(r"If you forget.*walk back.*rebuild", body, re.IGNORECASE | re.DOTALL)
+            else re.search(r"If you forget.*walk back.*rebuild", searchable, re.IGNORECASE | re.DOTALL)
         )
         if not anchor:
             formula_line = start_line + body.count("\n", 0, display_match.start())
@@ -774,7 +769,8 @@ def check_chapter_body(path, meta, body, errors, warnings):
         if lang == "zh"
         else re.search(r"\b(?:Source|Sources|Reference|References)\b", body, re.IGNORECASE)
     )
-    if not source_ok:
+    identified = cited_prose(body, meta.get("sources") or [])
+    if not source_ok and " (Source)" not in identified:
         errors.append(f"{path}: missing inline source reference")
     recall_ok = (
         ("回忆" in body or "复习" in body)
@@ -880,7 +876,7 @@ def check_chapter(root, path, lang, expected_path, schemas, errors, warnings):
             "→ fix: add links to chapters in two other paths"
         )
 
-    final_order = 14 if expected_path == "math" else 8
+    final_order = 14 if expected_path == "math" else 9
     if meta.get("order") == 5:
         if lang == "zh":
             review_match = re.search(r"阶段复习", body)
@@ -973,6 +969,126 @@ def check_chapter(root, path, lang, expected_path, schemas, errors, warnings):
             )
 
     return meta, body
+
+
+def chapter_links(text):
+    return [link for link in re.findall(r"\]\(([^)#\s]+\.md)(?:#[^)]*)?\)", strip_code(text))
+            if re.search(r"(?:^|/)\d\d-", link)]
+
+
+def validate_study_links(page, path, body, table, meta, errors):
+    """A reader must be sent to the same chapters by the text, map and graph."""
+    lan = meta.get("lang")
+    before = meta.get("prerequisites") or []
+    section = re.search(r"(?ms)^## (?:前置要求|Prerequisite)[^\n]*\n(.*?)(?=^## |\Z)", body)
+    if not section or sorted(chapter_links(section[1])) != sorted(before):
+        errors.append(f"{path}: prerequisite links in text disagree with metadata (SC-017)")
+    ref = path.parent.name + "/" + path.name
+    rows = [s.split("|") for s in table.splitlines()
+            if s.startswith(f"| [{path.name[:2]}]({ref}) |")]
+    if len(rows) != 1 or len(rows[0]) < 8:
+        errors.append(f"{page}: expected one row for {ref} (SC-017)")
+        return
+    level = meta.get("difficulty")
+    if lan == "zh":
+        level = {"foundational": "基础", "intermediate": "进阶", "advanced": "深入"}.get(level)
+    title, difficulty, timing, links, question = [field.strip() for field in rows[0][2:7]]
+    time = f'{meta.get("estimated_read_minutes")} ' + ("分钟" if lan == "zh" else "min")
+    if (title, difficulty, timing) != (meta.get("title"), level, time) or not question:
+        errors.append(f"{page}: check title, level, time or checkpoint for {ref} (SC-017)")
+    targets = [path.parent.name + "/" + name for name in before]
+    if sorted(chapter_links(links)) != sorted(targets) or (not before and links != ("无" if lan == "zh" else "None")):
+        errors.append(f"{page}: prerequisite column for {ref} disagrees with metadata (SC-017)")
+
+
+def validate_graph_coverage(graph_path, chapters, nodes, edges, errors):
+    """Cross-check declarations against *local* relationships in either orientation."""
+    declared = set()
+    connected = set()
+    related = set()
+    seen = set()
+    for edge in edges:
+        pair = edge.get("source"), edge.get("target")
+        key = pair + (edge.get("type"), edge.get("target_path"))
+        if key in seen:
+            errors.append(f"{graph_path}: duplicate edge {pair} (SC-022)")
+        seen.add(key)
+        if edge.get("type") != "cross_path":
+            connected.update(pair)
+        if edge.get("type") == "related":
+            related.add(frozenset(pair))
+    for name, meta in chapters.items():
+        concepts = meta.get("concepts") or []
+        declared.update(concepts)
+        for field in ("assessment_points", "models"):
+            for check in meta.get(field) or []:
+                declared.add(check)
+                if not any(frozenset((check, c)) in related for c in concepts):
+                    errors.append(f"{graph_path}: {name} lacks a local related edge for {check} (SC-022)")
+    for tag in nodes:
+        if tag not in declared or tag not in connected:
+            errors.append(f"{graph_path}: unclaimed or isolated node {tag} (SC-022)")
+
+
+def cross_path_labels(graph_path, graph, graphs, section, errors):
+    """Trace each thick arrow to the two chapters in the question and its source."""
+    domain, lang = graph.get("path"), graph.get("lang")
+    local = {node.get("id"): node for node in graph.get("nodes", [])}
+    prompts = [set(chapter_links(line)) for line in section.splitlines() if line.startswith("- ")]
+    names = {"math": "数学", "nature": "自然", "philosophy": "思想",
+             "life": "人生", "society": "社会", "craft": "创造"}
+    labels = {}
+    for edge in graph.get("edges", []):
+        if edge.get("type") != "cross_path":
+            continue
+        other = edge.get("target_path")
+        remote = graphs.get((lang, other)) or {}
+        target = next((n for n in remote.get("nodes", []) if n.get("id") == edge.get("target")), None)
+        source = local.get(edge.get("source"))
+        if (not target or not source or other == domain or other not in names or
+                not source.get("chapter") or not target.get("chapter") or not target.get("label") or
+                source.get("type") != "concept" or target.get("type") != "concept"):
+            errors.append(f"{graph_path}: cross-path question must connect concepts in different paths (SC-022)")
+            continue
+        start, end = source["chapter"], target["chapter"]
+        origin = graph_path.parent / start
+        if not origin.is_file() or f"../{other}/{end}" not in chapter_links(frontmatter_parts(origin.read_text())[1]):
+            errors.append(f"{graph_path}: {start} does not link to {end} (SC-022)")
+        if not any({domain + "/" + start, other + "/" + end} <= row for row in prompts):
+            errors.append(f"{graph_path}: missing linked question for {start} and {end} (SC-022)")
+        prefix = names[other] if lang == "zh" else other.title()
+        mid = mermaid_node_id(other) + "__" + mermaid_node_id(edge.get("target"))
+        labels[mid] = f'{prefix} {end[:2]} · {target["label"]}'
+    if not labels:
+        errors.append(f"{graph_path}: no cross-path question (FR-027)")
+    return labels
+
+
+def validate_chapter_routes(graph_path, chapter_metas, by_id, adjacency, errors):
+    """Project concept prerequisites onto the chapter-level remediation map."""
+    declared = set()
+    for name, meta in chapter_metas.items():
+        for field in ("concepts", "assessment_points"):
+            for node_id in meta.get(field) or []:
+                if node_id in by_id and by_id[node_id].get("chapter") != name:
+                    errors.append(f"{graph_path}: {node_id} must belong to {name} (SC-022)")
+        for link in meta.get("prerequisites") or []:
+            prior = str(Path(link))
+            if prior not in chapter_metas or prior[:2] >= name[:2]:
+                errors.append(f"{graph_path}: {name} requires an earlier chapter, got {link} (SC-024)")
+            declared.add((prior, name))
+    projected = set()
+    for source, targets in adjacency.items():
+        for target in targets:
+            prior = by_id[source].get("chapter")
+            later = by_id[target].get("chapter")
+            if prior and later and prior != later:
+                projected.add((prior, later))
+    if projected != declared:
+        errors.append(
+            f"{graph_path}: prerequisite routes disagree with chapter metadata (SC-024): "
+            f"missing {sorted(declared - projected)}, extra {sorted(projected - declared)}"
+        )
 
 
 def validate_graph(root, graph_path, expected_path, lang, chapter_metas, schemas, all_graphs, errors):
@@ -1073,6 +1189,8 @@ def validate_graph(root, graph_path, expected_path, lang, chapter_metas, schemas
         if edge_type == "prerequisite" and source in by_id and target in by_id:
             adjacency.setdefault(source, []).append(target)
 
+    validate_graph_coverage(graph_path, chapter_metas, by_id, graph.get("edges", []), errors)
+    validate_chapter_routes(graph_path, chapter_metas, by_id, adjacency, errors)
     color = {node_id: 0 for node_id in by_id}
     for node_id in list(by_id):
         color.setdefault(node_id, 0)
@@ -1100,6 +1218,13 @@ def validate_graph(root, graph_path, expected_path, lang, chapter_metas, schemas
                 break
 
 
+def frontier_question_count(body, title):
+    """Count only H3 questions in the single academic section, never practice headings."""
+    sections = [body[start:end] for heading, start, end in h2_sections(body)
+                if heading.casefold() == title.casefold()]
+    return len(h3_subsections(sections[0])) if len(sections) == 1 else 0
+
+
 def validate_frontier(frontier_path, expected_path, lang, schemas, errors):
     meta, body = parse_frontmatter(frontier_path, errors)
     if meta is None:
@@ -1118,9 +1243,9 @@ def validate_frontier(frontier_path, expected_path, lang, schemas, errors):
     for heading in headings:
         if not re.search(rf"^##\s+.*{re.escape(heading)}", body, re.MULTILINE | re.IGNORECASE):
             errors.append(f"{frontier_path}: missing required frontier heading '{heading}'")
-    question_headings = re.findall(r"^###\s+", body, re.MULTILINE)
-    if not 2 <= len(question_headings) <= 3:
-        errors.append(f"{frontier_path}: expected 2–3 frontier questions (### headings), found {len(question_headings)}")
+    questions = frontier_question_count(body, headings[0])
+    if not 2 <= questions <= 3:
+        errors.append(f"{frontier_path}: expected 2–3 frontier questions (### headings) under '{headings[0]}', found {questions}")
     as_of = meta.get("as_of")
     as_of_line = frontmatter_key_line(frontier_path, "as_of")
     if isinstance(as_of, str):
@@ -1582,51 +1707,68 @@ def mermaid_node_id(node_id):
     return "n_" + re.sub(r"[^A-Za-z0-9_]", "_", node_id or "")
 
 
-def validate_path_mermaid(root, lang, path_id, graph, errors):
+def validate_path_mermaid(root, lang, path_id, graph, errors, graphs, metas, chapters):
     graph_path = root / "src" / lang / path_id / "graph.json"
     if not isinstance(graph, dict):
         return
-    lang_dir = root / "src" / lang
-    blocks = []
-    for md_path in sorted(lang_dir.rglob("*.md")):
-        text = md_path.read_text(encoding="utf-8")
-        blocks.extend(re.findall(r"```mermaid\s*\n(.*?)```", text, re.DOTALL))
+    page = graph_path.parent.parent / "learning_path.md"
+    if not page.exists():
+        errors.append(f"{page}: missing path diagrams (SC-022)")
+        return
+    # Select the path by its chapter links, independent of translated headings.
+    sections = re.split(r"(?m)^## ", page.read_text(encoding="utf-8"))
+    tables = [section for section in sections if f"| [01]({path_id}/01-" in section]
+    if len(tables) != 1:
+        errors.append(f"{page}: expected one table for {path_id} (SC-017)")
+        return
+    for chapter, meta in metas.items():
+        validate_study_links(page, graph_path.parent / chapter, chapters[chapter], tables[0], meta, errors)
+    blocks = [
+        block for section in tables
+        for block in re.findall(r"(?ms)^```mermaid[ \t]*\n(.*?)^```[ \t]*$", section)
+        if re.match(r"\s*(?:flowchart|graph)\b", block)
+    ]
+    if len(blocks) != 1:
+        errors.append(f"{page}: expected one {path_id} path diagram, found {len(blocks)} (SC-022)")
+        return
+
+    # Compare the controlled diagram syntax as a multiset. Substring matches
+    # would accept reversed arrows, changed types and even commented-out edges.
     nodes = graph.get("nodes", [])
-    edges = graph.get("edges", [])
-    for block in blocks:
-        if not re.search(r"\b(?:flowchart|graph)\b", block):
+    ids = [mermaid_node_id(n.get("id")) for n in nodes]
+    if len(ids) != len(set(ids)):
+        errors.append(f"{graph_path}: colliding Mermaid node IDs (SC-022)")
+        return
+    expected = Counter(f'{mid}["{node.get("label", "")}"]' for mid, node in zip(ids, nodes))
+    questions = tables[0].split("```mermaid")[0].strip().split("\n\n")[-1]
+    external = cross_path_labels(graph_path, graph, graphs, questions, errors)
+    expected.update(f'{mid}["{label}"]' for mid, label in external.items())
+    arrows = {"prerequisite": "-->", "related": "-.->", "cross_path": "==>"}
+    for edge in graph.get("edges", []):
+        source = mermaid_node_id(edge.get("source"))
+        target = mermaid_node_id(edge.get("target"))
+        if edge.get("type") == "cross_path":
+            target = mermaid_node_id(edge.get("target_path")) + "__" + target
+        expected[f'{source} {arrows.get(edge.get("type"), "?")} {target}'] += 1
+
+    header, *lines = blocks[0].strip().splitlines()
+    actual = Counter()
+    for line in lines:
+        line = line.strip()
+        if not line or line.startswith("%%"):
             continue
-        nodes_ok = all(
-            (
-                node.get("id", "") in block
-                or mermaid_node_id(node.get("id", "")) in block
-                or node.get("label", "") in block
-            )
-            for node in nodes
+        edge = re.fullmatch(r"(\w+)\s*(-->|-\.->|==>)\s*(\w+)", line)
+        actual[" ".join(edge.groups()) if edge else line] += 1
+    if not re.fullmatch(r"(?:flowchart|graph)\s+(?:TD|TB|BT|LR|RL)", header.strip()):
+        errors.append(f"{page}: invalid {path_id} diagram header (SC-022)")
+    if actual != expected:
+        missing = list((expected - actual).elements())[:3]
+        extra = list((actual - expected).elements())[:3]
+        errors.append(
+            f"{page}: no rendered path-level Mermaid graph matches graph.json "
+            f"for {path_id} (SC-022): missing {missing}, unexpected {extra} "
+            f"→ fix: align labels, edge direction and type with {graph_path}"
         )
-        if not nodes_ok:
-            continue
-        edges_ok = True
-        for edge in edges:
-            source = edge.get("source", "")
-            target = edge.get("target", "")
-            source_label = next((n.get("label", "") for n in nodes if n.get("id") == source), "")
-            target_label = next((n.get("label", "") for n in nodes if n.get("id") == target), "")
-            source_mid = mermaid_node_id(source)
-            target_mid = mermaid_node_id(target)
-            edge_line = any(
-                (source in line or source_mid in line or (source_label and source_label in line))
-                and (target in line or target_mid in line or (target_label and target_label in line))
-                for line in block.splitlines()
-            )
-            if not edge_line:
-                edges_ok = False
-                break
-        if edges_ok:
-            return
-    errors.append(
-        f"{graph_path}: no rendered path-level Mermaid graph matches graph.json nodes/edges (SC-022)"
-    )
 
 
 def validate_summary(root, errors):
@@ -1869,7 +2011,8 @@ def summary_listed_targets(root):
 
 def validate_unlisted_markdown(root, errors):
     src_dir = root / "src"
-    allowed = {"SUMMARY.md", "README.md"} | summary_listed_targets(root)
+    # mdBook renders the default 404.md independently of the table of contents.
+    allowed = {"SUMMARY.md", "README.md", "404.md"} | summary_listed_targets(root)
     for md_path in sorted(src_dir.rglob("*.md")):
         rel = md_path.relative_to(src_dir).as_posix()
         if rel in allowed:
@@ -1928,7 +2071,7 @@ def validate_part_labels(root, errors, warnings):
         pair_line = next(lineno for _, title, lineno in parts if "生活" in title)
         warnings.append(
             f"{summary_path}:{pair_line}: zh Part labels contain the 生活/人生 near-collision pair "
-            "(common-sense vs life) "
+            "(craft vs life) "
             "→ fix: use the R1 labels (实践·Practice; tasks.md T237)"
         )
 
@@ -2056,7 +2199,7 @@ def validate_pyramid_advisories(root, chapter_texts_by_lang, warnings, verbose=F
                 counts["apex-preview"] += 1
                 warnings.append(
                     f"{path}:{body_line_number(body, apex[1])}: pyramid advisory (apex-preview): "
-                    f"the '{apex[0]}' section has no capability promise "
+                    f"the '{apex[0]}' section needs a concrete task or capability promise "
                     "(读完你能 / 你将能够 / 重新推导出 / you will be able to / re-derive) "
                     "→ fix: open the section with a concrete capability promise per FR-021(d) "
                     "and docs/style-guide.md"
@@ -2124,13 +2267,79 @@ def _decade_direction(first, second):
     return "up" if second > first else "down"
 
 
-def _blank_fences(text):
-    return re.sub(
-        r"```.*?```",
-        lambda match: re.sub(r"[^\n]", " ", match.group(0)),
-        text,
-        flags=re.DOTALL,
+def _prompt_pattern(lang):
+    discovery_marker = "停下来想一想" if lang == "zh" else "Stop and Think"
+    return re.compile(
+        rf"^ {{0,3}}>[ \t]*\*\*{re.escape(discovery_marker)}\*\*[：: \t　]*[^\s：:]",
+        re.MULTILINE | re.IGNORECASE,
     )
+
+
+def _blank_fences(text):
+    """Mask examples and comments without changing diagnostic offsets."""
+    def blank(match):
+        return re.sub(r"[^\n]", " ", match[0])
+
+    return re.sub(
+        r"<!--.*?(?:-->|\Z)|^ {0,3}(?P<run>(?P<char>[`~])(?P=char){2,})[^\n]*(?:\n|\Z)"
+        r".*?(?:^ {0,3}(?P=run)(?P=char)*[ \t]*$|\Z)",
+        blank, text, flags=re.M | re.S,
+    )
+
+
+class DiscoveryMarkup(HTMLParser):
+    """Check structural visibility in the built chapter, independent of Markdown."""
+    VOID = set("area base br col embed hr img input link meta param source track wbr".split())
+
+    def __init__(self, lang):
+        super().__init__()
+        self.labels = (("停下来想一想", "你刚才发现了什么") if lang == "zh"
+                       else ("Stop and Think", "What did you just discover?"))
+        self.stack = []
+        self.events = []
+        self.pending = False
+        self.incomplete = False
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.VOID:
+            return
+        attr = dict(attrs)
+        hidden = (tag in {"code", "pre", "script", "style", "template", "details"}
+                  or "hidden" in attr or attr.get("aria-hidden") == "true"
+                  or re.search(r"(?:display\s*:\s*none|visibility\s*:\s*hidden)",
+                               attr.get("style") or "", re.I))
+        self.stack.append((tag, hidden))
+
+    def handle_endtag(self, tag):
+        for i in range(len(self.stack) - 1, -1, -1):
+            if self.stack[i][0] == tag:
+                if self.pending and tag in {"p", "main"}:
+                    self.incomplete = True
+                del self.stack[i:]
+                return
+
+    def handle_data(self, data):
+        label = data.strip()
+        if not self.pending and label not in self.labels:
+            return
+        if any(hidden for _, hidden in self.stack):
+            return
+        tags = [tag for tag, _ in self.stack]
+        if "main" not in tags or "p" not in tags:
+            return
+        if tags[-1] == "strong" and label in self.labels:
+            question = label == self.labels[0]
+            if question == ("blockquote" in tags):
+                self.incomplete |= self.pending
+                self.events.append("Q" if question else "A")
+                self.pending = True
+        elif self.pending and re.search(r"\w", data):
+            self.pending = False
+
+    def valid(self, expected=None):
+        return (not self.pending and not self.incomplete
+                and (expected is None or len(self.events) == 2 * expected)
+                and bool(re.fullmatch(r"(QA){2,}", "".join(self.events))))
 
 
 def _has_decade_sequence(numbers):
@@ -2245,7 +2454,11 @@ def build_zh_model_names(root):
     mental_models = root / "src" / "zh" / "mental_models.md"
     if not mental_models.exists():
         return None
-    names = dict(ZH_MODEL_NAME_RE.findall(mental_models.read_text(encoding="utf-8")))
+    text = mental_models.read_text(encoding="utf-8")
+    names = dict(ZH_MODEL_NAME_RE.findall(text))
+    # A reader-facing title can carry the stable ID in mdBook's heading syntax.
+    for title, model in re.findall(r"(?m)^### ([^{}\n]+?) \{#([a-z0-9-]+)-[^a-z0-9\s}][^}\n]*\}$", text):
+        names[model] = title
     return names or None
 
 
@@ -2270,7 +2483,7 @@ def validate_model_anchors(root, chapter_metas_by_lang_path, chapter_texts_by_la
                 if zh_name:
                     candidates.append(zh_name)
                 anchored = any(
-                    candidate.lower() in body.lower() if candidate.isascii() else candidate in body
+                    candidate.lower().replace("-", " ") in body.lower().replace("-", " ") if candidate.isascii() else candidate in body
                     for candidate in candidates
                 )
                 if anchored:
@@ -2330,17 +2543,30 @@ def validate_reader_links(book_dir, pages, errors):
     ids = {path: set(re.findall(r' id="([^"]+)"', text)) for path, text in pages.items()}
     for path, text in pages.items():
         rel = path.relative_to(book_dir)
-        if not rel.parts or rel.parts[0] not in LANGS:
+        missing = rel.as_posix() == "404.html"
+        if not missing and rel.as_posix() != "index.html" and rel.parts[0] not in LANGS:
             continue
         body = text.partition("<main>")[2].partition("</main>")[0]
         if re.fullmatch(r"\d{2}-.+\.html", path.name) and 'class="chapter-sources"' not in body:
             errors.append(f"{path}: missing published sources → fix: check frontmatter rendering")
-        for href in re.findall(r'<a [^>]*href="([^"]+)"', body):
+        links = re.findall(r'<a [^>]*href="([^"]+)"', body)
+        if missing:
+            recovery = {f"{lang}/{page}.html" for lang in LANGS for page in ("introduction", "learning_path")}
+            for url in sorted(recovery.difference(links)):
+                errors.append(f"{path}: missing recovery link {url} → fix: link both languages from 404.md")
+        for href in links:
             link = urlsplit(href)
-            if link.scheme or link.netloc or not link.fragment:
+            if link.scheme or link.netloc:
                 continue
-            dest = (path.parent / unquote(link.path)).resolve() if link.path else path
-            if dest.suffix == ".html" and unquote(link.fragment) not in ids.get(dest, ()):
+            # A bare #fragment on the 404 page resolves against <base>, the book home.
+            dest = book_dir / "index.html" if missing else path
+            if link.path:
+                dest = (path.parent / unquote(link.path)).resolve()
+            if dest.suffix != ".html":
+                continue
+            if dest not in ids:
+                errors.append(f"{path}: missing reader page {href} → fix: link the current page")
+            elif link.fragment and unquote(link.fragment) not in ids[dest]:
                 errors.append(f"{path}: broken section link {href} → fix: use the rendered heading ID")
 
 
@@ -2348,10 +2574,23 @@ def validate_html(root, book_dir, image_targets, errors, warnings):
     if not book_dir.exists():
         errors.append(f"{book_dir}: book directory not found; run `mdbook build` first")
         return
-    html_files = sorted(book_dir.rglob("*.html"))
+    from legacy import expected_pages
+    aliases, _, _ = expected_pages(book_dir)
+    for old, expected in aliases.items():
+        saved = book_dir / old
+        if not saved.is_file() or saved.read_text(encoding="utf-8") != expected:
+            errors.append(f"{saved}: missing or incorrect legacy page")
+    html_files = sorted(p for p in book_dir.rglob("*.html")
+                        if p.relative_to(book_dir).as_posix() not in aliases)
     if not html_files:
         errors.append(f"{book_dir}: no built HTML files found; run `mdbook build` first")
         return
+
+    for source in (root / "src").glob("*/*/[0-9][0-9]-*.md"):
+        rel = source.relative_to(root / "src")
+        built = book_dir / rel.with_suffix(".html")
+        if rel.parts[0] in LANGS and rel.parts[1] in PATHS and not built.is_file():
+            errors.append(f"{built}: missing built chapter → fix: check SUMMARY.md and rebuild")
 
     katex_seen = False
     html_texts = []
@@ -2386,6 +2625,16 @@ def validate_html(root, book_dir, image_targets, errors, warnings):
                 f"{html_path}: canonical/Open Graph URL still points to a .md source path"
             )
         rel = html_path.relative_to(book_dir)
+        if (len(rel.parts) == 3 and rel.parts[0] in LANGS and rel.parts[1] in PATHS
+                and re.match(r"^\d{2}-", rel.name) and (root / "src" / rel.with_suffix(".md")).is_file()):
+            rendered = DiscoveryMarkup(rel.parts[0])
+            rendered.feed(html)
+            rendered.close()
+            source = (root / "src" / rel.with_suffix(".md")).read_text(encoding="utf-8")
+            expected = len(_prompt_pattern(rel.parts[0]).findall(_blank_fences(source)))
+            if not rendered.valid(expected):
+                errors.append(f"{html_path}: missing or unmatched rendered discovery blocks "
+                              f"→ fix: render all {expected} pairs with visible text after each label")
         if not LANGUAGE_NAV_STYLE_RE.search(html):
             errors.append(
                 f"{html_path}: built HTML does not link the language navigation stylesheet"
@@ -2518,6 +2767,10 @@ def build_parser():
         help="skip built-HTML checks (no book/ directory required)",
     )
     parser.add_argument(
+        "--public", action="store_true",
+        help="validate a promoted book without the private editorial documents",
+    )
+    parser.add_argument(
         "--verbose",
         action="store_true",
         help="print INFO metrics and the full crash traceback",
@@ -2588,7 +2841,8 @@ def run(args):
             graph_path = path_dir / "graph.json"
             if graph_path.exists():
                 validate_graph(root, graph_path, path_id, lang, chapter_metas, schemas, all_graphs, errors)
-                validate_path_mermaid(root, lang, path_id, all_graphs.get((lang, path_id)), errors)
+                validate_path_mermaid(root, lang, path_id, all_graphs.get((lang, path_id)), errors,
+                                      all_graphs, chapter_metas, chapter_texts)
             else:
                 errors.append(f"{graph_path}: missing graph.json")
 
@@ -2626,7 +2880,11 @@ def run(args):
     validate_model_anchors(
         root, chapter_metas_by_lang_path, chapter_texts_by_lang, warnings, verbose=args.verbose
     )
-    validate_freshness(root, errors)
+    if args.public:
+        if not (root / "release.json").is_file() or (root / "review").exists():
+            errors.append("--public requires a prepared release without editorial files")
+    else:
+        validate_freshness(root, errors)
 
     if not args.skip_html:
         validate_html(root, book_dir, image_targets, errors, warnings)

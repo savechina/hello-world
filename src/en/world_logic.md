@@ -1,167 +1,218 @@
 # The Operating Logic of the World: A Multi-Lens Reading Map
 
-This page is a multi-lens reading map. It gathers the mechanisms that keep showing up across the six paths so you can compare them side by side. It is not a single law, not a grand unified theory, and not a summary of any one reference book — it is inspired by those books but only puts recurring cross-domain patterns in one place for you to judge.
+If a line gets shorter, does everyone get lunch sooner? Use this map to check the same claim in several ways. A fresh question needs fresh evidence. No single law settles every case.
 
-This map sits at the third and fourth levels of the [four-level progression](learning_path.md#four-levels-of-progress): **Know the world → Make sense of the world → Understand the world → Independent judgment and action**. It is an optional jump-in reference, not a prerequisite for any path; each path stays independently readable. No single path and no AI answer walks these four levels for you — you do. The adjacent companion is [Independent Capability](independent_capability.md), a static handbook on verification and action.
+This optional map helps especially with the last two steps of the [four-level progression](learning_path.md#four-levels-of-progress). **Know the world → Make sense of the world → Understand the world → Independent judgment and action**. Each path stands alone. See [Independent Capability](independent_capability.md) for ways to test a claim.
 
 ## How to Use This Map
 
 ### The Minimal Kernel: Five Invariants and One Growth Loop
 
-The world shows recurring constraints and patterns at different levels. They are not "derived" from the fundamental interactions — the Standard Model of particle physics contains three of the four known fundamental interactions (gravity is excluded and unquantized; electroweak unification is experimentally confirmed, Nobel 1979; grand unification is unproven given the non-observation of proton decay). These five invariants are **indices of emergent-level laws**, borrowing Philip Anderson's 1972 phrase "More Is Different": each level has its own laws; reduction is not reconstruction. The count of invariants is never fitted to a physics analogy.
+A second lunch counter opens. Ten minutes later the original line has shrunk from 12 people to 8. Chen says, “Everyone got lunch sooner.” Pause here. Write down one thing you know for sure. Invent two stories that fit the counts. Which record would help you tell them apart?
 
-1. **Constraints and flows**: What is fixed? What flows, is conserved, or dissipates? What is the cost? Everyday example: a month has a fixed amount of time; what you spend it on is what you cannot spend it on elsewhere. Common misconception: "entropy" means "increasing mess," or energy is free. Falsification condition: find a closed system where energy increases without input, and this invariant is overturned.
-2. **Causality and feedback**: What causes what, through what mechanism? What loops, delays, or nonlinearities follow? Everyday example: an air conditioner set too aggressively makes the room oscillate. Common misconception: correlation is causation, or feedback always self-corrects. Falsification condition: find a stable causal loop where intervention produces behavior entirely unrelated to the prediction, and this invariant is overturned.
-3. **Variation and selection**: What variants exist? What selects among them? What is retained or inherited? Everyday example: dialects, recipes, and tools are all filtered by their environment. Common misconception: evolution equals progress, or "the best" always wins. Falsification condition: find a long-lived complex structure whose persistence depends on no differential retention mechanism, and this invariant is overturned.
-4. **Agency and strategic interaction**: Who acts, and what do they want? What rules and incentives shape the interaction? Everyday example: how roommates divide cleaning. Common misconception: people respond only to money, or equilibrium is always optimal. Falsification condition: find a stable collective outcome entirely unaffected by participants' strategies or incentives, and this invariant is overturned.
-5. **Information, models, and meaning**: What is signal and what is noise? What model represents reality? Whose values frame it? Everyday example: the same news story looks opposite under two frames. Common misconception: more information equals closer to truth, or the model is the territory. Falsification condition: find a decision where adding unlimited noise stably improves judgment, and this invariant is overturned.
+<details><summary>Compare your two stories with five sets of questions</summary>
 
-These five invariants plus **one verification loop** form the minimal kernel. In the microkernel sense (a compactness analogy only — this book is not software): the five invariants and the loop are the only resident mechanisms, the six paths are user-space services holding content and policy, and the reader is the human-in-the-loop process. The loop is the kernel's procedural and epistemic organ, executed by the reader: frame the question → build an independent model or prediction → act or test → take in external feedback → perform internal reflection and calibration → revise the model → re-test after a spacing interval.
+This book calls five recurring sets of questions **invariants**. The questions travel across settings. The answers need fresh evidence. “Minimal” means we aimed for a short list. We could group the questions differently, and we might have missed something important. The following numbers are hypothetical tests of Chen’s claim.
 
-The loop's claim is conditional on three preconditions: feedback must be obtainable, action must be reversible, and trial cost must be low. In irreversible or high-stakes domains — marriage, parenting, major health, large finances — the loop runs substitute protocols: small reversible probes, pre-commitment (decide once instead of iterating), vicarious feedback through [frontier](math/frontier.md) and expert pages, and signals from trusted third parties. These domains are marked with the three verb-gloss [scenarios](glossary.md): **Self-inward / Work-outward / Life-settle** — they are permeable containers, not exclusive boxes.
+1. **Constraints and flows**. Count people from joining until they collect lunch. Suppose 6 joined the original line, 10 collected lunch and nobody switched or left early. We expect to count 12 + 6 − 10 = 8 people. If we count 7, check for missed entries, transfers and mismatched counting times. Even a perfect tally leaves the waiting times unknown.
+2. **Causality and feedback**. The lunch rush might have ended anyway. A short line might attract more people and grow again. Alternate the arrangements over comparable lunch periods and record arrivals and waits. If waits fall equally under both arrangements, this comparison shows no extra benefit from the second counter.
+3. **Variation and selection**. Which arrangement survives, separate lines or one line for the next free counter? If the school chooses solely by floor space, a slower arrangement could last for years. Check the decision records to test the idea that speed alone kept it in place.
+4. **Agency and strategic interaction**. Can students switch lines? Suppose the only change in ten minutes is that 4 switch to the new line. The original line now has 8, the two lines together still have 12 and nobody has received lunch. Fixed assignments and a record showing no transfers would rule out this explanation.
+5. **Information, models, and meaning**. Suppose two students each waited 5 minutes before the change. Now they wait 1 and 7 minutes. Together they wait 8 minutes, an average of 4. The average fell, yet the second student waits 2 minutes longer. Should we minimize the average or help the person waiting longest? Explain what you value.
 
-One more boundary: empirical claims travel the evidence protocol (the loop is its verification route); normative claims travel argument and reflective equilibrium. Neither may impersonate the other — this is the method-side is-ought divide.
+</details>
+
+The five questions and **one verification loop** form the world kernel. The microkernel analogy refers only to the brevity of this list. The six paths supply the subject knowledge. You make the judgments, seek evidence and change your mind.
+
+**Frame → make an independent model or prediction → act or test → get external feedback → reflect and calibrate → revise → re-test after a delay**. Predict that both students will wait less tomorrow than today. With consent, time both students from joining to collecting lunch on both days. Flag any late start on the timer. Don’t count missed time as improvement. Compare valid records person by person. If either waits as long or longer, the prediction fails. How confident are you now? Make a fresh prediction and test it another day. Recalculating the old table only checks arithmetic.
+
+Take the next shift with only [four time slips](learning_path.md#lunch-shift). Can you make a form that lets the next team check a report on their own? Change the [scenario](glossary.md#scenario). Could you use the form to decide when to join the line tomorrow?
+
+Direct trials require available feedback, reversible actions and affordable mistakes. For irreversible or costly decisions, consult comparable cases and [expert perspectives](world_logic.md#six-paths-as-lenses), seek independent checks and limit any safe probes to reversible steps. For a one-time commitment, set conditions and limits in advance. Other people’s outcomes cannot guarantee yours. The three [scenarios](independent_capability.md#six-path-project-briefs) can overlap — **Self-inward / Work-outward / Life-settle**.
+
+Check assumptions and deductions for arithmetic. For real effects, check measurements and rival explanations. For fairness, hear objections from those affected. Does a minute saved on average justify two extra minutes for one student? Revising principles and judgments about cases in light of each other to seek agreement between them is the method of [reflective equilibrium](https://plato.stanford.edu/entries/reflective-equilibrium/).
 
 ### One-Page Kernel Checklist
 
-This checklist is static, printable, and non-graded. Use it across an 80-year life horizon — not as an 80-item quota, but as a companion through a lifetime of judgment and revision.
+This printable list carries no score. You can reuse it over an 80-year lifetime, one decision at a time. Try two or three questions before opening the examples. What did you miss? To turn a judgment into something another person can try, take a [project sheet](independent_capability.md#project-sheet).
 
 **Constraints and flows**
-- [ ] What is fixed here, and what flows? Where is the cost? [Learning path](learning_path.md#math)
-- [ ] Can I name a counterexample or counter-intuitive piece of evidence? [Mental models](mental_models.md)
-- [ ] Where does this constraint fail, or only bound without determining? [Glossary](glossary.md)
-- [ ] What small action will I take to re-test this judgment? [Independent capability](independent_capability.md)
+- [ ] What is fixed here, and what flows? Where is the cost? [Tank flows](mental_models.md#feedback-loops-feedback-loops)
+- [ ] Can I name a counterexample or counter-intuitive piece of evidence? [Counterexamples](independent_capability.md#card-1-math-proof)
+- [ ] Where does this constraint fail, or only bound without determining? [Model limits](mental_models.md#map-is-not-territory-map-is-not-territory)
+- [ ] What small action will I take to re-test this judgment? [Paper trial](mental_models.md#prototype-testing-prototype-testing)
 
 **Causality and feedback**
-- [ ] What causes what, and what delays or loops sit in between? [Learning path](learning_path.md#nature)
-- [ ] Have I read correlation as causation? Where is the counterexample? [Mental models](mental_models.md)
-- [ ] Under what conditions does this feedback loop destabilize or reverse? [Glossary](glossary.md)
-- [ ] How do I design a small intervention to test the causation? [Independent capability](independent_capability.md)
+- [ ] What causes what, and what delays or loops sit in between? [Delayed feedback](mental_models.md#feedback-loops-feedback-loops)
+- [ ] Have I read correlation as causation? Where is the counterexample? [Reading groups](mental_models.md#causal-inference-causal-inference)
+- [ ] When could a small disturbance grow? Could feedback reverse direction? [Stability](mental_models.md#tipping-points-tipping-points)
+- [ ] How could a small trial compare two explanations? [Experiment](independent_capability.md#card-2-science-experiment)
 
 **Variation and selection**
-- [ ] What variants are competing, and what selects among them? [Learning path](learning_path.md#society)
-- [ ] Can I find a "not-the-best-yet-won" counterexample? [Mental models](mental_models.md)
-- [ ] Where do path dependence or drift defeat "optimal"? [Glossary](glossary.md)
-- [ ] How do I preserve variants and design the next round of selection? [Independent capability](independent_capability.md)
+- [ ] What variants are competing, and what selects among them? [Beetle colour](mental_models.md#natural-selection-natural-selection)
+- [ ] Does the queue design that survives always give the shortest wait? [Queue designs](world_logic.md#the-minimal-kernel-five-invariants-and-one-growth-loop)
+- [ ] Can frequencies alone distinguish selection from chance? [Genetic drift](mental_models.md#natural-selection-natural-selection)
+- [ ] How do I preserve variants and design the next round of selection? [Compare versions](independent_capability.md#exemplar-comparison)
 
 **Agency and strategic interaction**
-- [ ] Who acts, what do they want, and how do rules and incentives shape the interaction? [Learning path](learning_path.md#society)
-- [ ] Have I ignored the force of culture, emotion, or values? [Values](values.md)
-- [ ] Where is the equilibrium not optimal, or agents not rational? [Glossary](glossary.md)
-- [ ] How do I adjust rules or incentives to re-test? [Independent capability](independent_capability.md)
+- [ ] Who acts, what do they want, and how do rules and incentives shape the interaction? [Newsletter points](mental_models.md#incentives-incentives)
+- [ ] Am I assuming everyone weighs costs precisely? What about culture, emotions or values? [Empathy](values.md#empathy-empathy)
+- [ ] Could each person save effort yet leave everyone worse off? [Joint checks](mental_models.md#collective-action-collective-action)
+- [ ] How do I adjust rules or incentives to re-test? [Rule trial](independent_capability.md#path-practice-project-brief-society)
 
 **Information, models, and meaning**
-- [ ] What is signal and what is noise? Which model represents reality? [Learning path](learning_path.md#philosophy)
-- [ ] What does the model leave out, and whose values frame it? [Values](values.md)
-- [ ] Where does more data make judgment worse? [Glossary](glossary.md)
-- [ ] How do I swap the model or frame and test again? [Independent capability](independent_capability.md)
+- [ ] What is signal and what is noise? Which model represents reality? [Measurement](mental_models.md#measurement-error-measurement-error)
+- [ ] What does the model leave out? Who decides which outcomes matter most? [Who gets the key](mental_models.md#value-pluralism-value-pluralism)
+- [ ] Have I counted copies of one report as independent evidence? [Repeated shares](mental_models.md#information-diffusion-information-diffusion)
+- [ ] How do I swap the model or frame and test again? [Rival models](independent_capability.md#card-2-science-experiment)
 
 **The verification loop in seven steps**
-- [ ] Frame: have I written the question, definitions, and failure conditions? [Independent capability](independent_capability.md)
-- [ ] Independent model: did I give a prediction before consulting sources? [Learning path](learning_path.md#math)
-- [ ] Act/test: what small action or experiment did I run? [Independent capability](independent_capability.md)
-- [ ] External feedback: which person, dataset, test, or primary source? [Learning path](learning_path.md#nature)
-- [ ] Internal reflection: did I separate signal from truth? [Values](values.md)
-- [ ] Revise: which part of the model did I change? [Mental models](mental_models.md)
-- [ ] Spaced re-test: when have I scheduled the next check? [Independent capability](independent_capability.md)
+- [ ] Frame: have I written the question, definitions, and failure conditions? [Framing](independent_capability.md#independent-capability-map)
+- [ ] Independent model: did I give a prediction before consulting sources? [Prediction log](independent_capability.md#prediction-and-confidence-log)
+- [ ] Act/test: what small action or experiment did I run? [Small trial](independent_capability.md#practice-and-feedback-loop)
+- [ ] External feedback: which person, dataset, test, or primary source? [Verification list](independent_capability.md#verification-checklist)
+- [ ] Internal reflection: did I check measurement errors and rival explanations? [Measurement checks](independent_capability.md#card-2-science-experiment)
+- [ ] Revise: which part of the model did I change? [Error log](independent_capability.md#error-log)
+- [ ] Spaced re-test: when have I scheduled the next check? [Delayed test](independent_capability.md#practice-and-feedback-loop)
 
 **Common misjudgments and checks**
-- [ ] Did I treat a fluent explanation as a correct one? [Learning path](learning_path.md#philosophy)
-- [ ] Did I read correlation as causation? [Mental models](mental_models.md)
-- [ ] Am I comparing at the wrong order of magnitude? [Learning path](learning_path.md#math)
-- [ ] Did I treat the model as the territory? [Glossary](glossary.md)
-- [ ] Should I change the representation to make the structure easier to see? [Learning path](learning_path.md#math)
-- [ ] Did I ignore an irreversible domain and misuse the loop? [Independent capability](independent_capability.md)
-- [ ] Did I treat an AI output as a verified fact? [Independent Capability](independent_capability.md)
+- [ ] Did I treat a fluent explanation as a correct one? [Argument check](independent_capability.md#card-4-philosophy-argument)
+- [ ] Did I read correlation as causation? [Common cause](mental_models.md#causal-inference-causal-inference)
+- [ ] Am I comparing at the wrong order of magnitude? [Scale](mental_models.md#scale-thinking-scale-thinking)
+- [ ] Did I treat the model as the territory? [Map and territory](mental_models.md#map-is-not-territory-map-is-not-territory)
+- [ ] Should I change the representation to make the structure easier to see? [Split the map](mental_models.md#functional-decomposition-functional-decomposition)
+- [ ] Did I ignore an irreversible domain and misuse the loop? [Safety limits](independent_capability.md#limits-and-safety)
+- [ ] Did I treat an AI output as a verified fact? [Check AI output](independent_capability.md#verifying-ai-outputs)
 
 ### Rediscovering Details from the Kernel
 
-Any detail that can be walked through again by repeated application of the five invariants and the loop — mechanism → prediction → feedback → counterexample → transfer — belongs to the high-frequency trunk of the kernel. Details that cannot be re-walked are reference and backlog, not new paths or new chapters. For example: starting from "causality and feedback", you can first guess why compounding feels counter-intuitive — interest enters the next period's principal and forms a positive feedback loop — then check that derivation with concrete numbers and a counterexample (for instance, withdrawing midway or a negative interest rate). The kernel is a high-frequency projection, not a knowledge universe; the long tail (case law, supply chains, clinical judgment, local chronicles, tacit crafts) lives in each path's [frontier](math/frontier.md) pages and in sources, and new facts enter only through sources and evidence labels — the kernel cannot manufacture empirical facts.
+**Try another problem.** A school tries two sets of assembly instructions. Each student tries once. With the old instructions, 8 of 9 finish the easy model and the one student who tries the hard model fails. With the new version, the one student who tries the easy model finishes and 3 of 9 finish the hard model. An editor says, “The new instructions made it harder to finish.” Write a reply. How much do you accept? What would you check? Say in advance what would change your mind.
 
-The three-stage reading overlay below places the six paths by their current display names. The three stages are a spiral reading order, not an orthogonal classification matrix; the same path can be entered at different stages.
+<details>
+<summary>Compare after writing</summary>
+
+I would reply, “Overall completion fell from 8/10 to 4/10. Yet it rose from 8/9 to 1/1 on the easy model and from 0/1 to 3/9 on the hard one. Far more students in the new group tried the hard model.”
+
+Why the [reversal](https://plato.stanford.edu/entries/paradox-simpson/)? Give the two tasks equal weight. Average their rates for each version. The old version gets (8/9 + 0) ÷ 2 = 4/9. The new one gets (1 + 1/3) ÷ 2 = 2/3. Changing just the weights reverses the comparison. One subgroup per version has a single student. Those rates are unstable. Neither comparison settles the cause. Can you [build your own reversal](learning_path.md#small-deck)?
+
+Check who chose the difficulty and who had experience. If the new version hinders both tasks, predict a drop in both rates. Keep materials and time fixed. Within each task randomly assign new volunteers to versions. Count attempts and unaided completions in each group. If either rate fails to fall, this round misses the prediction. Check assignment, sample size and [chance variation](mental_models.md#shuffle-ten). Narrow the claim and repeat with new people a week later.
+
+</details>
+
+If the editor cares most about beginners, what else would you record? What would change your recommendation? Now edit one step. A peg fits either of two holes, one at each end of a base. The correct hole is next to a star. The new instructions say “Insert the peg in the left hole.” Someone turned the base halfway around. Rewrite the step and design a check.
+
+<details><summary>Check the recommendation and the new step</summary>
+
+Record who is new to this kind of model. Compare beginners within each difficulty. Without overlap, a direct comparison is missing. I would offer beginners the old version if they repeatedly do better with it under comparable conditions.
+
+I wrote “Insert the peg in the hole next to the star.” Turn a paper sketch halfway around. Left and right swap, but the star stays by the hole. Give each new reader one version in one orientation. Count correct first choices and total trials for each of the four combinations. Compare rates across versions within each orientation. If readers miss the star, revise the sketch and try again. A solo rotation checks direction only. Mark user trials as pending. [Try a partial roster.](learning_path.md#beginner-table)
+
+</details>
+
+**Try again.** Start with 100 tokens. The rule says “add ten percent each round.” An AI predicts 120 after two rounds. Write one question you would ask and work out two possible rules. Could the first round alone distinguish them?
+
+<details><summary>Check both rounds</summary>
+
+Ten percent of which count? Using the original count adds 10 each time for a total of 120. Using each round’s starting count also gives 110 after round one. Round two adds 11 for a total of 121. Check the second payout. Both rules fit the first one.
+
+</details>
+
+Put the checklist away and try [a paper border for a shop window](independent_capability.md#paper-trial). Write to the shopkeeper before opening the next record. When you return, which question would you add? Then go back to [the print stall](introduction.md#one-card). This time you set the rule for someone else to test. Or try [a request from the school paper](faq.md#photo-shift). Leave a note before you open the alternative answer. Can the next crew run the show from your drawing?
+
+Try these three stages in order or enter through the path closest to your question and return as needed.
 
 | Stage | Paths |
 |---|---|
 | Cognitive foundation | [Math](learning_path.md#math), [Philosophy](learning_path.md#philosophy) |
 | World picture | [Nature](learning_path.md#nature), [Society](learning_path.md#society) |
-| Self and practice | [Life](learning_path.md#life), [Practice](learning_path.md#practice) |
+| Self and practice | [Life](learning_path.md#life), [Craft](learning_path.md#craft) |
 
-Math is the language of formal modeling and inference; natural science is causal and empirical evidence verification; the other four paths are complementary lenses of institutions, inquiry, mind, meaning, and practice — complementary lenses with no single hierarchy. This table introduces no new path and renames none.
+For the instructions, use Math to check denominators, Philosophy to look for rival explanations and Craft to revise the step where builders stall.
 
-Coverage gaps are logged honestly as future backlog: engineering and computation, history and time, creation and aesthetics, formal philosophy and meaning, natural and life-science breadth — these are content to be added later, not a reason to rearrange paths now.
+Coverage of engineering, computation, history, aesthetics, formal philosophy and the life sciences is selective. Follow the [frontier pages](world_logic.md#six-paths-as-lenses) to original sources when questions remain open.
 
 ## Five Layers of the World
 
-The world can be read in five layers. Each explains some phenomena and lets others pass; action and feedback cross levels.
+Return to the lunch line. Asking who may switch draws on question 4. Counting people uses question 1. As you move among five layers, the records you need change too.
 
-1. **Physical and energy**: explains matter, motion, energy conservation, and thermodynamic constraints. It does not explain life, meaning, or institutions. Example: boiling a kettle, where energy goes from electricity to heat, total conserved.
-2. **Living and ecological**: explains metabolism, evolution, ecological webs, and homeostasis. It does not explain consciousness or prices. Example: species competing and cooperating in a forest.
-3. **Mind and behavior**: explains perception, habit, emotion, and learning. It does not explain markets or law. Example: how a habit is reinforced in a cue-reward loop.
-4. **Social and institutional**: explains incentives, cooperation, power, and organization. It does not explain cells or theorems. Example: how a rule changes the cooperation of strangers.
-5. **Formal and modeled**: explains proof, models, language, and reasoning. It does not explain weather or love. Example: how a theorem is derived from given axioms.
+1. **Physical and energy**. How many pots can the stove heat at once? How much electrical energy reaches the food, the pots and the room? Power alone cannot give waiting times.
+2. **Living and ecological**. Where does the food come from and how do scraps decompose? Supply and waste records leave individual waits unknown.
+3. **Mind and behavior**. What do students notice when choosing a line? Compare their accounts with their choices. Position alone reveals little about motives.
+4. **Social and institutional**. Who may switch lines and who decides how many counters open? Compare written rules with actual practice.
+5. **Formal and modeled**. Add arrivals and subtract departures. A proof can check that the counts balance but cannot rule out missing records.
 
-Action at one level feeds back at another: a policy (social) changes a group's stress (mind), which affects their health (living). Slippage between levels is a major source of misunderstanding.
+A rule about lines may change students’ choices. If the school then uses those choices to revise the rule, the effect returns to its starting point and forms a feedback loop. Each step needs its own evidence.
 
 ## Cross-Layer Mechanisms
 
-The eight mechanisms below cross multiple layers. Each carries its evidence status, scope, limitations, at least one failure mode, and at least one rival or contested interpretation; each maps back to at least one kernel invariant or the loop.
+Pick a row. Predict what you would see under each explanation. If both fit, seek evidence to tell them apart. “Hypothesis” refers to a particular conjecture. Physical conservation laws do not carry over to feeling energetic. Biological selection cannot settle which rule is fair. [Test a rule with counters.](learning_path.md#queue-board) Then [take over at the woodland station](learning_path.md#field-desk).
 
 | Mechanism | Evidence status | Scope and limits | Failure mode | Rival or contested reading | Kernel mapping |
 |---|---|---|---|---|---|
-| Feedback and systems | Scientific theory (concepts stable across disciplines; diagrams can hide agency and politics) | Engineering, ecology, organizations; over-extrapolation becomes "grand system" rhetoric | Delays ignored, feedback reverses | Systems thinking vs agency- and politics-centered readings | Invariant 2 + loop |
-| Energy and constraints | Established fact (thermodynamics and conservation) | Physics, engineering, metabolism; metaphor overreach needs caution | "Energy" used as metaphor without constraint | Physical conservation vs metaphorical "energy management" | Invariant 1 |
-| Evolution and selection | Scientific theory (established in biology; not a universal social law) | Biology, technology diffusion, culture; not directly applied to institutional design | "Survival of the fittest" read as normative | Selection vs neutral drift and construction | Invariant 3 |
-| Incentives and trade-offs | Scientific theory (economic and behavioral core stable; distribution and values contested) | Markets, organizations, relationships; value trade-offs do not reduce to one scale | Money treated as the only incentive | Incentive analysis vs culture- and value-driven readings | Invariant 4 |
-| Information and uncertainty | Scientific theory (methods stable; media-ecosystem effects moderate/contested) | Probability, statistics, AI, language; "more data = truer" is a misread | Fluency taken as evidence | Bayesian updating vs narrative- and frame-driven readings | Invariant 5 + loop |
-| Networks and scale | Scientific theory (network and epidemic core stable; heterogeneity limits models) | Diffusion, ecology, infrastructure; model assumptions often ignored | Mean-field models applied to heterogeneous networks | Network science vs heterogeneity- and institution-centered readings | Invariant 2 + 4 |
-| Emergence and complexity | Hypothesis / contested vocabulary (boundary and definition unsettled) | Ecology, cities, cognition; not a settled grand theory | "Emergence" used as explanation rather than explanandum | Strong emergence vs reductive accounts | Cross-cutting across invariants 1–5 |
-| Learning and verification | Scientific theory (retrieval/spacing stable; calibration moderate; AI reliance evidence evolving) | Learning, skills, AI use; high-stakes domains need experts | Confidence taken as correctness | Behavioral calibration vs social- and emotional-learning readings | Loop |
+| Feedback and systems | Hypothesis to test | A short line attracts transfers | Delayed corrections may overshoot | A class lets out | Invariant 2 + loop |
+| Energy and constraints | Established fact, [energy conservation](https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy) | Define the boundary and count transfers | Heat loss omitted | Meter error could also explain a discrepancy | Invariant 1 |
+| Evolution and selection | [Scientific theory, natural selection](https://openstax.org/books/biology-2e/pages/19-chapter-summary) | Check inherited differences and reproductive success | Inferring selection from frequency alone | Genetic drift or migration | Invariant 3 |
+| Incentives and tradeoffs | Hypothesis about rewards | Compare choices across rules | Ignoring who bears the cost | Membership changed | Invariant 4 |
+| Information and uncertainty | Hypothesis of independent confirmation | Trace original records | Counting reposts as independent evidence | A shared source | Invariant 5 + loop |
+| Networks and scale | Hypothesis of spread through friends | Check ties and timing | Relying only on the average number of contacts | Everyone saw one notice | Invariants 2 and 4 |
+| Emergence and complexity | Hypothesis that local following forms a line | Observe who follows whom | Naming the pattern without explaining it | A coordinator directs everyone | Invariants 2 and 4 |
+| Learning and verification | Hypothesis of independent transfer | Try a new task later without hints | Repeating only the original item | Recall of the answer | Loop |
 
 ## Six Paths as Lenses
 
-The six paths are six lenses. Each has its central question, what it explains, its evidence style, and its blind spots. Path names and IDs stay unchanged; links go by path and concept, never by chapter number.
+Choose a path by the evidence you need. To check causality and feedback, you could start with either the rules for lining up or the speed of service.
 
-- **Math**: central question is formal structure and reasoning. It explains proof, models, and quantitative relations; evidence style is derivation and counterexample; blind spot is empirical fact and value judgment. Key models in [Mental models](mental_models.md); frontier in [Math frontier](math/frontier.md).
-- **Philosophy**: central question is argument, evidence, and meaning. It explains reasoning, bias, and ethics; evidence style is argument and reflective equilibrium; blind spot is quantitative prediction and engineering design. Frontier in [Philosophy frontier](philosophy/frontier.md).
-- **Society**: central question is institutions, cooperation, and power. It explains markets, organizations, and historical institutions; evidence style is causal identification and public data; blind spot is individual psychology and formal proof. Frontier in [Society frontier](society/frontier.md).
-- **Life**: central question is self, relationship, and meaning. It explains habit, emotion, and commitment; evidence style is personal experiment and vicarious feedback; blind spot is macro institutions and formal derivation. Frontier in [Life frontier](life/frontier.md).
-- **Practice**: central question is daily systems, learning, and tools. It explains attention, process, and collaboration; evidence style is personal experiment and repeatable process; blind spot is macro theory and formal proof. Frontier in [Practice frontier](common-sense/frontier.md).
-- **Nature**: central question is causation, energy, and complex phenomena. It explains physics, ecology, and networks; evidence style is experiment and measurement; blind spot is normative judgment and formal proof. Frontier in [Nature frontier](nature/frontier.md).
+- **Math** asks whether the counts determine mean waiting time. Build a formal model. Test the inference with a counterexample. Arithmetic cannot detect every missed entry. See the [Math frontier](math/frontier.md).
+- **Philosophy** asks what makes a rule fair. Test principles against individual cases and look for bias in the argument. Reasons alone cannot predict demand. See the [Philosophy frontier](philosophy/frontier.md).
+- **Society** asks who can change the rules. Compare rules, enforcement and traffic to study cooperation. These records rarely reveal individual motives. See the [Society frontier](society/frontier.md).
+- **Life** asks why I keep switching lines. Log anxiety and choices, then try a change in habit. My experience cannot settle what works for the school. See the [Life frontier](life/frontier.md).
+- **Craft** asks whether others can follow a sign. Make a paper prototype, observe mistakes, revise and test again. Mark solo rehearsals as awaiting user trials. See the [Craft frontier](craft/frontier.md).
+- **Nature** asks why the food heats slowly. Hold the amount of water fixed and measure temperature changes to test a heat transfer model. Measurements cannot decide who goes first. See the [Nature frontier](nature/frontier.md).
 
-The six paths together form a lens map; [Mental models](mental_models.md) and [Values](values.md) are the cross-path latticework and direction.
+Bring the five questions back to lunch. Look in [Mental models](mental_models.md) for another explanation and in [Values](values.md) when aims conflict.
 
 ## History-of-Ideas Thread
 
-Two threads are chosen by editorial criteria: one cross-path question about knowing, one about cooperating. Each gives five beats — problem → prior answer → turning point → rival → present consensus and debate. The choice is editorial, not a fixed canon; most civilizations and eras are omitted and named below.
+These two examples bring several paths to bear on a shared problem. Where did an earlier explanation run into trouble? What helped people improve it?
 
-**How do we know?** Problem: what counts as reliable knowledge? Prior answer: Aristotle's deduction and categories gave one systematic answer; Euclid compressed it into the axiomatic paradigm of geometry. These Greek traditions entered the Islamic world through the translation movement and met indigenous Islamic mathematics and astronomy, providing tools and questions for later experimental work. Turning point: Ibn al-Haytham (Alhazen, 11th century) combined experimental control with mathematical modeling in optics, insisting that experiment must be independent of authority — not a "first scientist" myth, but a tradition shaped by its technical and religious context. As a contrast, the earlier extramission theory — that the eye emits rays outward to produce vision — had been an accepted account, until controlled observations with the camera obscura and pinhole showed that light enters the eye from objects, and the older theory was superseded. Rival answer: the Indian Nyāya school proposed four pramāṇas — perception, inference, analogy, testimony — unpacking "how we know" into several parallel evidence sources rather than a single deductive line. Present consensus and debate: modern science combines experiment, statistics, and models, but the weight of evidence, the status of models, and the boundary of expert testimony remain active debates. Omitted: Mohist epistemology, Islamic kalam, African Ifá epistemic traditions, and others that deserve a fuller intellectual history.
+**How do we know?** Do rays leave the eye, or does reflected light from the page enter it? Both accounts circulated in antiquity. In the eleventh century [Ibn al-Haytham](https://pmc.ncbi.nlm.nih.gov/articles/PMC3441032/) combined geometry, eye anatomy and observations of light to argue for incoming light. Think of a pinhole image. It can show how light travels. By itself it cannot explain vision.
 
-**How do strangers cooperate?** Problem: how is cooperation possible without kinship or coercion? Prior answer: contract, market, and state are three classical answers. Before those abstract answers, Ostrom and her Bloomington-school collaborators did extensive fieldwork — comparing irrigation systems, fisheries, and forests in Switzerland, Japan, Turkey, Nepal, and elsewhere — and only from that concrete institutional diversity did they distill the turning point. Turning point: Elinor Ostrom's empirical work on common-pool resources showed that user-organized institutions can persist long-term without state or privatization — not a "third universal cure," but a bounded set of design principles. As a contrast, Hardin's (1968) universal prediction in the "tragedy of the commons" — that only state control or privatization could prevent the collapse of common resources — was later shown to be too broad: it overlooked the stability of user-organized institutions under specific conditions, and so is not a universal law. Rival answer: repeated games and mechanism design in game theory give formal conditions for cooperation; anthropology emphasizes gift, reputation, and ritual. Present consensus and debate: cooperation needs a mix of mechanisms with no single answer; how scale, heterogeneity, and external shocks change institutions is an active field. Omitted: the Islamic waqf (religious endowment), Chinese lineage and water governance, the Indian jajmani system, and other major cooperative traditions.
+Does getting the first step right settle the rest? Ibn al-Haytham also kept an [earlier assumption](https://mathshistory.st-andrews.ac.uk/DSB/Al-Haytham.pdf#page=4) that visual sensation first arose in the lens. Could you check that claim just by tracing rays?
+
+The modern account separates two jobs. The cornea at the front of the eye and the lens inside it work together to focus light on the retina. The [retina converts light into signals](https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work) using light-sensitive cells. The signals travel to the brain through the optic nerve. If you edited the earlier account, which sentence would you keep and which would you change?
+
+The Indian Nyāya tradition approached knowledge from another angle, distinguishing [perception, inference, comparison and testimony](https://plato.stanford.edu/archives/fall2022/entries/epistemology-india/). Researchers still debate how to weigh observations, models and others’ reports. This sketch omits Mohist thought and Islamic theology, among other traditions.
+
+**How do strangers cooperate?** On a pasture open to everyone, a herder gains from adding an animal while sharing the cost of damage with others. [Hardin used this example in 1968](https://dlc.dlib.indiana.edu/dlc/items/873da5c8-6a7c-4071-a358-1b5b74e87332) to explore overuse. What if herders agree on limits and monitor violations?
+
+Ostrom and colleagues compared how people managed pastures, fisheries and forests. In some cases users made and enforced rules together. Applying the open-access prediction directly misses those rules. [Self-governance can also depend on outside recognition](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf). Whether repeated contact and reputation sustain cooperation, and how monitoring costs change with group size, remain questions to investigate. This sketch omits Chinese lineage water management and Islamic charitable endowments.
 
 ## Reading Pathways and Further Reading
 
-You can enter this map through different modes, matching different starting points in the [four-level progression](learning_path.md#four-levels-of-progress):
+Choose a starting point from the [four entry modes](learning_path.md#four-entry-modes).
 
-- **Kernel-first**: read the minimal kernel and the one-page checklist first, put the five invariants and the loop in your head, then walk each path along that spine.
-- **Map-first**: scan the five layers, eight mechanisms, and six lenses to place them, then pick a path to start.
-- **Problem-first**: start from a question you are actually curious about, and follow it to the matching layer, mechanism, and path.
-- **Linear**: read this page in order from top to bottom.
+- **Kernel-first**. Use the five questions and the loop on an everyday decision.
+- **Map-first**. Scan five layers, eight mechanisms and six paths. Pick a path.
+- **Problem-first**. Start with your own question. Find the relevant layer, mechanism and path.
+- **Linear**. Read and try the problems in order.
 
-The following further reading is optional, not required for understanding this book, and not a fixed canon:
+For further reading, choose any of these works.
 
+- [Light through the dark ages](https://pmc.ncbi.nlm.nih.gov/articles/PMC3441032/) · History of theories of vision
+- Hardin (1968), The Tragedy of the Commons · [Economics prize announcement (2009)](https://www.nobelprize.org/uploads/2018/06/press-7.pdf)
 - Donella Meadows, *Thinking in Systems* — an introduction to systems thinking.
-- P. W. Anderson, 1972, "More Is Different" (Science) — the classic essay on emergent levels.
+- P. W. Anderson, 1972, [More Is Different](https://pubmed.ncbi.nlm.nih.gov/17796623/) (Science) — the classic essay on emergent levels.
 - Elinor Ostrom, *Governing the Commons* — institutional study of common-pool resources.
 - Daniel Kahneman, *Thinking, Fast and Slow* — a synthesis of judgment and bias.
-- John Dunlosky et al., 2013, "Improving Students' Learning" — an evidence review of learning techniques.
+- John Dunlosky et al., 2013, [Improving Students’ Learning With Effective Learning Techniques](https://pubmed.ncbi.nlm.nih.gov/26173288/) — an evidence review of learning techniques.
 - Oxford Very Short Introductions series — short introductions across fields.
 
 ## Limits, Disagreements, and Your Position
 
-This map is multi-lens, not a grand unified theory. Every mechanism has a boundary, a rival reading, and a failure mode; every path is independently readable and does not depend on this page. Fallibilism is the attitude here: today's best judgment may be revised tomorrow in the light of new evidence or counterexamples.
+This map is open to revision. The five questions cannot yield one law that explains everything. [Fallibilism](https://iep.utm.edu/fallibil/) allows that even a well-supported judgment could be mistaken.
 
-Ask yourself one question: is the judgment you are holding right now one that has walked the loop, or only one that feels fluent? If the latter, find a small, reversible action to test it.
+Reread your message to the editor. Did you accept anything just because it sounded right? Add a record that could make you revise it. Design a small test you can undo.
 
-This page does not preach a worldview, nor does it make value judgments for you — value judgments are worked out through argument and reflective equilibrium in [Values](values.md). The kernel is a reading method, not a new path, a new product, or a complete operating system.
+If you disagree over whose interests should come first, compare reasons in [Values](values.md) and hear from those affected.
 
 Back to the entrance, see [Introduction](introduction.md).

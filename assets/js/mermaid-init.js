@@ -34,6 +34,36 @@
     const initialize = () => {
         window.mermaid.initialize({ startOnLoad: true, theme });
 
+        // Large path graphs lose most of their type size when fitted to a phone.
+        // The static text view and its links also work with JavaScript disabled.
+        for (const toggle of document.querySelectorAll('.map-size[aria-controls]')) {
+            const box = document.getElementById(toggle.getAttribute('aria-controls'));
+            if (!box) continue;
+            const ready = () => {
+                const svg = box.querySelector('svg');
+                if (!svg || !svg.viewBox.baseVal.width || !svg.querySelector('g.node')) return;
+                observer.disconnect();
+                toggle.hidden = false;
+                toggle.addEventListener('click', () => {
+                    // Mermaid replaces its measuring SVG with the final one.
+                    const svg = box.querySelector('svg');
+                    if (!svg) return;
+                    const full = box.classList.toggle('full-scale');
+                    toggle.setAttribute('aria-pressed', String(full));
+                    svg.style.width = full ? svg.viewBox.baseVal.width + 'px' : '';
+                    box.scrollTop = 0;
+                    box.scrollLeft = 0;
+                    if (full) {
+                        const first = svg.querySelector('g.node').getBoundingClientRect();
+                        box.scrollLeft = first.x - box.getBoundingClientRect().x + (first.width - box.clientWidth) / 2;
+                    }
+                });
+            };
+            const observer = new MutationObserver(ready);
+            observer.observe(box, { childList: true, subtree: true, attributes: true, attributeFilter: ['viewBox'] });
+            ready();
+        }
+
         // Simplest way to make mermaid re-render in a changed theme is a reload.
         const bindReload = (id, shouldReload) => {
             const button = document.getElementById(id);

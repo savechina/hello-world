@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">对数刻度：相等的视觉距离表示相乘</title>
+  <desc id="desc">数轴上 1、10、100、1000、10000 以相等间距排列，每一步都表示乘以 10。</desc>
+  <rect width="720" height="420" fill="#ffffff"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2937">对数刻度：相等的距离代表 ×10</text>
+  <line x1="70" y1="230" x2="650" y2="230" stroke="#374151" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <line x1="90" y1="215" x2="90" y2="245" stroke="#374151" stroke-width="2"/>
+    <text x="90" y="270" font-size="16" fill="#1f2937">1</text>
+    <text x="90" y="292" font-size="12" fill="#6b7280">10⁰</text>
+    <line x1="225" y1="215" x2="225" y2="245" stroke="#374151" stroke-width="2"/>
+    <text x="225" y="270" font-size="16" fill="#1f2937">10</text>
+    <text x="225" y="292" font-size="12" fill="#6b7280">10¹</text>
+    <line x1="360" y1="215" x2="360" y2="245" stroke="#374151" stroke-width="2"/>
+    <text x="360" y="270" font-size="16" fill="#1f2937">100</text>
+    <text x="360" y="292" font-size="12" fill="#6b7280">10²</text>
+    <line x1="495" y1="215" x2="495" y2="245" stroke="#374151" stroke-width="2"/>
+    <text x="495" y="270" font-size="16" fill="#1f2937">1,000</text>
+    <text x="495" y="292" font-size="12" fill="#6b7280">10³</text>
+    <line x1="630" y1="215" x2="630" y2="245" stroke="#374151" stroke-width="2"/>
+    <text x="630" y="270" font-size="16" fill="#1f2937">10,000</text>
+    <text x="630" y="292" font-size="12" fill="#6b7280">10⁴</text>
+  </g>
+  <path d="M 90 190 L 225 190" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 225 190 L 360 190" stroke="#2563eb" stroke-width="2"/>
+  <path d="M 360 190 L 495 190" stroke="#2563eb" stroke-width="2"/>
+  <path d="M 495 190 L 630 190" stroke="#2563eb" stroke-width="2"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#2563eb" text-anchor="middle">
+    <text x="157" y="180">×10</text>
+    <text x="292" y="180">×10</text>
+    <text x="427" y="180">×10</text>
+    <text x="562" y="180">×10</text>
+  </g>
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">
+    <text x="90" y="325">1 元</text>
+    <text x="225" y="325">10 元</text>
+    <text x="360" y="325">100 元</text>
+    <text x="495" y="325">1,000 元</text>
+    <text x="630" y="325">10,000 元</text>
+    <text x="360" y="360">数量级之间，看“翻了多少倍”比看绝对差值更有信息量</text>
+  </g>
+</svg>

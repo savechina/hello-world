@@ -1,33 +1,26 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
-  <title id="title">相似三角形测高：杆高与影长成比例</title>
-  <desc id="desc">示意图：同一时刻塔和杆的太阳光线平行，两个直角三角形相似，杆高比影长等于塔高比影长。</desc>
-  <rect width="720" height="420" fill="#ffffff"/>
-  <text x="360" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2937">相似三角形测高：杆高 / 影长 = 塔高 / 影长</text>
-  <defs>
-    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
-      <path d="M0,0 L0,6 L8,3 z" fill="#2563eb"/>
-    </marker>
-  </defs>
-  <line x1="60" y1="340" x2="680" y2="340" stroke="#374151" stroke-width="2"/>
-  <polygon points="140,340 140,100 320,340" fill="#2563eb" fill-opacity="0.07"/>
-  <polygon points="460,340 460,260 520,340" fill="#2563eb" fill-opacity="0.07"/>
-  <line x1="140" y1="340" x2="140" y2="100" stroke="#374151" stroke-width="5"/>
-  <line x1="460" y1="340" x2="460" y2="260" stroke="#374151" stroke-width="5"/>
-  <line x1="140" y1="340" x2="320" y2="340" stroke="#9ca3af" stroke-width="5"/>
-  <line x1="460" y1="340" x2="520" y2="340" stroke="#9ca3af" stroke-width="5"/>
-  <path d="M 140 326 L 156 326 L 156 340" fill="none" stroke="#6b7280" stroke-width="1.5"/>
-  <path d="M 460 326 L 476 326 L 476 340" fill="none" stroke="#6b7280" stroke-width="1.5"/>
-  <line x1="110" y1="60" x2="320" y2="340" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
-  <line x1="430" y1="220" x2="520" y2="340" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
-  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif">
-    <text x="275" y="196" font-size="12" fill="#2563eb">太阳光线平行</text>
-    <text x="118" y="225" text-anchor="end" font-size="13" fill="#1f2937">塔高 h₁</text>
-    <text x="230" y="366" text-anchor="middle" font-size="13" fill="#1f2937">影长 s₁</text>
-    <text x="446" y="295" text-anchor="end" font-size="13" fill="#1f2937">杆高 h₂</text>
-    <text x="490" y="366" text-anchor="middle" font-size="13" fill="#1f2937">影长 s₂</text>
-    <text x="560" y="150" text-anchor="middle" font-size="18" font-weight="700" fill="#2563eb">h₁ / s₁ = h₂ / s₂</text>
-    <text x="560" y="178" text-anchor="middle" font-size="13" fill="#1f2937">杆高 / 影长 = 塔高 / 影长</text>
-    <text x="360" y="400" text-anchor="middle" font-size="13" fill="#6b7280">同一时刻，太阳光线平行，对应边成比例</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 382" role="img" aria-labelledby="title desc">
+  <title id="title">用影子比较高度 / Comparing heights from shadows</title>
+  <desc id="desc">AB = 4.5 m, BC = 6 m. DE = 1.5 m, EF = 2 m. AC ∥ DF.</desc>
+  <rect width="702" height="382" rx="8" fill="#fff"/>
+  <!-- Same drawing scale in both triangles: 54 units per meter. -->
+  <path d="M29 301H675" stroke="#536173" stroke-width="2"/>
+  <polygon id="tower" points="92,58 92,301 416,301" fill="#e9f4ff"/>
+  <polygon id="pole" points="526,220 526,301 634,301" fill="#e9f4ff"/>
+  <g fill="none" stroke-linejoin="round">
+    <path d="M92 58V301M526 220V301" stroke="#135ea8" stroke-width="6"/>
+    <path d="M92 301H416M526 301H634" stroke="#006959" stroke-width="6"/>
+    <path d="M92 283H110V301M526 283H544V301" stroke="#37445b" stroke-width="2"/>
+    <path d="M48 25L416 301M434 151L634 301" stroke="#b04623" stroke-width="3"/>
+    <path d="M367 301A49 49 0 0 1 376.8 271.6M585 301A49 49 0 0 1 594.8 271.6" stroke="#b04623" stroke-width="2.5"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="23" fill="#203550" text-anchor="middle">
+    <g font-weight="600">
+      <text x="113" y="48">A</text><text x="92" y="335">B</text><text x="416" y="335">C</text>
+      <text x="545" y="208">D</text><text x="526" y="335">E</text><text x="634" y="335">F</text>
+    </g>
+    <g fill="#135ea8"><text x="45" y="189">4.5 m</text><text x="480" y="270">1.5 m</text></g>
+    <g fill="#006959"><text x="254" y="345">6 m</text><text x="580" y="345">2 m</text></g>
+    <text x="502" y="66" fill="#b04623">AC ∥ DF</text>
+    <text x="502" y="106">4.5 ÷ 6 = 1.5 ÷ 2</text>
   </g>
 </svg>

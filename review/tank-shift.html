@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>给水箱值一班 · Take a shift at the tank | Hello World</title>
+<style>
+@page {size:A4;margin:0}
+* {box-sizing:border-box}
+body {margin:0;background:#e6eff0;color:#183349;font:12pt/1.55 system-ui,"PingFang SC",sans-serif}
+.sheet {width:210mm;height:296mm;margin:5mm auto;padding:13mm 16mm 11mm;
+        display:flex;flex-direction:column;background:#fff;break-after:page}
+.sheet:last-child {break-after:auto}
+main {display:flex;flex:1;flex-direction:column;justify-content:space-evenly;gap:3mm;padding:3mm 0}
+header,footer,.pair,.triplet {display:flex;align-items:center;gap:6mm;justify-content:space-between}
+header,footer {color:#195553;font-weight:600;font-size:10pt;line-height:1.4}
+header {border-bottom:.58mm solid;padding-bottom:3mm;letter-spacing:.04em}
+footer {border-top:.28mm solid #678e97;padding-top:3mm}
+footer span:last-child {white-space:nowrap}
+h1,h2,p,figure,blockquote {margin:0}
+h1 {font:700 25pt/1.19 Georgia,"Songti SC",serif;letter-spacing:-.01em}
+p.lead {margin-top:3.5mm;padding-left:3.6mm;border-left:1.2mm solid #af4925;font-size:12.5pt}
+h2 {font:650 13pt/1.35 system-ui,"PingFang SC",sans-serif;color:#195553;margin:0 0 1.7mm}
+h2 b {display:inline-block;width:9mm;color:#a34423;font-size:11pt}
+.math {white-space:nowrap}
+em {font-family:Georgia,serif}
+.lines {display:grid;gap:8.6mm;padding-top:8.6mm}
+.lines i {height:0;border-bottom:.25mm solid #99acb8}
+table {width:100%;text-align:center;border-collapse:collapse;table-layout:fixed;margin-top:3mm}
+th,td {border:.32mm solid #718994;padding:1.4mm 1mm;font-weight:500}
+th {background:#eff5f5;font-size:10.7pt;color:#1f474d}
+td {height:11.5mm}
+tbody th {background:#fff;font-size:11.8pt}
+table.readings td {height:15mm}
+blockquote {border: .35mm solid #ba7255;border-radius:2.6mm;background:#fff9ef;
+            font-size:13pt;padding:4mm 6mm;margin-top:3.3mm;color:#302b22}
+blockquote b {display:block;font-size:10pt;color:#943c1e;margin-bottom:1.2mm;letter-spacing:.07em}
+figure {width:100%}
+figcaption {font-size:10.4pt;font-weight:600;color:#195553;margin:2mm 0 1mm}
+svg {display:block;width:100%;font:14px system-ui,sans-serif;fill:#153c4a}
+.pair {align-items:flex-start;gap:9mm}
+.pair>* {flex:1;min-width:0}
+.pair figure {max-width:83mm}
+.triplet {gap:3.5mm;align-items:flex-start}
+.triplet svg {font-size:17px}
+.triplet figcaption {font-size:10pt}
+.choices {font-size:11pt;display:flex;gap:6mm;flex-wrap:wrap;margin-top:3mm}
+.choices span:before {display:inline-block;content:"";width:3.5mm;height:3.5mm;border:.3mm solid;vertical-align:middle;margin-right:2mm}
+.entry {display:flex;align-items:flex-end;gap:3mm;font-size:11.5pt}
+.entry+.entry {margin-top:5.4mm}
+.entry i {border-bottom:.32mm solid #869eaa;flex:1;min-width:8mm}
+.ticket {border:.4mm dashed #537682;border-radius:3mm;padding:4.5mm 5mm}
+.ticket h2 {margin:0 0 2.8mm}
+.ticket p {margin:0 0 3mm;font-size:11.4pt}
+@media print {body {background:#fff}.sheet {margin:0}* {print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<article class="sheet" lang="zh-CN">
+<header><span>HELLO WORLD　 /　水箱值班</span><span>手边的微积分　01 / 05</span></header>
+<main>
+<div><h1>第三分钟末，水进得有多快？</h1><p class="lead">美术教室的水箱里原有 5 升水。开阀后只进水，不漏也不溢。前四分钟里，水箱读数为 <span class="math">5＋<em>t</em>²</span> 升，<em>t</em> 是开阀后的分钟数。第三分钟末，流速表坏了。能用水量估计当时的流速吗？</p></div>
+<section><h2><b>01</b>先读两次水量</h2><p>从开阀开始计时。把 3 和 3.1 分别填进水量的算式。留着乘法和加法的过程。</p><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+<section><h2><b>02</b>站在第三分钟末，向后和向前各看一小段</h2><p>第三行的时刻由你定。写下为什么选这段时间。</p><table class="readings"><thead><tr><th scope="col">起止时刻<br>分钟</th><th scope="col">起点水量<br>升</th><th scope="col">终点水量<br>升</th><th scope="col">这段多了<br>多少升</th><th scope="col">平均流速<br>升／分钟</th></tr></thead><tbody><tr><th scope="row">3 → 3.1</th><td></td><td></td><td></td><td></td></tr><tr><th scope="row">2.9 → 3</th><td></td><td></td><td></td><td></td></tr><tr><th scope="row">　→　</th><td></td><td></td><td></td><td></td></tr></tbody></table><div class="lines" aria-hidden="true"><i></i></div></section>
+<section><h2><b>03</b>给接班人报个数</h2><p>你估计第三分钟末的流速是多少？把你算出的数和猜的数分开标。</p><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+<section><h2><b>04</b>留下一个疑问</h2><p>这几行能证明你的猜测吗？还欠哪一步？</p><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+
+</main>
+<footer><span>先写下自己的估计，再翻到第 2 页。</span><span>日期　____________</span></footer>
+</article>
+<article class="sheet" lang="zh-CN">
+<header><span>HELLO WORLD　 /　水箱值班</span><span>手边的微积分　02 / 05</span></header>
+<main>
+<div><h1>这段回答经得起复算吗？</h1><p class="lead">继续用 <span class="math">5＋<em>t</em>²</span> 升的水箱。你接到一份模拟的机器回答。请给最后报出的数和中间的算法各写一条评语。</p></div>
+<blockquote><b>待核对的回答</b>“从第三分钟末再等 <em>h</em> 分钟，水量正好多出 6<em>h</em> 升。除以 <em>h</em>，第三分钟末每分钟进 6 升。”</blockquote>
+<section><h2><b>01</b>挑一行记录来检验</h2><p>在选中的时间里，这个说法预言水量增加多少？与你算的一致吗？</p><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+<section><h2><b>02</b>写出任意短的一段</h2><p>写出 3 和 3＋<em>h</em> 两个时刻的水量，算平均流速。标出哪一步不能把 <em>h</em> 换成 0。往回看，两个差该怎么写？</p><div class="lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></section>
+<section><h2><b>03</b>把判断分成两行</h2><p>怎样让平均流速与你猜的数相差不到每分钟 0.01 升？换成更严的要求呢？</p><div class="lines" aria-hidden="true"><i></i><i></i></div><div style="margin-top:5mm"><div class="entry">最后的数<i></i></div>
+<div class="entry">中间的算法<i></i></div></div></section>
+
+</main>
+<footer><span>写完再用图形或另一种算法核对。</span><span>日期　____________</span></footer>
+</article>
+<article class="sheet" lang="zh-CN">
+<header><span>HELLO WORLD　 /　水箱值班</span><span>手边的微积分　03 / 05</span></header>
+<main>
+<div><h1>只剩流速记录，能找回多少水？</h1><p class="lead">另一次试机，仍从 5 升开始，水只进不出。四分钟里，流速沿直线从零升到每分钟 8 升。收起前两张纸，只用这条信息计算。</p></div>
+<section><h2><b>01</b>先估一个范围</h2><div class="pair"><figure><figcaption>横轴　分钟　　纵轴　升／分钟</figcaption><svg viewBox="0 0 208 166" role="img" aria-label="流速坐标纸"><path fill="none" stroke="#9bb4bd" stroke-width=".78" d="M64 14V134M100 14V134M136 14V134M172 14V134M28 14H172M28 29H172M28 44H172M28 59H172M28 74H172M28 89H172M28 104H172M28 119H172"/><path d="M28 6V134H182" fill="none" stroke-width="1.7" stroke="#234761"/><text x="28" y="154" text-anchor="middle">0</text><text x="64" y="154" text-anchor="middle">1</text><text x="100" y="154" text-anchor="middle">2</text><text x="136" y="154" text-anchor="middle">3</text><text x="172" y="154" text-anchor="middle">4</text><text x="15" y="109" text-anchor="middle">2</text><text x="15" y="79" text-anchor="middle">4</text><text x="15" y="49" text-anchor="middle">6</text><text x="15" y="19" text-anchor="middle">8</text></svg></figure><div><p>把记录画出来。每分钟只取开头的流速算一次，只取末尾的流速再算一次。哪次多算？为什么？</p><div class="lines" aria-hidden="true"><i></i><i></i><i></i></div></div></div></section>
+<section><h2><b>02</b>想一种办法算准</h2><p>可以剪拼图形，也可以试自己的办法。哪一步让“升／分钟”变成了“升”？</p><div class="lines" aria-hidden="true"><i></i><i></i><i></i></div><div style="margin-top:5mm"><div class="entry">进水量<i></i></div>
+<div class="entry">箱里总量<i></i></div></div></section>
+<section><h2><b>03</b>换掉开阀前的水量</h2><p>哪一项结果会跟着变？再翻回第一张卡，试着在任意一个中间时刻，把两种算法接起来。</p><div class="lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div></section>
+
+</main>
+<footer><span>把来水和存水分开记。</span><span>日期　____________</span></footer>
+</article>
+<article class="sheet" lang="zh-CN">
+<header><span>HELLO WORLD　 /　水箱值班</span><span>手边的微积分　04 / 05</span></header>
+<main>
+<div><h1>抽查都通过了，够洗笔吗？</h1><p class="lead">换一台泵。起初有 5 升水，只进不出。圆圈标着三次流速读数。折线穿过三点，中间可多拐几次，只能上升或走平。第四分钟末至少有 22 升才够用。</p></div>
+<section><h2><b>01</b>三次读数能决定结果吗？</h2><p>画两种都通过抽查的走法，试着让一次够用、一次不够。留一幅图，等检查单写好再用。横轴是分钟，纵轴是每分钟进水升数。</p><div class="triplet"><figure><figcaption>A</figcaption><svg viewBox="0 0 208 166" role="img" aria-label="流速坐标纸"><path fill="none" stroke="#9bb4bd" stroke-width=".78" d="M64 14V134M100 14V134M136 14V134M172 14V134M28 14H172M28 29H172M28 44H172M28 59H172M28 74H172M28 89H172M28 104H172M28 119H172"/><path d="M28 6V134H182" fill="none" stroke-width="1.7" stroke="#234761"/><text x="28" y="154" text-anchor="middle">0</text><text x="64" y="154" text-anchor="middle">1</text><text x="100" y="154" text-anchor="middle">2</text><text x="136" y="154" text-anchor="middle">3</text><text x="172" y="154" text-anchor="middle">4</text><text x="15" y="109" text-anchor="middle">2</text><text x="15" y="79" text-anchor="middle">4</text><text x="15" y="49" text-anchor="middle">6</text><text x="15" y="19" text-anchor="middle">8</text><g stroke="#663b1e" stroke-width="1.8" fill="#ffdc91"><circle cx="28" cy="134" r="4"/><circle cx="100" cy="74" r="4"/><circle cx="172" cy="14" r="4"/></g></svg></figure><figure><figcaption>B</figcaption><svg viewBox="0 0 208 166" role="img" aria-label="流速坐标纸"><path fill="none" stroke="#9bb4bd" stroke-width=".78" d="M64 14V134M100 14V134M136 14V134M172 14V134M28 14H172M28 29H172M28 44H172M28 59H172M28 74H172M28 89H172M28 104H172M28 119H172"/><path d="M28 6V134H182" fill="none" stroke-width="1.7" stroke="#234761"/><text x="28" y="154" text-anchor="middle">0</text><text x="64" y="154" text-anchor="middle">1</text><text x="100" y="154" text-anchor="middle">2</text><text x="136" y="154" text-anchor="middle">3</text><text x="172" y="154" text-anchor="middle">4</text><text x="15" y="109" text-anchor="middle">2</text><text x="15" y="79" text-anchor="middle">4</text><text x="15" y="49" text-anchor="middle">6</text><text x="15" y="19" text-anchor="middle">8</text><g stroke="#663b1e" stroke-width="1.8" fill="#ffdc91"><circle cx="28" cy="134" r="4"/><circle cx="100" cy="74" r="4"/><circle cx="172" cy="14" r="4"/></g></svg></figure><figure><figcaption>C　留作再试</figcaption><svg viewBox="0 0 208 166" role="img" aria-label="流速坐标纸"><path fill="none" stroke="#9bb4bd" stroke-width=".78" d="M64 14V134M100 14V134M136 14V134M172 14V134M28 14H172M28 29H172M28 44H172M28 59H172M28 74H172M28 89H172M28 104H172M28 119H172"/><path d="M28 6V134H182" fill="none" stroke-width="1.7" stroke="#234761"/><text x="28" y="154" text-anchor="middle">0</text><text x="64" y="154" text-anchor="middle">1</text><text x="100" y="154" text-anchor="middle">2</text><text x="136" y="154" text-anchor="middle">3</text><text x="172" y="154" text-anchor="middle">4</text><text x="15" y="109" text-anchor="middle">2</text><text x="15" y="79" text-anchor="middle">4</text><text x="15" y="49" text-anchor="middle">6</text><text x="15" y="19" text-anchor="middle">8</text><g stroke="#663b1e" stroke-width="1.8" fill="#ffdc91"><circle cx="28" cy="134" r="4"/><circle cx="100" cy="74" r="4"/><circle cx="172" cy="14" r="4"/></g></svg></figure></div><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+<section class="ticket"><h2>给下一班的检查单</h2><p>四分钟末至少要有 22 升水。只多测一次。把上面的图折到背后再交班。</p><div class="entry">测什么，何时测<i></i></div>
+<div class="entry">能打勾的条件<i></i></div>
+<div class="entry">还得查的情形<i></i></div></section>
+<section><h2><b>02</b>换一条线，找出漏洞</h2><p>用图 C 检验这张单。若水量表最多偏半升，哪些读数需要复测？记下第一处改动。</p><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+
+</main>
+<footer><span>独练时，把修改前后的两版都留下。</span><span>日期　____________</span></footer>
+</article>
+<article class="sheet" lang="zh-CN">
+<header><span>HELLO WORLD　 /　水箱值班</span><span>手边的微积分　05 / 05</span></header>
+<main>
+<div><h1>给泵写一张调速单</h1><p class="lead">水箱起初有 5 升，仍然只进水。现在你能设定每个整分钟的流速。相邻两次设置之间沿直线变化，流速只能上升或走平。要求第四分钟末恰好有 22 升。</p></div>
+<section><h2><b>01</b>留下两套不同的指令</h2><p>流速以升／分钟计。表里已经填好的数不能改。</p><table class="schedule"><thead><tr><th scope="col">分钟</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th></tr></thead><tbody><tr><th scope="row">A</th><td>0</td><td></td><td>4</td><td></td><td>8</td></tr><tr><th scope="row">B</th><td>0</td><td></td><td>4</td><td></td><td>8</td></tr></tbody></table></section>
+<section><h2><b>02</b>给接班人一个验收办法</h2><p>逐分钟算进水量，再算箱里的总量。换一组指令，还能照你的办法检查吗？</p><div class="lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div></section>
+<section><h2><b>03</b>找到所有设置都得满足的条件</h2><p>把两格待填的数换成字母。写下它们各自的范围，再找出两者的关系。</p><div class="lines" aria-hidden="true"><i></i><i></i><i></i></div></section>
+<section><h2><b>04</b>第一分钟没有来水，还能补救吗？</h2><p>如果第一分钟末流速还是零，能不能只改第三分钟末的设置？写出一套能用的指令，或说明为什么做不到。</p><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+
+</main>
+<footer><span>交班前，请一位同伴照单验算。</span><span>日期　____________</span></footer>
+</article>
+<article class="sheet" lang="en">
+<header><span>HELLO WORLD　 /　THE TANK SHIFT</span><span>CALCULUS ON PAPER　01 / 05</span></header>
+<main>
+<div><h1>How fast is water entering?</h1><p class="lead">The art room tank starts with 5 liters. Water flows in without leaking or spilling. For the first four minutes it holds <span class="math">5 + <em>t</em>²</span> liters after <em>t</em> minutes. The flow gauge fails at minute three. Can you estimate the rate then?</p></div>
+<section><h2><b>01</b>Take two volume readings</h2><p>Time starts when the tap opens. Try 3 and 3.1 in the volume rule. Show both the multiplication and the addition.</p><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+<section><h2><b>02</b>Look on both sides of minute three</h2><p>Choose the third interval yourself. Explain your choice.</p><table class="readings"><thead><tr><th scope="col">Interval<br>min</th><th scope="col">Start<br>liters</th><th scope="col">End<br>liters</th><th scope="col">Gain<br>liters</th><th scope="col">Average<br>liters/min</th></tr></thead><tbody><tr><th scope="row">3 → 3.1</th><td></td><td></td><td></td><td></td></tr><tr><th scope="row">2.9 → 3</th><td></td><td></td><td></td><td></td></tr><tr><th scope="row">　→　</th><td></td><td></td><td></td><td></td></tr></tbody></table><div class="lines" aria-hidden="true"><i></i></div></section>
+<section><h2><b>03</b>Leave an estimate</h2><p>Estimate the flow at minute three. Mark what you calculated and what you guessed.</p><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+<section><h2><b>04</b>Leave an open question</h2><p>Do these rows prove your guess? What remains to be shown?</p><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+
+</main>
+<footer><span>Write your estimate before going to card 2.</span><span>Date　____________</span></footer>
+</article>
+<article class="sheet" lang="en">
+<header><span>HELLO WORLD　 /　THE TANK SHIFT</span><span>CALCULUS ON PAPER　02 / 05</span></header>
+<main>
+<div><h1>Audit the explanation</h1><p class="lead">The volume is still <span class="math">5 + <em>t</em>²</span> liters. Judge the number and the reasoning in this simulated answer separately.</p></div>
+<blockquote><b>TO BE CHECKED</b>“Wait <em>h</em> more minutes from minute three. The tank gains exactly 6<em>h</em> liters. Divide by <em>h</em>. The flow at minute three is 6 liters per minute.”</blockquote>
+<section><h2><b>01</b>Test it against one row</h2><p>For your chosen interval, what gain does the reply predict? Does it match your log?</p><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+<section><h2><b>02</b>Now try any short interval</h2><p>Write the volumes at 3 and 3 + <em>h</em>. Find the average rate. Mark the step that needs nonzero <em>h</em>. What changes when you look back?</p><div class="lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></section>
+<section><h2><b>03</b>Give two verdicts</h2><p>Can you bring the average within 0.01 liters per minute of your guess? What about a tighter margin?</p><div class="lines" aria-hidden="true"><i></i><i></i></div><div style="margin-top:5mm"><div class="entry">Final number<i></i></div>
+<div class="entry">Reasoning<i></i></div></div></section>
+
+</main>
+<footer><span>After writing, check by a second method.</span><span>Date　____________</span></footer>
+</article>
+<article class="sheet" lang="en">
+<header><span>HELLO WORLD　 /　THE TANK SHIFT</span><span>CALCULUS ON PAPER　03 / 05</span></header>
+<main>
+<div><h1>From rate back to volume</h1><p class="lead">Set cards 1 and 2 aside. Start with 5 liters and no outflow. In four minutes the rate rises in a straight line from 0 to 8 liters per minute.</p></div>
+<section><h2><b>01</b>Bracket the amount that entered</h2><div class="pair"><figure><figcaption>Across, min　Up, liters/min</figcaption><svg viewBox="0 0 208 166" role="img" aria-label="Rate graph"><path fill="none" stroke="#9bb4bd" stroke-width=".78" d="M64 14V134M100 14V134M136 14V134M172 14V134M28 14H172M28 29H172M28 44H172M28 59H172M28 74H172M28 89H172M28 104H172M28 119H172"/><path d="M28 6V134H182" fill="none" stroke-width="1.7" stroke="#234761"/><text x="28" y="154" text-anchor="middle">0</text><text x="64" y="154" text-anchor="middle">1</text><text x="100" y="154" text-anchor="middle">2</text><text x="136" y="154" text-anchor="middle">3</text><text x="172" y="154" text-anchor="middle">4</text><text x="15" y="109" text-anchor="middle">2</text><text x="15" y="79" text-anchor="middle">4</text><text x="15" y="49" text-anchor="middle">6</text><text x="15" y="19" text-anchor="middle">8</text></svg></figure><div><p>Plot the rate. Use the start of each minute to estimate inflow. Repeat with the ends. Which total is too high? Why?</p><div class="lines" aria-hidden="true"><i></i><i></i><i></i></div></div></div></section>
+<section><h2><b>02</b>Find an exact amount</h2><p>Rearrange the drawing or invent another method. Which step changes liters per minute into liters?</p><div class="lines" aria-hidden="true"><i></i><i></i><i></i></div><div style="margin-top:5mm"><div class="entry">Amount in<i></i></div>
+<div class="entry">Final volume<i></i></div></div></section>
+<section><h2><b>03</b>Change the initial volume</h2><p>Which result changes? Revisit card 1. Connect both methods at any time inside the interval.</p><div class="lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div></section>
+
+</main>
+<footer><span>Keep the gain and the final volume separate.</span><span>Date　____________</span></footer>
+</article>
+<article class="sheet" lang="en">
+<header><span>HELLO WORLD　 /　THE TANK SHIFT</span><span>CALCULUS ON PAPER　04 / 05</span></header>
+<main>
+<div><h1>Can you tick “enough”?</h1><p class="lead">A new pump fills the tank from 5 liters. No water leaves. Draw line segments through the three rate checks. You may add bends between checks. The rate can rise or stay level. No jumps or drops. At minute four the class needs at least 22 liters.</p></div>
+<section><h2><b>01</b>Can three readings settle it?</h2><p>Try to draw one run with enough water and one without. Save the third grid for testing your checklist. Across, minutes. Up, liters per minute.</p><div class="triplet"><figure><figcaption>A</figcaption><svg viewBox="0 0 208 166" role="img" aria-label="Rate graph"><path fill="none" stroke="#9bb4bd" stroke-width=".78" d="M64 14V134M100 14V134M136 14V134M172 14V134M28 14H172M28 29H172M28 44H172M28 59H172M28 74H172M28 89H172M28 104H172M28 119H172"/><path d="M28 6V134H182" fill="none" stroke-width="1.7" stroke="#234761"/><text x="28" y="154" text-anchor="middle">0</text><text x="64" y="154" text-anchor="middle">1</text><text x="100" y="154" text-anchor="middle">2</text><text x="136" y="154" text-anchor="middle">3</text><text x="172" y="154" text-anchor="middle">4</text><text x="15" y="109" text-anchor="middle">2</text><text x="15" y="79" text-anchor="middle">4</text><text x="15" y="49" text-anchor="middle">6</text><text x="15" y="19" text-anchor="middle">8</text><g stroke="#663b1e" stroke-width="1.8" fill="#ffdc91"><circle cx="28" cy="134" r="4"/><circle cx="100" cy="74" r="4"/><circle cx="172" cy="14" r="4"/></g></svg></figure><figure><figcaption>B</figcaption><svg viewBox="0 0 208 166" role="img" aria-label="Rate graph"><path fill="none" stroke="#9bb4bd" stroke-width=".78" d="M64 14V134M100 14V134M136 14V134M172 14V134M28 14H172M28 29H172M28 44H172M28 59H172M28 74H172M28 89H172M28 104H172M28 119H172"/><path d="M28 6V134H182" fill="none" stroke-width="1.7" stroke="#234761"/><text x="28" y="154" text-anchor="middle">0</text><text x="64" y="154" text-anchor="middle">1</text><text x="100" y="154" text-anchor="middle">2</text><text x="136" y="154" text-anchor="middle">3</text><text x="172" y="154" text-anchor="middle">4</text><text x="15" y="109" text-anchor="middle">2</text><text x="15" y="79" text-anchor="middle">4</text><text x="15" y="49" text-anchor="middle">6</text><text x="15" y="19" text-anchor="middle">8</text><g stroke="#663b1e" stroke-width="1.8" fill="#ffdc91"><circle cx="28" cy="134" r="4"/><circle cx="100" cy="74" r="4"/><circle cx="172" cy="14" r="4"/></g></svg></figure><figure><figcaption>C　Retry</figcaption><svg viewBox="0 0 208 166" role="img" aria-label="Rate graph"><path fill="none" stroke="#9bb4bd" stroke-width=".78" d="M64 14V134M100 14V134M136 14V134M172 14V134M28 14H172M28 29H172M28 44H172M28 59H172M28 74H172M28 89H172M28 104H172M28 119H172"/><path d="M28 6V134H182" fill="none" stroke-width="1.7" stroke="#234761"/><text x="28" y="154" text-anchor="middle">0</text><text x="64" y="154" text-anchor="middle">1</text><text x="100" y="154" text-anchor="middle">2</text><text x="136" y="154" text-anchor="middle">3</text><text x="172" y="154" text-anchor="middle">4</text><text x="15" y="109" text-anchor="middle">2</text><text x="15" y="79" text-anchor="middle">4</text><text x="15" y="49" text-anchor="middle">6</text><text x="15" y="19" text-anchor="middle">8</text><g stroke="#663b1e" stroke-width="1.8" fill="#ffdc91"><circle cx="28" cy="134" r="4"/><circle cx="100" cy="74" r="4"/><circle cx="172" cy="14" r="4"/></g></svg></figure></div><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+<section class="ticket"><h2>Checklist for the next shift</h2><p>We need at least 22 liters at minute four. Make one more measurement. Fold the graphs out of sight.</p><div class="entry">What and when<i></i></div>
+<div class="entry">Tick when<i></i></div>
+<div class="entry">Check again when<i></i></div></section>
+<section><h2><b>02</b>Try to defeat the checklist</h2><p>Try the checklist on C. If the volume reading can err by half a liter, when would you recheck? Record your first revision.</p><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+
+</main>
+<footer><span>Working solo? Keep both drafts.</span><span>Date　____________</span></footer>
+</article>
+<article class="sheet" lang="en">
+<header><span>HELLO WORLD　 /　THE TANK SHIFT</span><span>CALCULUS ON PAPER　05 / 05</span></header>
+<main>
+<div><h1>Program the pump</h1><p class="lead">Start with 5 liters and no outflow. You can set the rate at each whole minute. Between settings the rate follows a straight line and may only rise or stay level. Finish with exactly 22 liters at minute four.</p></div>
+<section><h2><b>01</b>Leave two different schedules</h2><p>Rates are in liters per minute. Keep the printed settings fixed.</p><table class="schedule"><thead><tr><th scope="col">Minute</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th></tr></thead><tbody><tr><th scope="row">A</th><td>0</td><td></td><td>4</td><td></td><td>8</td></tr><tr><th scope="row">B</th><td>0</td><td></td><td>4</td><td></td><td>8</td></tr></tbody></table></section>
+<section><h2><b>02</b>Show how to check the result</h2><p>Check the gain each minute, then the final volume. Would your method work for a different schedule?</p><div class="lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div></section>
+<section><h2><b>03</b>What must every working schedule satisfy?</h2><p>Give the two blanks names. Write down the range of each and the relation between them.</p><div class="lines" aria-hidden="true"><i></i><i></i><i></i></div></section>
+<section><h2><b>04</b>Can you recover from a dry first minute?</h2><p>If the flow at minute one is still zero, can you fix it by changing minute three alone? Give a schedule or explain why none works.</p><div class="lines" aria-hidden="true"><i></i><i></i></div></section>
+
+</main>
+<footer><span>Before handoff, try an independent check.</span><span>Date　____________</span></footer>
+</article>
+</body>
+</html>

@@ -1,0 +1,371 @@
+/* Keep KaTeX's absolutely positioned MathML inside its scrolling table or display. */
+#mdbook-content .table-wrapper, #mdbook-content .katex-display {
+  position: relative;
+}
+
+/* Pausing never clips ordinary printing. The project has its own print button. */
+.reading-pause, .project-print, .path-shortcuts {
+  display: none;
+}
+
+@media screen {
+  /* On a long jump back to an exercise mdBook can leave the previous
+     scroll offset on the menu. Pin it while following a page fragment. */
+  body:has(main :target) #mdbook-menu-bar {
+    position: sticky;
+    top: 0 !important;
+  }
+
+  /* Keep the two languages side by side at the first decision. */
+  #mdbook-content h1:has(+ .book-entry) {
+    font-size: clamp(2.25rem, 7vw, 3.4rem);
+  }
+  #mdbook-content .book-entry h2 {
+    margin: 1.5em 0 .65em;
+  }
+  #mdbook-content .book-entry > h2:first-child {
+    margin-top: .85em;
+    border: 0;
+    padding: 0;
+  }
+  #mdbook-content .book-entry p {
+    margin: .7em 0;
+    line-height: 1.7;
+  }
+  #mdbook-content .book-entry :lang(en) {
+    line-height: 1.5;
+  }
+  #mdbook-content .book-entry nav a:not(.header) {
+    display: block;
+    padding-block: .48em;
+    min-height: 44px;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+  }
+  #mdbook-content .book-entry :is(.book-start p, .book-tasks li, .book-directory) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(.75em, 4vw, 2em);
+  }
+  #mdbook-content .book-start a:not(.header) {
+    background: var(--reader-accent-wash);
+    font: 600 1.65rem/1.5 var(--reader-heading-font);
+    text-align: center;
+    border-bottom: 2px solid var(--reader-accent-border);
+    border-radius: .28em;
+  }
+  #mdbook-content .book-entry nav :is(ul, li) {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  #mdbook-content .book-tasks li + li {
+    border-top: 1px solid var(--table-border-color);
+  }
+  #mdbook-content .book-tasks strong {
+    display: block;
+    font-family: var(--reader-heading-font);
+    color: var(--fg);
+  }
+  #mdbook-content .book-directory h3 {
+    margin-top: .3em;
+  }
+  @supports (grid-template-rows: subgrid) {
+    /* Line up the headings and 15 corresponding links even if one wraps. */
+    #mdbook-content .book-directory > div,
+    #mdbook-content .book-directory ul {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 16;
+    }
+    #mdbook-content .book-directory ul {
+      grid-row: span 15;
+    }
+  }
+  #mdbook-content .book-directory li:nth-child(10) {
+    margin-top: .5em;
+    border-top: 1px solid var(--table-border-color);
+  }
+
+  #mdbook-content .path-shortcuts {
+    display: flex;
+    gap: 0 1.1em;
+    flex-wrap: wrap;
+    margin-block: .25em .8em;
+    font: 1.6rem/1.4 var(--reader-heading-font);
+    border-bottom: 1px solid var(--table-border-color);
+    scroll-margin-top: 76px;
+  }
+
+  #mdbook-content .path-shortcuts a {
+    display: flex;
+    align-items: center;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  #mdbook-content #study-paths {
+    display: grid;
+    gap: .25em;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    border: 0;
+  }
+
+  #mdbook-content #study-paths a {
+    justify-content: center;
+    border-radius: .3em;
+    background: var(--reader-accent-wash);
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  @media (max-width: 720px) {
+    #mdbook-content #study-paths {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  #mdbook-content :is(.reading-pause, .project-print) {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .55em;
+    margin: .7em 0 1em;
+    font: 1.6rem/1.5 var(--reader-heading-font);
+  }
+
+  #mdbook-content :is(.reading-pause, .project-print) button {
+    font: inherit;
+    color: var(--reader-accent);
+    background-color: var(--reader-accent-wash);
+    border: 1px solid var(--reader-accent-border);
+    padding: .4em .8em;
+    min-height: 44px;
+    border-radius: .5em;
+    cursor: pointer;
+  }
+
+  #mdbook-content :is(.reading-pause, .project-print) button:is(:hover, :focus-visible) {
+    border-color: currentColor;
+  }
+
+  #mdbook-content .reading-edge {
+    margin-bottom: 10vh;
+  }
+
+  #mdbook-content .project-paper {
+    border-inline-start: .25em solid var(--reader-accent-border);
+    padding-inline-start: 1em;
+  }
+
+  #mdbook-content .project-paper ul {
+    padding-inline-start: 0;
+    list-style: none;
+  }
+
+  #mdbook-content .project-paper li {
+    margin-bottom: .75em;
+  }
+
+  #mdbook-content .project-paper span {
+    display: block;
+  }
+
+  #mdbook-content .project-paper br {
+    display: none;
+  }
+
+  .reading-paused .sidetoc,
+  #mdbook-content .reading-edge ~ * {
+    display: none !important;
+  }
+
+  #mdbook-content main.checking-source .reading-edge ~ .chapter-sources {
+    display: block !important;
+  }
+
+  /* A later source question can reveal a clue to the current exercise. */
+  #mdbook-content main.checking-source .chapter-sources :is(ol > li:not(:target), h3, ul) {
+    display: none;
+  }
+
+  #mdbook-content main.checking-source .chapter-sources li:target {
+    list-style: none;
+  }
+
+  #mdbook-content main > [tabindex="-1"] {
+    scroll-margin-top: 75px;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  #mdbook-menu-bar .language-menu-current {
+    max-width: none;
+    flex-shrink: 0;
+  }
+  #mdbook-menu-bar .right-buttons {
+    margin-inline: 0 5px;
+  }
+  #mdbook-menu-bar .menu-subtitle {
+    display: none;
+  }
+  #mdbook-menu-bar .menu-title:has(.menu-subtitle) {
+    display: grid;
+    align-content: center;
+    align-self: center;
+    min-height: 44px;
+    min-width: 0;
+    font-size: clamp(1.5rem, 4.5vw, 2rem);
+    line-height: 1.25;
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
+
+@media print {
+  /* Keep the original book intact when using the browser's normal Print. */
+  .print-project main > :not(.project-paper),
+  .print-project .sidetoc,
+  .print-project #mdbook-content > :not(main) {
+    display: none !important;
+  }
+
+  .print-project #mdbook-content .project-paper {
+    color: black;
+    font-size: 11pt;
+    line-height: 1.35;
+    margin: 0;
+    padding: 0;
+  }
+
+  .print-project #mdbook-content .project-paper p {
+    margin: 0 0 3mm;
+    font: 10.5pt/1.45 var(--reader-heading-font);
+    text-wrap: pretty;
+  }
+
+  .print-project #mdbook-content .project-paper p strong {
+    font-size: 16pt;
+    line-height: 1.8;
+  }
+
+  .print-project #mdbook-content .project-paper span {
+    float: right;
+    padding-top: 2mm;
+  }
+
+  .print-project #mdbook-content .project-paper ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .print-project #mdbook-content .project-paper li {
+    box-sizing: border-box;
+    position: relative;
+    min-height: 27mm;
+    padding: 2mm 0 0;
+    margin: 0;
+    border-top: 1px solid #656565;
+    break-inside: avoid;
+    line-height: 1.35;
+    text-wrap: balance;
+  }
+
+  .print-project #mdbook-content .project-paper li strong {
+    font-family: var(--reader-heading-font);
+  }
+
+  .print-project #mdbook-content .project-paper li input {
+    appearance: none;
+    width: 3mm;
+    height: 3mm;
+    border: .3mm solid #555;
+    margin: 0 .8mm 0 0;
+  }
+
+  .print-project #mdbook-content .project-paper li::after {
+    content: "";
+    display: block;
+    position: absolute;
+    inset: auto 0 7mm;
+    border-bottom: 1px dotted #bbb;
+  }
+}
+
+#mdbook-content details.source-check {
+  margin: .1em 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+#mdbook-content .source-check summary {
+  margin: 0;
+  padding: .55em 0;
+  font-weight: 500;
+}
+
+#mdbook-content .source-check p {
+  margin: 0 0 .75em;
+  padding-inline-start: 1em;
+  border-inline-start: .2em solid var(--reader-accent-border);
+}
+
+#mdbook-content .source-check small {
+  font-size: .9em;
+  color: var(--reader-accent);
+}
+
+#mdbook-content .reader-sources ol {
+  padding-inline-start: 1.75em;
+}
+
+#mdbook-content .reader-sources li {
+  overflow-wrap: anywhere;
+  margin-bottom: .65em;
+}
+
+#mdbook-content .reader-sources .source-check summary {
+  margin-bottom: 0;
+  padding-bottom: .25em;
+}
+
+#mdbook-content .reader-sources li > a {
+  display: inline-block;
+  min-height: 44px;
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: .4em 0;
+  font-size: .94em;
+}
+
+/* Each preview has the same size. The file dimensions belong to the exercise. */
+#mdbook-content .picture-files {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12em), 1fr));
+  gap: 1em;
+}
+
+#mdbook-content .picture-files figure {
+  width: min(100%, 240px);
+  min-width: 0;
+  margin: 0 auto;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+#mdbook-content .picture-files a,
+#mdbook-content .picture-files img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+#mdbook-content .picture-files figcaption {
+  margin-top: .4em;
+  line-height: 1.5;
+}
+

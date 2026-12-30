@@ -1,0 +1,228 @@
+{
+  "path": "life",
+  "lang": "zh",
+  "updated": "2026-12-20",
+  "nodes": [
+    {
+      "id": "abz-planning",
+      "type": "concept",
+      "label": "ABZ 计划",
+      "chapter": "01-abz-planning.md",
+      "description": "为多种可能的未来各准备一个回应"
+    },
+    {
+      "id": "iceberg-model",
+      "type": "concept",
+      "label": "冰山模型",
+      "chapter": "02-iceberg-model.md",
+      "description": "从事件往下挖到模式、结构、心智模型的四层观察框架"
+    },
+    {
+      "id": "cognitive-boundary",
+      "type": "concept",
+      "label": "认知边界",
+      "chapter": "03-cognitive-breakthrough.md",
+      "description": "从行动条件和任务难度查找障碍，把目标冲突当成待核实的猜测。"
+    },
+    {
+      "id": "after-action-review",
+      "type": "concept",
+      "label": "复盘四步",
+      "chapter": "04-after-action-review.md",
+      "description": "目标、事实、差距原因、下次怎么做的结构化反思"
+    },
+    {
+      "id": "leadership-responsibility",
+      "type": "concept",
+      "label": "领导力与责任",
+      "chapter": "05-leadership.md",
+      "description": "影响力、授权、反馈与承担被拒绝的风险"
+    },
+    {
+      "id": "knowledge-types-and-gaps",
+      "type": "concept",
+      "label": "知识类别与知识沟",
+      "chapter": "06-knowledge-types-and-gaps.md",
+      "description": "显性知识与隐性知识的区分以及知道与做到的距离"
+    },
+    {
+      "id": "happiness-relationships-meaning",
+      "type": "concept",
+      "label": "幸福、关系与意义",
+      "chapter": "07-happiness-relationships-meaning.md",
+      "description": "用日常安排检查聚焦偏差，用 PERMA 回顾不同生活体验。"
+    },
+    {
+      "id": "comprehensive-life-review",
+      "type": "concept",
+      "label": "人生综合复习",
+      "chapter": "08-comprehensive-review.md",
+      "description": "把选择放回时间里用长期视角审视生活"
+    },
+    {
+      "id": "probabilistic-thinking",
+      "type": "mental_model",
+      "label": "概率思维",
+      "chapter": "01-abz-planning.md",
+      "description": "为多种可能的未来各准备一个回应"
+    },
+    {
+      "id": "inversion",
+      "type": "mental_model",
+      "label": "逆向思维",
+      "chapter": "03-cognitive-breakthrough.md",
+      "description": "即使愿意做，什么仍会挡住行动？"
+    },
+    {
+      "id": "map-is-not-territory",
+      "type": "mental_model",
+      "label": "地图不是疆域",
+      "chapter": "02-iceberg-model.md",
+      "description": "看见的只是模型不是全部事实"
+    },
+    {
+      "id": "first-principles",
+      "type": "mental_model",
+      "label": "第一性原理",
+      "chapter": "03-cognitive-breakthrough.md",
+      "description": "从经验出发重建概念不靠权威和类比"
+    },
+    {
+      "id": "compounding",
+      "type": "mental_model",
+      "label": "复利思维",
+      "chapter": "04-after-action-review.md",
+      "description": "小选择的长期累积产生巨大差异"
+    },
+    {
+      "id": "marginal-thinking",
+      "type": "mental_model",
+      "label": "边际思维",
+      "chapter": "07-happiness-relationships-meaning.md",
+      "description": "在多个维度之间分配注意力的权衡"
+    },
+    {
+      "id": "design-abz-plan",
+      "type": "assessment_point",
+      "label": "设计 ABZ 计划",
+      "chapter": "01-abz-planning.md",
+      "criteria": "能为一件具体的事写出 A、B、Z 三个方案并区分可逆与不可逆决策"
+    },
+    {
+      "id": "identify-hidden-structure",
+      "type": "assessment_point",
+      "label": "识别隐藏结构",
+      "chapter": "02-iceberg-model.md",
+      "criteria": "用冰山四层区分记录和推测，提出可比较的情境和至少一种替代解释"
+    },
+    {
+      "id": "identify-cognitive-boundary",
+      "type": "assessment_point",
+      "label": "识别认知边界",
+      "chapter": "03-cognitive-breakthrough.md",
+      "criteria": "区分能力、机会和动机，提出一次只改一个条件的尝试，说明何时改查另一种解释。"
+    },
+    {
+      "id": "conduct-after-action-review",
+      "type": "assessment_point",
+      "label": "进行复盘",
+      "chapter": "04-after-action-review.md",
+      "criteria": "能把事实和解释分开并写出复盘四步"
+    },
+    {
+      "id": "explain-leadership-without-authority",
+      "type": "assessment_point",
+      "label": "解释无头衔的领导力",
+      "chapter": "05-leadership.md",
+      "criteria": "区分职权和影响力，在资源可比的条件下检验授权范围并设计反馈"
+    },
+    {
+      "id": "distinguish-explicit-tacit-knowledge",
+      "type": "assessment_point",
+      "label": "区分显性与隐性知识",
+      "chapter": "06-knowledge-types-and-gaps.md",
+      "criteria": "用具体任务区分显性规则和难以言明的线索，分别检查回忆、解释和独立执行"
+    },
+    {
+      "id": "evaluate-life-balance",
+      "type": "assessment_point",
+      "label": "评估生活平衡",
+      "chapter": "07-happiness-relationships-meaning.md",
+      "criteria": "对照两次心情预测和同一时刻的记录，分开判断情绪、关系和个人取舍。"
+    },
+    {
+      "id": "integrate-life-path-concepts",
+      "type": "assessment_point",
+      "label": "整合人生路径概念",
+      "chapter": "08-comprehensive-review.md",
+      "criteria": "能把八篇概念串成一张地图并给三年后的自己写一页计划"
+    }
+  ],
+  "edges": [
+    {
+      "source": "abz-planning",
+      "target": "iceberg-model",
+      "type": "prerequisite"
+    },
+    {
+      "source": "iceberg-model",
+      "target": "cognitive-boundary",
+      "type": "prerequisite"
+    },
+    {
+      "source": "cognitive-boundary",
+      "target": "after-action-review",
+      "type": "prerequisite"
+    },
+    {
+      "source": "after-action-review",
+      "target": "leadership-responsibility",
+      "type": "prerequisite"
+    },
+    {
+      "source": "leadership-responsibility",
+      "target": "knowledge-types-and-gaps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "knowledge-types-and-gaps",
+      "target": "happiness-relationships-meaning",
+      "type": "prerequisite"
+    },
+    {
+      "source": "happiness-relationships-meaning",
+      "target": "comprehensive-life-review",
+      "type": "prerequisite"
+    },
+    {
+      "source": "probabilistic-thinking",
+      "target": "abz-planning",
+      "type": "related"
+    },
+    {
+      "source": "inversion",
+      "target": "cognitive-boundary",
+      "type": "related"
+    },
+    {
+      "source": "map-is-not-territory",
+      "target": "iceberg-model",
+      "type": "related"
+    },
+    {
+      "source": "first-principles",
+      "target": "cognitive-boundary",
+      "type": "related"
+    },
+    {
+      "source": "compounding",
+      "target": "after-action-review",
+      "type": "related"
+    },
+    {
+      "source": "marginal-thinking",
+      "target": "happiness-relationships-meaning",
+      "type": "related"
+    }
+  ]
+}

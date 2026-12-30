@@ -5,8 +5,8 @@ lang: en
 difficulty: intermediate
 order: 5
 prerequisites:
-  - "04-logarithms.md"
-estimated_read_minutes: 17
+  - "03-exponential-growth.md"
+estimated_read_minutes: 20
 concepts:
   - similar-triangles-proportion
 assessment_points:
@@ -23,6 +23,14 @@ misconceptions:
   - "The area ratio equals the similarity ratio"
   - "Two sides in proportion is enough to prove similarity"
 sources:
+  - "Biber (2020), Students’ difficulties in similar triangle questions, Table 2. https://files.eric.ed.gov/fulltext/EJ1274131.pdf"
+  - "OpenStax, Physics §16.1, Reflection. https://openstax.org/books/physics/pages/16-1-reflection"
+  - "MacTutor, Golden ratio. https://mathshistory.st-andrews.ac.uk/HistTopics/Golden_ratio/"
+  - "Euclid, Elements, Book VI, definition 1 and propositions 4 to 6, 19 and 20. https://mathcs.clarku.edu/~djoyce/java/elements/bookVI/bookVI.html"
+  - "LSU, The Sea Island Problem, introduction and first problem. https://www.math.lsu.edu/~madden/M4005s2006/SeaIsland/"
+  - "Pliny, Naturalis Historia, XXXVI.82. https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/36%2A.html"
+  - "Plutarch, Dinner of the Seven Wise Men, 147a. https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Dinner_of_the_Seven%2A.html"
+  - "Internet Encyclopedia of Philosophy, Thales, Measurement of the Pyramids. https://iep.utm.edu/thales/"
   - "Stewart, Precalculus: Mathematics for Calculus (2015)"
   - "Euclid, Elements, Book VI (c. 300 BCE)"
 ---
@@ -31,101 +39,108 @@ sources:
 
 ## Who This Is For
 
-You can already prove two triangles congruent on paper and have set up proportions to solve for unknowns, but you may not have put the two together. This chapter connects them: first measure a few shadows on the ground, then let similar triangles climb up and measure for you. If you can solve a proportion and recognize angle positions, you can follow everything.
+You are drawing the school from the side. You can measure a window, but the top of the tower is out of reach. How could you find its height from the ground without climbing it or lowering a rope? Sketch the lengths you would measure and list the tools you would borrow.
 
 ## What You Will Learn
 
-By the end of this chapter, you will be able to prove triangles similar, use the similarity ratio $k$ to convert lengths and areas, and measure an unreachable height from reachable shadows.
+You will be able to measure height two ways and check someone else’s diagram. Each method needs three checks.
 
-- Explain what equal corresponding angles and proportional corresponding sides mean for similar figures.
-- Prove two triangles similar with AA, SAS, or SSS and say what each criterion requires.
-- Apply the similarity ratio $k$ to corresponding segments, perimeters, and areas ($k$, $k$, and $k^2$).
-- Use shadow or mirror measurement to turn an unreachable distance into a proportion you can compute.
+- Which angles and sides correspond? Explain using three tests for similar triangles.
+- Are you converting a length, a perimeter or an area? Derive the conversion for each.
+- In the shadow and mirror problems, which measurement record lacks a number?
 
 ## Prerequisites
 
-Prior chapter: [Logarithms: Turning Multiplication into Addition](04-logarithms.md).
-This is chapter 5 in the path, difficulty intermediate, estimated reading time 17 minutes.
-You can tell congruent triangles apart and know that cross-multiplying a proportion solves for the unknown. This chapter asks: what can two triangles with the same shape but different sizes do for you?
+How many times as long is a two-metre rope as a half-metre rope? Review factors in [Growth](03-exponential-growth.md) if needed. A triangle’s angles sum to 180°. Congruent triangles fit exactly over each other. Estimated reading time: 20 minutes.
 
 ## Opening
 
-Here is a widely told story. According to legend, Thales traveled to Egypt and, facing a tall tower, decided not to climb it. He planted a stick in the ground, waited for the right moment, measured two shadows, and worked out the tower's height.
+A straight tower and a pole stand upright on level ground. Their shadows point the same way. Start directly below the tower top and measure to the tip of its shadow. Measure the pole’s shadow the same way.
 
-> **Stop and Think**: Without climbing the tower or dropping a rope, can you measure its height standing on the ground? Answer from intuition before reading on.
+> **Stop and Think**: A 1.5 m pole casts a 2 m shadow. A nearby tower casts a 6 m shadow at the same time. Without climbing or lowering a rope, estimate the height. Draw both rays from the tops to the ground and explain your guess.
 
-One possible answer is "climb up and measure," and some decide right away "that cannot be done" because the height is out of reach. But the method in the story is to measure shadows: the tower and the stick stand on the same ground, and at the same moment the sunlight slants down and lays their shadows on the ground. A stable ratio appears between tower height and tower shadow, and between stick height and stick shadow.
+The tower shadow is 6 ÷ 2 = 3 times as long. Enlarge the right triangle made by the pole and its shadow threefold. The shadow now measures 6 m and the height is 1.5 × 3 = 4.5 m. Does the sloping side change direction?
 
-**What did you just discover?** At the same moment, sunlight is parallel. The tower and the stick are both vertical. The two right triangles therefore have matching angles and the same shape. Same shape means corresponding sides are in proportion. The shadow lengths you can measure report the height you cannot.
+**What did you just discover?** Uniform scaling preserves angles. Nearby rays at the same time are practically parallel, so they meet the ground at the same angle. After scaling, line up the shadow tips and bases. The heights must match too.
 
-What you just discovered, written mathematically, is:
+Height per meter of shadow is 4.5 ÷ 6 = 0.75 for the tower and 1.5 ÷ 2 = 0.75 for the pole. Thus
 
 $$\frac{\text{tower height}}{\text{tower shadow}}=\frac{\text{stick height}}{\text{stick shadow}}$$
 
-If you forget this proportion, walk back through shadow measurement and rebuild it.
+If you forget this proportion, enlarge the pole triangle on paper again. If the shadows are too short to measure reliably, try at a different time.
 
-> Recall: In early math you solved proportions like $\frac{a}{b}=\frac{c}{d}$ by cross-multiplying. This whole chapter keeps using that move. The difference is that each segment in the proportion now has a shape behind it.
+> Recall how you compared 256 with the starting eight. Keep the ratio order here too. Height over shadow on one side requires height over shadow on the other. To go from $\frac{a}{b}=\frac{c}{d}$ to $ad=bc$, multiply both sides by the product $bd$ of the nonzero denominators.
 
 ## Historical Context
 
-The earliest proportional-measurement stories mix documented practice with legend, so the sources must be read carefully. The story of Thales measuring the tower must be written as "according to legend." This is an established fact in the history of mathematics. The earliest surviving source is the account of Hieronymus of Rhodes, preserved in Diogenes Laertius's *Lives of Eminent Philosophers* 1.27, which records the equal-shadow method — measuring when your shadow equals your height. Plutarch's *Banquet of the Seven Sages* 147a records another method, a proportion method: plant a stick at the end of the shadow, let the tower and the stick each form a triangle with the sun's rays, and tower height to stick height equals tower shadow to stick shadow. Pliny's *Natural History* 36.82 also records the equal-shadow method. Herodotus's works do not contain this story. Later popular accounts mostly add "according to legend" as a hedge. Note that Thales in the legend was using the idea of proportion. The sources do not say he invented or proved similar triangles.
+Legend credits Thales with measuring an Egyptian pyramid. Diogenes Laertius, *Lives* 1.27, quotes Hieronymus on waiting until a person’s shadow equals their height. Pliny, *Natural History* 36.82, also describes waiting until the length of a shadow equals the height of the object. Plutarch, *Dinner of the Seven Wise Men* 147a, describes comparing two shadows with a stick.
 
-The systematic theory of similarity had to wait for Euclid. Around 300 BCE, Euclid gave the definition, criteria, and proportion properties of similar polygons in Book VI of the *Elements*, organizing scattered proportion intuition into a complete argument — this is an established fact in the history of mathematics. Stewart (2015) also presents the proportion relationships of similar triangles as a necessary tool before entering trigonometry. In the East, Liu Hui in about 263 CE used the "repeated difference" method in *Sea Island Mathematical Manual* to measure island height, using the same idea of trading reachable shadows and sticks for unreachable heights.
+These accounts give us methods to compare. They cannot establish that Thales invented the tests for similarity. A pyramid also hides part of the length under its base. Starting at its edge would miss that part.
+
+Around 300 BCE Euclid studied similarity and area in Book VI of the *Elements*. Liu Hui added surveying problems to his 263 CE commentary on the *Nine Chapters*. These later became the *Sea Island Mathematical Manual*. For the island problem two poles have equal height. Align both poles with the foot of the peak. Behind each pole, find the point at ground level where its tip lines up with the peak. The difference between the two setbacks enters the calculation. This double-difference method uses sight lines, so it needs no shadow.
 
 ```mermaid
 timeline
     title A Brief History of Similarity Thinking
     c. 6th century BCE : Legend of Thales measuring height (per ancient sources)
     c. 300 BCE : Euclid, Elements Book VI, systematic treatment of similarity
-    c. 263 CE : Liu Hui, Sea Island Mathematical Manual, repeated difference method
-    2015 : Stewart, Precalculus, lists similarity as a prerequisite for trigonometry
+    c. 263 CE : Liu Hui’s commentary uses two readings to find an island’s height
 ```
 
 ## Core Concepts
 
 ### Similar Polygons Are Those with Equal Angles and Proportional Sides
 
-Similar figures keep corresponding angles equal and corresponding sides in the same ratio. The four lengths in the shadow proportion pair up into ratios. Segments like these are called proportional segments. Extending this language from triangles to any polygon gives the definition of similar polygons: corresponding angles are equal, and corresponding sides are in proportion. When two figures are similar, the ratio of corresponding sides is called the similarity ratio, written $k$. Enlarging a photo, scaling a map, building a model — all do the same thing, only in different directions.
+Four lengths that form two equal ratios are proportional. Cut out both triangles. After enlarging one, you can fit it over the other. Figures are similar if uniform scaling, moving or flipping makes them coincide. For polygons, match the vertices in order. Corresponding angles must be equal and corresponding sides proportional.
 
-![Similar triangles measuring height](../../images/similar-triangles.svg)
+![Tower AB is 4.5 m with shadow BC of 6 m. Pole DE is 1.5 m with shadow EF of 2 m](../../images/similar-triangles.svg)
 
-Figure: Under parallel sunlight at the same moment, the tower and the stick form two similar triangles. Measuring the shadows lets you convert to height.
+Match top A to D, right angle B to E and shadow tip C to F. The height ratio is 4.5 ÷ 1.5 = 3 and the shadow ratio is 6 ÷ 2 = 3. How many copies of the short sloping side fit along the long one? Check with a thread.
 
-Written as a formula, $\triangle ABC$ is similar to $\triangle DEF$ means:
+The sloping side triples too. The ratio of corresponding lengths is the scale factor $k$. Put the sides of $\triangle ABC$ above their partners in $\triangle DEF$ to get
 
 $$\frac{AB}{DE}=\frac{BC}{EF}=\frac{CA}{FD}=k$$
 
-This $k$ is the dial for the whole chapter: when $k=1$ the two figures are the same size; when $k>1$ the left is enlarged; when $k<1$ the left is shrunk. This way of scaling a figure uniformly by the same factor is exactly what [scale thinking](../mental_models.md#scale-thinking-scale-thinking) (scale-thinking) looks like in geometry.
+Here $k=3$. Reverse the order and $k$ becomes one third. In [scale thinking](../mental_models.md#scale-thinking-scale-thinking), one positive number describes an enlargement or reduction. At $k=1$ the figures are congruent.
 
 If you forget this similarity ratio, walk back through photo enlargement and rebuild it.
 
 ### Two Equal Angles Are Enough to Prove Two Triangles Similar
 
-The definition requires checking all six conditions — corresponding angles and corresponding side ratios — but two equal angles already force the third. That makes the full checklist unnecessary. Can we check fewer things?
+The sloping sides are hard to measure in the field. How much can angles alone tell us?
 
-> **Stop and Think**: Two triangles. What is the minimum number of corresponding angles you need to know are equal to be sure they have the same shape? All three angles? Are two angles enough? Or do you need sides? Answer from intuition before reading on.
+> **Stop and Think**: Draw two right triangles of different sizes. Make one tall and narrow. Does sharing a right angle force similarity? What else could you fix?
 
-You might say "you have to check all three angles," and some insist "it must involve sides." But try drawing it and you will find: as soon as two corresponding angles are equal, the third must be equal too, because the angles in a triangle always add up to 180 degrees. Once the angles are fixed, making the sides longer or shorter only changes the size, not the shape.
+With one right angle, another angle could be 30° or 45°. Fix it at 30° in both. The third must be 180° − 90° − 30° = 60°.
 
-**What did you just discover?** Shape lives in the angles. Sides only handle size. Two corresponding angles equal, and the triangles are similar. This is the AA criterion.
+Scale one triangle uniformly until the matching bases have equal length. Align the bases and put both triangles on the same side. Equal angles at the ends of the base send out the same two rays. They meet at one point, so the triangles coincide.
 
-What you just discovered, written mathematically, is:
+**What did you just discover?** Two matching angles suffice. The angle sum fixes the third. This is the angle-angle test, AA.
+
+Match A with D and B with E. The symbol for similarity is ∼.
 
 $$\angle A=\angle D,\ \angle B=\angle E \;\Rightarrow\; \triangle ABC \sim \triangle DEF$$
 
 If you forget this criterion, walk back through "once the angles are fixed, the shape is fixed" and rebuild it.
 
-The other two criteria step in when sides are needed: two sides in proportion with the included angle equal (SAS), or three sides in proportion (SSS). Note that the angle in SAS must be the angle between those two sides. SSS requires the three pairs of corresponding sides to be matched in order. Match the order wrong, and no proportion looks right.
+If you have lengths, start the same way. Scale one side to match its partner. What else would make the triangles coincide?
 
-### A Similarity Ratio Scales Perimeter by $k$ and Area by $k^2$
+- **Side-angle-side (SAS)**. Take sides 3 and 4 versus 6 and 8, each pair enclosing 60°. Double the first pair. Both sides and their included angle now coincide. Their endpoints fix the third side.
+- **Side-side-side (SSS)**. Double 3, 4, 5 to match 6, 8, 10. In general, if all corresponding sides have the same ratio, scale by that factor and use congruence by three sides.
+
+### How does scaling a triangle change its perimeter and area? {#a-similarity-ratio-scales-perimeter-by-k-and-area-by-k2}
 
 Knowing the similarity ratio $k$ tells you how every perimeter and area changes. With the ratio in hand, the next question is what it buys you.
 
-> **Stop and Think**: Two similar triangles have similarity ratio 2. Each side of one is twice the other. What is the perimeter ratio? What is the area ratio? Answer from intuition before reading on.
+> **Stop and Think** A triangular flag has ribbon along its edges and cloth across its face. Make a similar flag with each side twice as long. Ignore seams and waste. How many times as much ribbon will you need? What about the area of cloth? Draw a flag and check your estimates.
 
-You might blurt out "both are 2 times" because each side doubling sounds like everything doubles. The perimeter does double: three sides each multiplied by 2, then added, so the total is multiplied by 2. The area is different: the base is multiplied by 2, the height is multiplied by 2, and the area comes out $2 \times 2 = 4$ times.
+Check a right triangle with legs 3 and 4 and third side 5. Its perimeter is 12 and its area is 3 × 4 ÷ 2 = 6. Double the lengths. Perimeter becomes 6 + 8 + 10 = 24 and area becomes 6 × 8 ÷ 2 = 24. The two 24s measure different things. Divide by the original values to compare.
+
+In centimeters, the ribbon grows from 12 to 24, a factor of 24 ÷ 12 = 2. The cloth grows from 6 to 24 square centimeters, a factor of 24 ÷ 6 = 4. Try a long, narrow flag. Doubling each side doubles the sum. The base and the corresponding height both double, while the division by two stays the same. The area grows by a factor of 2 × 2.
 
 **What did you just discover?** The similarity ratio $k$ applies to corresponding segments as a first power, to the perimeter as a first power, and to the area as a second power. The area ratio is not $k$, it is $k^2$.
+
+Use $C$ for perimeter, $S$ for area and 1 and 2 for the triangles in that order. A factor $k$ on each side factors out of their sum. Uniform scaling preserves right angles, so altitude and base both scale by $k$. The division by two stays the same.
 
 What you just discovered, written mathematically, is:
 
@@ -135,87 +150,167 @@ If you forget the $k^2$ for area, walk back through "base and height each double
 
 The same rule governs the medians, altitudes, and angle bisectors of a triangle — their ratios are all $k$ too. Reversing this relationship, you can read an actual engineering area from a drawing's length, as long as you first confirm the drawing and the real object are similar.
 
+A median joins a vertex to the midpoint of the opposite side. Measure the angle bisector only to that side too. A rectangle 3 cm long on paper can have many widths. Make it 2 cm wide. If each centimeter represents a meter, the real area is 3 m times 2 m, or 6 m². What if the scale is missing?
+
 ### The Golden Ratio Is a Special Proportional Division
 
-The golden ratio is a special proportion that divides a segment so the whole relates to the longer part as the longer part relates to the shorter. Proportions can be asked in reverse in this way. This division gives a ratio of about 0.618, called the golden ratio. It is often mentioned in architecture, photography, and design. At its core, it is still a special proportion relationship. Knowing the method and the value is enough.
+Cut a strip of length 1 so that whole divided by long equals long divided by short. A cut at 0.6 gives 1 ÷ 0.6 ≈ 1.667 and 0.6 ÷ 0.4 = 1.5. Where would you cut?
+
+Call the long part $x$, leaving $1-x$. We need $1/x=x/(1-x)$. Multiply by $x(1-x)$ to get $1-x=x^2$, or $x^2+x=1$.
+
+Multiply by 4 and add 1 on both sides. Then $4x^2+4x+1=5$. The left side is $(2x+1)^2$. Take the positive square root, subtract 1 and divide by 2. We get $x=(\sqrt5-1)/2\approx0.618$.
+
+The long part occupies about 0.618 of the whole. In reverse, whole divided by long gives the usual golden ratio, about 1.618. Try that cut and others on a photograph. Which fits your purpose?
 
 ## Common Misconceptions
 
 **Misconception 1: Looking alike means similar.**
 
-Two figures that look alike may not satisfy equal corresponding angles and proportional corresponding sides. Judging by eye misses the side-ratio half of the condition. The reverse is also worth noting: congruence is not the opposite of similarity. Congruence is the special case $k=1$, so congruent triangles are always similar, but similar triangles are not always congruent. "Both rectangles" is also not enough. A rectangle 3 by 1 and a rectangle 6 by 2 are similar. A rectangle 3 by 1 and a rectangle 3 by 2 are not, because corresponding sides are not in proportion.
+A 3 by 1 rectangle is similar to a 6 by 2 rectangle. Change the second to 3 by 2. All the right angles remain, yet length stays fixed while width doubles. Congruence is the special case of similarity at scale factor 1.
 
 **Misconception 2: The area ratio equals the similarity ratio.**
 
-Perimeter and area both change with the similarity ratio, but at different rates. At similarity ratio 3, the perimeter is 3 times, but the area is $3^2=9$ times. Writing the area ratio as 3 would give a huge error in materials. This kind of mistake shows up most when laying tiles, painting walls, or building models: you bought the right side length but too little area.
+Triple both room dimensions. A border around the walls needs three times the length. Floor tiles have to cover three rows of three original floors, nine in all.
 
 **Misconception 3: Two sides in proportion is enough to prove similarity.**
 
-Knowing only two pairs of sides in proportion, with neither the third side nor any angle known, leaves the shape undetermined. This is the same reason SSA does not work in congruence. SAS requires the included angle. There is another subtler class of errors: when two triangles overlap, the correspondence is hard to see. Research has found that with separately placed figures, correct correspondence judgments exceed 90%, but with overlapping triangles they drop to about 50% (Biber, 2020). Drawing the two figures separately before working removes most of these errors. For more on how overlapping structures hide the real shape, see [Iceberg Model](../life/02-iceberg-model.md).
+Pin two strips together at one end. Join the free ends. Widen the angle. Both strips keep their lengths, yet the third side grows. This is why SAS checks the included angle.
+
+<a id="two-triangles"></a>
+
+Why ask which angle we know? Mark O on a horizontal line. Go six squares right and three up to P. Put the third vertex on the line to the right of O, exactly four squares from P. How many triangles can you draw? Trace each separately. What if the distance is three or two instead?
+
+<details><summary>Check for a missing vertex</summary>
+
+Draw a circle centered at P with radius four. P is only three squares above the line, so the circle crosses it. Even four steps left from P leave you right of O. Both intersections X and Y work. Join each to O and P.
+
+![Both intersections are right of O. The lower drawings separate OPX and OPY to compare sides and angles.](../../images/two-triangles.svg)
+
+The triangles share OP, equal radii PX and PY, and the angle at O. Matching OP to itself forces a scale factor of one. That would make OX and OY equal, yet their lengths differ.
+
+The given angle is at O but the known sides meet at P. This is side-side-angle (SSA), with a non-included angle. A radius of three squares reaches the line at one point. A radius of two falls short.
+
+</details>
+
+Biber (2020) studied 55 ninth graders in Turkey. In Table 2, three problems with separate triangles had 52, 46 and 53 correct responses. Three with overlapping triangles had 37, 27 and 24. These were different questions. How far apart are the success rates? A reader of Biber’s table has a hypothesis. More students would get the same problem right with the triangles drawn apart. How would you check?
+
+<details><summary>Count responses and check what else changed</summary>
+
+Each set has 55 × 3 = 165 responses. Separate triangles gave 52 + 46 + 53 = 151 correct, about 92%. Overlapping triangles gave 37 + 27 + 24 = 88, about 53%. The difference is 63. Dividing 63 by 165 gives about 38.2%, a gap of 38.2 percentage points. Subtracting rounded percentages gives 39.
+
+The questions changed too. Try giving randomly assigned groups the same problem with different drawings. Redraw OPX and OPY separately to check the matching sides.
+
+</details>
+
+Does 92% correct mean 92% of students solved all three problems with separate triangles? How many could have done so? Make two possible class lists first.
+
+<details><summary>Mark the misses on a class list</summary>
+
+The three questions had 3, 9 and 2 misses. Put all three lists within the same nine names. The remaining 55 − 9 = 46 students got all three right. The nine misses on question two prevent a larger total.
+
+With no overlap the lists cover 3 + 9 + 2 = 14 students, leaving 55 − 14 = 41 perfect scores. Even spreading the misses as widely as possible reaches only fourteen. To find the actual count within these bounds we need individual records. Starting from fourteen names, shift a miss to someone who missed another question. Can you raise the number of perfect scores one at a time to 46?
+
+<details><summary>Move one mark</summary>
+
+Number the students. Mark misses for question two beside 1 through 9, question one beside 10 through 12, question three beside 13 and 14. Transfer marks from 10 through 14 to 1 through 5 respectively, keeping each column. Each move clears one student’s only miss. Its new owner already missed question two, so the perfect count rises by one.
+
+</details>
+
+</details>
 
 ## Examples
 
-**Example 1: Shadow measurement.**
-At the same moment, a 1.5-meter stick casts a 2-meter shadow. The tower's shadow is 20 meters. Let the tower height be $h$. Using the opening proportion: $\dfrac{h}{20}=\dfrac{1.5}{2}$. Cross-multiply to get $h=15$. The tower is 15 meters tall. Two things must be confirmed before using this: the shadows were measured at the same moment, and the ground is level.
+**Example 1. A second tower.**
+On level ground a vertical 1.5 m pole casts a 2 m shadow. Another upright tower casts a 20 m shadow at the same time. For height $h$ in meters, $\frac{h}{20}=\frac{1.5}{2}$. Multiply both sides by 40 to get $2h=30$. Divide by two to get 15 m. Check that both shadow and height scale by ten.
 
-**Example 2: Mirror measurement.**
-You stand 2 meters from a mirror. You back up until you can see the top of a tree in the mirror at 10 meters from the mirror. Your eyes are 1.5 meters above the ground. The angle of incidence equals the angle of reflection, so your eyes, the mirror, and the tree top form a pair of similar triangles. The similarity ratio is $10:2=5$. The tree height is $1.5 \times 5 = 7.5$ meters. This method measures height without shadows, using the same proportion.
+**Example 2. A missing distance.**
+“I stood 2 m from the mirror, then backed up to 10 m and saw the treetop.” At eye height 1.5 m, does that give a 7.5 m tree? Both distances locate the observer. The tree distance is missing.
 
-**Example 3: Similarity ratio and area.**
-Two similar floor plans. Every side of the second is 3 times the first. The perimeter ratio is 3. The area ratio is $3^2=9$. So the area marked on the second plan is 9 times the first. To cover the same ground, materials are calculated at 9 times, not 3 times. Source: Stewart (2015) example type.
+Redraw it. A mirror lies flat on level ground between you and an upright tree. Your eye, the reflection point and the treetop lie in one vertical plane. From the reflection point it is 2 m to the ground directly below your eye and 10 m to the tree base. Both rays make equal angles with the mirror’s perpendicular, hence with the ground. AA applies.
+
+The ground ratio is 10 ÷ 2 = 5. The tree height is 1.5 × 5 = 7.5 m. Given the height instead, can you recover the distance to the tree?
+
+**Example 3. Did the room change?**
+Triple both dimensions of a printed floor plan. The drawing occupies nine times the area. The room labeled 12 square meters still measures 12 square meters. Tripling both actual dimensions would give 12 × 9 = 108 square meters.
 
 ## A Word from the Author
 
-What is really hard about similarity is not setting up the proportion — anyone can cross-multiply. What is hard is finding the pair of same-shaped triangles in a tangled figure. Once you find them, which segment to measure and which is missing is arithmetic. Surveying, drafting, and model-making all do the same thing every day: trade what the hand cannot reach for what the hand can measure. Building the habit of first asking "which ones have the same shape" will dissolve many unreachable problems on the spot. For more on how to separate what you see from what is actually there, see [Seeking Truth from Facts](../philosophy/02-seek-truth-from-facts.md).
+I like to put each number on the mirror diagram. If 2 m and 10 m both go on my side, the tree side stays blank. That blank tells me which observation I need.
 
 ## Practical Takeaways
 
-- Measuring height: plant a stick of known length, measure both shadows at the same moment, set up the proportion, and get the height.
-- Measuring distance: use the equal-angle reflection to do mirror measurement, or use two sticks and line-of-sight blocking to calculate river width.
-- Reading drawings: first confirm the scale as the similarity ratio. Drawing distance times $k$ gives actual distance. Area converts by $k^2$.
-- Scaling images and models: sides multiply by $k$, perimeter by $k$, area by $k^2$. Do not use the same multiplier for all three.
-- Dividing a segment at about 0.618 is the most common use of the golden ratio.
+Draw a measuring diagram for a partner. Label only what they need. Cover one length and ask whether the problem still has an answer. In the mirror example a 7.5 m tree is five times eye height. Its base must be 2 × 5 = 10 m from the reflection point.
+
+Let $k$ be actual length divided by drawn length, in matching units. Multiply drawn lengths by $k$ and areas by $k^2$. Divide to go back.
+
+**Can two poles locate a tower across a river?**
+
+Try this paper problem inspired by Liu Hui. A tower stands upright across the river. Its base and the feet of two vertical poles on this bank lie on a level line. Both poles are 2 m tall, 20 m apart. Mark a point 4 m behind the front pole. At ground level its tip lines up with the tower top. For the other pole the setback is 6 m. How far is the first pole from the tower base?
+
+<details><summary>Check the two setbacks</summary>
+
+Call the distance in meters $x$. Along the first sight line we rise 2 m per 4 m. From pole tip to tower top the additional rise is $2x/4$ meters.
+
+The second sight line rises 2 m per 6 m across $x+20$ meters. The same additional rise is $2(x+20)/6$. Equate the expressions, cancel 2 and multiply by 24. Then $6x=4(x+20)$.
+
+Expand the right side to get $6x=4x+80$. Subtract $4x$ from both sides to get $2x=80$, then divide by 2 to get $x=40$. From the front pole, ten runs of 4 m give ten rises of 2 m, or 20 m above the pole. Add the pole’s 2 m to get a tower height of 22 m. From the rear pole, the horizontal distance is 40 + 20 = 60 m, so ten runs of 6 m give the same rise of 20 m.
+
+</details>
 
 ## Summary & Next Steps
 
-Similarity turns one reachable shadow into a route to unreachable heights: proportional segments give ratios, equal angles plus proportional sides define similar polygons, AA, SAS, and SSS lower the verification cost, and the similarity ratio $k$ converts perimeter and area in one pass. Forgetting the formula is fine. Go back to the shadow measurement scene and the proportion will grow itself.
+Shadows, mirrors and sight lines use different observations. Mark equal angles to match the sides. For areas, find the two lengths that scale together.
 
-Similarity answers how proportions work when "the shape is the same," but it cannot give the exact length relationship between the three sides of a right triangle. Next, [The Pythagorean Theorem: Starting from the Diagonal](06-pythagorean-theorem.md) starts from the area relationship on grid paper and reinvents the Pythagorean theorem, also answering "why can 3, 4, 5 make a right angle." The whole chapter rebuilds concepts from the shadow experience, using the approach of [first principles](../mental_models.md#first-principles-first-principles) (first-principles).
+Reasoning from [first principles](../mental_models.md#first-principles-first-principles) means rebuilding a result from basic conditions. Next, [The Pythagorean Theorem](06-pythagorean-theorem.md) uses areas to explain why sides 3, 4 and 5 make a right triangle. For another proof, draw the altitude to the hypotenuse and look for similar triangles.
 
 ## Stage Review: First Five Chapters Gathered
 
-Reading this far, the first five chapters of the path have been strung into one line: from guessing probability, to judging with statistics, to the pair of inverse tools exponential and logarithm, and finally to using similarity to convert the unreachable into the reachable. Let us gather the key points of these five chapters. Where something does not hold together, follow the remediation route back to the prerequisite chapter.
+Cover the formulas. With a new record, would you count outcomes, inspect the distribution, trace changes, recover the number of rounds or draw two figures? Try the questions before opening the summary.
 
 <details>
 <summary>Core points</summary>
 
-1. Probability ([01](01-probability-intuition.md)): Frequency stabilizes only after many repetitions. A single result and the long-run proportion are two different things. Guess first, then verify is the move of this chapter.
+1. Probability ([01](01-probability-intuition.md)): In independent trials with fixed odds, the chance of missing the probability by more than any fixed positive margin tends to zero as the trial count grows. A single result and the long-run proportion are two different things. Guess first, then verify is the move of this chapter.
 2. Statistics ([02](02-statistics-judgment.md)): The average gets pulled by extreme values. Before drawing conclusions, look at the distribution and how the sample was chosen.
-3. Exponential ([03](03-exponential-growth.md)): Repeated multiplication makes things grow faster and faster. The rhythm of doubling is worth watching more than the current size.
+3. Exponential ([03](03-exponential-growth.md)): A positive amount grows faster each round under a fixed multiplier above one. Check the starting value too.
 4. Logarithm ([04](04-logarithms.md)): Logarithm compresses multiplication into addition. It asks "how many rounds" and is the inverse of exponential.
-5. Similarity (this chapter): Same shape means corresponding sides are in proportion. The similarity ratio $k$ governs perimeter; area needs the square. Shadow measurement is its most直观 use.
+5. Similarity (this chapter): Same shape means corresponding sides are in proportion. The similarity ratio $k$ governs perimeter; area needs the square. Try this with the shadows of two poles.
 
 </details>
 
 ### Comprehensive Self-Check
 
 1. You flip a coin 10 times and get 7 heads. Can you conclude the coin is biased? What should you do next?
-2. A dataset has one extreme large value mixed in. Which resists interference better, the average or the median?
-3. $2^{10}$ and $2^{20}$: using logarithms, how do you quickly say how many times bigger the second is than the first?
+2. Replace 3 in 1, 2, 3 with 300. Which changes less, the mean or the median (the middle value after sorting)?
+3. $2^{10}$ and $2^{20}$: using logarithms, how do you quickly say the ratio of the second to the first?
 4. Two similar triangles have similarity ratio 4. What are the perimeter ratio and the area ratio?
-5. When measuring height from shadows, if you forget the "same moment" condition, which step breaks down and why?
+5. If the measurements are hours apart, can you still use the shadow ratio directly? What would you need to check?
+
+<details><summary>Check the five questions</summary>
+
+1. A fair coin can give seven heads in ten flips. Decide how many more flips to make in advance. Flip independently under the same conditions and keep every result.
+2. The replacement stays last. The median stays at 2 while the mean rises from 2 to 101. The median resists this outlier better.
+3. The base-two logarithm of the ratio is 20−10 = 10. Raise two to that power to recover the ratio, $2^{10}=1024$.
+4. Every side scales by four, so the perimeter does too. Both base and height scale by four, giving an area factor of sixteen.
+5. Check the angle of the sunlight above level ground. If it changes, even the same pole casts a different shadow. The two height-to-shadow ratios can then differ.
+
+</details>
 
 ### Three Retrieval Hooks
 
-For each core concept, pull recall from all three directions; if one fails, return to that chapter and redo its self-check.
+Pick probability, statistics, exponential growth, logarithms or similarity. Try a small example, name a condition and find another use. Compare with the table. What would you redraw or recalculate?
+
+<details><summary>Compare the three ways to recall each idea</summary>
 
 | Concept | Simplest case | Fundamental invariant or model | Another context |
 |---------|---------------|--------------------------------|-----------------|
-| Probability | Flip a coin 10 times, get 7 heads | Frequency stabilizes only after many repetitions | In statistics, look at distribution before drawing conclusions |
-| Statistics | One extreme value pulls the average | How the sample was chosen matters more than the conclusion | In exponential growth, the doubling rhythm matters more than current size |
-| Exponential | $2^{10}$ to $2^{20}$ | Repeated multiplication makes things grow faster and faster | Logarithm asks "how many rounds of multiplication" |
-| Logarithm | $\log_2(2^{20}/2^{10})=10$ | Compresses multiplication into addition, inverse of exponential | In similarity, cross-multiply proportions to solve for unknowns |
-| Similarity | Measure tower height from shadows at the same moment | Same shape means corresponding sides are in proportion | Reading blueprints, convert area by $k^2$ |
+| Probability | Two heads | Fair independent tosses still give even odds | Was the ticket replaced and mixed in? |
+| Statistics | 1, 2, 300 | Outliers affect mean and median differently | Whose wages were left out? |
+| Exponential | Doubling | Gains depend on the current total | Could two people reach the same reader? |
+| Logarithm | Three doublings give eight | For a fixed positive base other than 1, add the logs of two positive numbers to get the log of their product | How does a slide rule multiply? |
+| Similarity | Pole and tower | Two matching angles fix triangle shape | Does a larger print enlarge the room? |
+
+</details>
 
 ### Mastery Criteria
 
@@ -225,26 +320,44 @@ For each core concept, pull recall from all three directions; if one fails, retu
 
 ### Remediation Route
 
-Remediate the ring that is stuck. Do not push forward blindly: if your intuition about proportion and probability is not solid, return to [01-probability-intuition.md](01-probability-intuition.md) and [02-statistics-judgment.md](02-statistics-judgment.md) to rebuild the "guess first, then verify" move. If doubling and magnitude conversion are not familiar, the remediation route goes through [03-exponential-growth.md](03-exponential-growth.md) and [04-logarithms.md](04-logarithms.md). Only when the first four chapters are smooth will this chapter's proportions come out right. The remediation order is always front to back. Return to the chapter where you are stuck, redo its self-check, and only move on when you pass. For a structured approach to reviewing your own progress, see [After Action Review](../life/04-after-action-review.md).
+For probability or sampling, list the cases in [Probability](01-probability-intuition.md) and [Statistics](02-statistics-judgment.md). For factors, work forward in [Growth](03-exponential-growth.md) and backward in [Logarithms](04-logarithms.md). For shadows, draw the triangles and match sides by color.
+
+## Cross-Path Connections
+
+In [Models and Uncertainty](../nature/07-models-and-uncertainty.md) and [Arguments and Reasoning](../philosophy/02-arguments-and-reasoning.md), check the mirror assumptions. Could one action reveal a unique motive in [Emotions, Stress and Resilience](../life/03-emotions-stress-and-resilience.md)? Keep your first sketch for [Learning and Mastery](../craft/03-learning-and-mastery.md) and [Learning from Experience](../life/04-learning-from-experience.md).
+
+Give the sketch [a name you can find next week](../craft/04-writing-and-communication.md#can-you-find-the-note-next-week). Try “Both distances are on my side.” A few days later, can you draw the missing length from that name alone?
 
 ## Reinvent It Yourself
 
 Close the book. Try to answer the questions below. Do not chase a perfect answer. Write your own version first, then compare with the reference points.
 
-1. In one sentence, explain: why does shadow measurement work? What two conditions does it depend on?
+1. Why are the two triangles in the shadow method similar? What should you check before measuring?
 2. What do the three similarity criteria AA, SAS, and SSS each require? Why must SAS use the included angle?
 3. When the similarity ratio is 5, what are the perimeter ratio and the area ratio? Write out the reasoning.
 4. Is the statement "all rectangles are similar" true? Give a counterexample.
 5. Give a real-life example other than shadow measurement that shows how you convert an unreachable distance into a reachable proportion.
 
+**Try a new case** On a map with uniform scale, 6 cm represents 15 km. Two villages are 9 cm apart on the map. Is the actual distance 18 km? Explain. Before checking, rate your confidence.
+
 <details>
 <summary>Reference points</summary>
 
-1. At the same moment, sunlight is parallel and objects are vertical to the ground. The two right triangles have matching corresponding angles and proportional corresponding sides. The conditions are same moment and level ground.
-2. AA requires two corresponding angles equal. SAS requires two sides in proportion with the included angle equal. SSS requires three sides in proportion. Only the included angle determines the shape the two sides open up. With a non-included angle, the shape is not fixed.
+1. Upright poles on level ground each give a right angle. If you measure nearby at the same time, the rays are nearly parallel and meet the ground at the same angle. Two matching angles give similar triangles.
+2. AA requires two corresponding angles equal. SAS requires two sides in proportion with the included angle equal. SSS requires three sides in proportion. Only the included angle determines the shape the two sides open up. A non-included angle can leave two solutions, as in OPX and OPY.
 3. Perimeter ratio 5, area ratio $5^2=25$. Perimeter is the sum of all sides each multiplied by 5. Area is base and height each multiplied by 5.
 4. No. A rectangle 3 by 1 and a rectangle 3 by 2 do not have corresponding sides in proportion. The shapes are different, so they are not similar.
-5. Example: use mirror reflection to measure building height, or use a map scale to convert to actual distance. The idea is the same: find a pair of similar figures and set up a proportion.
+5. Use the same mirror setup on level ground to sight the top of a vertical building. Eye height is 1.5 m. The point directly below your eye and the foot of the building are 2 m and 8 m from the reflection point. The right triangles are similar by AA. The bases have ratio $8÷2=4$, so the heights do too. The building is $1.5×4=6$ m tall. Another example is using a map with a uniform scale to find a horizontal straight-line distance.
+
+**Check and retry** Each centimeter stands for 15 ÷ 6 = 2.5 km. Nine represent 22.5 km in a straight line on level ground. A winding road may be longer. One way to get 18 is to count three extra centimeters as three extra kilometers. Revisit corresponding lengths and try 4 cm. It gives 10 km.
+
+</details>
+
+**Try again** Two vertical poles cast shadows at the same time, one on level ground and one along a slope. Do ground lengths alone give the height ratio?
+
+<details><summary>Check the second attempt</summary>
+
+Draw the pole, ground and light ray. On level ground the pole and shadow meet at a right angle. If the other shadow runs uphill or downhill, that angle changes. Similarity is no longer assured. Measure the slope or compare on a common level surface. On the same uniform slope with vertical poles, parallel sunlight and shadows along the same direction, matching angles restore similarity.
 
 </details>
 
@@ -252,7 +365,7 @@ Close the book. Try to answer the questions below. Do not chase a perfect answer
 
 **Thinking moves you practiced in this chapter**: Guess first, then verify + return to experience
 
-You guessed the area ratio was $k$, but it was really $k^2$. If you forget the formula, go back to shadow measurement and set up the tower and stick triangles again.
+Double both dimensions of a rectangular photo. How many originals cover the enlarged print?
 
 ---
 

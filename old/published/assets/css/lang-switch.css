@@ -1,0 +1,11 @@
+#lang-toggle {
+  cursor: pointer;
+}
+
+.lang-separator {
+  opacity: 0.3;
+  margin: 0 4px;
+  font-size: 14px;
+  line-height: 1;
+  user-select: none;
+}

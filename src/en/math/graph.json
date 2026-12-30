@@ -1,12 +1,12 @@
 {
   "path": "math",
   "lang": "en",
-  "updated": "2026-12-20",
+  "updated": "2026-12-30",
   "nodes": [
     {
       "id": "probability-foundations",
       "type": "concept",
-      "label": "Probability foundations: understanding uncertainty through frequency",
+      "label": "Probability and relative frequency",
       "chapter": "01-probability-intuition.md"
     },
     {
@@ -14,14 +14,14 @@
       "type": "assessment_point",
       "label": "Explain the gambler's fallacy",
       "chapter": "01-probability-intuition.md",
-      "criteria": "Can explain in their own words why independent events do not compensate, and give a counterexample"
+      "criteria": "State independence and fairness separately. Find the chance of heads after a streak, then show why the next probability can change when drawing tickets without replacement."
     },
     {
       "id": "probabilistic-thinking",
       "type": "mental_model",
       "label": "Probabilistic thinking",
       "chapter": "01-probability-intuition.md",
-      "description": "Write uncertainty as a distribution, not a single certain answer"
+      "description": "List possible outcomes and the assumptions behind their chances."
     },
     {
       "id": "descriptive-statistics",
@@ -40,14 +40,14 @@
       "type": "assessment_point",
       "label": "Interpret spread",
       "chapter": "02-statistics-judgment.md",
-      "criteria": "Can give an example showing why the same average can correspond to completely different risks"
+      "criteria": "Build two lists with the same mean. Set a deadline and count how often each list misses it."
     },
     {
       "id": "spot-base-rate-error",
       "type": "assessment_point",
       "label": "Spot a base-rate error",
       "chapter": "02-statistics-judgment.md",
-      "criteria": "Can point out an ignored base rate in a daily judgment and say how to correct it"
+      "criteria": "Identify an overlooked base rate and explain the direction of correction. For progress rates, distinguish attendees from all enrolled and bound the effect of missing outcomes."
     },
     {
       "id": "exponential-growth",
@@ -60,14 +60,14 @@
       "type": "assessment_point",
       "label": "Compare linear and exponential growth",
       "chapter": "03-exponential-growth.md",
-      "criteria": "Can use concrete numbers to show when exponential growth overtakes linear growth"
+      "criteria": "From the starting values and a fixed increment or factor, find the first round in which one total overtakes the other. Check the preceding round and give a limit on the forecast."
     },
     {
       "id": "compounding",
       "type": "mental_model",
       "label": "Compounding and accumulation",
       "chapter": "03-exponential-growth.md",
-      "description": "Small sustained changes, repeated, produce nonlinear results"
+      "description": "Accumulation adds changes. With compounding, past interest earns further interest."
     },
     {
       "id": "logarithms",
@@ -80,14 +80,14 @@
       "type": "assessment_point",
       "label": "Invert an exponential with a logarithm",
       "chapter": "04-logarithms.md",
-      "criteria": "Can work out the time or number of steps from a growth multiple"
+      "criteria": "Given a positive start and a fixed factor above one, invert the growth to find the time to a target above the start. For whole periods, check the first qualifying period and the one before it."
     },
     {
       "id": "scale-thinking",
       "type": "mental_model",
       "label": "Scale thinking",
       "chapter": "04-logarithms.md",
-      "description": "Move between orders of magnitude; compare relative change instead of only absolute values"
+      "description": "Use a common reference to compare absolute and relative changes. Check the orders of magnitude."
     },
     {
       "id": "similar-triangles-proportion",
@@ -100,7 +100,7 @@
       "type": "assessment_point",
       "label": "Measure heights with similar triangles",
       "chapter": "05-similar-triangles.md",
-      "criteria": "Can write the shadow, pole height, and tower height at the same moment as a proportion, and explain the correspondence"
+      "criteria": "For an upright pole and tower on level ground, take simultaneous sunlight as parallel rays. Identify two equal angles, match the sides and find the height. If one pole is on a slope, say which angle to check again."
     },
     {
       "id": "pythagorean-distance",
@@ -119,7 +119,7 @@
       "type": "assessment_point",
       "label": "Use the Pythagorean theorem to compute distance",
       "chapter": "06-pythagorean-theorem.md",
-      "criteria": "Can turn a real diagonal or ladder problem into a right triangle, and judge when to use the converse"
+      "criteria": "Locate the right angle, recover the side relation from the area puzzle and find a distance. Given only the three sides, test for a right angle with the converse. Switch acute angles and identify the opposite and adjacent sides again."
     },
     {
       "id": "circles-pi-arc-sector",
@@ -132,7 +132,7 @@
       "type": "assessment_point",
       "label": "Explain circle relationships",
       "chapter": "07-circles.md",
-      "criteria": "Can describe the relation among radius, center-to-chord distance, and half-chord, and tell arc length from chord length"
+      "criteria": "Drop a perpendicular from the center to a chord. Explain why half the chord helps find that distance. Distinguish a walk along the rim from a straight crossing and find the arc length for a given central angle."
     },
     {
       "id": "rotation-projection",
@@ -145,7 +145,7 @@
       "type": "assessment_point",
       "label": "Identify rotations and orthographic views",
       "chapter": "08-rotation-projection.md",
-      "criteria": "Can name the center, direction, and angle of a rotation; can read and write orthographic views using length alignment, height matching, and width agreement"
+      "criteria": "Mark the center, direction and angle of a rotation and check distances. Align lengths, heights and widths across orthographic views. Show which dimension a single view can hide."
     },
     {
       "id": "deductive-logic",
@@ -164,14 +164,14 @@
       "type": "assessment_point",
       "label": "Evaluate an argument",
       "chapter": "09-logic-argumentation.md",
-      "criteria": "Can tell premises from conclusions and say whether the reasoning is valid"
+      "criteria": "Label premises and conclusion. Could all the premises hold while the conclusion fails? Separate that test from checking the premises themselves."
     },
     {
       "id": "build-counterexample",
       "type": "assessment_point",
       "label": "Build a counterexample",
       "chapter": "09-logic-argumentation.md",
-      "criteria": "Can construct a valid counterexample to a universal claim"
+      "criteria": "Specify the domain of a universal claim. Give one case inside it that meets the premise and violates the conclusion."
     },
     {
       "id": "first-principles",
@@ -198,7 +198,7 @@
       "type": "assessment_point",
       "label": "Solve and model quadratic relationships",
       "chapter": "10-quadratic-families.md",
-      "criteria": "Can use the discriminant to judge the nature of the roots, and explain the connection between the vertex of the parabola and the roots of the equation"
+      "criteria": "For a nonzero quadratic coefficient, complete the square to connect the sign of the discriminant to the number of distinct real roots. Check the vertex, opening direction and allowed inputs for feasible solutions."
     },
     {
       "id": "functions-as-models",
@@ -211,7 +211,7 @@
       "type": "assessment_point",
       "label": "State the domain and assumptions",
       "chapter": "11-functions-modeling.md",
-      "criteria": "Can point out the input range and key assumptions where a function model applies"
+      "criteria": "Name the inputs, outputs, units, range of inputs and assumptions. Find a second rule that fits the data yet disagrees at the next input, and say what to measure."
     },
     {
       "id": "map-is-not-territory",
@@ -237,14 +237,14 @@
       "type": "assessment_point",
       "label": "Explain the derivative",
       "chapter": "12-calculus-rates.md",
-      "criteria": "Can use a graph to explain how the derivative describes instantaneous change at a point"
+      "criteria": "Check three skills separately. Read a tangent slope with units. Compute an average speed from two distance readings. Use the square law at any nearby time, justify canceling a nonzero step and compare the limits from both sides."
     },
     {
       "id": "marginal-thinking",
       "type": "mental_model",
       "label": "Marginal thinking",
       "chapter": "13-calculus-accumulation.md",
-      "description": "Focus on how much change one more unit brings"
+      "description": "Ask what a further step adds. Distinguish the change over a whole unit from a rate at one point."
     },
     {
       "id": "integral-accumulation",
@@ -257,7 +257,7 @@
       "type": "assessment_point",
       "label": "Connect rate of change and accumulation",
       "chapter": "13-calculus-accumulation.md",
-      "criteria": "Can explain why area can stand for accumulation, and connect the derivative to the integral"
+      "criteria": "Check three skills separately. Read signed area from a net flow graph. Estimate net change with strips and add the initial value. For a linearly increasing flow, explain how to beat any positive error tolerance regardless of where each strip is sampled."
     },
     {
       "id": "math-worldview-synthesis",
@@ -270,7 +270,7 @@
       "type": "assessment_point",
       "label": "Math path comprehensive mastery",
       "chapter": "14-comprehensive-self-check.md",
-      "criteria": "Can re-explain the core intuitions of probability, growth, logic, functions, and calculus without reaching for formulas"
+      "criteria": "Give two explanations and predictions for a new record. State the probability, growth or function assumptions and find evidence that would distinguish them. Separate an interval average, an instantaneous rate and a net change."
     }
   ],
   "edges": [
@@ -303,11 +303,9 @@
     {"source": "derivative-rate-of-change", "target": "explain-derivative", "type": "related"},
     {"source": "integral-accumulation", "target": "connect-rate-and-area", "type": "related"},
     {"source": "math-worldview-synthesis", "target": "math-path-mastery", "type": "related"},
-    {"source": "logarithms", "target": "similar-triangles-proportion", "type": "prerequisite"},
     {"source": "similar-triangles-proportion", "target": "pythagorean-distance", "type": "prerequisite"},
     {"source": "pythagorean-distance", "target": "circles-pi-arc-sector", "type": "prerequisite"},
     {"source": "circles-pi-arc-sector", "target": "rotation-projection", "type": "prerequisite"},
-    {"source": "rotation-projection", "target": "deductive-logic", "type": "prerequisite"},
     {"source": "proof-and-counterexample", "target": "quadratic-families", "type": "prerequisite"},
     {"source": "quadratic-families", "target": "functions-as-models", "type": "prerequisite"},
     {"source": "similar-triangles-proportion", "target": "measure-with-similar-triangles", "type": "related"},
@@ -322,6 +320,27 @@
     {"source": "rotation-projection", "target": "inversion", "type": "related"},
     {"source": "quadratic-families", "target": "solve-and-model-quadratics", "type": "related"},
     {"source": "quadratic-families", "target": "compounding", "type": "related"},
-    {"source": "functions-as-models", "target": "inverse-variation", "type": "related"}
+    {"source": "functions-as-models", "target": "inverse-variation", "type": "related"},
+    {"source": "similar-triangles-proportion", "target": "rotation-projection", "type": "prerequisite"},
+    {"source": "pythagorean-distance", "target": "quadratic-families", "type": "prerequisite"},
+    {"source": "exponential-growth", "target": "similar-triangles-proportion", "type": "prerequisite"},
+    {"source": "descriptive-statistics", "target": "deductive-logic", "type": "prerequisite"},
+    {"source": "exponential-growth", "target": "functions-as-models", "type": "prerequisite"},
+    {"source": "descriptive-statistics", "target": "math-worldview-synthesis", "type": "prerequisite"},
+    {"source": "logarithms", "target": "math-worldview-synthesis", "type": "prerequisite"},
+    {"source": "rotation-projection", "target": "math-worldview-synthesis", "type": "prerequisite"},
+    {"source": "logarithms", "target": "compounding", "type": "related"},
+    {"source": "circles-pi-arc-sector", "target": "first-principles", "type": "related"},
+    {"source": "rotation-projection", "target": "first-principles", "type": "related"},
+    {"source": "quadratic-families", "target": "first-principles", "type": "related"},
+    {"source": "functions-as-models", "target": "first-principles", "type": "related"},
+    {"source": "integral-accumulation", "target": "marginal-thinking", "type": "related"},
+    {"source": "math-worldview-synthesis", "target": "probabilistic-thinking", "type": "related"},
+    {"source": "math-worldview-synthesis", "target": "compounding", "type": "related"},
+    {"source": "math-worldview-synthesis", "target": "first-principles", "type": "related"},
+    {"source": "math-worldview-synthesis", "target": "marginal-thinking", "type": "related"},
+    {"source": "pythagorean-distance", "target": "acute-angle-ratios", "type": "related"},
+    {"source": "acute-angle-ratios", "target": "use-pythagorean-theorem", "type": "related"},
+    {"source": "integral-accumulation", "target": "nature-case-1", "type": "cross_path", "target_path": "nature"}
   ]
 }

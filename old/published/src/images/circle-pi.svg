@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">圆周率 π = 周长 ÷ 直径</title>
+  <desc id="desc">示意图：圆心 O、半径 r、直径、一段加粗的弧长和一块阴影扇形，右侧给出 π = 周长除以直径、C = 2πr、S = πr²。</desc>
+  <!-- 白底与标题 -->
+  <rect width="720" height="420" fill="#ffffff"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2937">圆周率：π = 周长 ÷ 直径</text>
+  <!-- 圆与阴影扇形 -->
+  <circle cx="250" cy="230" r="110" fill="none" stroke="#374151" stroke-width="2.5"/>
+  <path d="M 250 230 L 250 120 A 110 110 0 0 0 140 230 Z" fill="#2563eb" fill-opacity="0.12"/>
+  <!-- 直径与半径 -->
+  <line x1="140" y1="230" x2="360" y2="230" stroke="#6b7280" stroke-width="2"/>
+  <line x1="250" y1="230" x2="328" y2="152" stroke="#2563eb" stroke-width="2.5"/>
+  <!-- 加粗的弧长 -->
+  <path d="M 360 230 A 110 110 0 0 1 250 340" fill="none" stroke="#dc2626" stroke-width="4"/>
+  <!-- 圆心 -->
+  <circle cx="250" cy="230" r="4" fill="#1f2937"/>
+  <!-- 图内标注 -->
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <text x="243" y="222" text-anchor="end" font-size="13" fill="#1f2937">O</text>
+    <text x="302" y="186" font-size="14" fill="#2563eb">r</text>
+    <text x="250" y="253" font-size="13" fill="#6b7280">直径 = 2r</text>
+    <text x="195" y="185" font-size="13" fill="#2563eb">扇形</text>
+    <text x="378" y="334" text-anchor="start" font-size="13" fill="#dc2626">弧长 l</text>
+  </g>
+  <!-- 右侧公式 -->
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <text x="560" y="150" font-size="17" font-weight="700" fill="#1f2937">π = 周长 ÷ 直径</text>
+    <text x="560" y="205" font-size="17" font-weight="700" fill="#2563eb">C = 2πr</text>
+    <text x="560" y="255" font-size="17" font-weight="700" fill="#2563eb">S = πr²</text>
+    <text x="560" y="295" font-size="13" fill="#6b7280">π ≈ 3.14159</text>
+  </g>
+  <!-- 底部说明 -->
+  <text x="360" y="400" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#6b7280">圆：半径、弧长、扇形与圆周率</text>
+</svg>

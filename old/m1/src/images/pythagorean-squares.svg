@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">勾股定理：两直角边上的正方形面积和等于斜边上的正方形面积</title>
+  <desc id="desc">示意图：直角三角形三条边上各画一个正方形，标注 a²、b²、c²，满足 a² + b² = c²。</desc>
+  <!-- 白底与标题 -->
+  <rect width="720" height="420" fill="#ffffff"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2937">勾股定理：a² + b² = c²</text>
+  <!-- 三条边上的正方形 -->
+  <g stroke-width="2">
+    <rect x="230" y="160" width="120" height="120" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
+    <rect x="350" y="280" width="90" height="90" fill="#059669" fill-opacity="0.08" stroke="#059669"/>
+    <polygon points="350,160 440,280 560,190 470,70" fill="#dc2626" fill-opacity="0.08" stroke="#dc2626"/>
+  </g>
+  <!-- 直角三角形本体与直角标记 -->
+  <polygon points="350,160 440,280 350,280" fill="#ffffff" stroke="#374151" stroke-width="2.5"/>
+  <path d="M 350 262 L 368 262 L 368 280" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+  <!-- 边长标注 -->
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <text x="363" y="225" font-size="14" fill="#2563eb">a</text>
+    <text x="396" y="272" font-size="14" fill="#059669">b</text>
+  </g>
+  <!-- 正方形面积标注 -->
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <text x="290" y="228" font-size="20" font-weight="700" fill="#2563eb">a²</text>
+    <text x="395" y="332" font-size="20" font-weight="700" fill="#059669">b²</text>
+    <text x="455" y="182" font-size="20" font-weight="700" fill="#dc2626">c²</text>
+  </g>
+  <!-- 公式与说明 -->
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <text x="575" y="345" font-size="18" font-weight="700" fill="#1f2937">a² + b² = c²</text>
+    <text x="360" y="400" font-size="13" fill="#6b7280">勾股定理：两直角边上正方形的面积和 = 斜边上正方形的面积</text>
+  </g>
+</svg>

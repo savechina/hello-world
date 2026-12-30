@@ -58,6 +58,14 @@ class BaselineAuditTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "evidence"):
                     verify_judgments(self.book, self.folder)
 
+    def test_wrong_source_inside_valid_range(self):
+        path = self.folder / "nature.md"
+        text = path.read_text()
+        self.assertIn("M3 Reynolds", text)
+        path.write_text(text.replace("M3 Reynolds", "M4 Reynolds", 1))
+        with self.assertRaisesRegex(ValueError, "evidence"):
+            verify_judgments(self.book, self.folder)
+
     def test_missing_review_project(self):
         path = self.folder / "math.md"
         path.write_text(path.read_text().rstrip().rsplit("\n", 1)[0])

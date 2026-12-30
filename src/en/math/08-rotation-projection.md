@@ -5,6 +5,7 @@ lang: en
 difficulty: intermediate
 order: 8
 prerequisites:
+  - "05-similar-triangles.md"
   - "07-circles.md"
 estimated_read_minutes: 18
 concepts:
@@ -23,6 +24,16 @@ misconceptions:
   - "Central symmetry and reflective symmetry are the same thing"
   - "The three orthographic views can be drawn at any scale"
 sources:
+  - "University of Colorado, Introductory Engineering Design, Ch.10 Fig. 10.17. https://www.colorado.edu/program/ide/sites/default/files/attached-files/introductory_engineering_design_textbook_0_0.pdf"
+  - "Stony Brook, Transformation and Viewing, Planar Geometric Projections. https://www3.cs.stonybrook.edu/~qin/courses/graphics/transformation-viewing.pdf"
+  - "OpenStax, Algebra and Trigonometry 2e §7.3, Unit circle. https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-3-unit-circle"
+  - "OpenStax, Algebra and Trigonometry 2e §7.4, The other trigonometric functions. https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-4-the-other-trigonometric-functions"
+  - "Illustrative Mathematics, Task 1871, coordinate rotation. https://tasks.illustrativemathematics.org/content-standards/tasks/1871"
+  - "Autodesk, Inventor 2026, To create a base view and projected views. https://help.autodesk.com/view/INVNTOR/2026/ENU/?guid=GUID-67CAF102-A3FF-41D3-B842-194A089287FE"
+  - "ISO 5456-2:1996, Orthographic representations. https://www.iso.org/standard/11502.html"
+  - "MacTutor archive, Gaspard Monge, descriptive geometry. https://mathshistory.st-andrews.ac.uk/SH/monge_sh.pdf"
+  - "Monge, Géométrie descriptive, 1799, bibliographic record of reprint. https://www.gabay-editeur.com/MONGE-Geometrie-descriptive-1799"
+  - "Smarthistory, Alberti’s revolution in painting. https://smarthistory.org/albertis-revolution-in-painting/"
   - "Monge, Géométrie descriptive (1799)"
   - "Stewart, Precalculus: Mathematics for Calculus (2015)"
 ---
@@ -31,43 +42,46 @@ sources:
 
 ## Who this is for
 
-You have read [07-circles.md](07-circles.md) and know that a circle looks the same after any turn around its center. You may also have used shadows to measure a building's height in [05-similar-triangles.md](05-similar-triangles.md). This chapter connects those two ideas: spin a shape around, then look at it from several fixed directions. If you can recognize basic geometric shapes and use a ruler and a set square, you can follow everything here.
+Draw a wheel with a mark on its rim. After half a turn the outline looks the same, but the mark has changed sides. How can you record the turn? How can you draw a solid so someone else can check it?
 
 ## What you will learn
 
-By the end of this chapter, you will be able to identify the three elements of any rotation, separate central from reflective symmetry, and check a set of orthographic views with their alignment rules.
+You will reproduce a turn in the plane and test which facts can be recovered from a drawing.
 
-- Re-derive what fixed a rotation from the three elements: center, direction, and angle.
+<details><summary>After drawing, check the rules for the three views</summary>
+
+- Write instructions a classmate can use to repeat a turn and explain which distances stay fixed.
 - Explain how rotation properties produce central symmetry and tell it apart from reflective symmetry.
 - Distinguish parallel projection from central projection, and use each where it belongs.
 - Draw and read orthographic views, check them against "length aligns, height matches, width agrees," and use dashed lines for hidden edges.
 
+</details>
+
 ## Prerequisites
 
-Prior chapter: [07-circles.md](07-circles.md), which reviews the rotational symmetry of circles; [05-similar-triangles.md](05-similar-triangles.md), which gives you the background on shadows and scale drawings.
-This is chapter 8 in the path, difficulty intermediate, estimated reading time 18 minutes.
-You have already seen rotations, central symmetry, and orthographic views in middle school: you spun a pinwheel and sketched the views of a solid from your textbook. This chapter pulls those scattered experiences into one set of rules that check each other.
-
-For a broader look at how turning and viewing connect to systems thinking, see [../nature/01-systems-beauty.md](../nature/01-systems-beauty.md), where feedback loops also depend on seeing the same system from different angles.
+Prior chapter: [Circles](07-circles.md), for radii, and [Similarity](05-similar-triangles.md), which gives you the background on shadows and scale drawings.
+Chapter 8 of 14 is at the intermediate level. Estimated reading time: 18 minutes.
+Spin a pinwheel, then look down at a mug. One action moves the object. The other changes your viewpoint.
 
 ## Opening
 
-Pick up the mug on your desk. Look at it from the front, then turn it ninety degrees and look at the side, then look down at the top. In one full turn you have already seen three directions, and your mind has assembled a front, a side, and a top.
+Turn the mug handle away from you. Draw the front outline, then move to the right and look again. Finally look straight down. Leave the mug fixed and ignore perspective for these three sketches.
 
-> **Stop and Think**: If you could not turn the mug and had to stand in one spot, could you tell whether the back has a handle? Write down your answer before reading on.
+> **Stop and Think**: A handle hides entirely behind a cup. Can the front outline distinguish it from an otherwise identical cup without a handle? Draw a view that could.
 
-You might answer "no." One direction shows only the face pointing at you. The parts hidden behind the body of the mug will not reveal themselves no matter how long you stare.
+The two outlines can match. From above, the handle projects beyond the body. From the side you may see the opening for your fingers.
 
-**What did you just discover?** To see the full shape of an object, you have two options: walk around it yourself, or let your line of sight sweep it from several fixed directions. Walking around is rotation; taking several fixed views is projection. This chapter puts both into one scene.
+**What did you just discover?** One projection can lose depth. Finding two objects that give the same view helps you choose the next view.
 
-> Recall: Chapter 07 said a circle matches itself after any turn around its center.
-> Now ask the question the other way: to turn a triangle into a given position, what is the minimum you need to say?
+> Recall a wheel turning about its fixed center. What happens to its outline? If you turn a triangle instead, what instructions would let someone else draw it in exactly the right place?
 
-Saying "turn it over" is not enough. The listener still will not know where to land. To pin the rotation down, you need to give the center, the direction, and the angle all at once. These three are called the three elements of a rotation.
+Write your instructions down. You will test them on the same drawing.
 
 ## Historical context
 
-Descriptive geometry developed as a practical paper trail turned into an engineering theory. The French mathematician Gaspard Monge published *Géométrie descriptive* in 1799 and turned the drawing of engineering views into a theory that could be derived step by step. Orthographic projection became the shared language of engineering after that, and this is an established fact. Earlier roots go back to Renaissance painting, where Brunelleschi and Alberti developed the rules of perspective into working methods. Alberti wrote them down in his 1435 treatise *On Painting*, a story widely recorded in art history, though giving the invention of perspective to any single painter is a simplification that later historians have questioned.
+An artist may want distant objects to look smaller. A drafter needs readers to recover dimensions. In Renaissance Florence, Brunelleschi experimented with perspective. Alberti described a method in his Latin *On Painting* in 1435. That text does not identify a sole inventor.
+
+Gaspard Monge used two perpendicular planes to represent objects. Publication of his *Géométrie descriptive* in 1799 is an established fact. The arrangement of views on a sheet still depends on drawing conventions.
 
 ```mermaid
 timeline
@@ -75,83 +89,119 @@ timeline
     Renaissance : Perspective rules take shape in painting
     1435 : Alberti writes On Painting
     1799 : Monge publishes Descriptive Geometry
-    20th century : Engineering drawing standards : Orthographic view rules fixed
+    1996 : ISO 5456-2 describes orthographic views
     Modern : CAD keeps orthographic projection for 3D objects
 ```
 
-From the near-far shrinking in a painting, to Monge's theory of projection, to the three alignment rules on a modern drawing, this thread shows that orthographic views are not an art-class side note. They are a shared agreement for describing a three-dimensional object in full. Once the agreement is in place, different people's drawings can be checked against each other.
-
-For more on how shared agreements shape what we can see and say, see [../life/06-knowledge-types-and-gaps.md](../life/06-knowledge-types-and-gaps.md), where the gap between what is known and what can be shown runs through every field.
+ISO 5456-2, published in 1996, describes orthographic views. In Inventor you can select a 3D model, create its base view and generate other views from that base view. What is missing if you only have an outline on paper? To check the result, first ask which way you are looking and which dimension disappears. We use one layout here.
 
 ## Core concepts
 
-### A Rotation Is Fixed by Its Center, Direction, and Angle
+### How can one instruction produce two drawings?
 
-A rotation is uniquely fixed by three elements that must be named together: its center, its direction, and its angle.
+Trace the same triangle on two sheets of grid paper. All three vertices line up when you align the sheets. Your instruction is “Turn the triangle 90°.”
 
-> **Stop and Think**: Move a set square from the left side of your desk to the right. If you want a classmate to copy the move exactly, what is the minimum you need to tell them? List your answers before reading on.
+> **Stop and Think**: Two classmates follow your instruction and get different drawings. Sketch two possible results. What would make the turn reproducible?
 
-You might say "which point to turn around" and "how many degrees," but often leave out the direction. Take any one of the three away, and the landing spot your classmate gets may not match yours.
+Label the same corner A on both sheets. Keep A fixed and turn one copy clockwise and the other counterclockwise. The other two vertices move to different places. Now turn both clockwise but pin a different corner on one sheet. On which sheet did A move?
 
-**What did you just discover?** A complete rotation is fixed by three things together: center, direction, and angle. Leave any one out, and the rotation has no single answer.
+**What did you just discover?** For a turn in the plane, a center, direction and angle suffice to reproduce the turn. For a half turn about a fixed center, both directions give the same result.
 
-What you just found, written in math, is:
+Take a point A two squares from O. Turn it 90° counterclockwise. Its image $A'$ is still two squares from O. The center stays fixed. For any other point and a turn $\alpha$ from 0° to 180° inclusive,
 
 $$\angle AOA'=\alpha,\qquad OA=OA'$$
 
-Read it this way: the angle between the lines from the center to a point and its image equals the rotation angle $\alpha$, and the distances from the center to the point and its image stay equal. The first half governs angle, the second half governs distance. Together they let you work out where the center must be, given two positions of the same shape.
+The first equation records the angle and the second the distance. When two locations fit, the direction tells you which to choose. Could two endpoints alone distinguish 90° counterclockwise from 270° clockwise?
 
 If you forget the three elements of rotation, walk back through turning the mug and rebuild them.
 
 ### Central Symmetry and Reflective Symmetry Use Different Moves
 
-Central symmetry turns a shape 180° around a point, while reflective symmetry folds it across a line, so the two moves fit different shapes. Central symmetry is a special case of rotation: turn a shape 180° around some point, and if it lands exactly on itself, that point is the center of symmetry. Reflective symmetry takes a different path. The moves are different, and the shapes they fit are different too. A parallelogram matches itself after a 180° turn around the crossing of its diagonals, but you cannot find a fold line that works. An isosceles triangle folds neatly along the height to its base, but no 180° turn will bring it back to itself. A circle and a square have both kinds, which is why they show up so often as standard patterns.
+Pin a parallelogram where its diagonals meet and turn it 180°. The diagonals bisect each other, so opposite vertices trade places and the figure matches itself. That is central symmetry. The pin marks the center.
 
-### A Circle's Rotational Symmetry Is Unmatched Among Shapes
+Reflective symmetry requires a fold line. A parallelogram that is neither a rectangle nor a rhombus lacks one. Folding along a diagonal would require equal adjacent sides. Folding through the midpoints of opposite sides would require equal adjacent angles.
 
-A circle is the most rotationally symmetric shape because every turn around its center maps it onto itself, whereas a regular polygon repeats only at fixed angle steps. A regular $n$-gon has $n$ vertices; a rotation around its center matches it onto itself only if every vertex lands on a vertex. Neighboring vertices are $360^\circ/n$ apart, so the matching angles are multiples of $360^\circ/n$ (exactly $n$ matches in a full turn): an equilateral triangle at 120°, a square at 90°. Pinwheels, gears, and snowflakes look harmonious because they carry this repeatable turn structure.
+An isosceles triangle folds along the altitude to its base. A half turn would have to swap two vertices and fix the third. The fixed vertex would then be the midpoint of the other two, making all three collinear. A circle and a square have both symmetries.
+
+### Which turns preserve a regular polygon?
+
+An equilateral triangle matches after 120° and a square after 90°. About the center of a regular $n$-gon, neighboring vertices span $360^\circ/n$. Each vertex must land on a vertex. Every multiple of this step works. Count a full turn but exclude the start and you get $n$ matches. Try a six-armed snowflake design, a pinwheel or a gear with identical, evenly spaced parts. What changes if you mark one part? A circle has no special vertices. Every turn about its center works.
 
 ### Coordinate Rules Turn Rotation into Point-by-Point Arithmetic
 
-A coordinate rule turns a rotation into a point-by-point calculation that can be checked for every point of the shape. Put a shape on a coordinate grid, and rotation becomes a matching of coordinates. Try a guess first: where does the point $(1,2)$ land when you turn it 90° counterclockwise around the origin? You probably see it move from the first quadrant into the second, then check two easy points: $(1,0)$ goes to $(0,1)$, and $(0,1)$ goes to $(-1,0)$. The pattern comes into view: swap the coordinates and put a minus sign in front.
+> **Stop and Think**: Walk one square right and two up from the origin to $(1,2)$. Trace the path on transparent paper. Pin the origin and turn the paper 90° counterclockwise. Which way does each step go? Mark the new endpoint.
+
+$(1,0)$ moves to $(0,1)$ and $(0,1)$ moves to $(-1,0)$. One right becomes one up. Two up becomes two left. You reach $(-2,1)$.
+
+**What did you just discover?** The horizontal move $x$ becomes a vertical move $x$. The vertical move $y$ becomes a horizontal move $-y$. A downward step has negative $y$, so it turns to the right.
 
 What you just found, written in math, is:
 
 $$90^\circ:\ (x,\,y)\mapsto(-y,\,x)$$
 
-For 180°, the match is $(x,y)\mapsto(-x,-y)$, which is exactly central symmetry with the origin as the center. One-line distance check: the squared distance of $(x,y)$ from the origin is $x^2+y^2$; after mapping to $(-y,x)$ it is $y^2+x^2$, unchanged. Apply the same check to a difference vector $(\Delta x,\Delta y)$ between any two points, and distances are preserved. Coordinates turn "turn it over" into a rule you can check point by point, and you can test whether a shape has central symmetry by plugging each point in.
+Turn $(-2,1)$ another 90° counterclockwise to reach $(-1,-2)$. Apply the rule twice to any point. Its first image $(-y,x)$ gives $(-x,-y)$ on the second turn. That is a half turn about the origin.
+
+Check distance. Before the turn, $1^2+2^2=5$. After it, $(-2)^2+1^2=5$. Coordinate differences $(\Delta x,\Delta y)$ between any two points become $(-\Delta y,\Delta x)$. The squared lengths agree. But the wrong endpoint $(2,-1)$ passes the distance test too. Check direction separately.
 
 If you forget this match, walk back through "guess where $(1,2)$ lands" and rebuild it.
 
-Here too you changed the representation: the action of "turning it over" became a coordinate rule you can check point by point. After the switch, rotation becomes something you can compute and verify, and central symmetry can be tested by plugging each point in; but the cost is that you no longer see the arc the shape sweeps through the air, and you lose the feel of direction and rhythm. To get back to the original picture, walk back to "guess where $(1,2)$ lands" and turn the point around in your mind.
+**Change the representation.** Coordinates make endpoints easy to check. They leave out timing and any extra full turns. Spin the paper again to see what the two points miss.
 
-### Parallel Projection Preserves Proportions While Central Projection Does Not
+<details><summary>What happens to sine and cosine past 90°?</summary>
 
-Parallel projection keeps corresponding lengths in a fixed proportion, while central projection from a point makes closer objects cast larger shadows. Sunlight hitting the ground gives parallel rays at any one moment. The object and its shadow form a parallel projection. Measuring a building's height from its shadow in [05-similar-triangles.md](05-similar-triangles.md) works because corresponding sides are in proportion under parallel projection. A light bulb sends rays out from one point in every direction. The closer to the bulb, the bigger the shadow. This kind of projection from one point is called central projection. A scale drawing (homothety) is the most regular case, where the scale factor stays fixed; under a nearby lamp the scale changes with distance, so that fixed ratio no longer applies. The set of growing shapes you drew in the similarity section of the last chapter is exactly what homothety looks like.
+Draw a circle of radius 1 centered at the origin. Starting at $(1,0)$, turn 60° counterclockwise. Drop a perpendicular to the horizontal axis. The triangle from Chapter 6 gives horizontal coordinate $1/2$ and vertical coordinate $\sqrt3/2$. With hypotenuse 1, these coordinates are the cosine and sine of the acute angle.
 
-Try a guess: at the same moment, a 1.6-meter person casts a 2-meter shadow, and a building casts a 30-meter shadow. How tall is the building? Treat the person and the building as two corresponding segments under parallel light, and the proportion is right there.
+Turn another 90° to reach 150°. Our rule gives $(-\sqrt3/2,1/2)$. Extend the definitions to any angle by taking the endpoint’s horizontal coordinate for cosine and vertical coordinate for sine. Thus $\cos150^\circ=-\sqrt3/2$ and $\sin150^\circ=1/2$.
 
-**What did you just discover?** Under parallel projection, the ratio of height to shadow length is the same constant for every object at the same moment. Measure one shadow, and you can work out another height.
+</details>
+
+<a id="which-zero"></a>Turn counterclockwise from (1, 0) on the unit circle. Try finding the tangent by dividing the vertical coordinate by the horizontal one. Both 0° and 90° land on points with a zero. Are both tangents zero? Check by multiplication. Then try 180° and 270°.
+
+<details><summary>Multiply back</summary>
+
+At 0° we’re at (1, 0). Check 0 ÷ 1 = 0 by multiplying 1 × 0 = 0. At 90° we reach (0, 1). For 1 ÷ 0, neither zero nor any other number times zero gives 1.
+
+The quotient requires a nonzero horizontal coordinate. At 180° we reach (−1, 0), giving tangent zero. At 270° we reach (0, −1). No number times zero gives −1. Tangent is undefined here and at 90°.
+
+</details>
+
+### When can you reuse a shadow ratio?
+
+Nearby rays of sunlight are nearly parallel. Follow them from each point of an object to the ground for a parallel projection. Two upright poles in [Similarity](05-similar-triangles.md) use one shadow ratio. A thin segment pointing along the rays projects to a point. The ratio depends on orientation.
+
+> **Stop and Think**: At the same time on level ground, an upright person 1.6 m tall casts a 2 m shadow. A vertical building nearby casts a 30 m shadow. Draw the two sun rays. How tall is the building?
+
+**What did you just discover?** Both triangles have a right angle and the rays meet the ground at equal angles. They are similar. The shadow factor is 30 ÷ 2 = 15, so the height is 1.6 × 15 = 24 m.
 
 What you just found, written in math, is:
 
 $$\frac{H}{h}=\frac{S}{s}$$
 
-$H$ is the building height, $h$ is the person's height, $S$ and $s$ are the two shadow lengths. Cross-multiply to get $H=hS/s$, and plug in the numbers to find the building is 24 meters tall. Switch to shadows under a street lamp, and this proportion breaks down. You have to start again from the lamp's position and draw the rays out from there.
+Use $H,h$ for the two heights and $S,s$ for the shadows. Multiply both sides by $h$ to get $H=hS/s$. The reference shadow must have positive length. Recheck the angles on sloping ground.
 
 If you forget this proportion, walk back through measuring shadows and rebuild it.
 
-### Orthographic Views Share Length, Height, and Width by Construction
+Now send rays from a single point for a central projection. Put a screen 60 cm from that light and hold a card parallel to the screen between them. At 20 cm from the light the image scales by 60 ÷ 20 = 3. Move the card to 30 cm and the factor drops to 2.
 
-The three orthographic views are projections of one object from three directions, so their shared lengths are locked together by alignment rules.
+At each setting all points on the card scale by the same factor along rays through one center. This is a dilation, or homothety. Tilt the card and the perpendicular distances to the plane through the light parallel to the screen vary. So can the scale.
 
-> **Stop and Think**: A mug with a handle. The front view shows the width of the body, and the top view also shows the width of the body. Should those two widths be equal, or can you draw them at any size? Give your gut answer first.
+For an orthographic view use parallel rays perpendicular to the drawing plane. Keep one scale for all three views below. Here length runs left to right, width front to back, height bottom to top.
 
-Some people feel "close enough is fine," but the two drawings show the same edge of the same mug, and the length must match. Off by even a little, and the reader will take them for two different objects.
+### Could these views show the same mug?
+
+Fix the mug in place and draw the front and top views at the same scale.
+
+> **Stop and Think**: The body measures 4 cm across in front view and 5 cm across in top view. Both drawings look plausible. How would you check them?
+
+Align the drawings vertically. Draw lines through the left and right extremes of the body. Both views preserve this span, so it cannot measure both 4 and 5 cm.
 
 **What did you just discover?** The three views are not three independent pictures. They are projections of the same object from three directions, locked together by three rules: length aligns, height matches, width agrees.
 
-Written out, the rules say: the front view and the top view share the same length; the front view and the side view share the same height; the top view and the side view share the same width. There is one more rule that matters as much: draw visible edges as solid lines, and draw hidden edges that are blocked from sight as dashed lines. Mix up solid and dashed, and the reader will read the inside structure backwards.
+**Check a draft for the drawing team.** Add a right view of the cup. Mark matching dimensions in all three views in the same colour. As you read the draft, separate drawing conventions from predictions about readers. What edits, if any, can you justify?
+
+> Written out, the rules say: the front view and the top view share the same length; the front view and the side view share the same height; the top view and the side view share the same width. There is one more rule that matters as much: draw visible edges as solid lines, and draw hidden edges that are blocked from sight as dashed lines. Mix up solid and dashed, and the reader will read the inside structure backwards.
+
+Suppose a hidden edge is drawn as a solid line. You compare the other two views and catch the error. The drawing was wrong, yet you read the shape correctly. You might write, “A reader could mistake a hidden edge for one at the front.” Find an edge on the step below that would change line style if you switched sides.
 
 ![Rotation and projection](../../images/rotation-projection.svg)
 
@@ -159,50 +209,74 @@ Written out, the rules say: the front view and the top view share the same lengt
 
 Put the three alignment rules and the solid-dashed convention together, and a drawing stops being a quick sketch. It becomes a technical language that someone else can check, rule by rule.
 
+Check the turn from $(1,2)$ to $(-2,1)$ at left. At right, each half of a step spans 2 and is 2 deep. The left half is 4 high and the right half 2 high. T is the top view, F the front and R the view from the right. Why is there a solid line across R?
+
+From the right you see where the lower tread meets the riser. From the left that edge would hide behind the tall half. With our convention it would be dashed. Pale guides between views are for alignment.
+
 ## Common misconceptions
 
 **Misconception one: The center of rotation does not matter as long as the angle is right.**
 
-People feel that the angle sets how much you turn, and the center is a point to pivot on. But the same 90° turn, taken around a point inside the shape and around a point outside it, lands in completely different places. The rotation property "corresponding points are equal distances from the center" is stated around the center. Change the center, and the equal-distance relation changes with it. Center, direction, and angle are the three elements. Leave any one out, and the rotation has no single answer.
+Turn $(1,2)$ counterclockwise by 90° around the origin O. It reaches $(-2,1)$. Pin the paper at the point itself and it stays put. Give the center, direction and angle in general. For the endpoint of a half turn the direction is optional.
 
 **Misconception two: Central symmetry and reflective symmetry are the same thing.**
 
-Both words carry "symmetry," and both make a shape match itself, so they are easy to treat as synonyms. The difference is in the move: central symmetry turns 180° around a point, reflective symmetry folds along a line. A parallelogram has central symmetry but not reflective symmetry. An isosceles triangle has reflective symmetry but not central symmetry. To tell them apart, ask yourself "turn or fold," and the answer falls into place.
+Try a half turn and a fold separately. Every parallelogram has half-turn symmetry. Can you rule out a fold for all of them? A rectangle is a parallelogram too, and folds across its midline. An isosceles triangle folds but fails the half-turn test.
 
 **Misconception three: The three orthographic views can be drawn at any scale.**
 
-Some people treat "length aligns, height matches, width agrees" as a suggestion for neatness, and feel that a small slip does no harm. These three are hard constraints on the same object under different projections. If any one of them fails, the three drawings no longer describe the same object. Hidden edges must also be drawn as dashed lines by convention, and replacing a dashed line with a solid one will make the reader think there is a real edge there.
+Check scale and viewing directions first. Double the scale of the top view alone and its span on the page doubles too. Even three matches rule out only some errors. A dashed edge still exists. It is hidden in this view.
 
 ## Examples
 
-**Example 1: Finding the center of rotation from two positions.**
-A shape moves from position A to position B, and you know the corresponding points $A$ and $A'$, $B$ and $B'$. Draw $AA'$ and $BB'$, then draw the perpendicular bisector of each segment. The point where the two bisectors meet is the center of rotation $O$. Measure $\angle AOA'$ to get the rotation angle, and check which way $A$ travels around $O$ to know whether the turn is clockwise or counterclockwise. This method uses the rotation property directly: the center must be equal distances from $A$ and $A'$, so it must lie on the perpendicular bisector of $AA'$.
+**Example 1. Finding the rotation center.**
+On a grid mark $A(2,0)$ moving to $A'(0,2)$ and $B(0,1)$ moving to $B'(-1,0)$. Suppose one rotation moves both. Can you find the pin?
+
+The center is equidistant from each pair, so it lies on each perpendicular bisector. The midpoint of $AA'$ is $(1,1)$, and its bisector rises one unit per step to the right, along $y=x$. The midpoint of $BB'$ is $(-0.5,0.5)$, giving $y=-x$. They meet at the origin. Check that 90° counterclockwise takes both points to their targets.
+
+Coincident bisectors leave a line of candidates at this step. Parallel distinct bisectors rule out a common center. Even with an intersection, check that both pairs require the same turn.
 
 **Example 2: Reading the views of a mug with a handle.**
-The front view is a rectangle with the outline of the handle. The top view is a circle with a small bump for the handle. From the side with no handle, the handle is completely hidden behind the body, so its outline must be drawn as a dashed line. To check, first verify length alignment: the body width in the front view and the top view must be equal. Then check height matching: the body height in the front view and the side view must agree. Finally check width agreement: the handle's reach in the top view and the side view must match. Source: Monge, *Géométrie descriptive* (1799), the original work on orthographic projection and the view system.
+A cylindrical mug is 8 cm across and 10 cm high. Its handle extends 3 cm to the right and stays within the body’s height. Front and top both span 8+3 = 11 cm. Front and side both show 10 cm of height. If the handle stays within the body’s depth, top and side show 8 cm of depth. The side view loses the rightward extension.
 
-**Example 3: Computing height from a shadow.**
-A 1.6-meter person casts a 2-meter shadow. At the same moment, the building's shadow is 30 meters long. By the proportion of height to shadow length, the building is $1.6\times30/2=24$ meters tall. This method assumes the sunlight is roughly parallel and the ground is flat. Switch to a shadow under a street lamp, and the proportion breaks at once. You have to use central projection instead, drawing rays out from the lamp's position to find the similarity.
+**Example 3. Switch to a street lamp.**
+In sunlight the building height was $1.6\times30/2=24$ m. Try a point light 6 m above level ground. A vertical 2 m pole stands 4 m from the lamp base. Follow the ray through its tip. Does height alone fix the shadow?
+
+Call the shadow length $s$ meters. From lamp base to shadow tip is $4+s$ meters. Both right triangles share the angle at that tip, so $(4+s)/s=6/2=3$. Multiply by $s$ and subtract $s$, leaving $4=2s$. The shadow is 2 m. Move the pole 8 m from the lamp base and its shadow becomes 4 m. The height never changed.
 
 ## Author's note
 
-Rotation and projection together let one three-dimensional object be described from positions and flat views: turn a mug around and you get several sides of the same object, while projections draw those sides from three directions onto paper. Rotation builds new positions in your mind; projection compresses those positions back onto a flat page. One adds, the other takes away, and between them the three-dimensional thing gets described in full. When you meet an unfamiliar geometric claim, use [first principles](../mental_models.md#first-principles-first-principles) to step back to the raw picture of "where are the points, where do the lines fall." When you doubt a rule, use [inversion](../mental_models.md#inversion-inversion) to ask the other way: if this rule did not hold, how wrong would the drawing come out?
+When all three views agree, I ask what difference all three could miss. Follow one point onto the page to reason from [first principles](../mental_models.md#first-principles-first-principles). To try [inversion](../mental_models.md#inversion-inversion), hide a change while preserving all three outlines.
 
 ## Practical takeaways
 
-- Take a mug or a box of blocks, turn it to see every direction, then match what you see against its orthographic views.
-- When reading an engineering drawing, check the three views against length alignment, height matching, and width agreement first. The place that does not match is where the mistake is.
-- Before you measure a shadow to find a height, check whether the light source is the sun or a lamp. Pick the wrong projection type, and every proportion you compute will be wrong.
-- To test whether a shape has central symmetry, try turning it 180° around the suspected center and see if it matches itself.
-- On graph paper, turn the point $(1,2)$ by $90^\circ$ and $180^\circ$ around the origin, plot each image, and check the coordinate match.
+- Build a cube from eight identical interlocking cubes. Trace only the outside outlines from the front, top and right. Leave out internal edges. Ask a partner to remove one corner cube while keeping all three outlines. Draw a fourth view that reveals the gap.
+- Compare the drawings with the object. What solid or dashed line would recover information? Try the mug too.
+- Turn $(1,2)$ counterclockwise about the origin and check the 90° and 180° endpoints. Before measuring a shadow, draw the rays.
+
+<details><summary>How can a missing cube leave the outlines unchanged?</summary>
+
+Remove the top front right cube. From each viewing direction a cube remains behind that position. All four cells in each outline are still filled. Look down into the empty space to find a cube one level lower. Make a top view showing the height of the highest surface above the table in each cell. Three cells have height 2 and the front right one has height 1. That locates this gap.
+
+</details>
+
+This time a bottom cube might be missing. The top layer stays clipped together. Can you still locate the gap from the highest points alone? Draw a plan someone can use to rebuild all seven cubes without seeing yours.
+
+<details><summary>Try the plan with the gap somewhere else</summary>
+
+Whichever bottom cube is missing, all four tops are at height 2. Counting cubes in each column would still leave the missing layer unknown. I would draw a grid of four cells for each layer. Mark the front of both grids and circle the empty cell. Compare the two models layer by layer.
+
+</details>
 
 ## Summary and next steps
 
-Rotation and projection are two complementary ways to record a three-dimensional object: rotation builds new positions in space, and projection compresses those positions onto a flat page with checkable rules. The view rules and rotation properties have been useful tools throughout this chapter, but tools can bear a harder question: what makes a rule hold for every shape, and how would you find a counterexample to overturn it? The next chapter, [09-logic-argumentation.md](09-logic-argumentation.md), moves from computation into argument.
+Rotation preserves distances. Projection can collapse a whole segment into a point. Aligning three views is useful, but does it identify the object uniquely? In [Logic and Argumentation](09-logic-argumentation.md) ask when you can reverse an implication.
 
-To see how argument and evidence connect to the wider practice of testing claims, see [../philosophy/07-scientific-method-evidence.md](../philosophy/07-scientific-method-evidence.md), where the same habit of asking "what would overturn this?" runs through every scientific method.
+## Cross-path connections
 
-To see how the habit of looking at things from multiple angles connects to building reliable habits, see [../common-sense/07-life-systems.md](../common-sense/07-life-systems.md), where small repeated actions compound into lasting structure.
+A projection can hide depth. What can a record hide? In [Collaboration](../craft/07-collaboration-and-coordination.md) two records agree that a box arrived. What can you check directly? In [Systems and Feedback](../nature/01-systems-and-feedback.md), explain both arrows between the water level and valve.
+
+In [Evidence and Science](../philosophy/03-evidence-and-science.md), how would you disprove a claim about shorter queues? In [Motivation, Goals and Habits](../life/02-motivation-goals-and-habits.md), what if you saw the reminder but did nothing? In [Ethics](../philosophy/06-ethics-and-values.md) and [Choices and Responsibility](../life/08-choices-and-responsibility.md), whose experience might even an honest report omit? In [Learning and Mastery](../craft/03-learning-and-mastery.md), can someone who explains a procedure also demonstrate it?
 
 ## Reinvent It Yourself
 
@@ -211,17 +285,31 @@ Close the book and try the questions below. Do not chase a perfect answer. Write
 1. What are the three elements of rotation? Give one example for each, showing what goes wrong when it is missing.
 2. How does central symmetry differ from reflective symmetry? Name a shape that has only one of the two, and say why.
 3. Turn the point $(3,4)$ counterclockwise by $90^\circ$ and $180^\circ$ around the origin. Where does it land each time?
-4. For the same object, which edge must be the same length in the front view and the top view? Explain in one sentence.
-5. At the same moment, a 1.6-meter person casts a 2-meter shadow. How long is the shadow of a 12-meter flagpole?
+4. Which dimension do front and top views share at the same scale? Must a slanted edge have equal projected lengths?
+5. A person and a flagpole stand upright on the same level field. A person 1.6 meters tall casts a 2-meter shadow. At that moment, how long is the shadow of the 12-meter pole?
+
+**Try a new case** In orthographic views at the same scale, two rectangular boxes facing you are 4 units wide and 3 high. Their depths are 2 and 5. Can a front view tell them apart? Sketch a view that can. Before checking, rate your confidence.
 
 <details>
 <summary>Reference points</summary>
 
-1. Center, direction, angle. Without the center, the landing spot is not fixed. Without the direction, you might turn the other way. Without the angle, there is no way to say how far to turn.
-2. Central symmetry turns 180° around a point; reflective symmetry folds along a line. A parallelogram has only central symmetry. An isosceles triangle has only reflective symmetry.
+1. Turn $(1,0)$ through 90° counterclockwise about the origin to reach $(0,1)$. Change only the center to the point itself and it stays put. Reverse only the direction and it reaches $(0,-1)$. Change only the angle to 180° and it reaches $(-1,0)$.
+2. Check central symmetry by a half turn and reflection by folding. A non-equilateral isosceles triangle folds along its altitude to the base but cannot match itself after a half turn.
 3. Turn $90^\circ$ to $(-4,3)$; turn $180^\circ$ to $(-3,-4)$.
-4. The same edge of the object must be the same length, because the two drawings show the same real length in projections from different directions.
-5. 15 meters. From $12/1.6=S/2$, cross-multiply to get $S=15$.
+4. Both preserve the left-to-right span. An edge going straight back and up projects to its rise in front and its depth from above. These can differ.
+5. Treat the rays as parallel. The pole is $12÷1.6=7.5$ times as tall. Scale the shadow by the same factor to get $2×7.5=15$ meters.
+
+**Check and retry** Both fronts are 4 by 3. The tops are 4 by 2 and 4 by 5. If your sketches match, check which dimension disappears in projection. Try side views. They are 2 by 3 and 5 by 3.
+
+</details>
+
+**Try again** Two solid rectangular blocks rest flat with their fronts parallel to the drawing plane. Both drawings label the actual dimensions in centimeters. Each front view shows width four and height three. Each top view shows width four and depth two. Can the volumes differ? If the blocks need not be solid, must matching outlines imply equal amounts of material? Which conclusions survive if four, three and two are measurements on the drawings at a common but unknown scale?
+
+<details><summary>Check the second attempt</summary>
+
+The base area is four times two, or eight square centimeters. Multiply by three to get 24 cubic centimeters for both. Drop the solid condition and remove a cube one centimeter on a side from inside one block. The outlines match but only 23 cubic centimeters of material remain.
+
+Now take the measurements from the drawings. At actual size a solid block has volume 24 cubic centimeters. If each centimeter stands for two, the real dimensions are eight, four and six, giving 8 × 4 × 6 = 192 cubic centimeters. A common scale still guarantees equal volumes for the solid blocks. To give the actual volume we need the scale.
 
 </details>
 
@@ -229,7 +317,7 @@ Close the book and try the questions below. Do not chase a perfect answer. Write
 
 **Thinking moves you practiced in this chapter**: pull out hidden assumptions + return to experience + change the representation
 
-You had to turn the mug around to see the handle. The three views had to align before you could read the drawing. These rules were forced on you by "the side you cannot see."
+What could one view hide? How could you test your answer? Can endpoint coordinates reveal how many turns you made?
 
 ---
 

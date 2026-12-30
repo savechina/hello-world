@@ -5,8 +5,9 @@ lang: en
 difficulty: intermediate
 order: 10
 prerequisites:
+  - "06-pythagorean-theorem.md"
   - "09-logic-argumentation.md"
-estimated_read_minutes: 17
+estimated_read_minutes: 20
 concepts:
   - quadratic-families
 assessment_points:
@@ -23,6 +24,15 @@ misconceptions:
   - "Completing the square is a pointless rearrangement"
   - "The direction a parabola opens is set by the constant term"
 sources:
+  - "OpenStax, Algebra 1 §9.9.2 https://openstax.org/books/algebra-1/pages/9-9-2-different-forms-of-quadratics"
+  - "OpenStax, College Algebra with Corequisite Support §2.5 https://openstax.org/books/college-algebra-corequisite-support/pages/2-5-quadratic-equations"
+  - "OpenStax, College Algebra §1.3 https://openstax.org/books/college-algebra/pages/1-3-radicals-and-rational-exponents"
+  - "OpenStax, University Physics I, Chapter 3, Key Equations https://openstax.org/books/university-physics-volume-1/pages/3-key-equations"
+  - "OpenStax, Physics §5.3 https://openstax.org/books/physics/pages/5-3-projectile-motion"
+  - "Galileo, Two New Sciences, Fourth Day, Theorem I https://www.spirasolaris.ca/sbb6Fourth_Day.pdf"
+  - "Galileo, Two New Sciences, Third Day, inclined plane https://galileoandeinstein.phys.virginia.edu/tns_draft/tns_160to243.html"
+  - "MacTutor, Al-Khwarizmi https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
+  - "MacTutor, Apollonius of Perga https://mathshistory.st-andrews.ac.uk/Biographies/Apollonius/"
   - "Stewart, Precalculus: Mathematics for Calculus (2015)"
   - "Strogatz, Infinite Powers (2019)"
 ---
@@ -31,78 +41,140 @@ sources:
 
 ## Who this is for
 
-You have seen the arc a basketball makes on its way to the hoop, the rise and fall of a fountain's water, and the still arch of a stone bridge. All three trace the same curve. This chapter starts from that curve and breaks it into three tools: quadratic radicals, quadratic equations in one variable, and quadratic functions. If you can work with powers, take square roots, and solve a linear equation, you can follow everything here.
+A basketball, a drop from a fountain and a stone arch all suggest an arc. We once modeled an arch as part of a circle. Someone says all three arcs are parabolas. Where would you measure to check?
 
 ## What you will learn
 
-By the end of this chapter, you will be able to reduce quadratic radicals, derive the quadratic formula by completing the square, and read a parabola's opening and vertex from its equation.
+Start with a missing piece of a square. Use it to derive the quadratic formula and check your answers on a graph.
 
-- Re-derive what $\sqrt{a}$ means, and reduce quadratic radicals to simplest form for addition, subtraction, multiplication, and division.
-- Derive the quadratic formula by completing the square, and use the discriminant to tell in advance how many real roots an equation has.
-- Draw a parabola, read the direction it opens from the sign of $a$, and find the axis of symmetry, the vertex, and the extreme value.
-- See that the points where a function's graph crosses the $x$-axis are the roots of the matching equation.
+- Simplify square roots and explain what $\sqrt{a}$ means.
+- Complete the square and use the discriminant to count real roots.
+- Sketch a parabola, find its axis and vertex, and check where the maximum or minimum is allowed.
+- Read the roots as the $x$-coordinates where the graph meets the $x$-axis.
 
 ## Prerequisites
 
-Prior chapter: [09-logic-argumentation.md](09-logic-argumentation.md).
-This is chapter 10 in the path, difficulty intermediate, estimated reading time 17 minutes.
-You used powers to find the area of a square in middle school, took square roots to find a side length, and used the Pythagorean theorem to work out a hypotenuse in [06-pythagorean-theorem.md](06-pythagorean-theorem.md). The $\sqrt{2}$ and $\sqrt{3}$ that showed up then are quadratic radicals. This chapter puts all those tools into one problem and lets them explain each other.
+Prior chapter: [Logic and Argument](09-logic-argumentation.md).
+Chapter 10 of 14 is at the intermediate level. Estimated reading time: 20 minutes.
+You will need powers, square roots, linear equations and the [Pythagorean theorem](06-pythagorean-theorem.md).
 
 ## Opening
 
-Throw a ball at an angle, and it traces an arc through the air. A park fountain's water draws the same shape before it falls. A stone bridge holds its arch still, the same curve frozen in place. Math calls this curve a parabola. It is not a concept someone forced on you. It is a path of motion you have seen many times in daily life.
+Plot time horizontally and height above ground vertically. A model gives the ball heights of 0, 15, 20, 15 and 0 meters at seconds 0, 1, 2, 3 and 4.
 
-> **Stop and Think**: After the ball passes its highest point, it starts to fall. Before it hits the ground, how does the height change with time? Write down a guess before reading on.
-> Answer from intuition before reading on.
+> **Stop and Think**: Plot the five points. Which pairs have equal height? Are the changes equal? Do the points alone fix every intermediate height?
 
-You might guess "it falls at a steady speed" or "it falls faster and faster," and pick a rhythm by feel. What you actually see is that the ball slows down near the top of its rise, then speeds up in a matching way on the way down. The same height shows up twice: once on the way up, once on the way down.
+Seconds 0 and 4 match, as do 1 and 3. Successive height changes are 15, 5, −5 and −15 meters. Subtract again and each difference is −10 meters.
 
-**What did you just discover?** The change in height is not steady. It follows a symmetric arc, and the two halves are mirror images of each other.
+**What did you just discover?** The points suggest symmetry and quadratic change. Straight segments could also join them. What fixes the height at half a second?
 
-So the real question comes: at what time is the height exactly 10 meters? Write that sentence as an equation, and you get a quadratic equation in one variable. The two numbers you get from solving it are called the roots of the equation. And the solving process has to take a square root, which is when quadratic radicals step in. The three faces are really the same problem showing up three times. This chapter puts all three in front of you at once.
+Take upward as positive. The ball starts at 20 m/s. Ignore drag and approximate downward acceleration by 10 m/s². Vertical velocity falls uniformly by 10 m/s each second. In the first second it goes from 20 to 10 m/s, averaging $(20+10)÷2=15$ m/s because the change is uniform. Multiply 15 m/s by 1 second to get a rise of 15 meters.
 
-> Recall: In Chapter 09, when you took arguments apart, you kept looking for hidden premises. In this chapter, a guess like "the fall is at a steady speed" has to be put on the table the same way, then tested with equations to see if it holds.
+Why average the endpoints? A quarter of a second in, the velocity is $20-10×0.25=17.5$ m/s. At three quarters of a second it is $20-10×0.75=12.5$ m/s. One is 2.5 above 15, the other 2.5 below. With a uniform change, the same cancellation works for every pair of times equally far from the midpoint.
+
+At time $t$ the vertical velocity is $20-10t$ m/s. A negative sign means the ball is moving down. Pick any time after launch up to landing. Add the initial and final velocities and divide by 2 to get the average, $(20+20-10t)/2=20-5t$ m/s. Multiply by $t$ seconds to get the net change in height. Since the ball starts at ground level, its height is $20t-5t^2$ meters.
+
+<a id="cart-stop"></a>Program a toy car moving straight ahead. It starts at 20 cm/s and ends at 10 cm/s one second later. In each half second the speed may hold steady or fall uniformly. You set only the speed halfway through. Someone predicts exactly 15 cm. Can you make it travel 16 cm? How about 18? Write instructions a friend could use for a different target, including a way to reject impossible requests.
+
+<details><summary>Try braking early and late</summary>
+
+Slow to 10 in the first half second. The two distances are 15 × 0.5 = 7.5 and 10 × 0.5 = 5 cm, totaling 12.5 cm. Brake late for 20 × 0.5 = 10 and 15 × 0.5 = 7.5 cm, totaling 17.5 cm.
+
+The endpoints match. What if you split the drop?
+
+</details>
+
+<details><summary>Work back from the distance</summary>
+
+Call the middle speed $u$. The first average is $(20+u)/2$. Multiply by half a second for $(20+u)/4$ cm. Similarly the second distance is $(u+10)/4$ cm. Together they give $(30+2u)/4=(15+u)/2$ cm.
+
+For 16 cm multiply by 2 and subtract 15. Then $u=32-15=17$. Check the halves, 9.25 and 6.75 cm, totaling 16. For 18 cm we need $36-15=21$, which requires speeding up. For any target in centimeters, double it and subtract 15. Accept exactly the results from 10 through 20.
+
+</details>
+
+Back to the ball. One photo is still face down. For the half-second mark, write down the height predicted by the straight segments, then by constant acceleration. Would you pick whichever is closer to the reading?
+
+<details><summary>Turn over the half-second photo</summary>
+
+At half a second the formula gives $20×0.5-5×0.5^2=10-1.25=8.75$ meters. The straight line rises from 0 to 15 meters in a second. Halfway it gives $0+15×0.5=7.5$ meters. The models agree at whole seconds but disagree here.
+
+Turn over the photo. Suppose the timing is exact and the reading is 8.1 meters, with a height error of at most 0.1 meter. That leaves 8.0 to 8.2 meters. Even the closer prediction, 7.5, lies outside. Both fail this test. Would you first recheck the time stamp, the scale or the starting point both models used?
+
+A timing check comes in. For this photo alone, the 0.50 second mark could be off by up to 0.04 seconds either way. Keep the same height tolerance. Which model can you still rule out? Draw the interval. For each model, try to find a possible time for the shot.
+
+</details>
+
+<details><summary>Try the timing check</summary>
+
+Try the ends of the interval, 0.46 to 0.54 seconds. Under constant acceleration, at 0.46 seconds the height is $20×0.46-5×0.46^2=9.2-1.058=8.142$ meters. On the straight line, at 0.54 seconds it is $15×0.54=8.1$ meters. Both lie between 8.0 and 8.2 meters.
+
+The camera took one photo. We found a possible time for each explanation. We still don’t know the actual time. What if we could narrow the timing error to 0.02 seconds?
+
+Now the earliest time is 0.48 seconds and the latest is 0.52. Both graphs rise throughout this interval. The line has positive slope and the other model gives positive vertical velocity throughout. The line reaches at most $15×0.52=7.8$ meters. The curve starts at $20×0.48-5×0.48^2=9.6-1.152=8.448$ meters, already too high. Both fail again. That verdict depends on getting evidence for the tighter timing bound.
+
+</details>
+
+The real flight still needs checking. For now, take the constant acceleration model on its own terms. One second either side of second 2 the height drops by 5 meters. Two seconds away it drops by $5\times2^2=20$. Try $20-5(t-2)^2$ for the whole flight. Expand to $20-5(t^2-4t+4)$. Distribute and the two twenties cancel, leaving $20t-5t^2$. Use only $0\le t\le4$. When does this model put the ball at 10 meters?
+
+> Recall the hidden premises in Chapter 9. Does the ball descend at a steady speed? Check the last two seconds.
 
 ## Historical context
 
-Ancient Greek mathematicians studied the curves cut from a cone by a flat plane, and the parabola was one of them. Apollonius's *Conics* dates to around 200 BCE, and its date and authorship are established facts in the history of mathematics.
+Apollonius studied plane sections of cones in his *Conics*. One section gives a parabola. Both axes here can measure length. On our height graph the horizontal axis measures time.
 
-Around 820 CE, the Arab mathematician al-Khwarizmi discussed quadratic equations systematically in *Al-Jabr*, and the method of completing the square was already in full form in that book. Stewart's *Precalculus* reviews this thread when it covers quadratic functions, and calls completing the square the bridge to the quadratic formula.
+In ninth-century Baghdad, al-Khwarizmi described in words a problem we write as $x^2+10x=39$. Sketch a square of side $x$. Add a strip of width 2.5 and length $x$ along each edge. What is missing at the corners?
 
 ```mermaid
 timeline
     title A Short History of Quadratic Equations and Parabolas
-    c. 200 BCE : Apollonius studies conic sections
-    c. 820 CE : al-Khwarizmi discusses quadratic equations systematically
-    17th century : Galileo studies projectile trajectories
+    3rd century BCE : Apollonius studies conic sections
+    9th century CE : al-Khwarizmi discusses quadratic equations systematically
+    1638 : Galileo publishes Two New Sciences
 ```
 
-In the early 1600s, Galileo used inclined-plane experiments to study projectile motion and showed that the path of a thrown object is a parabola. This experimental record is cited again and again in the history of physics and is an established fact.
+The 1638 publication of Galileo’s *Two New Sciences* is an established fact. Day Three compares distances and times for a ball rolling down an incline from rest. Day Four combines uniform horizontal motion with constant downward acceleration to derive a half-parabola for an ideal horizontal launch.
 
-The geometric properties of the curve were settled in ancient Greece. Turning it into a general tool for solving equations and finding extreme values had to wait until algebraic notation matured. Strogatz's *Infinite Powers* reviews this shift from geometric curve to algebraic tool, and the sources are clear.
+Give our ball a constant horizontal speed of 5 m/s. Substitute $t=x/5$ to get height $20(x/5)-5(x/5)^2=4x-x^2/5$ after $x$ meters across. Toss it straight up and its path is a line, while its height graph stays curved.
 
 ## Core concepts
 
-The three faces each have their own job: radicals write the solution out, equations set the problem up, and functions draw the answer. Below they are taken apart one by one in the order they appear, with a guess before each step.
+To time the photograph, work backward from height. First try working backward from area.
 
 ### Quadratic Radicals Answer for Unknown Side Lengths
 
-A quadratic radical names the side length whose square gives a number that no integer or fraction reaches, such as $\sqrt{2}$. Radicals grow from "asking the question backwards." A square has area 2. What is its side length? No integer squared reaches 2, and no fraction does either. You can only write $\sqrt{2}$ and let that symbol stand for the number that, multiplied by itself, gives 2. Every $\sqrt{a}$ (with $a$ at least 0) comes from this. You already met $\sqrt{2}$ and $\sqrt{3}$ when you used the Pythagorean theorem to find a hypotenuse in [06-pythagorean-theorem.md](06-pythagorean-theorem.md).
+A square has area 2. Our [earlier proof](06-pythagorean-theorem.md) ruled out an exact fraction for its side. Write $\sqrt2$. Its negative squares to 2 too, but cannot be a length.
 
-Try breaking radicals apart: inside $\sqrt{12}$ hides the perfect square 4. Split it as $\sqrt{4\times3}$, take the 2 out, and you get $2\sqrt{3}$. In the same way, $\sqrt{8}=2\sqrt{2}$. When a radical sits in a denominator, rationalize it: for $\frac{1}{\sqrt{2}}$, multiply top and bottom by $\sqrt{2}$ to get $\frac{\sqrt{2}}{2}$. A radical reduced as far as it will go is called simplest form. $\sqrt{2}$ and $\sqrt{3}$ cannot be merged into one radical, because the numbers they square to are different.
+For $a\ge0$, the radical $\sqrt a$ means the nonnegative real number whose square is $a$. Thus $\sqrt9=3$ and $\sqrt0=0$. Try $\sqrt{(-3)^2}=3$. In general $\sqrt{x^2}=|x|$, the distance from zero.
+
+A perfect square hides inside 12. Square $2\sqrt3$ to get $4\times3=12$. The number is positive, so it equals $\sqrt{12}$. Likewise $\sqrt8=2\sqrt2$. Multiplying two nonnegative square roots and squaring gives the product under the roots. For division the divisor must also be nonzero.
+
+Extract perfect squares first. Two copies plus one give $\sqrt8+\sqrt2=3\sqrt2$. But $\sqrt2+\sqrt3$ has unlike terms. Squaring gives $5+2\sqrt6$, so their sum cannot be $\sqrt5$.
+
+To rationalize the denominator of $\frac1{\sqrt2}$, multiply top and bottom by $\sqrt2$. This gives the same number, $\frac{\sqrt2}{2}$.
 
 ### Every Quadratic Equation Has the Same Skeleton
 
-A quadratic equation in one variable always shares the same skeleton: highest power 2 and $a$ not zero. Back to the parabola. Ask "at what time is the ball at 10 meters," write down the height-over-time expression, move terms around, and you get an equation with one unknown and highest power 2. This kind of equation is called a quadratic equation in one variable. Cleaned up, they all have the same skeleton: $ax^2+bx+c=0$, where $a$ is not zero, because once $a$ is zero the squared term vanishes and the problem drops back to a linear equation.
+For the photograph set $20-5(t-2)^2=10$. Subtract 20 and divide by $-5$ to get $(t-2)^2=2$. So $t-2$ can be $\sqrt2$ or $-\sqrt2$. Add 2. Both $t=2\pm\sqrt2$, about 0.59 and 3.41 seconds, fall within the flight. Which shot would a plus sign alone miss?
+
+Alternatively subtract 10 from both sides of $20t-5t^2=10$ and divide by $-5$. This gives $t^2-4t+2=0$. One unknown, highest power two. Such quadratic equations have the form $ax^2+bx+c=0$. Each solution is a root.
+
+Use real coefficients with $a\ne0$. Set $a=0$ and $bx+c=0$ is linear only if $b\ne0$. If both vanish, compare $c=0$ with $c=1$. Every number works in the first case and none in the second.
 
 The skeleton is in place. How do you solve it? Start with the plainest step.
 
-> **Stop and Think**: $x^2+6x$ wants to become a perfect square. Which number is missing in the middle? Put it in your head first, before reading on.
-> Answer from intuition before reading on.
+Take $2x^2+12x-14=0$. Divide both sides by 2 and add 7 to get $x^2+6x=7$. For the drawing, take $x>0$. Split $6x$ into two strips $3x$. Place one above the square of side $x$ and one to its right.
 
-You probably expanded $(x+3)^2$ in your head, got $x^2+6x+9$, and saw that the missing number is 9. But adding 9 out of nowhere changes the value of the expression, so you have to add 9 on the other side too to keep the balance.
+> **Stop and Think** Do the three pieces make a larger square? Draw the gap and label its length and width. If you fill the gap, what should happen to the other side of the equation?
 
-**What did you just discover?** Take the coefficient of the linear term, divide by 2, and square it. That is the number you need to complete the square. What you add, you also subtract. This add-and-subtract move is called completing the square.
+Both strips are 3 units wide. The top right corner is a square of side 3. Filling it adds 3 × 3 = 9 units of area and gives the large square side $x+3$. Expand to check. $(x+3)^2=x^2+3x+3x+9=x^2+6x+9$. We added 9 on the left, so add 9 on the right too.
+
+Now $(x+3)^2=7+9=16$. Taking square roots gives $x+3=4$ or $-4$. Subtract 3 to get 1 or $-7$. Only 1 fits a length, though both solve the equation.
+
+For al-Khwarizmi’s drawing, four corners add $4\times2.5^2=25$. Thus $(x+5)^2=39+25=64$. The side is 8, giving $x=3$. As a modern equation it also admits $-8-5=-13$.
+
+**What did you just discover?** First make the leading coefficient 1. Halve the linear coefficient and square the result to find the missing term. This is called completing the square. In an equation, add the same amount on both sides to keep the solutions. Within one expression, add and subtract that amount to keep the value.
+
+Why does this work for any $b$? Expand $(x+k)^2=x^2+2kx+k^2$. To get $bx$ in the middle, set $2k=b$. Substitute $k=b/2$ and subtract the extra $k^2$.
 
 What you just found, written in math, is:
 
@@ -110,13 +182,21 @@ $$x^2+bx=\left(x+\frac{b}{2}\right)^2-\frac{b^2}{4}$$
 
 If you forget how to complete the square, walk back through "which number makes a perfect square" and rebuild it.
 
-Completing the square is the bridge to the quadratic formula. Divide both sides of $ax^2+bx+c=0$ by $a$, move terms, complete the square, and take the square root all the way through. The solution you get holds for any coefficients. This is the quadratic formula that has been copied out countless times.
+Erase the numbers. Divide $ax^2+bx+c=0$ by $a$ and subtract $c/a$, leaving $x^2+(b/a)x=-c/a$.
+
+Add the square of $b/(2a)$ to both sides. The left becomes $(x+b/(2a))^2$. On the right, write $-c/a$ as $-4ac/(4a^2)$. Adding $b^2/(4a^2)$ gives $(b^2-4ac)/(4a^2)$.
+
+Multiply by $4a^2$ and bring $2a$ inside the square on the left. This gives $(2ax+b)^2=b^2-4ac$, even for negative $a$. A real root requires a nonnegative right side. Then $2ax+b=\pm\sqrt{b^2-4ac}$. Subtract $b$ and divide by $2a$.
 
 What you just found, written in math, is:
 
 $$x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$$
 
+Check $a=2,b=12,c=-14$. Under the radical $144+112=256$, giving $x=(-12\pm16)/4$, again 1 and $-7$.
+
 If you forget the quadratic formula, walk back through completing the square and rebuild it.
+
+Change the 16 in $(x+3)^2=16$ to zero, then to $-1$. How many distinct real roots remain? First only $-3$, then none.
 
 The expression $b^2-4ac$ under the radical decides where the formula goes next. Give it a name: the discriminant, written $\Delta$.
 
@@ -126,18 +206,23 @@ $$\Delta=b^2-4ac$$
 
 When $\Delta$ is greater than 0, the radical is positive, and the equation has two distinct real roots. When $\Delta$ equals 0, the radical vanishes, and there is one root. When $\Delta$ is less than 0, a negative number has no square root in the reals, and there are no real roots. If you forget how to use the discriminant, walk back through the radical in the quadratic formula and rebuild it.
 
-There is one more fast path: factoring. $x^2-5x+6$ splits into $(x-2)(x-3)$. Set either factor to zero and the product is zero, so $x=2$ or $x=3$. Problems that do not factor cleanly often give in to completing the square. The roots from both methods must match. If they do not, something went wrong in a step.
+There is one more fast path: factoring. $x^2-5x+6$ splits into $(x-2)(x-3)$ because $(-2)(-3)=6$ and $-2-3=-5$. A product is zero exactly when at least one factor is zero, so $x=2$ or $x=3$. Problems that do not factor cleanly often give in to completing the square. The roots from both methods must match. If they do not, something went wrong in a step.
 
 ### A Quadratic Function Draws the Parabola from the Equation
 
-A quadratic function turns the equation into a curve you can draw on the page. Replace the 0 on the right side of the equation with $y$, and the expression comes alive: $y=ax^2+bx+c$ (with $a$ not zero). Compute a $y$ for each $x$, join the points, and you get the arc from the opening. Its name is parabola. Once the direction is set, the position still needs pinning down. The axis of symmetry and the vertex can both be read straight from the coefficients.
+Take $x^2-4x+3=0$ and replace zero by $y$. Each $x$ gives one $y$. The set of all these points is a parabola. In general a quadratic function has the form $y=ax^2+bx+c$, with $a\ne0$.
 
-> **Stop and Think**: $y=x^2$ and $y=-x^2$ differ by only a minus sign. Where will their graphs differ? Sketch both on paper first, before reading on.
-> Answer from intuition before reading on.
+> **Stop and Think** Sketch $y=x^2$ and $y=-x^2$ on the same grid. Find a point the graphs share. Can they share a second point? How can you check your drawing?
 
-You might finish the sketch and find the two curves have the same shape. One opens up, the other opens down. The minus sign acts like a mirror that flips the graph.
+At $x=-2,-1,0,1,2$, one gives 4, 1, 0, 1, 4. The other gives $-4,-1,0,-1,-4$. Negating the heights reflects the graph across the horizontal axis. A shared point needs $x^2=-x^2$. Add $x^2$ to both sides. That gives $2x^2=0$, so only $x=0$ works.
 
-**What did you just discover?** What decides whether the parabola opens up or down is the sign of the quadratic coefficient $a$. The constant term $c$ has no say.
+**What did you just discover?** A minus sign reversed the opening. Adding the same constant shifts both graphs vertically. What difference does $bx$ make?
+
+**One more step.** Add and subtract 4 in $x^2-4x+3$ to get $(x-2)^2-1$. At 2 the minimum is $-1$. One step either way gives zero. At any equal distances from 2, opposite numbers have equal squares. The axis is $x=2$.
+
+Factor $a$ out of the first two terms to get $a(x^2+\frac{b}{a}x)+c$. Inside the bracket add and subtract the square of half the linear coefficient. The subtraction contributes $-ab^2/(4a^2)=-b^2/(4a)$.
+
+This gives $a(x+\frac{b}{2a})^2+c-\frac{b^2}{4a}$. Set the bracket to zero and solve for $x=-\frac{b}{2a}$. Substitution leaves the height of the vertex. A negative $a$ subtracts more as you move away, so the vertex is then highest.
 
 What you just found, written in math, is:
 
@@ -145,68 +230,103 @@ $$\text{Axis of symmetry } x=-\frac{b}{2a},\qquad \text{vertex } \left(-\frac{b}
 
 If you forget the axis of symmetry and the vertex, walk back through the perfect square you got from completing the square and rebuild them.
 
-When $a$ is greater than 0, the vertex is the lowest point. When $a$ is less than 0, the vertex is the highest point. The extreme value is the $y$-coordinate of the vertex, $c-\frac{b^2}{4a}$. The constant term $c$ has a different job: it sets where the graph crosses the $y$-axis. When $x$ is 0, $y$ equals $c$.
+When $a$ is greater than 0, the vertex is the lowest point. When $a$ is less than 0, the vertex is the highest point. Over the real line the extreme value is the $y$-coordinate of the vertex, $c-\frac{b^2}{4a}$. The constant term $c$ has a different job: it sets where the graph crosses the $y$-axis. When $x$ is 0, $y$ equals $c$.
 
-![Parabola](../../images/quadratic-parabola.svg)
+![Parabola through (0,3), (1,0), (2,−1), (3,0), (4,3), symmetric about x = 2](../../images/quadratic-parabola.svg)
 
-*A parabola opening upward, with the axis of symmetry, vertex, and two crossings of the $x$-axis marked.*
+The roots of $x^2-4x+3=0$ are 1 and 3. Raise the curve one unit. Where will the two intercepts meet?
 
-The three faces come together here: the $x$-coordinates of the points where the parabola crosses the $x$-axis are the roots of the equation $ax^2+bx+c=0$. When $\Delta$ is greater than 0, the graph crosses at two points. When it equals 0, the curve touches the $x$-axis once. When it is less than 0, the whole curve hangs above or below the axis and never touches it. Reading the equation and the radicals back from the curve, then drawing the equation's results back onto the curve, this back-and-forth rebuilding is [first principles](../mental_models.md#first-principles-first-principles): do not memorize conclusions. Go back to the problem itself and build the tools again.
+The intercepts meet at $(2,0)$. Lift the graph further and neither remains. On the horizontal axis $y=0$, so the $x$-coordinates of the intersections are precisely the real roots. Positive, zero and negative discriminants give two, one and no intersections.
+
+Rebuilding that link from the meaning of zero height is reasoning from [first principles](../mental_models.md#first-principles-first-principles).
 
 ## Common misconceptions
 
 **Misconception one: "A negative discriminant means the problem is wrong."**
 
-$\Delta$ less than 0 only says no real number satisfies the equation. The problem itself has nothing wrong with it. "No real roots" is the right answer. Treating "no solution" as a mistake in the problem makes you afraid to commit when you judge the number of roots, and you will also get questions like "how many times does the graph cross the $x$-axis" wrong. The accurate thing to say is: the equation is fine; its roots are not in the real numbers.
+Can the ball reach 21 meters? In $20-5(t-2)^2=21$ subtract 20 and divide by $-5$ to get $(t-2)^2=-1/5$. No real square is negative. Expand and rearrange the original equation to get $-5t^2+20t-21=0$. The discriminant $20^2-4×(-5)×(-21)=400-420=-20$ agrees. The ball never gets there.
 
 **Misconception two: "Completing the square is a pointless rearrangement."**
 
-Completing the square is the hinge of the whole chapter. The quadratic formula is derived from it, and the vertex form is derived from it too. People who forget the formula rebuild it on the spot by completing the square. Someone who can complete the square takes $x^2-6x+5=0$ and turns it into $(x-3)^2=4$ right there, then takes the square root, instead of standing still and waiting for memory to rescue them. Treating completing the square as a waste of time blocks off the two most reliable paths at once.
+Can you spot the minimum of $x^2-4x+3$? In $(x-2)^2-1$ the square cannot go below zero. One rewrite reveals both the minimum and where to look for roots.
 
 **Misconception three: "The direction a parabola opens is set by the constant term."**
 
-The opening looks only at the sign of $a$: $a$ positive opens up, $a$ negative opens down. No matter how big $c$ is, it cannot change the direction. The constant term decides where the graph crosses the $y$-axis. When $x$ is 0, $y=c$. It governs height, not direction. When you judge the opening, pull $a$ out and look at it. Do not spend attention on the constant term.
+Try $y=x^2+3$ and $y=-x^2+3$. Both pass through $(0,3)$, yet one opens upward and one downward. Check the sign of $a$.
 
 **Misconception four: The sign of the axis of symmetry gets flipped.**
 
-Some people write the axis of symmetry as $x=\frac{b}{2a}$, and the sign error sends the whole curve to the wrong side. Others take the vertex's $y$-coordinate to be $c$, when $c$ is only the height where the graph crosses the $y$-axis. The check is plain: plug in $x=0$ and see whether you get $y=c$, then check whether the vertex's $x$-coordinate is $-\frac{b}{2a}$.
+For $y=x^2-4x+3$ try the wrong sign, $x=b/(2a)=-2$. Equally distant inputs $-3$ and $-1$ give 24 and 8. Completing the square puts the axis at $x=-b/(2a)=2$. The vertex height is $-1$. The constant 3 is the vertical intercept.
 
 ## Examples
 
-The three problems below each land on a different face: the first finds an extreme value, the second solves an equation, the third judges the nature of the roots. After you finish, you will see they use the same set of coefficients.
+Choose a quick method for each problem. Check it a second way.
 
-**Example 1: Maximum fenced area.**
-A 20-meter fence is set against a wall to form a rectangle. The side perpendicular to the wall has length $x$, and the side parallel to the wall is $20-2x$. The area is $S=x(20-2x)=-2x^2+20x$. Here $a=-2$, which is less than 0, so the parabola opens down. The axis of symmetry is $x=-\frac{20}{2\times(-2)}=5$, so the area is largest when $x=5$, with a maximum of 50 square meters. For extreme-value problems, first check whether the target expression is quadratic. If it is, go straight to the vertex. That is much faster than trying numbers one by one.
+**Example 1. Fencing along a long wall.** Fence three sides with 20 meters. A width of 3 meters leaves $20-2\times3=14$ along the wall. Width $x$ gives area $S=x(20-2x)=-2x^2+20x$. Positive lengths require $0<x<10$.
 
-**Example 2: Solve the equation for the roots.**
-Solve $2x^2-4x-1=0$. Here $a=2$, $b=-4$, $c=-1$. $\Delta=16+8=24$, which is greater than 0. Plug into the quadratic formula to get $x=\frac{4\pm\sqrt{24}}{4}=1\pm\frac{\sqrt{6}}{2}$. Both roots carry quadratic radicals. As decimals they are about 2.45 and -0.45. Plug each back into the original equation, and both sides balance.
+The graph opens down about $x=-20/(2\times(-2))=5$. Check by factoring out $-2$ and adding and subtracting 25 in $x^2-10x$. Now $S=50-2(x-5)^2$. Width 5 maximizes area at 50 square meters. Cap width at 3. The closest allowed width to 5 is 3, giving $3\times14=42$ square meters.
 
-**Example 3: Judging the nature of the roots.**
-The equation $x^2-2x+5=0$ has discriminant $\Delta=4-20=-16$, which is less than 0, so it has no real roots, and its graph does not cross the $x$-axis. Reading the other way also works: if the problem says "the graph has two crossings with the $x$-axis," that tells you $\Delta$ is greater than 0. The two statements translate each other. Source: Stewart (2015), example types.
+**Example 2. Check a solution.** Suppose an AI solves $2x^2-4x-1=0$. It gives $1\pm\sqrt6/2$ and reports 2.45 and $-0.45$ to two decimal places. Which steps would you accept? Check another way and keep your work.
 
-For a look at how squared relationships show up in long-term growth, see [../common-sense/07-life-systems.md](../common-sense/07-life-systems.md), where habit loops and compounding follow the same "small change, repeated" pattern.
+<details><summary>Check the exact roots, rounding and substitution</summary>
 
-For more on how the habit of guessing and checking connects to building reliable knowledge, see [../life/06-knowledge-types-and-gaps.md](../life/06-knowledge-types-and-gaps.md), where the gap between reading a recipe and cooking a dish mirrors the gap between memorizing a formula and deriving it.
+Here $a=2,b=-4,c=-1$ and the discriminant is $16+8=24$. Since $\sqrt{24}=2\sqrt6$, the formula gives $x=(4\pm\sqrt{24})/4=1\pm\sqrt6/2$. Check by rewriting $2x^2-4x$ as $2[(x-1)^2-1]$. Subtract 1 to get $2(x-1)^2-3$. Both exact roots give $2\times(6/4)-3=0$.
+
+Both reported decimals give $2\times1.45^2-3=1.205$. Could rounding explain that? We know $(\sqrt6/2)^2=6/4=1.5$. Start at 1.2 and add a decimal place. Since $1.22^2=1.4884$ and $1.23^2=1.5129$, try numbers between 1.22 and 1.23. Repeat to get $1.2247^2<1.5<1.2248^2$.
+
+The roots lie between 2.2247 and 2.2248, and between $-0.2248$ and $-0.2247$. They round to 2.22 and $-0.22$. Each gives $2\times1.22^2-3=-0.0232$. Substitution of a rounded root need not give exactly zero. The bounds check the rounding.
+
+</details>
+
+**Example 3. Count the roots.** In $x^2-2x+5=0$, the discriminant $4-20=-16$ rules out real roots. Check by rewriting the left as $(x-1)^2+4$. Even its minimum is 4. Conversely two horizontal intercepts imply a positive discriminant.
 
 ## Author's note
 
-The quadratics chapter is the one most easily memorized into a pile of formulas, yet every step comes from the same move: first guess a shape, then pin the guess down with an equation. Forgetting the quadratic formula is not the scary part. The scary part is forgetting that it grew from completing the square, so the formula drops to a spell you can only recite, and your hand panics as soon as the exam starts. The real ability to take away goes both ways: see an arc, and ask what equation is behind it; see an equation, and picture the arc it draws. People who can go both ways are the ones who have worked this chapter through.
+I like to draw a curve on a card and ask a friend to recover the equation on the back. What scale? Which vertex? One other point? Those questions tell me what I left out. Try labeling your own card with the fewest clues that still work.
 
 ## Practical takeaways
 
-- When you see a fountain, a basketball, or a bridge arch, first guess the opening direction and the highest point, then check your guess against the sign of $a$ and the axis of symmetry.
-- When you meet a "maximum area, minimum material" problem, first check whether the target expression is quadratic. If it is, go straight to the vertex.
-- When you meet data that rises then falls, like sales, temperature, or a thrown height, first ask which curve it is and where the vertex sits. The exponential curve from the [compounding](../mental_models.md#compounding-compounding-and-accumulation) chapter only keeps rising. Mix the two curves up, and you will misread the trend.
-- To solve an equation, try factoring first. If it will not factor, use the quadratic formula. Last, check the number of roots with $\Delta$.
-- To simplify a quadratic radical, first look for a perfect-square factor. Split $\sqrt{12}$ into $2\sqrt{3}$ before adding or subtracting. Do not reach for the calculator first.
+Draw an arch 8 meters across with level feet and a central rise of 2 meters. Try a circular arc and a downward parabola with vertical axis. Pick one more place to measure. Write both predictions and a reading that would change your mind.
+
+<details><summary>Check the two arch designs</summary>
+
+Use meters. Put the origin midway between the feet. Vertex $(0,2)$ gives $y=2+ax^2$. The right foot gives $0=2+16a$, so $a=-1/8$. At $x=3$ the predicted height is $2-9/8=0.875$.
+
+From [chords and rise](07-circles.md), $4^2+(r-2)^2=r^2$. Expand and cancel $r^2$ to get $20=4r$. Radius 5 puts the center 3 below the origin. At the same spot the vertical distance above the center is $\sqrt{25-9}=4$. Height is $4-3=1$.
+
+Suppose you read 0.90 meters with error at most 0.03. The interval 0.87 to 0.93 excludes the circle if other dimensions and position are exact. Other curves could still fit. What if you measured the top again?
+
+</details>
+
+Choose a ruler. Measure 3 meters from the middle again. Suppose one design is correct. Can you always tell which if the error is at most 0.06 meters? What about 0.07? Give a reading that would leave you stuck.
+
+<details><summary>Compare possible readings</summary>
+
+At 0.06 the parabola reads at most 0.935 meters, the circle at least 0.94. At 0.07 a reading of 0.94 fits both, missing by 0.065 and 0.06. Once the error can reach half the gap of 0.125 meters, the midpoint fits both.
+
+</details>
+
+- For a fountain, shot or arch, label the axes. Predict the peak and test another point.
+- To maximize area or minimize material, check the model, vertex, allowed inputs and included endpoints.
+- Rising then falling sales or temperatures do not identify one model. Compare [compounding](../mental_models.md#compounding-compounding-and-accumulation) with a positive start and fixed factor above one.
+- Try factors, completing the square or the formula. Check root count with the discriminant.
+- Extract perfect squares before combining like radicals.
 
 ## Summary and next steps
 
-The three faces of quadratics are one relationship seen three ways: a parabola raises the equation, the equation yields roots through radicals, and the function graph shows those roots back as crossings. Completing the square is the hinge of the chapter. It gives birth to both the quadratic formula and the vertex form. The discriminant answers the number of roots in advance. The opening direction and the axis of symmetry translate the equation's coefficients back into the graph's position.
+To photograph the ball 10 m above the ground, set its height equal to 10 and solve for the times. Radicals keep the answers exact. Two intersections with the height line remind you to catch both ascent and descent.
 
-The two tools you carry into the next chapter are these: you can read an equation from a curve, and you can draw a curve back from an equation.
+Completing the square gives the vertex. One more point differing in both coordinates then fixes a vertical-axis parabola, as for the arch.
 
-The next chapter, [11-functions-modeling.md](11-functions-modeling.md), puts this particular curve back into a bigger frame. A function is not another name for a formula. It is a model that labels reality, and you will learn to write down what it is for before you reach for the formula.
+In [Functions and Modeling](11-functions-modeling.md), what evidence will help you choose a model in a new setting?
+
+## Cross-path connections
+
+Do rising then falling new cases in [Networks](../nature/06-networks-and-contagion.md) establish a parabola? [Record the prediction](../life/04-learning-from-experience.md) and plan an extra measurement as in [prototype testing](../craft/05-making-and-engineering.md).
+
+Compare the square of the day number with the repeated multiplication in [Motivation, Goals, and Habits](../life/02-motivation-goals-and-habits.md). From day two to day four the square quadruples. Would a fixed daily percentage always give that same ratio when the day number doubles?
+
+In [Learning and Mastery](../craft/03-learning-and-mastery.md), reading a recipe and cooking the dish require different evidence. How would you check that you can complete the square without a worked example? Write a fresh problem. Cover the solution and try tomorrow.
 
 ## Reinvent It Yourself
 
@@ -216,16 +336,32 @@ Close the book. Do not look ahead. Use your own words to finish the tasks below.
 2. Without looking at the formula, solve $x^2-6x+5=0$ by completing the square. Write every step.
 3. What is wrong with "$\Delta<0$ means the equation has no solution"? Rewrite it as an accurate statement.
 4. Sketch $y=-2x^2+4x+1$. Mark the opening direction, the axis of symmetry, and the vertex coordinates.
-5. Give an example from daily life that rises then falls, and say why its highest point can be found with the vertex formula.
+5. Give an example from daily life that rises then falls, and state and test the assumptions needed to use the vertex formula for its peak.
+
+**Try a new case** With no wall, all four sides of a rectangle use a total of 20 m of fencing. Its width must be a whole number from 1 to 4 m. Which dimensions enclose the most area? Work alone and mark the step you feel least sure about.
+
+How many distinct real widths solve the equation for 25 square meters? Which are allowed?
 
 <details>
 <summary>Reference points</summary>
 
-1. The axis of symmetry $x=-\frac{b}{2a}$ is where the graph turns back, and also the midpoint of the two roots of the equation.
-2. Complete to $(x-3)^2=4$, take the square root to get $x-3=\pm2$, so $x=1$ or $x=5$.
-3. $\Delta<0$ means no roots in the real numbers. The equation itself is fine. It corresponds to the graph not crossing the $x$-axis.
-4. $a=-2$ opens down, axis of symmetry $x=1$, vertex $(1,3)$.
-5. Example: the height of a fountain rises then falls with time. The highest point is the vertex of the parabola, found with $-\frac{b}{2a}$.
+1. The axis of symmetry $x=-\frac{b}{2a}$ is where the graph turns back, and passes through the midpoint of the two intercepts when there are two distinct real roots.
+2. Subtract 5 to get $x^2-6x=-5$. Half of $-6$ is $-3$, whose square is 9. Add 9 to both sides to get $x^2-6x+9=4$, or $(x-3)^2=4$. Thus $x-3=\pm2$. Add 3 to get $x=1$ or $5$.
+3. $\Delta<0$ means no roots in the real numbers. The equation itself is fine. It corresponds to the graph not meeting the $x$-axis.
+4. Factor to get $y=-2(x^2-2x)+1$. Write the bracket as $(x-1)^2-1$ and collect constants to get $y=-2(x-1)^2+3$. The curve opens downward about $x=1$, with vertex $(1,3)$ and matching points $(0,1)$ and $(2,1)$.
+5. With constant gravity and negligible drag, a drop sprayed upward has height $h(t)=at^2+bt+c$ with $a<0$. If the drop reaches the vertex, $t=-\frac{b}{2a}$ gives the time of the peak. Substitute that time into $h$ to find the maximum height. Compare photographs equally spaced around that time. Unequal heights beyond measurement error call for checking the model and timing.
+
+**Check and retry** Length plus width is 10 m. The areas are 9, 16, 21 and 24 square meters. Choose 4 by 6. If you chose 5 by 5, revisit the allowed inputs. Raise the width limit to 5 and the square wins with 25.
+
+For area 25 we need x(10−x)=25. Move all terms to one side to get x²−10x+25=0, or (x−5)²=0. The only real root, 5, exceeds the original limit.
+
+</details>
+
+**Try again** A rectangle has perimeter twenty meters. Its east-west width must be three or seven meters. Which gives more area?
+
+<details><summary>Check the second attempt</summary>
+
+Length plus width is ten. Pair three with seven or seven with three. Both give 21 square meters. Two allowed choices can tie for best.
 
 </details>
 
@@ -233,7 +369,7 @@ Close the book. Do not look ahead. Use your own words to finish the tasks below.
 
 **Thinking moves you practiced in this chapter**: guess first, then check + pull out hidden assumptions
 
-Starting from the guess "how does the height change," you kept guessing wrong and correcting, until you had the equation, the radical, and the vertex. Every step pulled out an unspoken assumption, like "the fall is at a steady speed."
+The ball falls 5 meters in one second and 15 in the next. Those readings rule out a steady descent. Which time would you check next to choose a new model? Now [choose one frame](../learning_path.md#one-frame) from an animation.
 
 ---
 

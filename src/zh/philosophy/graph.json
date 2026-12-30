@@ -1,168 +1,367 @@
 {
   "path": "philosophy",
   "lang": "zh",
-  "updated": "2026-12-20",
+  "updated": "2026-12-30",
   "nodes": [
     {
-      "id": "framework-thinking",
-      "type": "concept",
-      "label": "框架思维：先搭结构再找答案",
-      "chapter": "01-thinking-frameworks.md"
-    },
-    {
-      "id": "decompose-problem",
-      "type": "assessment_point",
-      "label": "用第一性原理拆解问题",
-      "chapter": "01-thinking-frameworks.md",
-      "criteria": "能把一个复杂问题拆成可独立解决的小问题，并说明拆解逻辑"
-    },
-    {
-      "id": "first-principles",
+      "id": "problem-framing",
       "type": "mental_model",
-      "label": "第一性原理",
-      "chapter": "01-thinking-frameworks.md",
-      "description": "回到定义与约束，再重建结论"
+      "label": "问题界定",
+      "chapter": "01-problem-framing.md",
+      "description": "从进门算到借完，会把选书时间也算进去。只量排队，就从站到队尾计到开始办理。"
     },
     {
-      "id": "map-is-not-territory",
+      "id": "philosophy-case-1",
+      "type": "concept",
+      "label": "问题拆解",
+      "chapter": "01-problem-framing.md",
+      "description": "若关心总等待，把门外也算进去。先定对象、起点、终点和比较时段，再决定收哪些数。"
+    },
+    {
+      "id": "check-philosophy-case-1",
+      "type": "assessment_point",
+      "label": "检验1 · 问题界定",
+      "chapter": "01-problem-framing.md",
+      "criteria": "把“更好”改成具体的人在什么条件下能完成什么。先定比较办法，速度和出错次数不一致时说明取舍。",
+      "worked_case": "有人说新地图比旧地图更好用，怎么查？ 先约定怎样算走错，多久没到算未到达。让没走过这条路的人从同一地点出发，每人抽签拿一张新图或旧图，去同一目的地。分别记录用时、走错次数，另记没找到的人数。若新版少走错却更慢，按出发前约定的优先项判断。"
+    },
+    {
+      "id": "argument-anatomy",
       "type": "mental_model",
-      "label": "地图不是疆域",
-      "chapter": "01-thinking-frameworks.md",
-      "description": "模型只保留对目标有用的关系，不能代替现实本身"
+      "label": "论证结构",
+      "chapter": "02-arguments-and-reasoning.md",
+      "description": "教练也可能佩戴徽章。让前两句话都成立，结论仍能落空，就找到了反例。"
     },
     {
-      "id": "fact-vs-opinion",
+      "id": "philosophy-case-2",
       "type": "concept",
-      "label": "事实与观点：分辨可检验陈述",
-      "chapter": "02-seek-truth-from-facts.md"
+      "label": "论证与推理",
+      "chapter": "02-arguments-and-reasoning.md",
+      "description": "还要查徽章是否本人领取、资格有无过期。论证要让前提真正接得上结论。"
     },
     {
-      "id": "identify-testable-claims",
+      "id": "check-philosophy-case-2",
       "type": "assessment_point",
-      "label": "识别可检验陈述",
-      "chapter": "02-seek-truth-from-facts.md",
-      "criteria": "能判断一个陈述是事实还是观点，并说明检验方法"
+      "label": "检验2 · 论证结构",
+      "chapter": "02-arguments-and-reasoning.md",
+      "criteria": "画出前提能推出什么。把规则反过来再判断，用一个符合新前提的例子检查结论。",
+      "worked_case": "所有合格品都有标签。一件样品确实没有标签。能排除它合格吗？ 假设这件样品合格，那么按规则，它现在就该有标签，这与观察相反。所以若规则对所有样品都成立，又确认没有标签，就能排除合格。从“合格就有标签”走到“没有标签就不合格”，这叫逆否推理。若规则只保证出厂时贴过标签，后来标签可能脱落，结论便得重审。"
     },
     {
-      "id": "probabilistic-thinking",
+      "id": "causal-inference",
       "type": "mental_model",
-      "label": "概率思维",
-      "chapter": "02-seek-truth-from-facts.md",
-      "description": "把不确定性写成分布，而不是一个确定答案"
+      "label": "因果推断",
+      "chapter": "03-evidence-and-science.md",
+      "description": "原本爱读书的人可能更愿意参加。一起出现的两个现象，可能有共同的原因。"
     },
     {
-      "id": "cognitive-biases",
+      "id": "philosophy-case-3",
       "type": "concept",
-      "label": "认知偏见：大脑的省力捷径",
-      "chapter": "03-cognitive-biases.md"
+      "label": "证据与科学方法",
+      "chapter": "03-evidence-and-science.md",
+      "description": "在愿意参加的人中抽签分配开始日期，同时比较两组前后变化。记录退出情况。抽签也不能保证结论适用于不愿参加的人。"
     },
     {
-      "id": "identify-anchoring-availability",
+      "id": "check-philosophy-case-3",
       "type": "assessment_point",
-      "label": "识别锚定与可得性偏见",
-      "chapter": "03-cognitive-biases.md",
-      "criteria": "能在生活判断中指出锚定效应或可得性启发，并说明对抗方法"
+      "label": "检验3 · 因果推断",
+      "chapter": "03-evidence-and-science.md",
+      "criteria": "从一条观察写出两种因果解释。设计一次比较，说明缺席者的结果会怎样影响判断。",
+      "worked_case": "一项调查显示，常做笔记的人记得更多。学校应该要求人人记笔记吗？ 原本就更投入的人可能更愿意记笔记。可把同意参加的人随机分成记笔记和只阅读两组，材料和时间相同，几天后都不看笔记作答。即使记笔记组得分更高，是否强制还要考虑时间成本和选择权。"
     },
     {
-      "id": "inversion",
+      "id": "heuristics-and-biases",
       "type": "mental_model",
-      "label": "逆向思考",
-      "chapter": "03-cognitive-biases.md",
-      "description": "从相反方向或失败条件出发检验论证"
+      "label": "启发式与偏差",
+      "chapter": "04-cognitive-biases.md",
+      "description": "只收有利证据，输了多少次就无从知道。这是确认偏差可能留下的痕迹。"
     },
     {
-      "id": "mindware",
+      "id": "philosophy-case-4",
       "type": "concept",
-      "label": "心件：装在脑子里的工具",
-      "chapter": "04-mindware.md"
+      "label": "认知偏见",
+      "chapter": "04-cognitive-biases.md",
+      "description": "若比较胜率，十次中只赢三次。若比较总用时，还得知道每次差多少秒。"
     },
     {
-      "id": "distinguish-declarative-procedural",
+      "id": "check-philosophy-case-4",
       "type": "assessment_point",
-      "label": "区分陈述性知识与程序性知识",
-      "chapter": "04-mindware.md",
-      "criteria": "能举例说明陈述性知识与程序性知识的区别，并设计刻意练习方案"
+      "label": "检验4 · 启发式与偏差",
+      "chapter": "04-cognitive-biases.md",
+      "criteria": "追查眼前的例子是怎样选出来的。换一个分母再算一次，指出哪些人还没有留下记录。",
+      "worked_case": "海报只展示五条好评。能推出顾客的满意率吗？ 五条可能就是全部回复，好评率 5 ÷ 5 = 100%。也可能同期收了一百条，好评只有这五条，5 ÷ 100 = 5%。先查每人能写几条、还漏了哪些人。即使数清了好评，也要看问的是否就是满意程度。"
     },
     {
-      "id": "compounding",
+      "id": "epistemic-calibration",
       "type": "mental_model",
-      "label": "复利与累积",
-      "chapter": "04-mindware.md",
-      "description": "小的持续变化经过重复作用会带来非线性结果"
+      "label": "证据与信心校准",
+      "chapter": "05-knowledge-and-expertise.md",
+      "description": "固定事件、地点、时段和预报提前的时间。按报出的概率分组，分别计算实际发生的比例。"
     },
     {
-      "id": "stoic-dichotomy-control",
+      "id": "philosophy-case-5",
       "type": "concept",
-      "label": "斯多葛控制二分法",
-      "chapter": "05-stoicism-control.md"
+      "label": "知识、证词与专长",
+      "chapter": "05-knowledge-and-expertise.md",
+      "description": "分开查一句话是否碰巧为真、说话者是否熟悉这件事、几个说法是否同出一处。"
     },
     {
-      "id": "apply-control-dichotomy",
+      "id": "check-philosophy-case-5",
       "type": "assessment_point",
-      "label": "应用控制二分法",
-      "chapter": "05-stoicism-control.md",
-      "criteria": "能在一个生活场景中分清可控与不可控，并说明精力分配策略"
+      "label": "检验5 · 证据与信心校准",
+      "chapter": "05-knowledge-and-expertise.md",
+      "criteria": "沿三份意见追到原始记录。分别说明重算、另找记录和核对预报各能排查哪一种错。",
+      "worked_case": "三位专家都引用同一张有错的表。表上十五班车，每班预计有八成机会准点，实际记了十二班准点。凭这张表能核对哪一步？有几份独立的到站记录来源？ 按表计算，12 ÷ 15 = 80%，表中这一档相符。三人只引用一个数据来源。算式对也不能保证没有漏记，先找独立到站记录再判断。"
     },
     {
-      "id": "multi-perspective-thinking",
+      "id": "value-pluralism",
+      "type": "mental_model",
+      "label": "价值多元",
+      "chapter": "06-ethics-and-values.md",
+      "description": "先到先得保护承诺，优先给急需者照顾后果。即使时间表没有争议，价值的次序仍可能不同。"
+    },
+    {
+      "id": "philosophy-case-6",
       "type": "concept",
-      "label": "多面共存思维",
-      "chapter": "06-multi-perspective-thinking.md"
+      "label": "伦理与价值冲突",
+      "chapter": "06-ethics-and-values.md",
+      "description": "改约让甲承担了额外损失。先征求同意，寻找补偿或分时方案，并说明谁还会吃亏。"
     },
     {
-      "id": "steelman-opposing-view",
+      "id": "check-philosophy-case-6",
       "type": "assessment_point",
-      "label": "钢人论证",
-      "chapter": "06-multi-perspective-thinking.md",
-      "criteria": "能把对方的论点强化到最强版本再回应，并说明价值冲突的平衡方法"
+      "label": "检验6 · 价值多元",
+      "chapter": "06-ethics-and-values.md",
+      "criteria": "说明你的主张保护了谁的哪项利益。替有异议的人说出最强理由，换一个使用范围再判断一次。",
+      "worked_case": "有人提议把一封私人信件读给全班听。班里准备投票。你觉得这个决定该由谁来做？说说你依据的原则。 若把当事人有权决定私人信件的传播范围作为前提，投票只能告诉我们同学的偏好。分别问写信人和收信人同意给谁看，再检查信里是否涉及他人的隐私。缺少许可就先不公开。"
     },
     {
-      "id": "scientific-method",
+      "id": "expected-value-and-risk",
+      "type": "mental_model",
+      "label": "期望与风险",
+      "chapter": "07-decisions-under-uncertainty.md",
+      "description": "按概率加权，每次抽签平均预期五枚，比四枚多一枚。实际一百次未必恰好赢五十次。"
+    },
+    {
+      "id": "philosophy-case-7",
       "type": "concept",
-      "label": "科学方法与证据",
-      "chapter": "07-scientific-method-evidence.md"
+      "label": "不确定性下的决策",
+      "chapter": "07-decisions-under-uncertainty.md",
+      "description": "稳拿四枚能保证继续。若目标改为至少六枚，只有抽签有机会。先写清失败的代价。"
     },
     {
-      "id": "evaluate-research-claim",
+      "id": "check-philosophy-case-7",
       "type": "assessment_point",
-      "label": "评估研究发现",
-      "chapter": "07-scientific-method-evidence.md",
-      "criteria": "能从样本、对照组、相关性vs因果性、可重复性四个维度评估一个研究发现"
+      "label": "检验7 · 期望与风险",
+      "chapter": "07-decisions-under-uncertainty.md",
+      "criteria": "把好坏结果换到同一个终点和单位比较。算出平均代价，再说哪种最坏结果会改变你的选择。",
+      "worked_case": "一条近路平均能省两分钟，却偶尔会让你错过公交车。你怎么选？ 先问“两分钟”从哪里量到哪里。若只算到车站，还要查误车的机会和下一班要等多久。若已经算到目的地，再加一次等车时间就算重了。核对另一条路能否准时到。若错过末班车的代价无法承受，且有稳妥路线，先保住能上车的机会。"
     },
     {
-      "id": "philosophy-synthesis",
+      "id": "dichotomy-of-control",
+      "type": "mental_model",
+      "label": "控制二分",
+      "chapter": "08-stoicism-and-practical-wisdom.md",
+      "description": "区分自己的判断与选择、自己无法决定的结果。另查行动需要的条件。"
+    },
+    {
+      "id": "philosophy-case-8",
       "type": "concept",
-      "label": "哲学综合：思维基础设施",
-      "chapter": "08-comprehensive-review.md"
+      "label": "斯多葛与实践智慧",
+      "chapter": "08-stoicism-and-practical-wisdom.md",
+      "description": "雨天暂停演讲，能否换厅还得查授权和钥匙。"
     },
     {
-      "id": "philosophy-path-mastery",
+      "id": "check-philosophy-case-8",
       "type": "assessment_point",
-      "label": "思想路径综合掌握",
-      "chapter": "08-comprehensive-review.md",
-      "criteria": "能不用笔记，重述八章核心动作，并举例说明怎么用一个生活问题串联八个动作"
+      "label": "检验8 · 控制二分",
+      "chapter": "08-stoicism-and-practical-wisdom.md",
+      "criteria": "将一项计划拆成今天能做的动作、留下的凭据和仍需等待的结果。到约定时刻，用新消息决定下一步。",
+      "worked_case": "队友没有回信，你如何安排？ 先查消息是否送达，再发一条带截止时间和备用办法的询问。到点仍没回复，就先做自己能完成、之后又能改的部分。未回复不能证明对方不愿帮忙，也不能算答应。"
+    },
+    {
+      "id": "philosophy-case-9",
+      "type": "concept",
+      "label": "思想综合复习",
+      "chapter": "09-comprehensive-review.md",
+      "description": "可以先略读找时间，可还要看有没有找错。要解释改期的理由，得看复述漏掉了什么。先保留两种读法，再查分组和材料难度。"
+    },
+    {
+      "id": "check-philosophy-case-9",
+      "type": "assessment_point",
+      "label": "检验9 · 问题界定",
+      "chapter": "09-comprehensive-review.md",
+      "criteria": "从一项建议倒推所需事实和价值判断。换个解释，写下会让你收回建议的观察。",
+      "worked_case": "有人发现获奖者都早起，建议全校提前到校。你会查什么？ 如果没获奖的人也都早起，早起就解释不了两组的差别。再查原来的练习时长和通勤代价。即使早起有帮助，提前到校是否有同样效果也得另查。把会让你改判的比较写进建议，请持相反意见的人检查。"
     }
   ],
   "edges": [
-    {"source": "framework-thinking", "target": "fact-vs-opinion", "type": "prerequisite"},
-    {"source": "fact-vs-opinion", "target": "cognitive-biases", "type": "prerequisite"},
-    {"source": "cognitive-biases", "target": "mindware", "type": "prerequisite"},
-    {"source": "mindware", "target": "stoic-dichotomy-control", "type": "prerequisite"},
-    {"source": "stoic-dichotomy-control", "target": "multi-perspective-thinking", "type": "prerequisite"},
-    {"source": "multi-perspective-thinking", "target": "scientific-method", "type": "prerequisite"},
-    {"source": "scientific-method", "target": "philosophy-synthesis", "type": "prerequisite"},
-    {"source": "framework-thinking", "target": "decompose-problem", "type": "related"},
-    {"source": "framework-thinking", "target": "first-principles", "type": "related"},
-    {"source": "framework-thinking", "target": "map-is-not-territory", "type": "related"},
-    {"source": "fact-vs-opinion", "target": "identify-testable-claims", "type": "related"},
-    {"source": "fact-vs-opinion", "target": "probabilistic-thinking", "type": "related"},
-    {"source": "cognitive-biases", "target": "identify-anchoring-availability", "type": "related"},
-    {"source": "cognitive-biases", "target": "inversion", "type": "related"},
-    {"source": "mindware", "target": "distinguish-declarative-procedural", "type": "related"},
-    {"source": "mindware", "target": "compounding", "type": "related"},
-    {"source": "stoic-dichotomy-control", "target": "apply-control-dichotomy", "type": "related"},
-    {"source": "multi-perspective-thinking", "target": "steelman-opposing-view", "type": "related"},
-    {"source": "scientific-method", "target": "evaluate-research-claim", "type": "related"},
-    {"source": "philosophy-synthesis", "target": "philosophy-path-mastery", "type": "related"}
+    {
+      "source": "problem-framing",
+      "target": "philosophy-case-1",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-1",
+      "target": "philosophy-case-1",
+      "type": "related"
+    },
+    {
+      "source": "argument-anatomy",
+      "target": "philosophy-case-2",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-2",
+      "target": "philosophy-case-2",
+      "type": "related"
+    },
+    {
+      "source": "philosophy-case-1",
+      "target": "philosophy-case-2",
+      "type": "prerequisite"
+    },
+    {
+      "source": "causal-inference",
+      "target": "philosophy-case-3",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-3",
+      "target": "philosophy-case-3",
+      "type": "related"
+    },
+    {
+      "source": "philosophy-case-2",
+      "target": "philosophy-case-3",
+      "type": "prerequisite"
+    },
+    {
+      "source": "heuristics-and-biases",
+      "target": "philosophy-case-4",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-4",
+      "target": "philosophy-case-4",
+      "type": "related"
+    },
+    {
+      "source": "epistemic-calibration",
+      "target": "philosophy-case-5",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-5",
+      "target": "philosophy-case-5",
+      "type": "related"
+    },
+    {
+      "source": "philosophy-case-4",
+      "target": "philosophy-case-5",
+      "type": "prerequisite"
+    },
+    {
+      "source": "value-pluralism",
+      "target": "philosophy-case-6",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-6",
+      "target": "philosophy-case-6",
+      "type": "related"
+    },
+    {
+      "source": "expected-value-and-risk",
+      "target": "philosophy-case-7",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-7",
+      "target": "philosophy-case-7",
+      "type": "related"
+    },
+    {
+      "source": "philosophy-case-6",
+      "target": "philosophy-case-7",
+      "type": "prerequisite"
+    },
+    {
+      "source": "dichotomy-of-control",
+      "target": "philosophy-case-8",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-8",
+      "target": "philosophy-case-8",
+      "type": "related"
+    },
+    {
+      "source": "problem-framing",
+      "target": "philosophy-case-9",
+      "type": "related"
+    },
+    {
+      "source": "check-philosophy-case-9",
+      "target": "philosophy-case-9",
+      "type": "related"
+    },
+    {
+      "source": "philosophy-case-8",
+      "target": "philosophy-case-9",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-7",
+      "target": "life-case-7",
+      "type": "cross_path",
+      "target_path": "life"
+    },
+    {
+      "source": "philosophy-case-5",
+      "target": "life-case-1",
+      "type": "cross_path",
+      "target_path": "life"
+    },
+    {
+      "source": "philosophy-case-2",
+      "target": "philosophy-case-4",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-3",
+      "target": "philosophy-case-5",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-2",
+      "target": "philosophy-case-6",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-3",
+      "target": "philosophy-case-7",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-1",
+      "target": "philosophy-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-6",
+      "target": "philosophy-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-5",
+      "target": "philosophy-case-9",
+      "type": "prerequisite"
+    },
+    {
+      "source": "philosophy-case-7",
+      "target": "philosophy-case-9",
+      "type": "prerequisite"
+    }
   ]
 }

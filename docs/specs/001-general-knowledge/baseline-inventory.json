@@ -1,87 +1,87 @@
 {
   "stage": "pilot-baseline",
-  "revision": "50c9b1a77edcc1afc9420441aa43ec5aa7da0a0ebf3ea261bea8f6e8faa68454",
+  "revision": "5d69619b1782a9e47fae2f01a9f39bffc0c53b1b456b689f8f6e620d886b0bfc",
   "files": {
     "src/README.md": "cb132bb46ca0383adf6a642648c7c73dceb0a7bef2888f619b360d1d36d1768b",
-    "src/SUMMARY.md": "0d1a44ce78054bac47f8c4f436c6003b3f641ad127342f07a9f247d7c9cbebe8",
+    "src/SUMMARY.md": "2d5a53e3776e9126410ab6852bea9b1d2b0886dbcc60a30116afadeb5a385a49",
     "src/en/about-hello.md": "2df36c0a3dd7985b3a914930d63330a93d13a937ccee6e04a38a98df75707119",
-    "src/en/common-sense/01-balanced-life.md": "389b56dddf542f83e32ec91160a33c74716ce10289d7cb178874908510571cb7",
-    "src/en/common-sense/02-second-brain.md": "ae87321feffbe71f3b74c8aa5306f1414a9e8863773acf1256328a15b2221d3f",
-    "src/en/common-sense/03-writing-to-think.md": "953a1139027e8445f6d6ccbff260919bbe179c9665c17c819a92a2addab3415f",
-    "src/en/common-sense/04-collaboration.md": "aecef02e989536366c5069035b1c2565a7cf2aae005af44cdd2b261185b54fce",
-    "src/en/common-sense/05-authenticity.md": "60db2df1fca30744cf3c8c27b256bc258ae41407d7699b570d51be08e4b608c8",
-    "src/en/common-sense/06-tools-and-attention.md": "8c063b635c41d6664053a2f8e41eb8565e9169a2b081d09e6909570b42783aca",
-    "src/en/common-sense/07-life-systems.md": "5fd8338b9f23da4d3ceba9c85fbde6ba1b824a9f8a6453970babdd38581fda3a",
-    "src/en/common-sense/08-comprehensive-review.md": "70333ecf639ce7d75aeabe15c4f50b0a97efe1df73872950939bca64bdc34d4c",
+    "src/en/common-sense/01-balanced-life.md": "a07ec6bf52c5f26ce73048517ea1b7d59c4dc8c52cb2d090c1c2967b9104ff29",
+    "src/en/common-sense/02-second-brain.md": "8823d4e2a21054553d43d395e4df06a8fd2930c2384118dfd79e4769c5f02497",
+    "src/en/common-sense/03-writing-to-think.md": "4d46887a90c5a8343d4cad73e9b06f66a1a3c9ec58b16f5e96af812d41e42613",
+    "src/en/common-sense/04-collaboration.md": "c9ba9e7ab68084d0ff44224be2d96fb8e3a811c14c86bfed41820186caecbddf",
+    "src/en/common-sense/05-authenticity.md": "fe0f83886cae1119362c04a5ed46ed50baa70fee6a3ea0d6523b6fd6354faafd",
+    "src/en/common-sense/06-tools-and-attention.md": "64ecce14fb27d5831cd39cd95359445ca73d91ebf517b8a346a1104a1782e20d",
+    "src/en/common-sense/07-life-systems.md": "9ce2f7176ef7000747c88a9721b8e60039e02c4f8ae0293a47a8a9b417f19223",
+    "src/en/common-sense/08-comprehensive-review.md": "821542e45b6320f89080d964e4a6b996be50eb1ee6eb1511333b7481b0c6aa46",
     "src/en/common-sense/frontier.md": "6a03bb2d19583f10bb4ba807f49724c9c572323ad4734e2db6c2012222fd4a13",
-    "src/en/common-sense/graph.json": "a707025abcfc70611bb2514a558a230a2aace8aec904ae45ac80bac5c27897c4",
+    "src/en/common-sense/graph.json": "762fab887d432f099c5bd7532927fa171227957e93a973ccf1fa08c34335228b",
     "src/en/faq.md": "bea7a57657b8ddaf5ca6cbf8513f48790b6e16dac5f76004ad2da7e964c42b2b",
     "src/en/glossary.md": "ed24c74cb1e962e822868199d25b6e8103037d09482270e4f1dce86c1266ee05",
-    "src/en/independent_capability.md": "13b845ca5152f7de37a301d0adac74aff84e95d0e48bdffb8f12fec073afb642",
+    "src/en/independent_capability.md": "1ba077be13608ae01154eee5dabbfe9741913df4b5dd71c9a4a1d4e135ea6747",
     "src/en/introduction.md": "b4364ea9a078e33f091546da839c9d4ffd478f5af79dcff6f8d42910c9caacd7",
-    "src/en/learning_path.md": "5c9b9d4962d3c6cb70e2e58fc73fae22fb13cdfb77b710b48d104896d65f8fb7",
-    "src/en/life/01-abz-planning.md": "01eb9836f7b06878117b28f88e63891345e78605964c3904e5fb1edfdc38c89a",
-    "src/en/life/02-iceberg-model.md": "d8b23116515acafc6d8ca94a4fbb9b8b866cdba8d69c5abf1c9534908fbc1317",
-    "src/en/life/03-cognitive-breakthrough.md": "73181447c05d7a59bc0c20e20dc1d5853afed824d2526e0cfba665bc80ea2f7b",
-    "src/en/life/04-after-action-review.md": "3f8357daa8b752f6a094df2597c8dc9d484fa0195f35e9fafa537eeebb05d268",
-    "src/en/life/05-leadership.md": "a779f56cc2ac6fe3d97682cd9f885c2d43e16d7f3758a120eb1317d8b6cd135c",
-    "src/en/life/06-knowledge-types-and-gaps.md": "592f33b283ecda4d7b8def7a5eca554e56c02cbe2e0d1b4992541b22813d4668",
-    "src/en/life/07-happiness-relationships-meaning.md": "5c871efedf914b95fa76a4fa3219d5d3917e8b46941e496d8049c5d6d314b177",
-    "src/en/life/08-comprehensive-review.md": "7936d305ff5b56bdfd3076eada8a9b8f01d3dfefff9b5787b3c01b9c08b62c54",
+    "src/en/learning_path.md": "9437d10567f85c0c7e9bcd2b65337d0048c96e9caa91d3212fcb86d26416ffce",
+    "src/en/life/01-abz-planning.md": "d430b7803a84cd1a78dfea15fec232c7b9cf9e7333bab855e00e6c42db9bfd15",
+    "src/en/life/02-iceberg-model.md": "2f987456ca94b8aba08510f5e0acc51cc9c4a07ec6b39e10e7bf0c5e4e6b7f5c",
+    "src/en/life/03-cognitive-breakthrough.md": "bc176b74823718ef41b61699786135c60e98f4234e2955c7dead306fbc2898e7",
+    "src/en/life/04-after-action-review.md": "d88d9185e2ac1fb89af03016b49c1f49e4f81308f5998ae9a9e6850bf23b8c7e",
+    "src/en/life/05-leadership.md": "86d11103bf4781dc09ca95dbea384a8f8d6026bc54dc9de13d1157d1db745bd9",
+    "src/en/life/06-knowledge-types-and-gaps.md": "5a76d6ce23dfca78d71d6cf414d2a47d2327e74f77940e4d5c56dd1c43f28747",
+    "src/en/life/07-happiness-relationships-meaning.md": "9f023360fe1e13e6471563fffc2a972fc75e44d5dd9e3fe874ccb6de21186a94",
+    "src/en/life/08-comprehensive-review.md": "d5e801ce0c34224246c975701b0fe58c61237c91c83b0db8eb88fa0220663fb4",
     "src/en/life/frontier.md": "0d34d081adada645c6f51bbfa2614988712d1b333a284f5750fe902a5411c9ff",
-    "src/en/life/graph.json": "0c64f688b035a3479717df9baac7828592e6a86b1ea43202bdc263576ffb7075",
-    "src/en/math/01-probability-intuition.md": "791b717cf836c058dbdf46cead8f4ccdb85a411bb6f8b8dddebe428adc5b581b",
-    "src/en/math/02-statistics-judgment.md": "5f1511cdb0515f733534d8909d1420f30ed025cd0a34e835cd14d95d842c7112",
-    "src/en/math/03-exponential-growth.md": "9f20452b5c9ea39f354707eba96d1e1ccc3dad346593bca32f5f6ba0ec0c0563",
-    "src/en/math/04-logarithms.md": "30eded5b6d9d3295ef2de22dd73ee9dde647e18aa5b3e27e6b6ac7a00b8dc565",
-    "src/en/math/05-similar-triangles.md": "7019fc2c19980e4b59cacae90fbde9183cb34c02949d6d18e20d9ef88c3be371",
-    "src/en/math/06-pythagorean-theorem.md": "f582c36f6e32259d3793c3f9a0cececedf19f16418f1ac815e6bc3c7594e42fb",
-    "src/en/math/07-circles.md": "e8c742ecc8bf59f866b5d44930cc79574cd515936a53808d45f012b8f6bcaf82",
-    "src/en/math/08-rotation-projection.md": "5f6ac8b111a87efd7230f07d924d6eb023ebc9b612803f0f22efed7a7ffaf8a7",
-    "src/en/math/09-logic-argumentation.md": "a7ad6a6c1ca268ee4742dd2507ce51e30f7d75678c355a703e2f7506ddf35e48",
-    "src/en/math/10-quadratic-families.md": "9b06738b4b357dc8f1c238f7f8c7ef8da7dd1eab2c3bdc104b9fdd309eb0d927",
-    "src/en/math/11-functions-modeling.md": "dadbd3102e3186bc96b85736cada558085adb9ab31c98bcf1614ac4ce11ccfa1",
-    "src/en/math/12-calculus-rates.md": "176423b55e565d554ea8f158a3489de0b7f1a97d705e051fc0888f3f66f9ce7a",
-    "src/en/math/13-calculus-accumulation.md": "50e41efcd0b266b40063debb1d0b9387bd2b5173b0a7c4d9594549432787bdaf",
-    "src/en/math/14-comprehensive-self-check.md": "e91da68dffae76ff3653cd065d52a6a18ea30b5e9bb9b91696571e284eafd31f",
+    "src/en/life/graph.json": "66ef9f0ff4d7bef6baf3336c02df4679207bc2ba27a3ae0f3dc307ab6f5245fd",
+    "src/en/math/01-probability-intuition.md": "b23aae5368c2ff5bdf51c75f44d97c82924a199c9b680b07986a504b2dde6db8",
+    "src/en/math/02-statistics-judgment.md": "a657ff83c66d2276e13cfa6416338c7f416433b7e13d0db74a0b4bec622718c3",
+    "src/en/math/03-exponential-growth.md": "ec9dff1bbed83e2befb683780031346e051a7b6285cc129af75008648c698d30",
+    "src/en/math/04-logarithms.md": "e72857b4eb3417137dc526b9270bc713a6b484f6e28a8b76a37c04e9622b9a51",
+    "src/en/math/05-similar-triangles.md": "d857135e4f9f2f35d91ed4280acf074b0ab67678a739d122ed542b93d00eaf61",
+    "src/en/math/06-pythagorean-theorem.md": "171122f892953e8ce90cd958bcc4ce69cf8de9f16608a42025c177c845dbbcae",
+    "src/en/math/07-circles.md": "89783e5cbbdfbdd9b2422adbd313643edc61a8812a1e711ec8c98ee51728c1ff",
+    "src/en/math/08-rotation-projection.md": "4a2940b84f2d5ff741aaf5f2db4894365c3dcd04ff499e150476c6cb9b5b39bc",
+    "src/en/math/09-logic-argumentation.md": "911a0374552a71b50df8ee476a74aecae7d88fab99d53caa34666e479c60079c",
+    "src/en/math/10-quadratic-families.md": "432b894e07b2714f93c859f30643e55eb80ac2f7a9aa4b1572eed5709ce830d6",
+    "src/en/math/11-functions-modeling.md": "44c69d95010f806d95e981a1f6b57cec6e3485e93735744d4b5a8750ba840b07",
+    "src/en/math/12-calculus-rates.md": "c2bd282597d3c499484f3af1e0476172a052c3c9c5d1acd00be9273c82a725aa",
+    "src/en/math/13-calculus-accumulation.md": "f20c77bf83858ebbb0342633bca0db54da9e392e974db2ab5f2f6c542c7b9b2c",
+    "src/en/math/14-comprehensive-self-check.md": "3489dc00c994a423369a185cfa7424bef5ab62633dbbf8e258786a48773fa3bc",
     "src/en/math/frontier.md": "d72cbfb8007487ad5e555d5766e0ec634e04edab892dd06315fe41f33ef3b3bf",
-    "src/en/math/graph.json": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+    "src/en/math/graph.json": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
     "src/en/mental_models.md": "c371fa6f3a87f9092472d1345f9480b01942dc286d174d7dcf6098f2d03fa107",
-    "src/en/nature/01-systems-beauty.md": "51dc73763f706a726fbbe9b0be4db669c0fa7760cc89c8e492c99003158e3cec",
-    "src/en/nature/02-complexity.md": "86f51fa3e99a28ebb94f3d4fd566ab58835cd2990de87e4897722be5f412b43a",
-    "src/en/nature/03-ant-mill.md": "e5c4203d8b30f1dfb6c7632bf6686d266ef7592f2443124895a2562e448293ac",
-    "src/en/nature/04-network-science.md": "4e3c6196ef24c40dfccf1d6c44d9ca321c6757cbb63bbae6b6fe492e57baf2f2",
-    "src/en/nature/05-map-is-not-territory.md": "7790096d512756cf962a559031c3f111b6fcdaf94eba859d5da022e5dea15da6",
-    "src/en/nature/06-domino-effect-physics.md": "0b80ddb3843a5277fede78bc3f77e7bae5172221a89e93862a589e683c63b044",
-    "src/en/nature/07-epidemics-evolution-biology.md": "2de13ed8e5ef638dd72831748ea3bccb4b8bf3b03f257c43d29d484c75f5459e",
-    "src/en/nature/08-comprehensive-review.md": "c7eec673a3b2998e0646385a4be7f87cefb689b0e41ebbd77bb089ca331d5204",
+    "src/en/nature/01-systems-beauty.md": "028f3e52b46828890c5ae01d064c72341c44df961fc84a4e08573b4ae9ea7bad",
+    "src/en/nature/02-complexity.md": "d49da8200c3b65f95947eebaa6e8fbac76c9eb93a246f6c2df8656b35a3d8cf6",
+    "src/en/nature/03-ant-mill.md": "bbe0671c4af112328609267dab1ab549517c5094763deb7e5e6a98ae528e1686",
+    "src/en/nature/04-network-science.md": "4d375d6b8406fa867c9595102a495ec76aff1d1f5371a8d9bb6be5a7c975807c",
+    "src/en/nature/05-map-is-not-territory.md": "d9abb6b3b4f331a01bbdeffb821eef26a7ddb2752396994af2e769f9359d4bb5",
+    "src/en/nature/06-domino-effect-physics.md": "74165fb9976f9f228a77d6c6fc5faae1d471b5d1bbe7935da6eaa31835a7346b",
+    "src/en/nature/07-epidemics-evolution-biology.md": "3722026993d3b731833e3a10f5621c9540d1ffd0528176d6785e44e9fd71baa2",
+    "src/en/nature/08-comprehensive-review.md": "8fdff2cce134f6deb60083168dffabaeae7f0996474cf552ba5b06ffdf604eaf",
     "src/en/nature/frontier.md": "3bee31add23b5b14740ca3e19c21bdb351ab272b081ffd55fd802f7445bca9b2",
-    "src/en/nature/graph.json": "23c18d577fcc1c4a5449ca2a09cda00cbddb0c08894d5cfef1c4ecd2774e74db",
-    "src/en/philosophy/01-thinking-frameworks.md": "facb646e26b997b270bc7b8e10023e9ebf69f83c7a263674e73e674fb9c15fb8",
-    "src/en/philosophy/02-seek-truth-from-facts.md": "0d03f73665ab79740a8d9fdd472c179130a3d8a8f7a651a620711cbf212a4c6e",
-    "src/en/philosophy/03-cognitive-biases.md": "d06390c109303e79def6be18f991f11598225ed7aa25df0cb526c8b2d5a567f1",
-    "src/en/philosophy/04-mindware.md": "b19abec395a19b15e484af5bb03f289660038a3ab55f9919efd398d62ad175b5",
-    "src/en/philosophy/05-stoicism-control.md": "44e308819bfb8904856e8175fb1413b4ba1778ae3ad865c8aee44b7d1a4998dc",
-    "src/en/philosophy/06-multi-perspective-thinking.md": "ae614bf4b999346e83700cd3c12e5c7b0dc45e1574fe7da34dc1d7c657fd2fda",
-    "src/en/philosophy/07-scientific-method-evidence.md": "60ffc1475fc1cbaef8e317d4874b4c5b88edbb027e3eb64b45f747ca5af69642",
-    "src/en/philosophy/08-comprehensive-review.md": "3256f9cd6664b64db348dbef563f5670387d2f2406fea2cd0f7b2e538c8fd64a",
-    "src/en/philosophy/frontier.md": "8bb3413749fd9d550b7e9f56a9c5a58a559520cde50f49ce7f4ae2ef0a4082d4",
-    "src/en/philosophy/graph.json": "20110c3b397d3eee0af2301bff89fe0ae173a856618f72ff85690cf0865a42c5",
-    "src/en/society/01-money-from-where.md": "a9efda2e208224f86ee81a70eb5774d01f628bb1230db02776b3c23447dcda78",
-    "src/en/society/02-debt-and-promises.md": "bf5bf692333c460710083ca77abedfd4d43d8debd4392f81ef832d87bd9d73ec",
-    "src/en/society/03-financial-cycles.md": "d7c6594e709291f6a3a912470463f520f512920f4eb93cf51ae505f107dcc8e2",
-    "src/en/society/04-double-entry-bookkeeping.md": "e872f542d7d692b32f7a6b24da322d7cd72e0e7ec23c7d839060d085bb0b59c5",
-    "src/en/society/05-information-diffusion-history.md": "f0b028cbb83b32133590ed9d2cac028fbbbf0e6e4612889f0bdb51face3aa7ee",
-    "src/en/society/06-information-literacy.md": "2c05964062408681f2f505f58aab876026e437de9a2ac1e8ed959dc7f8eebacb",
-    "src/en/society/07-institutions-and-cooperation.md": "d54c27d3ec572a5f4b564e8ec69d4de27e516bc582648224d5b0ad97d8a96b9f",
-    "src/en/society/08-comprehensive-review.md": "a7336d80331dc97a8e0d679ed7da70225cac186a9e21fd0635a6f6b5d196d33a",
+    "src/en/nature/graph.json": "020ef98fe09ca367d81fe0a54857347c6f6491c7ee2fe9197006fbffb4a48030",
+    "src/en/philosophy/01-thinking-frameworks.md": "32d066a353de97db04bc6a89c5acdb82ddc8a5df0a042a93e02a7052372efc5b",
+    "src/en/philosophy/02-seek-truth-from-facts.md": "7780e1ebaba826ded661197488585d1448c34611f6acc59d3d01b8ae66e1a2e4",
+    "src/en/philosophy/03-cognitive-biases.md": "7c4ee7e4516b623631c5ce2bf6e23e7b261aeab56322db8e719d4c74d1bb752b",
+    "src/en/philosophy/04-mindware.md": "ec896355870f78dd2b994db1b3067ef2bd55a6bf3b755227d905b8166c38e022",
+    "src/en/philosophy/05-stoicism-control.md": "02eee582a019e90887e8421e3d84d4b3c0e260db8540dd540cabb5ebf674e90b",
+    "src/en/philosophy/06-multi-perspective-thinking.md": "29425697016687fc105d8244a435e13cae80db565ea5ce6dbd35c958a75b0281",
+    "src/en/philosophy/07-scientific-method-evidence.md": "17b812cb80c43cf2eb8c4d3a7d87448fd935ba89ca3acd775bbbe2d8cef26044",
+    "src/en/philosophy/08-comprehensive-review.md": "d887bc4dcd8507bcaed37455787ade774f930984a8021af222bc6c728553355e",
+    "src/en/philosophy/frontier.md": "e90c70fd3563db7ec9260c555030763a26a0eaa5f83c31e1301fdf6f10ccc6b4",
+    "src/en/philosophy/graph.json": "8876802d164d373915c84e3c6c28cda364d86c9024259db6ec58d3ed504191ac",
+    "src/en/society/01-money-from-where.md": "33d814a13342801b9fab6b59f17420594a2288f42e1ee1fddf676c1ac9a38f21",
+    "src/en/society/02-debt-and-promises.md": "2de1742c9d2d28f957a9c6eac34f4b1f883f21aa528a0ba4ea7c747f4c8de601",
+    "src/en/society/03-financial-cycles.md": "90df0db704c7b591739c5ac92f02778022da661430f80e39b2dc51268f6be5a6",
+    "src/en/society/04-double-entry-bookkeeping.md": "9e964869a5dabcdfdf06b78130ed2d1780fbadf8e283e15de8d68eadc20495b0",
+    "src/en/society/05-information-diffusion-history.md": "9ade61d2f346135f3f5f1a82e11aa9d17f893c0da8c5c76f1a8c772c5bf706ea",
+    "src/en/society/06-information-literacy.md": "a4c0ce6ac63140f98d113a63278b5365a4a3399fa63b735b73a39555001c4240",
+    "src/en/society/07-institutions-and-cooperation.md": "b8be212d69f7c2c05c4d90725e25b084e3e21059bc6b56889d8a78ef4f6f5695",
+    "src/en/society/08-comprehensive-review.md": "fa1f8c703ee0a2a9f33baa3187c7673799bd6fa73ecfdfbb6578ea712a2f38db",
     "src/en/society/frontier.md": "23ef882dd7c839b2fad817b194197d4c1b7347a66a1f46cdf22697fc71abc937",
-    "src/en/society/graph.json": "341d507057c8f51720dc1adc3e58127c4af60b3521fe09ba9bdf0fbf67796cdf",
+    "src/en/society/graph.json": "843ce8b91b9ea94a17e5b3e34375985575b39d249f6974cc46307c5b6522ee13",
     "src/en/values.md": "36dd666dbe6d1d3d44532e0068de5dd6892142b713d5e637b865588cc3d96f95",
-    "src/en/world_logic.md": "847f5883ddde5005c8cce2dc2e01590436a1953f174525d32ba45b947afdd453",
+    "src/en/world_logic.md": "de5cb3d57df466aa116bd83bc66943e1c5ab300525ec91a0e01409e8f45cae01",
     "src/images/area-under-curve.svg": "a075ecdc409f881ac1eb289447853e28acdb6ddf9516a78c5a3e084c3b5252e3",
     "src/images/circle-pi.svg": "5cdd1c00874ffa56b96d78a2270958ebbfe3dfcc9ea62017b8f8c8130d7c2a6e",
-    "src/images/derivative-slope.svg": "dcbbfa3d2e9f6d710bc47e894de550b75f4a14cd6f530ea16610f21d4f99c116",
+    "src/images/derivative-slope.svg": "1320b7aec011c96ef87c3c7e2ebf1903bb8c17d2e9b24cc73bca60890b4cc300",
     "src/images/exponential-growth.svg": "3a302a7fe0c281e96bc23f459ecbf4649334f3f68afebb9a683b84b30ff7f58e",
     "src/images/log-scale.svg": "51dc8c7e1de729a1ffe07d5b9e01abde35d5a1571aa812501a9554770f98550c",
     "src/images/probability-frequency.svg": "961f2ec122102fe47c009bd7de27de34829859b4d5bd79a2d1a6a4c74b447a46",
@@ -90,88 +90,88 @@
     "src/images/rotation-projection.svg": "5c15f3ac10c95d33af66212838aaa32980c7961bcd2d816092562b96baba0590",
     "src/images/similar-triangles.svg": "66c19cc511e42c63d4c5f5441ff9eaa416feab02d82a8a40325aa5184aa77070",
     "src/zh/about-hello.md": "b754651ef4cedf598421da8481fd5327204b5ebd96631a374dd66c1064a55314",
-    "src/zh/common-sense/01-balanced-life.md": "474515c4b1ac042f04867841e17a7823a3be97d6c106837a8e60ca247fd614b8",
-    "src/zh/common-sense/02-second-brain.md": "d415c66191fcc6fb8d1df53a513fab12f93e58de3c328fd1a67e46a040d1c26b",
-    "src/zh/common-sense/03-writing-to-think.md": "772b2e0739355cb558428448fb5ecfc36131955a5e65b89f44f13c886406ded1",
-    "src/zh/common-sense/04-collaboration.md": "be83abbd3646e89db773c656a1b239203b9789b4f2fd8144da22d09a858ef4ff",
-    "src/zh/common-sense/05-authenticity.md": "ae855a772606f1adbaf33d686193588984736f89b7868f62362269be1e25b8fe",
-    "src/zh/common-sense/06-tools-and-attention.md": "ce8b1c8a40eb0b2150ff72ca769698eb80acbe228cf8b450bbb21bbb0820bd74",
-    "src/zh/common-sense/07-life-systems.md": "634eb2711e8eb02f9652de247f50f8900f0b1e79c2b261589e2f9870417b4e43",
-    "src/zh/common-sense/08-comprehensive-review.md": "184fc5aa3608b2d2b2cbba294f75e645b087c0789261fcb67956adfe2ca3bb06",
+    "src/zh/common-sense/01-balanced-life.md": "31896fca140bfbe7dfc6f500e1758e704822e3e9b4cc28ececf69f2feee2aa6c",
+    "src/zh/common-sense/02-second-brain.md": "67832cd5623bb693947918f3138fdd239da82e9c1bfc31345adc76f2f25fdfc4",
+    "src/zh/common-sense/03-writing-to-think.md": "dc0bcc03016127fcaf60fcc70e9df7f0acad34d5e570ed5b778f5ad38bf1b01d",
+    "src/zh/common-sense/04-collaboration.md": "ebec3041fb0ee7a58c067ceb106e0685da7a76db682a59f4a4e972d46b4d6ed8",
+    "src/zh/common-sense/05-authenticity.md": "db57f16135b8d0a5af399aba8c81c458ffde27bbface064ab33500d9bbb4ba14",
+    "src/zh/common-sense/06-tools-and-attention.md": "738642aea07b6c9f769a32ea330264d7f3ae88bbc6e2b0eacbb63c705840408a",
+    "src/zh/common-sense/07-life-systems.md": "719918631991815a7ae6b1b8872f26b716cea710ea5b9abd574e729fba725e33",
+    "src/zh/common-sense/08-comprehensive-review.md": "80e96061d3e2b53666883678ee9ddc683c38e942d16159626df0f4560697d232",
     "src/zh/common-sense/frontier.md": "3d7b6914a8227582810a40ab7dbdf58b8420cd6da15dde9c1bfc97e9134f3099",
-    "src/zh/common-sense/graph.json": "d4756ded13b0cfcfeb186db93ab29c151de890de0dee6064eff4bb22098986fd",
+    "src/zh/common-sense/graph.json": "fc7c4d88c6931c890a2659915000b09efa50df9c83ab036003b8b81ce8581651",
     "src/zh/faq.md": "31bfa7fdd6662b3b9f51f3b67ad49981b916dd42c400c49031b2fcf98cb480dc",
     "src/zh/glossary.md": "cd2be1bca6a0667e37ef61278601119d992f1c0607fbde588013e65ac701fd91",
-    "src/zh/independent_capability.md": "c0c8341112eb6b8c55fd66dbf81c379e6e89aa3fc5a856b927c37cb1def7c91c",
+    "src/zh/independent_capability.md": "ff1284e0c10067942b6953562d0ba6fb2d18bd80301aa8e57eecc9f69751fb03",
     "src/zh/introduction.md": "8c207ba1273aa9050beb9aa96cb534ddc6ae2566180684c723bce4c08d78b41c",
-    "src/zh/learning_path.md": "5454d791aaa5e5ba9ca017a589be65ceea0c7e4b019e532d1766d38688ba4800",
-    "src/zh/life/01-abz-planning.md": "f42c488bbf1b9a31b9d73f6d31fa8f90ae5c0644f1c2ceafd6aaff68c54540c5",
-    "src/zh/life/02-iceberg-model.md": "bc47d4110e9c808acbbfc951e9715235044dce65829f1037ef672f32f5a73671",
-    "src/zh/life/03-cognitive-breakthrough.md": "f3f3d49066609218abb9c52a4170ed584081c998c393466f67cf2f9a91d160b0",
-    "src/zh/life/04-after-action-review.md": "dda885a8bbb16006d7cf3dc834c5e55a72cd1969c62a326b7a93aada835535b6",
-    "src/zh/life/05-leadership.md": "0a29a2bf750ddd1433dbeb405885be12cb3a013e835d1ce1d9e3d0d8818b7e9b",
-    "src/zh/life/06-knowledge-types-and-gaps.md": "cbb69ab17b20e38e43fe332f5e677a333410d44eeaf2bc701e6427696c9d4da4",
-    "src/zh/life/07-happiness-relationships-meaning.md": "f905ad292ed479c14cfb9185421edcec3bdc55a996296e91a2b799476bdc65f4",
-    "src/zh/life/08-comprehensive-review.md": "00282bc35a90e11d930c2c9b97ee40ba5a3c21c5f9486941a3735c2f7eb10fb0",
+    "src/zh/learning_path.md": "3fe069eacc3d62268039e354c824691ae641c0d5009982c38e7f435fbe641472",
+    "src/zh/life/01-abz-planning.md": "f87807a934ca39c820f3cea22ff902feef527ae11a94462d98c6a127bf766897",
+    "src/zh/life/02-iceberg-model.md": "cba0dee554492a07426ff9743e7382b13302e24721a117132844b1848c4c9b67",
+    "src/zh/life/03-cognitive-breakthrough.md": "f91efff71b0fdf71c33eb0f10e116aa8e87da14b3b54488de9d7d3beda8f3f6d",
+    "src/zh/life/04-after-action-review.md": "726a4d1adb5f92fbb2bf26a3bf8b87db3e9359a68fb4669f2ef7072210822257",
+    "src/zh/life/05-leadership.md": "9375ce62b33d9998e343b45fe39e4e98868eee8043a41a0de67b0ee8be13cf8a",
+    "src/zh/life/06-knowledge-types-and-gaps.md": "75e51cfa00d351d131debe220e1500f3bbf857e46e5be092892b1c1592fcae71",
+    "src/zh/life/07-happiness-relationships-meaning.md": "4b48e81696cf90f14550b6027c4e23002ac4043452e9d2e3fe46c1e8819a4a57",
+    "src/zh/life/08-comprehensive-review.md": "eec26c85376b8feef9597434eb0143c52bd50f5f3d235c7182cfee07cc04f31f",
     "src/zh/life/frontier.md": "6617419ef5e4358240373e07b938344553d323870b01e233e81253af809e439b",
-    "src/zh/life/graph.json": "60d6f1642db63ba98a95ef3d23ca8df4f7c3bd1a5af3a4160f9d75d04dc44212",
-    "src/zh/math/01-probability-intuition.md": "657696c3d1dafb490df5a28e49d22e47e5b35e6099d6734ee9951c981e237a3d",
-    "src/zh/math/02-statistics-judgment.md": "17443ca9b82be5b0e81dafc39e871214886f3d963a1dce6b63b58c8d846906eb",
-    "src/zh/math/03-exponential-growth.md": "6ee943a04df66fa7a4c35e8c6577b52e3836faf82f107b62855fa531524216b5",
-    "src/zh/math/04-logarithms.md": "8b2f84f4b143c61ab9774a7de547a69a7b5c0e6ab1ea3111bb185d157b099051",
-    "src/zh/math/05-similar-triangles.md": "46d7bf365605e01922f2d23095feac7d7827fe1f6893fa8f2d958fd3a316cd6c",
-    "src/zh/math/06-pythagorean-theorem.md": "24e4e2ff895ed08fc41fb20f44604096f1636f53c42010738144f22a148c86b0",
-    "src/zh/math/07-circles.md": "37fd1c7b93089a13f63101f9ebe17adcf8e353ae2d04c4b8e5067623747f2f7a",
-    "src/zh/math/08-rotation-projection.md": "f53b7b3b35c1c80298fc008b286ad0241d476d4ebcd70143a74ba657fe63d662",
-    "src/zh/math/09-logic-argumentation.md": "f9e1ebed4faf8a286a17bf9942902123eeff62e87e9203d05ab1963d5cd3600e",
-    "src/zh/math/10-quadratic-families.md": "9c0330902bd1c2c204adf1487ca9c6df8e09112086816280f047da34df8e949e",
-    "src/zh/math/11-functions-modeling.md": "f914152c90c48e2d85553ec7f9e6a99e837909b6d53f3b0227b4e288f9e97fb3",
-    "src/zh/math/12-calculus-rates.md": "bcdf9fd8f44b835d07188da6d9aa2a59687a51785a9d0f90db9aa2ee1d1ca8e9",
-    "src/zh/math/13-calculus-accumulation.md": "7c1910a6a4e57252d792ad2d045397bea5a5834f1969c19cd9d18ca99163e0a8",
-    "src/zh/math/14-comprehensive-self-check.md": "8f0bb774afa2faee1a23c87cb1a37f0f78d8652f18aa85dcc2a4c4ad8092d023",
+    "src/zh/life/graph.json": "6c510fc72b488b6fde5b67a9a1234a555492fc05910dfb6c7cfcb4561cd4cb0a",
+    "src/zh/math/01-probability-intuition.md": "364be9fd363e463883e71d7f9e0ca5473aed47b9259ada44c282947f86b3d066",
+    "src/zh/math/02-statistics-judgment.md": "a6541fdd8239f1ff642b21dcf92d64d4c6b98a8eb11b8285e86aeacf10fc3013",
+    "src/zh/math/03-exponential-growth.md": "906053163590c59f985068392b20913a6359a429d3be25d0a6dd0dee2dc1dcba",
+    "src/zh/math/04-logarithms.md": "144f248cd4767d22aa3cd3fb1886df95d620b483a4f1b35c52decb9c44241666",
+    "src/zh/math/05-similar-triangles.md": "1b471d506c68d42a568467a584eb540112d856cbb8f2758869c9419f2d8012ca",
+    "src/zh/math/06-pythagorean-theorem.md": "40cbb4747a7ac2a5841731b1b3b19c8da308a6d45050da7c7c677e1876f96a69",
+    "src/zh/math/07-circles.md": "963c5e8be946e6d9795d29b639b0bce633205ac7f1b29bb4a8e97021a0d0c98b",
+    "src/zh/math/08-rotation-projection.md": "a336e94f90f93fa10af481bf29628fb6abb9d65dee3c154b5721804d4ff0f0be",
+    "src/zh/math/09-logic-argumentation.md": "8ff327c3cbf5abeacfde15020a0a331ca070bb9403da943ef091e0ca108b6564",
+    "src/zh/math/10-quadratic-families.md": "a7fa25567df9bce411d9d590d2ba51416fef9c71125066057d9c6ed2a7486cc9",
+    "src/zh/math/11-functions-modeling.md": "aab346e17cc19bb7dda7342f6eb64d36c92fc357b8ba1a36daaaa1cdc57bf0a0",
+    "src/zh/math/12-calculus-rates.md": "cfed2a3b070f87f7ecab0c7c85373bef4eda9a064cff742cf68ebf7fbcc12dc2",
+    "src/zh/math/13-calculus-accumulation.md": "f2c97addc72826a36e812563c741d31e51dd7cf34ddc801612a8cd3d0cf1c9cc",
+    "src/zh/math/14-comprehensive-self-check.md": "863dcc5f86c64c06dc5e1478924f0e800fe62e2cc7fdfb5daae7d3f81de8285c",
     "src/zh/math/frontier.md": "7ecee7e1975198459b02540cf048f55e584743cd842406407cdb77a17b8bff93",
-    "src/zh/math/graph.json": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+    "src/zh/math/graph.json": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
     "src/zh/mental_models.md": "e95ad09d349f14777bdbc84e9ff5faf64d18abb230b200af01806056aa1432b6",
-    "src/zh/nature/01-systems-beauty.md": "202cd7f7e9ebbcf350413d3c7a4b5a1fb15198840dd4055080db46ecace13075",
-    "src/zh/nature/02-complexity.md": "fc3b8bbffd7a8a60a40bb31eccf20217a9d882492797994d9fcc5e2a548f09f4",
-    "src/zh/nature/03-ant-mill.md": "7fb39ccc52663455afbf29fcd1a1f4ff2e1d3cc8179cdc922e9d1c752f24841c",
-    "src/zh/nature/04-network-science.md": "b654c02aa085d7cba2f41b39eb73228bf38625b8efbb70a138fe55adc7e1cd37",
-    "src/zh/nature/05-map-is-not-territory.md": "5530b936841eb51ea86e5e148de31c6f4dcf96c214e2b84991a11b4aec61c031",
-    "src/zh/nature/06-domino-effect-physics.md": "3a6594cb5edb5762c59f2b16b3836de463ae1b43cc6b201073c85ea81bd3727a",
-    "src/zh/nature/07-epidemics-evolution-biology.md": "52358d587b91e4cc5a0752164b8e042cdc84ac46aef69a53aaf8bfe66f97a4bd",
-    "src/zh/nature/08-comprehensive-review.md": "8df46b1a16cc1439835995ffbe67fc1738d385e5d83c9e56cb849a6d186dd2b9",
+    "src/zh/nature/01-systems-beauty.md": "02a70be2fb678c063e052cebd1d637658d3c0f7a9d20b6ccf096f55b8178fe8a",
+    "src/zh/nature/02-complexity.md": "16e018cdd1bef6dd1b5d716919a3623e076757977fa9a7e1b409aa36c64d82d2",
+    "src/zh/nature/03-ant-mill.md": "dc3b9def1e864c38a65a4bd9c5c6c6b07b1ebdb9b3989d7d1eaa1703b3ff8b1d",
+    "src/zh/nature/04-network-science.md": "1fa7cd8d2b4aca72847e56f2ee2a5f5eb08220a1e25429e16b490c8dc967575d",
+    "src/zh/nature/05-map-is-not-territory.md": "cb804ceb994661965abfc7132e8dd0b54ec6cd3178f8f93b1db8c27630fea6ad",
+    "src/zh/nature/06-domino-effect-physics.md": "9c3a7d225a8873c04c72565aaa05571d8f249212ea83d760c2f75835180b7eee",
+    "src/zh/nature/07-epidemics-evolution-biology.md": "260a4cc36d52f43dee56d9721832a847ccd7adfc4fe92b1de955a2fd119f8eee",
+    "src/zh/nature/08-comprehensive-review.md": "e19c518bbfae1b6a8e5983c6f2526154fe769d0fa9ca25717bf75c567ebe3dd7",
     "src/zh/nature/frontier.md": "6ba005c593de512579d81d0ae4f74a6bd0e7a8d35a4095d44f7ad78f4518e62a",
-    "src/zh/nature/graph.json": "2645e8496ecc7c9a3adb20480990ef93d5504387c129fe1d5968994f4641bbcc",
-    "src/zh/philosophy/01-thinking-frameworks.md": "b895b7054d2d90ccfc4ee701c3fe261575c21876644d4f38121bf82bdf45bd6b",
-    "src/zh/philosophy/02-seek-truth-from-facts.md": "662d790222fa8d03308de2ad95364391039f709381cdfd2f87289e171d198d05",
-    "src/zh/philosophy/03-cognitive-biases.md": "e5207eb5d7f0e70bf27567bda80d8e5dcbd61a139819f3eb435eb0a18eabc6a9",
-    "src/zh/philosophy/04-mindware.md": "d2a0e5b12acd521657a31edaa223dc993497b39d73c4198598a577f93020900d",
-    "src/zh/philosophy/05-stoicism-control.md": "492a482e0174a7c7fe6cca226adc2060ed8516d9154fe4fcf5eb30b9c2dfd5e0",
-    "src/zh/philosophy/06-multi-perspective-thinking.md": "aaff20591e336a39371d24c0288d586f4617967802767b61f2d82acacb48c684",
-    "src/zh/philosophy/07-scientific-method-evidence.md": "865311bdaaa921880c9e071cdc1104fe2868f5e26ca3db6006b581d4a532d1a2",
-    "src/zh/philosophy/08-comprehensive-review.md": "c58b1040f4b1c5caa0eeb22ae2345d112279251dc97df9aaafc94653fea6313d",
-    "src/zh/philosophy/frontier.md": "1efa6704ab3da97f3437006beef078da46fe45cfe874ff47af7b4340c22ea02d",
-    "src/zh/philosophy/graph.json": "d142e9594514c78edaefb38842965704ef862d1a63907148e92be7037d389105",
-    "src/zh/society/01-money-from-where.md": "5894005123a463d3839c267cd2c03e1be3154a364f2c72accb429dc620fc846b",
-    "src/zh/society/02-debt-and-promises.md": "2301a6b62d349acd5625f5794c277b3db2a151ea8ec9a1ebd37be35358ba1391",
-    "src/zh/society/03-financial-cycles.md": "e936fdd2e3a113447b2aa1427f7f9fa0adf29052c242026f3f3fb30da9d82721",
-    "src/zh/society/04-double-entry-bookkeeping.md": "b5e1c1d2b25659f21ece35f02952dbaa4e4facd8b9151fb17d3cbadb6c79aa87",
-    "src/zh/society/05-information-diffusion-history.md": "a7f04e365997b059b480432124e486840c1bff96adf6832c4412ca2ee76d5b25",
-    "src/zh/society/06-information-literacy.md": "e2ef1a40908b0fbcc4527f0b7a0c86868274260de5f4a6a985a583bfa90245bc",
-    "src/zh/society/07-institutions-and-cooperation.md": "337cef6ef1b6fdb2a79842a55865c681d061d464284120fd42643a5f8c4f2c7f",
-    "src/zh/society/08-comprehensive-review.md": "b3ca8f5614f083719425bdf665a792e70298f04150b364be7176aee27b7043bb",
+    "src/zh/nature/graph.json": "119c79b015b77ba1c1d025a8ea654264fa2f4c4cb20d79d7a285b5e8d4b545b8",
+    "src/zh/philosophy/01-thinking-frameworks.md": "ef1a8db76c4e264277b672d878466a7babd5c67b0e856badf0ffd4722a24d017",
+    "src/zh/philosophy/02-seek-truth-from-facts.md": "3135d806d624ce1dc28c0a1eb610fa33be0d767d3b65121a444a9993cab4b06a",
+    "src/zh/philosophy/03-cognitive-biases.md": "5b7c01a2e37da3ac3b5dc72527249b89c6ab559450710b4bc70b4d2fd0d5febc",
+    "src/zh/philosophy/04-mindware.md": "fa69d91f4476dfd7344eb577047584f0e78d0a01dbb547b4fdcd0aa1130eb361",
+    "src/zh/philosophy/05-stoicism-control.md": "bba541849ef4fb67e87e80d5ef729048fe1dc188f1018caa020d292af3ad2f9f",
+    "src/zh/philosophy/06-multi-perspective-thinking.md": "5b95a5d1e80feeacad2fecbc582cd843f4b3451163222ecc3d4e1cceb02e6f2a",
+    "src/zh/philosophy/07-scientific-method-evidence.md": "39eb3daef0f69b5be033acaa6f398377da03701fc457b216f16be55b6604edc7",
+    "src/zh/philosophy/08-comprehensive-review.md": "c5fb8840dde10d9348a380ff84a870e750b6157eca4c0ef4f018679345e60f35",
+    "src/zh/philosophy/frontier.md": "f74e38f57aafc819e0c19322a353b45ad4a95bc047093702f14111ea288b35b7",
+    "src/zh/philosophy/graph.json": "631bcb27e379c02aa92e101c4dcb449fdce6a2e697d042f0a676052ad9ba6db3",
+    "src/zh/society/01-money-from-where.md": "bc2fb3c555d3b8d9294e0264393488c5a77c22f9a4674b8e69655bad6b743c26",
+    "src/zh/society/02-debt-and-promises.md": "f39f66e0913e3ac959fc30ee72d8cf738f877b16abace278ea21f5c309e2fb36",
+    "src/zh/society/03-financial-cycles.md": "f06ad30fe601adb15c081a8791e5c8f233696d83a6a8b10dd77a7db39e9b736a",
+    "src/zh/society/04-double-entry-bookkeeping.md": "e09c2559227deb4038496227a4cd48f31b5e4e6ef470c8158e246824ca4ced35",
+    "src/zh/society/05-information-diffusion-history.md": "de5418a8294269c62db2972fb5a322605f01efe9a4fcfc8c22fe841551a89eb6",
+    "src/zh/society/06-information-literacy.md": "a9f0aed9aa66e0a437ae7d3daa6e68593ff07368c40b2bab1e07f9d3c6e75f4d",
+    "src/zh/society/07-institutions-and-cooperation.md": "dbf922fe4c88deef6549e56d3ab039fca66ed6b766f323344dc2ddc70217b8d4",
+    "src/zh/society/08-comprehensive-review.md": "94583aeb05f8954b36e4290f9c3f8eb68effe65ace7c9491fb304080ab77b8d2",
     "src/zh/society/frontier.md": "6e19ae0436ce596fc5f8916dcaeb34e0dbf4e88ac1feed2427f5519f9374b3a8",
-    "src/zh/society/graph.json": "d7ea9e34c73089a305934bb632a92d3dd962890743d2f165f08074f4c3a6c63f",
+    "src/zh/society/graph.json": "014d23ed6b0136e49b4255829e15c1f14d03a8e710d02e5eefea97134068eec4",
     "src/zh/values.md": "3fc0f48c9527746c893206de3e6e70f0d104afc663fd2b4572d2552720ef454a",
-    "src/zh/world_logic.md": "1230a6de2e97b7bf3394f2833b0c1377ceb4f1a6cd156f1415f10aa40c99ca6e"
+    "src/zh/world_logic.md": "0ea9a0b1bb2a4a275a9dbc7ebb001485043a73beeca716b2127ac115c1686c6b"
   },
   "chapters": {
     "math/01-probability-intuition.md": {
       "kind": "content",
       "zh": {
         "title": "概率：从直觉到数数",
-        "sha256": "657696c3d1dafb490df5a28e49d22e47e5b35e6099d6734ee9951c981e237a3d",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "364be9fd363e463883e71d7f9e0ca5473aed47b9259ada44c282947f86b3d066",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
           "explain-gamblers-fallacy": "能用自己的话解释独立事件为什么不补偿，并给出一个反例"
         },
@@ -185,8 +185,8 @@
       },
       "en": {
         "title": "Probability: From Intuition to Counting",
-        "sha256": "791b717cf836c058dbdf46cead8f4ccdb85a411bb6f8b8dddebe428adc5b581b",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "b23aae5368c2ff5bdf51c75f44d97c82924a199c9b680b07986a504b2dde6db8",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
           "explain-gamblers-fallacy": "Can explain in their own words why independent events do not compensate, and give a counterexample"
         },
@@ -203,8 +203,8 @@
       "kind": "content",
       "zh": {
         "title": "统计：从平均数到判断力",
-        "sha256": "17443ca9b82be5b0e81dafc39e871214886f3d963a1dce6b63b58c8d846906eb",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "a6541fdd8239f1ff642b21dcf92d64d4c6b98a8eb11b8285e86aeacf10fc3013",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
           "interpret-spread": "能举例说明同一平均数为何可能对应完全不同的风险",
           "spot-base-rate-error": "能在生活判断中指出被忽略的基础比率，并说明修正方向"
@@ -220,8 +220,8 @@
       },
       "en": {
         "title": "Statistics: From Averages to Judgment",
-        "sha256": "5f1511cdb0515f733534d8909d1420f30ed025cd0a34e835cd14d95d842c7112",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "a657ff83c66d2276e13cfa6416338c7f416433b7e13d0db74a0b4bec622718c3",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
           "interpret-spread": "Can give an example showing why the same average can correspond to completely different risks",
           "spot-base-rate-error": "Can point out an ignored base rate in a daily judgment and say how to correct it"
@@ -240,8 +240,8 @@
       "kind": "content",
       "zh": {
         "title": "指数增长：为什么直觉会低估变化",
-        "sha256": "6ee943a04df66fa7a4c35e8c6577b52e3836faf82f107b62855fa531524216b5",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "906053163590c59f985068392b20913a6359a429d3be25d0a6dd0dee2dc1dcba",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
           "compare-linear-exponential": "能用具体数值说明指数增长何时超过线性增长"
         },
@@ -255,8 +255,8 @@
       },
       "en": {
         "title": "Exponential Growth: Why Intuition Underestimates Change",
-        "sha256": "9f20452b5c9ea39f354707eba96d1e1ccc3dad346593bca32f5f6ba0ec0c0563",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "ec9dff1bbed83e2befb683780031346e051a7b6285cc129af75008648c698d30",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
           "compare-linear-exponential": "Can use concrete numbers to show when exponential growth overtakes linear growth"
         },
@@ -273,8 +273,8 @@
       "kind": "content",
       "zh": {
         "title": "对数：把乘法世界压成加法",
-        "sha256": "8b2f84f4b143c61ab9774a7de547a69a7b5c0e6ab1ea3111bb185d157b099051",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "144f248cd4767d22aa3cd3fb1886df95d620b483a4f1b35c52decb9c44241666",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
           "invert-exponential-with-log": "能从增长倍数反推出需要的时间或次数"
         },
@@ -289,8 +289,8 @@
       },
       "en": {
         "title": "Logarithms: Turning Multiplication into Addition",
-        "sha256": "30eded5b6d9d3295ef2de22dd73ee9dde647e18aa5b3e27e6b6ac7a00b8dc565",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "e72857b4eb3417137dc526b9270bc713a6b484f6e28a8b76a37c04e9622b9a51",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
           "invert-exponential-with-log": "Can work out the time or number of steps from a growth multiple"
         },
@@ -308,8 +308,8 @@
       "kind": "content",
       "zh": {
         "title": "相似：从影子测出塔高",
-        "sha256": "46d7bf365605e01922f2d23095feac7d7827fe1f6893fa8f2d958fd3a316cd6c",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "1b471d506c68d42a568467a584eb540112d856cbb8f2758869c9419f2d8012ca",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
           "measure-with-similar-triangles": "能把同一时刻的影子、杆高和塔高写成比例式，并说明对应关系"
         },
@@ -324,8 +324,8 @@
       },
       "en": {
         "title": "Similarity: Measuring a Tower from Its Shadow",
-        "sha256": "7019fc2c19980e4b59cacae90fbde9183cb34c02949d6d18e20d9ef88c3be371",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "d857135e4f9f2f35d91ed4280acf074b0ab67678a739d122ed542b93d00eaf61",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
           "measure-with-similar-triangles": "Can write the shadow, pole height, and tower height at the same moment as a proportion, and explain the correspondence"
         },
@@ -343,8 +343,8 @@
       "kind": "content",
       "zh": {
         "title": "勾股定理：从走对角线说起",
-        "sha256": "24e4e2ff895ed08fc41fb20f44604096f1636f53c42010738144f22a148c86b0",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "40cbb4747a7ac2a5841731b1b3b19c8da308a6d45050da7c7c677e1876f96a69",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
           "use-pythagorean-theorem": "能把现实中的对角线或梯子问题转成直角三角形，并判断何时该用逆定理"
         },
@@ -359,8 +359,8 @@
       },
       "en": {
         "title": "The Pythagorean Theorem: Starting from the Diagonal",
-        "sha256": "f582c36f6e32259d3793c3f9a0cececedf19f16418f1ac815e6bc3c7594e42fb",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "171122f892953e8ce90cd958bcc4ce69cf8de9f16608a42025c177c845dbbcae",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
           "use-pythagorean-theorem": "Can turn a real diagonal or ladder problem into a right triangle, and judge when to use the converse"
         },
@@ -378,8 +378,8 @@
       "kind": "content",
       "zh": {
         "title": "圆：为什么车轮是圆的",
-        "sha256": "37fd1c7b93089a13f63101f9ebe17adcf8e353ae2d04c4b8e5067623747f2f7a",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "963c5e8be946e6d9795d29b639b0bce633205ac7f1b29bb4a8e97021a0d0c98b",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
           "explain-circle-relationships": "能说明半径、弦心距、半弦的关系，并区分弧长与弦长"
         },
@@ -395,8 +395,8 @@
       },
       "en": {
         "title": "Circles: Why Wheels Are Round",
-        "sha256": "e8c742ecc8bf59f866b5d44930cc79574cd515936a53808d45f012b8f6bcaf82",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "89783e5cbbdfbdd9b2422adbd313643edc61a8812a1e711ec8c98ee51728c1ff",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
           "explain-circle-relationships": "Can describe the relation among radius, center-to-chord distance, and half-chord, and tell arc length from chord length"
         },
@@ -415,8 +415,8 @@
       "kind": "content",
       "zh": {
         "title": "旋转与投影：转着看世界",
-        "sha256": "f53b7b3b35c1c80298fc008b286ad0241d476d4ebcd70143a74ba657fe63d662",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "a336e94f90f93fa10af481bf29628fb6abb9d65dee3c154b5721804d4ff0f0be",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
           "identify-rotations-and-views": "能说出旋转中心、方向与角度；能按长对正、高平齐、宽相等读写三视图"
         },
@@ -431,8 +431,8 @@
       },
       "en": {
         "title": "Rotation and Projection: Seeing the World by Turning It",
-        "sha256": "5f6ac8b111a87efd7230f07d924d6eb023ebc9b612803f0f22efed7a7ffaf8a7",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "4a2940b84f2d5ff741aaf5f2db4894365c3dcd04ff499e150476c6cb9b5b39bc",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
           "identify-rotations-and-views": "Can name the center, direction, and angle of a rotation; can read and write orthographic views using length alignment, height matching, and width agreement"
         },
@@ -450,8 +450,8 @@
       "kind": "content",
       "zh": {
         "title": "逻辑与论证：让结论经得起反问",
-        "sha256": "f9e1ebed4faf8a286a17bf9942902123eeff62e87e9203d05ab1963d5cd3600e",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "8ff327c3cbf5abeacfde15020a0a331ca070bb9403da943ef091e0ca108b6564",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
           "evaluate-argument": "能区分前提与结论，并说明推理是否有效",
           "build-counterexample": "能针对一个全称命题构造有效反例"
@@ -463,13 +463,15 @@
         "sources": [
           "Copi, Cohen & McMahon, Introduction to Logic (2016)",
           "Polya, How to Solve It (1945)",
-          "AlphaProof (Nature, Nov 2025)"
+          "AlphaProof (2025), Olympiad-level formal mathematical reasoning with reinforcement learning. https://www.nature.com/articles/s41586-025-09833-y",
+          "H. Helfgott, The ternary Goldbach problem. https://publications.mfo.de/bitstream/handle/mfo/429/Snapshot-2014-003-Helfgott.pdf",
+          "Stanford Encyclopedia of Philosophy, Kurt Gödel. https://plato.stanford.edu/entries/goedel/"
         ]
       },
       "en": {
         "title": "Logic and Argument: Making Conclusions Hold Up to Questions",
-        "sha256": "a7ad6a6c1ca268ee4742dd2507ce51e30f7d75678c355a703e2f7506ddf35e48",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "911a0374552a71b50df8ee476a74aecae7d88fab99d53caa34666e479c60079c",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
           "evaluate-argument": "Can tell premises from conclusions and say whether the reasoning is valid",
           "build-counterexample": "Can construct a valid counterexample to a universal claim"
@@ -481,7 +483,9 @@
         "sources": [
           "Copi, Cohen & McMahon, Introduction to Logic (2016)",
           "Polya, How to Solve It (1945)",
-          "AlphaProof (Nature, Nov 2025)"
+          "AlphaProof (2025), Olympiad-level formal mathematical reasoning with reinforcement learning. https://www.nature.com/articles/s41586-025-09833-y",
+          "H. Helfgott, The ternary Goldbach problem. https://publications.mfo.de/bitstream/handle/mfo/429/Snapshot-2014-003-Helfgott.pdf",
+          "Stanford Encyclopedia of Philosophy, Kurt Gödel. https://plato.stanford.edu/entries/goedel/"
         ]
       }
     },
@@ -489,8 +493,8 @@
       "kind": "content",
       "zh": {
         "title": "二次：平方关系的三个面孔",
-        "sha256": "9c0330902bd1c2c204adf1487ca9c6df8e09112086816280f047da34df8e949e",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "a7fa25567df9bce411d9d590d2ba51416fef9c71125066057d9c6ed2a7486cc9",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
           "solve-and-model-quadratics": "能用判别式判断根的情况，并说明抛物线顶点与方程根的联系"
         },
@@ -505,8 +509,8 @@
       },
       "en": {
         "title": "Quadratics: Three Faces of Squared Relationships",
-        "sha256": "9b06738b4b357dc8f1c238f7f8c7ef8da7dd1eab2c3bdc104b9fdd309eb0d927",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "432b894e07b2714f93c859f30643e55eb80ac2f7a9aa4b1572eed5709ce830d6",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
           "solve-and-model-quadratics": "Can use the discriminant to judge the nature of the roots, and explain the connection between the vertex of the parabola and the roots of the equation"
         },
@@ -524,8 +528,8 @@
       "kind": "content",
       "zh": {
         "title": "函数与建模：把现实装进关系里",
-        "sha256": "f914152c90c48e2d85553ec7f9e6a99e837909b6d53f3b0227b4e288f9e97fb3",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "aab346e17cc19bb7dda7342f6eb64d36c92fc357b8ba1a36daaaa1cdc57bf0a0",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
           "state-domain-assumptions": "能指出一个函数模型适用的输入范围与关键假设"
         },
@@ -535,13 +539,14 @@
         ],
         "sources": [
           "Strogatz, Infinite Powers (2019)",
-          "Box & Draper, Empirical Model-Building and Response Surfaces (1987)"
+          "Box & Draper, Empirical Model-Building and Response Surfaces (1987)",
+          "MacTutor, The function concept, https://mathshistory.st-andrews.ac.uk/HistTopics/Functions/"
         ]
       },
       "en": {
         "title": "Functions and Modeling: Putting Reality into Relationships",
-        "sha256": "dadbd3102e3186bc96b85736cada558085adb9ab31c98bcf1614ac4ce11ccfa1",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "44c69d95010f806d95e981a1f6b57cec6e3485e93735744d4b5a8750ba840b07",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
           "state-domain-assumptions": "Can point out the input range and key assumptions where a function model applies"
         },
@@ -551,7 +556,8 @@
         ],
         "sources": [
           "Strogatz, Infinite Powers (2019)",
-          "Box & Draper, Empirical Model-Building and Response Surfaces (1987)"
+          "Box & Draper, Empirical Model-Building and Response Surfaces (1987)",
+          "MacTutor, The function concept, https://mathshistory.st-andrews.ac.uk/HistTopics/Functions/"
         ]
       }
     },
@@ -559,10 +565,10 @@
       "kind": "content",
       "zh": {
         "title": "微积分（上）：变化率是什么",
-        "sha256": "bcdf9fd8f44b835d07188da6d9aa2a59687a51785a9d0f90db9aa2ee1d1ca8e9",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "cfed2a3b070f87f7ecab0c7c85373bef4eda9a064cff742cf68ebf7fbcc12dc2",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
-          "explain-derivative": "能结合图像说明导数如何描述某一点的瞬时变化"
+          "explain-derivative": "分别检查读出切线斜率与单位、计算区间平均变化率、从两次读数推出平方函数的瞬时变化率并说明步长为何非零"
         },
         "models": [
           "marginal-thinking"
@@ -574,10 +580,10 @@
       },
       "en": {
         "title": "Calculus (Part 1): What Is a Rate of Change?",
-        "sha256": "176423b55e565d554ea8f158a3489de0b7f1a97d705e051fc0888f3f66f9ce7a",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "c2bd282597d3c499484f3af1e0476172a052c3c9c5d1acd00be9273c82a725aa",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
-          "explain-derivative": "Can use a graph to explain how the derivative describes instantaneous change at a point"
+          "explain-derivative": "Check separately for reading a tangent slope with units, computing an average rate and deriving the instantaneous rate for a square function from two readings with a nonzero step"
         },
         "models": [
           "marginal-thinking"
@@ -592,10 +598,10 @@
       "kind": "content",
       "zh": {
         "title": "微积分（下）：累积与面积",
-        "sha256": "7c1910a6a4e57252d792ad2d045397bea5a5834f1969c19cd9d18ca99163e0a8",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "f2c97addc72826a36e812563c741d31e51dd7cf34ddc801612a8cd3d0cf1c9cc",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
-          "connect-rate-and-area": "能说明为什么面积可以表示累积，并联系导数与积分"
+          "connect-rate-and-area": "分别检查读出有向面积、从窄条和解释净变化、用初值算终值并说明只知道变化率还缺什么"
         },
         "models": [
           "compounding",
@@ -603,15 +609,16 @@
         ],
         "sources": [
           "Strogatz, Infinite Powers (2019)",
-          "Apostol, Calculus, Vol. 1 (1991)"
+          "Apostol, Calculus, Vol. 1 (1991)",
+          "Theory of proportions and methods of exhaustion. https://archimede.dimai.unifi.it/archimede/archimede_NEW_inglese/mostra_calcolo/guida/node2.html"
         ]
       },
       "en": {
         "title": "Calculus (Part 2): Accumulation and Area",
-        "sha256": "50e41efcd0b266b40063debb1d0b9387bd2b5173b0a7c4d9594549432787bdaf",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "f20c77bf83858ebbb0342633bca0db54da9e392e974db2ab5f2f6c542c7b9b2c",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
-          "connect-rate-and-area": "Can explain why area can stand for accumulation, and connect the derivative to the integral"
+          "connect-rate-and-area": "Check separately for interpreting signed area, deriving net change from strip sums and finding the final value from the initial value while explaining what the rate alone omits"
         },
         "models": [
           "compounding",
@@ -619,7 +626,8 @@
         ],
         "sources": [
           "Strogatz, Infinite Powers (2019)",
-          "Apostol, Calculus, Vol. 1 (1991)"
+          "Apostol, Calculus, Vol. 1 (1991)",
+          "Theory of proportions and methods of exhaustion. https://archimede.dimai.unifi.it/archimede/archimede_NEW_inglese/mostra_calcolo/guida/node2.html"
         ]
       }
     },
@@ -627,8 +635,8 @@
       "kind": "review",
       "zh": {
         "title": "数学路径综合自测：把世界重新看一遍",
-        "sha256": "8f0bb774afa2faee1a23c87cb1a37f0f78d8652f18aa85dcc2a4c4ad8092d023",
-        "graph_sha256": "78813ac7f3dc2ee44d8c74e5f7429337e8980427812444fa9847fc725e261349",
+        "sha256": "863dcc5f86c64c06dc5e1478924f0e800fe62e2cc7fdfb5daae7d3f81de8285c",
+        "graph_sha256": "c6d1087b592e5848969fc72acee85f2ce0e0ded782eda0e132d31f080b51d971",
         "criteria": {
           "math-path-mastery": "能不用套公式，重新解释概率、增长、逻辑、函数与微积分的核心直觉"
         },
@@ -646,8 +654,8 @@
       },
       "en": {
         "title": "Math Path Comprehensive Self-Check: Seeing the World Anew",
-        "sha256": "e91da68dffae76ff3653cd065d52a6a18ea30b5e9bb9b91696571e284eafd31f",
-        "graph_sha256": "870f96f54739b3822e6010438533bf058adb1ff33d261e2a157ae1ec8225d0f6",
+        "sha256": "3489dc00c994a423369a185cfa7424bef5ab62633dbbf8e258786a48773fa3bc",
+        "graph_sha256": "19641cb6e26e01ea9dfd143cdac6b98c258be3e2b3d9b667307283d793985345",
         "criteria": {
           "math-path-mastery": "Can re-explain the core intuitions of probability, growth, logic, functions, and calculus without reaching for formulas"
         },
@@ -668,10 +676,10 @@
       "kind": "content",
       "zh": {
         "title": "思维框架：先搭架子再找答案",
-        "sha256": "b895b7054d2d90ccfc4ee701c3fe261575c21876644d4f38121bf82bdf45bd6b",
-        "graph_sha256": "d142e9594514c78edaefb38842965704ef862d1a63907148e92be7037d389105",
+        "sha256": "ef1a8db76c4e264277b672d878466a7babd5c67b0e856badf0ffd4722a24d017",
+        "graph_sha256": "631bcb27e379c02aa92e101c4dcb449fdce6a2e697d042f0a676052ad9ba6db3",
         "criteria": {
-          "decompose-problem": "能把一个复杂问题拆成可独立解决的小问题，并说明拆解逻辑"
+          "decompose-problem": "把复杂任务拆成步骤，指出可并行的步骤和必须等待的依赖，并说明条件变化怎样影响工期"
         },
         "models": [
           "first-principles",
@@ -684,10 +692,10 @@
       },
       "en": {
         "title": "Thinking Frameworks: Build the Frame First",
-        "sha256": "facb646e26b997b270bc7b8e10023e9ebf69f83c7a263674e73e674fb9c15fb8",
-        "graph_sha256": "20110c3b397d3eee0af2301bff89fe0ae173a856618f72ff85690cf0865a42c5",
+        "sha256": "32d066a353de97db04bc6a89c5acdb82ddc8a5df0a042a93e02a7052372efc5b",
+        "graph_sha256": "8876802d164d373915c84e3c6c28cda364d86c9024259db6ec58d3ed504191ac",
         "criteria": {
-          "decompose-problem": "Can break a complex problem into independently solvable sub-problems and explain the decomposition logic"
+          "decompose-problem": "Break a task into steps, identify parallel and dependent work and explain how a changed constraint affects completion time"
         },
         "models": [
           "first-principles",
@@ -703,8 +711,8 @@
       "kind": "content",
       "zh": {
         "title": "实事求是：从事实出发",
-        "sha256": "662d790222fa8d03308de2ad95364391039f709381cdfd2f87289e171d198d05",
-        "graph_sha256": "d142e9594514c78edaefb38842965704ef862d1a63907148e92be7037d389105",
+        "sha256": "3135d806d624ce1dc28c0a1eb610fa33be0d767d3b65121a444a9993cab4b06a",
+        "graph_sha256": "631bcb27e379c02aa92e101c4dcb449fdce6a2e697d042f0a676052ad9ba6db3",
         "criteria": {
           "identify-testable-claims": "能判断一个陈述是事实还是观点，并说明检验方法"
         },
@@ -715,13 +723,14 @@
         "sources": [
           "Daston, L. & Galison, P. (2007). Objectivity. Zone Books.",
           "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+          "Carlson, S. (1985). A double-blind test of astrology. Nature 318, 419–425. https://doi.org/10.1038/318419a0",
           "Lean Language Reference. External Kernels. https://lean-lang.org/doc/reference/latest/External-Kernels/"
         ]
       },
       "en": {
         "title": "Seek Truth from Facts: Start from Evidence",
-        "sha256": "0d03f73665ab79740a8d9fdd472c179130a3d8a8f7a651a620711cbf212a4c6e",
-        "graph_sha256": "20110c3b397d3eee0af2301bff89fe0ae173a856618f72ff85690cf0865a42c5",
+        "sha256": "7780e1ebaba826ded661197488585d1448c34611f6acc59d3d01b8ae66e1a2e4",
+        "graph_sha256": "8876802d164d373915c84e3c6c28cda364d86c9024259db6ec58d3ed504191ac",
         "criteria": {
           "identify-testable-claims": "Can judge whether a statement is fact or opinion and describe how to test it"
         },
@@ -732,6 +741,7 @@
         "sources": [
           "Daston, L. & Galison, P. (2007). Objectivity. Zone Books.",
           "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+          "Carlson, S. (1985). A double-blind test of astrology. Nature 318, 419–425. https://doi.org/10.1038/318419a0",
           "Lean Language Reference. External Kernels. https://lean-lang.org/doc/reference/latest/External-Kernels/"
         ]
       }
@@ -739,9 +749,9 @@
     "philosophy/03-cognitive-biases.md": {
       "kind": "content",
       "zh": {
-        "title": "认知偏见：大脑的省力捷径",
-        "sha256": "e5207eb5d7f0e70bf27567bda80d8e5dcbd61a139819f3eb435eb0a18eabc6a9",
-        "graph_sha256": "d142e9594514c78edaefb38842965704ef862d1a63907148e92be7037d389105",
+        "title": "认知偏见：判断的捷径何时会出错",
+        "sha256": "5b7c01a2e37da3ac3b5dc72527249b89c6ab559450710b4bc70b4d2fd0d5febc",
+        "graph_sha256": "631bcb27e379c02aa92e101c4dcb449fdce6a2e697d042f0a676052ad9ba6db3",
         "criteria": {
           "identify-anchoring-availability": "能在生活判断中指出锚定效应或可得性启发，并说明对抗方法"
         },
@@ -755,9 +765,9 @@
         ]
       },
       "en": {
-        "title": "Cognitive Biases: The Brain's Energy-Saving Shortcuts",
-        "sha256": "d06390c109303e79def6be18f991f11598225ed7aa25df0cb526c8b2d5a567f1",
-        "graph_sha256": "20110c3b397d3eee0af2301bff89fe0ae173a856618f72ff85690cf0865a42c5",
+        "title": "Cognitive Biases: When Shortcuts Fail",
+        "sha256": "7c4ee7e4516b623631c5ce2bf6e23e7b261aeab56322db8e719d4c74d1bb752b",
+        "graph_sha256": "8876802d164d373915c84e3c6c28cda364d86c9024259db6ec58d3ed504191ac",
         "criteria": {
           "identify-anchoring-availability": "Can point out anchoring or availability heuristic in everyday judgments and describe countermeasures"
         },
@@ -775,10 +785,10 @@
       "kind": "content",
       "zh": {
         "title": "心件：装在脑子里的工具",
-        "sha256": "d2a0e5b12acd521657a31edaa223dc993497b39d73c4198598a577f93020900d",
-        "graph_sha256": "d142e9594514c78edaefb38842965704ef862d1a63907148e92be7037d389105",
+        "sha256": "fa69d91f4476dfd7344eb577047584f0e78d0a01dbb547b4fdcd0aa1130eb361",
+        "graph_sha256": "631bcb27e379c02aa92e101c4dcb449fdce6a2e697d042f0a676052ad9ba6db3",
         "criteria": {
-          "distinguish-declarative-procedural": "能举例说明陈述性知识与程序性知识的区别，并设计刻意练习方案"
+          "distinguish-declarative-procedural": "比较复述规则和独立操作的表现，据此选一项具体技能练习并说明如何复测"
         },
         "models": [
           "first-principles",
@@ -786,15 +796,16 @@
         ],
         "sources": [
           "Nisbett, R. E. (2009). Intelligence and How to Get It: Can We Educate Ourselves? W. W. Norton & Company.",
-          "Ericsson, K. A. & Pool, R. (2016). Peak: Secrets from the New Science of Expertise. Houghton Mifflin Harcourt."
+          "Ericsson, K. A. & Pool, R. (2016). Peak: Secrets from the New Science of Expertise. Houghton Mifflin Harcourt.",
+          "Macnamara, Hambrick & Oswald (2014). Deliberate practice and performance. https://pubmed.ncbi.nlm.nih.gov/24986855/"
         ]
       },
       "en": {
         "title": "Mindware: Tools Installed in Your Brain",
-        "sha256": "b19abec395a19b15e484af5bb03f289660038a3ab55f9919efd398d62ad175b5",
-        "graph_sha256": "20110c3b397d3eee0af2301bff89fe0ae173a856618f72ff85690cf0865a42c5",
+        "sha256": "ec896355870f78dd2b994db1b3067ef2bd55a6bf3b755227d905b8166c38e022",
+        "graph_sha256": "8876802d164d373915c84e3c6c28cda364d86c9024259db6ec58d3ed504191ac",
         "criteria": {
-          "distinguish-declarative-procedural": "Can give examples showing the difference between declarative and procedural knowledge and design a deliberate practice plan"
+          "distinguish-declarative-procedural": "Compare recall of a rule with independent execution and choose a specific skill drill and retest"
         },
         "models": [
           "first-principles",
@@ -802,7 +813,8 @@
         ],
         "sources": [
           "Nisbett, R. E. (2009). Intelligence and How to Get It: Can We Educate Ourselves? W. W. Norton & Company.",
-          "Ericsson, K. A. & Pool, R. (2016). Peak: Secrets from the New Science of Expertise. Houghton Mifflin Harcourt."
+          "Ericsson, K. A. & Pool, R. (2016). Peak: Secrets from the New Science of Expertise. Houghton Mifflin Harcourt.",
+          "Macnamara, Hambrick & Oswald (2014). Deliberate practice and performance. https://pubmed.ncbi.nlm.nih.gov/24986855/"
         ]
       }
     },
@@ -810,10 +822,10 @@
       "kind": "content",
       "zh": {
         "title": "斯多葛：分清可控与不可控",
-        "sha256": "492a482e0174a7c7fe6cca226adc2060ed8516d9154fe4fcf5eb30b9c2dfd5e0",
-        "graph_sha256": "d142e9594514c78edaefb38842965704ef862d1a63907148e92be7037d389105",
+        "sha256": "bba541849ef4fb67e87e80d5ef729048fe1dc188f1018caa020d292af3ad2f9f",
+        "graph_sha256": "631bcb27e379c02aa92e101c4dcb449fdce6a2e697d042f0a676052ad9ba6db3",
         "criteria": {
-          "apply-control-dichotomy": "能在一个生活场景中分清可控与不可控，并说明精力分配策略"
+          "apply-control-dichotomy": "区分能选择的行动、只能影响的结果和当前约束，举例说明何时调整行动"
         },
         "models": [
           "inversion",
@@ -826,10 +838,10 @@
       },
       "en": {
         "title": "Stoicism: Sorting the Controllable from the Uncontrollable",
-        "sha256": "44e308819bfb8904856e8175fb1413b4ba1778ae3ad865c8aee44b7d1a4998dc",
-        "graph_sha256": "20110c3b397d3eee0af2301bff89fe0ae173a856618f72ff85690cf0865a42c5",
+        "sha256": "02eee582a019e90887e8421e3d84d4b3c0e260db8540dd540cabb5ebf674e90b",
+        "graph_sha256": "8876802d164d373915c84e3c6c28cda364d86c9024259db6ec58d3ed504191ac",
         "criteria": {
-          "apply-control-dichotomy": "Can sort controllable from uncontrollable in a life scenario and describe an energy allocation strategy"
+          "apply-control-dichotomy": "Distinguish chosen actions, outcomes one can influence and current constraints, and explain when to adapt"
         },
         "models": [
           "inversion",
@@ -845,33 +857,33 @@
       "kind": "content",
       "zh": {
         "title": "多面共存思维：同时拿住几种视角",
-        "sha256": "aaff20591e336a39371d24c0288d586f4617967802767b61f2d82acacb48c684",
-        "graph_sha256": "d142e9594514c78edaefb38842965704ef862d1a63907148e92be7037d389105",
+        "sha256": "5b95a5d1e80feeacad2fecbc582cd843f4b3451163222ecc3d4e1cceb02e6f2a",
+        "graph_sha256": "631bcb27e379c02aa92e101c4dcb449fdce6a2e697d042f0a676052ad9ba6db3",
         "criteria": {
-          "steelman-opposing-view": "能把对方的论点强化到最强版本再回应，并说明价值冲突的平衡方法"
+          "steelman-opposing-view": "复述最强理由，区分证据失去支持力和结论遭到反驳，指出仍需权衡的价值。"
         },
         "models": [
           "inversion",
           "map-is-not-territory"
         ],
         "sources": [
-          "Fitzgerald, F. S. (attrib.). The Test of a First-Rate Intelligence (c. 1936).",
+          "Stanford Encyclopedia of Philosophy, Defeasible Reasoning. https://plato.stanford.edu/entries/reasoning-defeasible/",
           "Rawls, J. (1971). A Theory of Justice. Harvard University Press."
         ]
       },
       "en": {
         "title": "Multi-Perspective Thinking: Holding Several Views at Once",
-        "sha256": "ae614bf4b999346e83700cd3c12e5c7b0dc45e1574fe7da34dc1d7c657fd2fda",
-        "graph_sha256": "20110c3b397d3eee0af2301bff89fe0ae173a856618f72ff85690cf0865a42c5",
+        "sha256": "29425697016687fc105d8244a435e13cae80db565ea5ce6dbd35c958a75b0281",
+        "graph_sha256": "8876802d164d373915c84e3c6c28cda364d86c9024259db6ec58d3ed504191ac",
         "criteria": {
-          "steelman-opposing-view": "Can strengthen the other side's argument to its strongest version before responding and describe how to balance value conflicts"
+          "steelman-opposing-view": "Restate the strongest reason, distinguish loss of support from contrary evidence and identify the remaining value choice."
         },
         "models": [
           "inversion",
           "map-is-not-territory"
         ],
         "sources": [
-          "Fitzgerald, F. S. (attrib.). The Test of a First-Rate Intelligence (c. 1936).",
+          "Stanford Encyclopedia of Philosophy, Defeasible Reasoning. https://plato.stanford.edu/entries/reasoning-defeasible/",
           "Rawls, J. (1971). A Theory of Justice. Harvard University Press."
         ]
       }
@@ -880,8 +892,8 @@
       "kind": "content",
       "zh": {
         "title": "科学方法、逻辑与证据",
-        "sha256": "865311bdaaa921880c9e071cdc1104fe2868f5e26ca3db6006b581d4a532d1a2",
-        "graph_sha256": "d142e9594514c78edaefb38842965704ef862d1a63907148e92be7037d389105",
+        "sha256": "39eb3daef0f69b5be033acaa6f398377da03701fc457b216f16be55b6604edc7",
+        "graph_sha256": "631bcb27e379c02aa92e101c4dcb449fdce6a2e697d042f0a676052ad9ba6db3",
         "criteria": {
           "evaluate-research-claim": "能从样本、对照组、相关性vs因果性、可重复性四个维度评估一个研究发现"
         },
@@ -893,16 +905,16 @@
           "Stanford Encyclopedia of Philosophy, Confirmation. https://plato.stanford.edu/entries/confirmation/",
           "Popper, The Logic of Scientific Discovery (English edition, 1959)",
           "Ioannidis, J. P. A. (2005). Why Most Published Research Findings Are False. PLoS Medicine, 2(8), e124.",
-          "Klowden & Tao (2026). arXiv 2603.26524.",
-          "Bastounis et al. (2026). arXiv 2610.08144.",
+          "Internet Encyclopedia of Philosophy. Argument. https://iep.utm.edu/argument/",
+          "Stanford Encyclopedia of Philosophy. Karl Popper. https://plato.stanford.edu/entries/popper/",
           "Kuhn, T. S. (1962). The Structure of Scientific Revolutions. University of Chicago Press.",
           "Lakatos, I. (1970). Falsification and the Methodology of Scientific Research Programmes. In I. Lakatos & A. Musgrave (Eds.), Criticism and the Growth of Knowledge. Cambridge University Press."
         ]
       },
       "en": {
         "title": "Scientific Method, Logic, and Evidence",
-        "sha256": "60ffc1475fc1cbaef8e317d4874b4c5b88edbb027e3eb64b45f747ca5af69642",
-        "graph_sha256": "20110c3b397d3eee0af2301bff89fe0ae173a856618f72ff85690cf0865a42c5",
+        "sha256": "17b812cb80c43cf2eb8c4d3a7d87448fd935ba89ca3acd775bbbe2d8cef26044",
+        "graph_sha256": "8876802d164d373915c84e3c6c28cda364d86c9024259db6ec58d3ed504191ac",
         "criteria": {
           "evaluate-research-claim": "Can evaluate a research finding along four dimensions: sample, control group, correlation vs causation, and reproducibility"
         },
@@ -914,8 +926,8 @@
           "Stanford Encyclopedia of Philosophy, Confirmation. https://plato.stanford.edu/entries/confirmation/",
           "Popper, The Logic of Scientific Discovery (English edition, 1959)",
           "Ioannidis, J. P. A. (2005). Why Most Published Research Findings Are False. PLoS Medicine, 2(8), e124.",
-          "Klowden & Tao (2026). arXiv 2603.26524.",
-          "Bastounis et al. (2026). arXiv 2610.08144.",
+          "Internet Encyclopedia of Philosophy. Argument. https://iep.utm.edu/argument/",
+          "Stanford Encyclopedia of Philosophy. Karl Popper. https://plato.stanford.edu/entries/popper/",
           "Kuhn, T. S. (1962). The Structure of Scientific Revolutions. University of Chicago Press.",
           "Lakatos, I. (1970). Falsification and the Methodology of Scientific Research Programmes. In I. Lakatos & A. Musgrave (Eds.), Criticism and the Growth of Knowledge. Cambridge University Press."
         ]
@@ -925,8 +937,8 @@
       "kind": "review",
       "zh": {
         "title": "哲学综合复习：基础、伦理与认识论",
-        "sha256": "c58b1040f4b1c5caa0eeb22ae2345d112279251dc97df9aaafc94653fea6313d",
-        "graph_sha256": "d142e9594514c78edaefb38842965704ef862d1a63907148e92be7037d389105",
+        "sha256": "c5fb8840dde10d9348a380ff84a870e750b6157eca4c0ef4f018679345e60f35",
+        "graph_sha256": "631bcb27e379c02aa92e101c4dcb449fdce6a2e697d042f0a676052ad9ba6db3",
         "criteria": {
           "philosophy-path-mastery": "能不用笔记，重述八章核心动作，并举例说明怎么用一个生活问题串联八个动作"
         },
@@ -942,8 +954,8 @@
       },
       "en": {
         "title": "Philosophy Comprehensive Review: Basics, Ethics, and Epistemology",
-        "sha256": "3256f9cd6664b64db348dbef563f5670387d2f2406fea2cd0f7b2e538c8fd64a",
-        "graph_sha256": "20110c3b397d3eee0af2301bff89fe0ae173a856618f72ff85690cf0865a42c5",
+        "sha256": "d887bc4dcd8507bcaed37455787ade774f930984a8021af222bc6c728553355e",
+        "graph_sha256": "8876802d164d373915c84e3c6c28cda364d86c9024259db6ec58d3ed504191ac",
         "criteria": {
           "philosophy-path-mastery": "Can restate the core moves of all eight chapters without notes and give an example of applying all eight moves to one life problem"
         },
@@ -962,8 +974,8 @@
       "kind": "content",
       "zh": {
         "title": "系统之美：看见反馈回路",
-        "sha256": "202cd7f7e9ebbcf350413d3c7a4b5a1fb15198840dd4055080db46ecace13075",
-        "graph_sha256": "2645e8496ecc7c9a3adb20480990ef93d5504387c129fe1d5968994f4641bbcc",
+        "sha256": "02a70be2fb678c063e052cebd1d637658d3c0f7a9d20b6ccf096f55b8178fe8a",
+        "graph_sha256": "119c79b015b77ba1c1d025a8ea654264fa2f4c4cb20d79d7a285b5e8d4b545b8",
         "criteria": {
           "identify-feedback-loop": "能在日常场景中识别正反馈和负反馈回路，并说明延迟如何导致振荡"
         },
@@ -978,8 +990,8 @@
       },
       "en": {
         "title": "The Beauty of Systems: Seeing Feedback Loops",
-        "sha256": "51dc73763f706a726fbbe9b0be4db669c0fa7760cc89c8e492c99003158e3cec",
-        "graph_sha256": "23c18d577fcc1c4a5449ca2a09cda00cbddb0c08894d5cfef1c4ecd2774e74db",
+        "sha256": "028f3e52b46828890c5ae01d064c72341c44df961fc84a4e08573b4ae9ea7bad",
+        "graph_sha256": "020ef98fe09ca367d81fe0a54857347c6f6491c7ee2fe9197006fbffb4a48030",
         "criteria": {
           "identify-feedback-loop": "Identify positive and negative feedback loops in everyday scenes and explain how delays cause oscillation"
         },
@@ -997,8 +1009,8 @@
       "kind": "content",
       "zh": {
         "title": "复杂性：从局部规则到整体涌现",
-        "sha256": "fc3b8bbffd7a8a60a40bb31eccf20217a9d882492797994d9fcc5e2a548f09f4",
-        "graph_sha256": "2645e8496ecc7c9a3adb20480990ef93d5504387c129fe1d5968994f4641bbcc",
+        "sha256": "16e018cdd1bef6dd1b5d716919a3623e076757977fa9a7e1b409aa36c64d82d2",
+        "graph_sha256": "119c79b015b77ba1c1d025a8ea654264fa2f4c4cb20d79d7a285b5e8d4b545b8",
         "criteria": {
           "explain-emergence": "能用自己的话解释涌现，并给出非鸟群的例子"
         },
@@ -1009,15 +1021,15 @@
         "sources": [
           "Holland, John H., Complexity: A Very Short Introduction (2014)",
           "Strogatz, Steven, Sync: The Emerging Science of Spontaneous Order (2003)",
-          "Potts, W. K. (1984). The chorus-line hypothesis of manoeuvre in avian flocks. Nature 309, 344–345.",
           "Reynolds, C. W. (1987). Flocks, herds, and schools: A distributed behavioral model. Computer Graphics 21(4), 25–34.",
-          "Bialek, W. et al. (2012). Social interactions dominate the dynamics of avian flocks. PNAS 109(33), 13308–13312."
+          "Ballerini et al. (2008). Interaction ruling animal collective behavior depends on topological rather than metric distance. https://pubmed.ncbi.nlm.nih.gov/18227508/",
+          "Reciprocal relationships in collective flights of homing pigeons (2012). https://pubmed.ncbi.nlm.nih.gov/22463292/"
         ]
       },
       "en": {
         "title": "Complexity: From Local Rules to Emergence",
-        "sha256": "86f51fa3e99a28ebb94f3d4fd566ab58835cd2990de87e4897722be5f412b43a",
-        "graph_sha256": "23c18d577fcc1c4a5449ca2a09cda00cbddb0c08894d5cfef1c4ecd2774e74db",
+        "sha256": "d49da8200c3b65f95947eebaa6e8fbac76c9eb93a246f6c2df8656b35a3d8cf6",
+        "graph_sha256": "020ef98fe09ca367d81fe0a54857347c6f6491c7ee2fe9197006fbffb4a48030",
         "criteria": {
           "explain-emergence": "Explain emergence in your own words and give an example beyond a flock of birds"
         },
@@ -1028,9 +1040,9 @@
         "sources": [
           "Holland, John H., Complexity: A Very Short Introduction (2014)",
           "Strogatz, Steven, Sync: The Emerging Science of Spontaneous Order (2003)",
-          "Potts, W. K. (1984). The chorus-line hypothesis of manoeuvre in avian flocks. Nature 309, 344–345.",
           "Reynolds, C. W. (1987). Flocks, herds, and schools: A distributed behavioral model. Computer Graphics 21(4), 25–34.",
-          "Bialek, W. et al. (2012). Social interactions dominate the dynamics of avian flocks. PNAS 109(33), 13308–13312."
+          "Ballerini et al. (2008). Interaction ruling animal collective behavior depends on topological rather than metric distance. https://pubmed.ncbi.nlm.nih.gov/18227508/",
+          "Reciprocal relationships in collective flights of homing pigeons (2012). https://pubmed.ncbi.nlm.nih.gov/22463292/"
         ]
       }
     },
@@ -1038,10 +1050,10 @@
       "kind": "content",
       "zh": {
         "title": "蚂蚁旋涡：群体行为的陷阱",
-        "sha256": "7fb39ccc52663455afbf29fcd1a1f4ff2e1d3cc8179cdc922e9d1c752f24841c",
-        "graph_sha256": "2645e8496ecc7c9a3adb20480990ef93d5504387c129fe1d5968994f4641bbcc",
+        "sha256": "dc3b9def1e864c38a65a4bd9c5c6c6b07b1ebdb9b3989d7d1eaa1703b3ff8b1d",
+        "graph_sha256": "119c79b015b77ba1c1d025a8ea654264fa2f4c4cb20d79d7a285b5e8d4b545b8",
         "criteria": {
-          "identify-collective-trap": "能识别生活中的正反馈陷阱，并说明群体智慧与群体盲从的区别"
+          "identify-collective-trap": "用局部循迹规则解释环行，比较擦除信号和通道受限时的预测，再区分独立判断与跟随"
         },
         "models": [
           "inversion",
@@ -1049,15 +1061,16 @@
         ],
         "sources": [
           "Couzin, Iain D. et al., 'Uninformed individuals promote democratic consensus in animal groups', Science (2011)",
-          "Schneirla, T.C., 'Army Ant Life and Organization', Natural History (1936)"
+          "Schneirla, T.C., 'Army Ant Life and Organization', Natural History (1936)",
+          "Schneirla, T. C. (1944). A unique case of circular milling in ants, considered in relation to trail following and the general problem of orientation. https://eurekamag.com/research/029/824/029824092.php"
         ]
       },
       "en": {
         "title": "Ant Mills: Traps of Collective Behavior",
-        "sha256": "e5c4203d8b30f1dfb6c7632bf6686d266ef7592f2443124895a2562e448293ac",
-        "graph_sha256": "23c18d577fcc1c4a5449ca2a09cda00cbddb0c08894d5cfef1c4ecd2774e74db",
+        "sha256": "bbe0671c4af112328609267dab1ab549517c5094763deb7e5e6a98ae528e1686",
+        "graph_sha256": "020ef98fe09ca367d81fe0a54857347c6f6491c7ee2fe9197006fbffb4a48030",
         "criteria": {
-          "identify-collective-trap": "Identify positive-feedback traps in daily life and distinguish collective wisdom from collective blind following"
+          "identify-collective-trap": "Explain a loop using local trail following, compare predictions with erased signals and restricted paths, and distinguish independent judgment from following"
         },
         "models": [
           "inversion",
@@ -1065,7 +1078,8 @@
         ],
         "sources": [
           "Couzin, Iain D. et al., 'Uninformed individuals promote democratic consensus in animal groups', Science (2011)",
-          "Schneirla, T.C., 'Army Ant Life and Organization', Natural History (1936)"
+          "Schneirla, T.C., 'Army Ant Life and Organization', Natural History (1936)",
+          "Schneirla, T. C. (1944). A unique case of circular milling in ants, considered in relation to trail following and the general problem of orientation. https://eurekamag.com/research/029/824/029824092.php"
         ]
       }
     },
@@ -1073,8 +1087,8 @@
       "kind": "content",
       "zh": {
         "title": "网络科学：连接怎样影响传播",
-        "sha256": "b654c02aa085d7cba2f41b39eb73228bf38625b8efbb70a138fe55adc7e1cd37",
-        "graph_sha256": "2645e8496ecc7c9a3adb20480990ef93d5504387c129fe1d5968994f4641bbcc",
+        "sha256": "1fa7cd8d2b4aca72847e56f2ee2a5f5eb08220a1e25429e16b490c8dc967575d",
+        "graph_sha256": "119c79b015b77ba1c1d025a8ea654264fa2f4c4cb20d79d7a285b5e8d4b545b8",
         "criteria": {
           "analyze-spread-pattern": "能分析网络结构如何决定传播的速度和范围"
         },
@@ -1091,8 +1105,8 @@
       },
       "en": {
         "title": "Network Science: Connections Shape Spread",
-        "sha256": "4e3c6196ef24c40dfccf1d6c44d9ca321c6757cbb63bbae6b6fe492e57baf2f2",
-        "graph_sha256": "23c18d577fcc1c4a5449ca2a09cda00cbddb0c08894d5cfef1c4ecd2774e74db",
+        "sha256": "4d375d6b8406fa867c9595102a495ec76aff1d1f5371a8d9bb6be5a7c975807c",
+        "graph_sha256": "020ef98fe09ca367d81fe0a54857347c6f6491c7ee2fe9197006fbffb4a48030",
         "criteria": {
           "analyze-spread-pattern": "Analyze how network structure shapes the speed and range of spread"
         },
@@ -1112,10 +1126,10 @@
       "kind": "content",
       "zh": {
         "title": "地图不是疆域：模型与真实",
-        "sha256": "5530b936841eb51ea86e5e148de31c6f4dcf96c214e2b84991a11b4aec61c031",
-        "graph_sha256": "2645e8496ecc7c9a3adb20480990ef93d5504387c129fe1d5968994f4641bbcc",
+        "sha256": "cb804ceb994661965abfc7132e8dd0b54ec6cd3178f8f93b1db8c27630fea6ad",
+        "graph_sha256": "119c79b015b77ba1c1d025a8ea654264fa2f4c4cb20d79d7a285b5e8d4b545b8",
         "criteria": {
-          "evaluate-model-limits": "能指出一个模型的适用边界，并说明它在什么条件下失效"
+          "evaluate-model-limits": "说明同一模型能回答和不能回答的问题，用实测误差与用途要求判断是否够用"
         },
         "models": [
           "map-is-not-territory",
@@ -1123,15 +1137,16 @@
         ],
         "sources": [
           "Korzybski, Alfred, Science and Sanity (1933)",
-          "Epstein, Joshua M., 'Think Again: Modeling, Simulation, and the Limits of Prediction' (2008)"
+          "Epstein, Joshua M., 'Think Again: Modeling, Simulation, and the Limits of Prediction' (2008)",
+          "US National Weather Service. Probability of Precipitation. https://forecast.weather.gov/glossary.php?word=probability+of+precipitation"
         ]
       },
       "en": {
         "title": "The Map Is Not the Territory: Models and Reality",
-        "sha256": "7790096d512756cf962a559031c3f111b6fcdaf94eba859d5da022e5dea15da6",
-        "graph_sha256": "23c18d577fcc1c4a5449ca2a09cda00cbddb0c08894d5cfef1c4ecd2774e74db",
+        "sha256": "d9abb6b3b4f331a01bbdeffb821eef26a7ddb2752396994af2e769f9359d4bb5",
+        "graph_sha256": "020ef98fe09ca367d81fe0a54857347c6f6491c7ee2fe9197006fbffb4a48030",
         "criteria": {
-          "evaluate-model-limits": "Point out the boundary of a model and explain when it fails"
+          "evaluate-model-limits": "Name a question a model can and cannot answer and compare observed error with the tolerance for its use"
         },
         "models": [
           "map-is-not-territory",
@@ -1139,7 +1154,8 @@
         ],
         "sources": [
           "Korzybski, Alfred, Science and Sanity (1933)",
-          "Epstein, Joshua M., 'Think Again: Modeling, Simulation, and the Limits of Prediction' (2008)"
+          "Epstein, Joshua M., 'Think Again: Modeling, Simulation, and the Limits of Prediction' (2008)",
+          "US National Weather Service. Probability of Precipitation. https://forecast.weather.gov/glossary.php?word=probability+of+precipitation"
         ]
       }
     },
@@ -1147,8 +1163,8 @@
       "kind": "content",
       "zh": {
         "title": "多米诺效应与物理基础：能量、力与临界",
-        "sha256": "3a6594cb5edb5762c59f2b16b3836de463ae1b43cc6b201073c85ea81bd3727a",
-        "graph_sha256": "2645e8496ecc7c9a3adb20480990ef93d5504387c129fe1d5968994f4641bbcc",
+        "sha256": "9c3a7d225a8873c04c72565aaa05571d8f249212ea83d760c2f75835180b7eee",
+        "graph_sha256": "119c79b015b77ba1c1d025a8ea654264fa2f4c4cb20d79d7a285b5e8d4b545b8",
         "criteria": {
           "explain-domino-physics": "用势能和重力的力矩解释单块转动，并说明怎样另测整排传播速度"
         },
@@ -1165,8 +1181,8 @@
       },
       "en": {
         "title": "Domino Effects and Physics Basics: Energy, Force, and Tipping Points",
-        "sha256": "0b80ddb3843a5277fede78bc3f77e7bae5172221a89e93862a589e683c63b044",
-        "graph_sha256": "23c18d577fcc1c4a5449ca2a09cda00cbddb0c08894d5cfef1c4ecd2774e74db",
+        "sha256": "74165fb9976f9f228a77d6c6fc5faae1d471b5d1bbe7935da6eaa31835a7346b",
+        "graph_sha256": "020ef98fe09ca367d81fe0a54857347c6f6491c7ee2fe9197006fbffb4a48030",
         "criteria": {
           "explain-domino-physics": "Explain rotation using potential energy and gravitational torque and measure wave speed separately"
         },
@@ -1186,10 +1202,10 @@
       "kind": "content",
       "zh": {
         "title": "流行病、演化与生物基础：传播、选择与适应",
-        "sha256": "52358d587b91e4cc5a0752164b8e042cdc84ac46aef69a53aaf8bfe66f97a4bd",
-        "graph_sha256": "2645e8496ecc7c9a3adb20480990ef93d5504387c129fe1d5968994f4641bbcc",
+        "sha256": "260a4cc36d52f43dee56d9721832a847ccd7adfc4fe92b1de955a2fd119f8eee",
+        "graph_sha256": "119c79b015b77ba1c1d025a8ea654264fa2f4c4cb20d79d7a285b5e8d4b545b8",
         "criteria": {
-          "explain-r0-and-selection": "解释 R0 和免疫阈值，说明有效再生数为 1 时仍有传播，并用自然选择解释耐药性"
+          "explain-r0-and-selection": "区分代数和天数，说明 R0、免疫临界值与有效再生数为 1 时的新增量，并用自然选择解释耐药性比例为何可能变化"
         },
         "models": [
           "probabilistic-thinking",
@@ -1203,10 +1219,10 @@
       },
       "en": {
         "title": "Epidemics, Evolution, and Biology Basics: Spread, Selection, and Adaptation",
-        "sha256": "2de13ed8e5ef638dd72831748ea3bccb4b8bf3b03f257c43d29d484c75f5459e",
-        "graph_sha256": "23c18d577fcc1c4a5449ca2a09cda00cbddb0c08894d5cfef1c4ecd2774e74db",
+        "sha256": "3722026993d3b731833e3a10f5621c9540d1ffd0528176d6785e44e9fd71baa2",
+        "graph_sha256": "020ef98fe09ca367d81fe0a54857347c6f6491c7ee2fe9197006fbffb4a48030",
         "criteria": {
-          "explain-r0-and-selection": "Explain R0, the immunity threshold, continued transmission at an effective reproduction number of one, and resistance by natural selection"
+          "explain-r0-and-selection": "Distinguish generations from days, explain R0, the immunity threshold and ongoing incidence at effective reproduction number one, and relate natural selection to changing resistance frequencies"
         },
         "models": [
           "probabilistic-thinking",
@@ -1223,8 +1239,8 @@
       "kind": "review",
       "zh": {
         "title": "自然综合复习：物理、生物与复杂性",
-        "sha256": "8df46b1a16cc1439835995ffbe67fc1738d385e5d83c9e56cb849a6d186dd2b9",
-        "graph_sha256": "2645e8496ecc7c9a3adb20480990ef93d5504387c129fe1d5968994f4641bbcc",
+        "sha256": "e19c518bbfae1b6a8e5983c6f2526154fe769d0fa9ca25717bf75c567ebe3dd7",
+        "graph_sha256": "119c79b015b77ba1c1d025a8ea654264fa2f4c4cb20d79d7a285b5e8d4b545b8",
         "criteria": {
           "synthesize-nature": "能把八章概念连成一张图，用至少两个概念分析一个新问题"
         },
@@ -1240,8 +1256,8 @@
       },
       "en": {
         "title": "Nature Comprehensive Review: Physics, Biology, and Complexity",
-        "sha256": "c7eec673a3b2998e0646385a4be7f87cefb689b0e41ebbd77bb089ca331d5204",
-        "graph_sha256": "23c18d577fcc1c4a5449ca2a09cda00cbddb0c08894d5cfef1c4ecd2774e74db",
+        "sha256": "8fdff2cce134f6deb60083168dffabaeae7f0996474cf552ba5b06ffdf604eaf",
+        "graph_sha256": "020ef98fe09ca367d81fe0a54857347c6f6491c7ee2fe9197006fbffb4a48030",
         "criteria": {
           "synthesize-nature": "Connect the eight chapters into one map and use at least two concepts to analyze a new problem"
         },
@@ -1260,8 +1276,8 @@
       "kind": "content",
       "zh": {
         "title": "货币从哪里来：从物物交换到信用",
-        "sha256": "5894005123a463d3839c267cd2c03e1be3154a364f2c72accb429dc620fc846b",
-        "graph_sha256": "d7ea9e34c73089a305934bb632a92d3dd962890743d2f165f08074f4c3a6c63f",
+        "sha256": "bc2fb3c555d3b8d9294e0264393488c5a77c22f9a4674b8e69655bad6b743c26",
+        "graph_sha256": "014d23ed6b0136e49b4255829e15c1f14d03a8e710d02e5eefea97134068eec4",
         "criteria": {
           "explain-money-as-credit": "用商品货币和信用货币各一例说明接受条件，并区分货币功能与起源假说"
         },
@@ -1271,13 +1287,15 @@
         ],
         "sources": [
           "Graeber, D. (2011). Debt: The First 5,000 Years. Melville House.",
-          "Menger, C. (1892). On the Origin of Money. Economic Journal, 2(6), 239-255."
+          "Menger, C. (1892). On the Origin of Money. Economic Journal, 2(6), 239-255.",
+          "Bank of England. How is money created? https://www.bankofengland.co.uk/explainers/how-is-money-created",
+          "Federal Reserve History. Nixon Ends Convertibility of U.S. Dollars to Gold. https://www.federalreservehistory.org/essays/gold-convertibility-ends"
         ]
       },
       "en": {
         "title": "Where Money Comes From: From Barter to Credit",
-        "sha256": "a9efda2e208224f86ee81a70eb5774d01f628bb1230db02776b3c23447dcda78",
-        "graph_sha256": "341d507057c8f51720dc1adc3e58127c4af60b3521fe09ba9bdf0fbf67796cdf",
+        "sha256": "33d814a13342801b9fab6b59f17420594a2288f42e1ee1fddf676c1ac9a38f21",
+        "graph_sha256": "843ce8b91b9ea94a17e5b3e34375985575b39d249f6974cc46307c5b6522ee13",
         "criteria": {
           "explain-money-as-credit": "Give one commodity and one credit example, explain acceptance and distinguish functions from origin hypotheses"
         },
@@ -1287,7 +1305,9 @@
         ],
         "sources": [
           "Graeber, D. (2011). Debt: The First 5,000 Years. Melville House.",
-          "Menger, C. (1892). On the Origin of Money. Economic Journal, 2(6), 239-255."
+          "Menger, C. (1892). On the Origin of Money. Economic Journal, 2(6), 239-255.",
+          "Bank of England. How is money created? https://www.bankofengland.co.uk/explainers/how-is-money-created",
+          "Federal Reserve History. Nixon Ends Convertibility of U.S. Dollars to Gold. https://www.federalreservehistory.org/essays/gold-convertibility-ends"
         ]
       }
     },
@@ -1295,8 +1315,8 @@
       "kind": "content",
       "zh": {
         "title": "债务：把未来借到今天",
-        "sha256": "2301a6b62d349acd5625f5794c277b3db2a151ea8ec9a1ebd37be35358ba1391",
-        "graph_sha256": "d7ea9e34c73089a305934bb632a92d3dd962890743d2f165f08074f4c3a6c63f",
+        "sha256": "f39f66e0913e3ac959fc30ee72d8cf738f877b16abace278ea21f5c309e2fb36",
+        "graph_sha256": "014d23ed6b0136e49b4255829e15c1f14d03a8e710d02e5eefea97134068eec4",
         "criteria": {
           "explain-interest-as-time-price": "能用同一篮商品区分名义利率和实际回报，并说明等额借款和负债对净资产的影响"
         },
@@ -1311,8 +1331,8 @@
       },
       "en": {
         "title": "Debt: Borrowing from the Future",
-        "sha256": "bf5bf692333c460710083ca77abedfd4d43d8debd4392f81ef832d87bd9d73ec",
-        "graph_sha256": "341d507057c8f51720dc1adc3e58127c4af60b3521fe09ba9bdf0fbf67796cdf",
+        "sha256": "2de1742c9d2d28f957a9c6eac34f4b1f883f21aa528a0ba4ea7c747f4c8de601",
+        "graph_sha256": "843ce8b91b9ea94a17e5b3e34375985575b39d249f6974cc46307c5b6522ee13",
         "criteria": {
           "explain-interest-as-time-price": "Use a fixed basket to distinguish nominal and real returns and explain why equal increases in cash and debt leave net worth unchanged"
         },
@@ -1330,8 +1350,8 @@
       "kind": "content",
       "zh": {
         "title": "金融周期：繁荣为什么会转向收缩",
-        "sha256": "e936fdd2e3a113447b2aa1427f7f9fa0adf29052c242026f3f3fb30da9d82721",
-        "graph_sha256": "d7ea9e34c73089a305934bb632a92d3dd962890743d2f165f08074f4c3a6c63f",
+        "sha256": "f06ad30fe601adb15c081a8791e5c8f233696d83a6a8b10dd77a7db39e9b736a",
+        "graph_sha256": "014d23ed6b0136e49b4255829e15c1f14d03a8e710d02e5eefea97134068eec4",
         "criteria": {
           "explain-cycle-turning-point": "能说明信贷周期四个阶段及杠杆如何放大风险"
         },
@@ -1342,13 +1362,14 @@
         "sources": [
           "Kindleberger, C. (1978). Manias, Panics, and Crashes: A History of Financial Crises. Wiley.",
           "Minsky, H. (1986). Stabilizing an Unstable Economy. Yale University Press.",
-          "Financial Crisis Inquiry Commission (2011). The Financial Crisis Inquiry Report."
+          "Financial Crisis Inquiry Commission (2011). The Financial Crisis Inquiry Report.",
+          "U.S. Securities and Exchange Commission. Bankruptcy for a Public Company. https://www.investor.gov/introduction-investing/investing-basics/glossary/bankruptcy-public-company"
         ]
       },
       "en": {
         "title": "Financial Cycles: Why Booms Turn to Busts",
-        "sha256": "d7c6594e709291f6a3a912470463f520f512920f4eb93cf51ae505f107dcc8e2",
-        "graph_sha256": "341d507057c8f51720dc1adc3e58127c4af60b3521fe09ba9bdf0fbf67796cdf",
+        "sha256": "90df0db704c7b591739c5ac92f02778022da661430f80e39b2dc51268f6be5a6",
+        "graph_sha256": "843ce8b91b9ea94a17e5b3e34375985575b39d249f6974cc46307c5b6522ee13",
         "criteria": {
           "explain-cycle-turning-point": "Can explain the four credit cycle stages and how leverage amplifies risk"
         },
@@ -1359,16 +1380,17 @@
         "sources": [
           "Kindleberger, C. (1978). Manias, Panics, and Crashes: A History of Financial Crises. Wiley.",
           "Minsky, H. (1986). Stabilizing an Unstable Economy. Yale University Press.",
-          "Financial Crisis Inquiry Commission (2011). The Financial Crisis Inquiry Report."
+          "Financial Crisis Inquiry Commission (2011). The Financial Crisis Inquiry Report.",
+          "U.S. Securities and Exchange Commission. Bankruptcy for a Public Company. https://www.investor.gov/introduction-investing/investing-basics/glossary/bankruptcy-public-company"
         ]
       }
     },
     "society/04-double-entry-bookkeeping.md": {
       "kind": "content",
       "zh": {
-        "title": "复式记账：让每一笔账都对得上",
-        "sha256": "b5e1c1d2b25659f21ece35f02952dbaa4e4facd8b9151fb17d3cbadb6c79aa87",
-        "graph_sha256": "d7ea9e34c73089a305934bb632a92d3dd962890743d2f165f08074f4c3a6c63f",
+        "title": "复式记账：账平了，还会漏记吗？",
+        "sha256": "e09c2559227deb4038496227a4cd48f31b5e4e6ef470c8158e246824ca4ced35",
+        "graph_sha256": "014d23ed6b0136e49b4255829e15c1f14d03a8e710d02e5eefea97134068eec4",
         "criteria": {
           "explain-accounting-equation": "能说明会计等式为什么永远成立，并举例记录一笔交易"
         },
@@ -1378,13 +1400,15 @@
         ],
         "sources": [
           "Pacioli, L. (1494). Summa de Arithmetica, Geometria, Proportioni et Proportionalita. Venice.",
-          "Previts, G. J., Merino, B. D. (1998). A History of Accountancy in the United States. Ohio State University Press."
+          "ICAEW. Luca Pacioli. https://www.icaew.com/library/library-collection/historical-accounting-literature/pacioli",
+          "IFRS Foundation. Conceptual Framework for Financial Reporting, 4.63. https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2021/issued/part-a/conceptual-framework-for-financial-reporting.pdf",
+          "OpenStax. Principles of Accounting, Volume 1, 3.5. https://openstax.org/books/principles-financial-accounting/pages/3-5-use-journal-entries-to-record-transactions-and-post-to-t-accounts"
         ]
       },
       "en": {
-        "title": "Double-Entry Bookkeeping: Making Every Account Balance",
-        "sha256": "e872f542d7d692b32f7a6b24da322d7cd72e0e7ec23c7d839060d085bb0b59c5",
-        "graph_sha256": "341d507057c8f51720dc1adc3e58127c4af60b3521fe09ba9bdf0fbf67796cdf",
+        "title": "Double-Entry Bookkeeping: What Can Balanced Books Miss?",
+        "sha256": "9e964869a5dabcdfdf06b78130ed2d1780fbadf8e283e15de8d68eadc20495b0",
+        "graph_sha256": "843ce8b91b9ea94a17e5b3e34375985575b39d249f6974cc46307c5b6522ee13",
         "criteria": {
           "explain-accounting-equation": "Can explain why the accounting equation always holds and give an example of recording a transaction"
         },
@@ -1394,7 +1418,9 @@
         ],
         "sources": [
           "Pacioli, L. (1494). Summa de Arithmetica, Geometria, Proportioni et Proportionalita. Venice.",
-          "Previts, G. J., Merino, B. D. (1998). A History of Accountancy in the United States. Ohio State University Press."
+          "ICAEW. Luca Pacioli. https://www.icaew.com/library/library-collection/historical-accounting-literature/pacioli",
+          "IFRS Foundation. Conceptual Framework for Financial Reporting, 4.63. https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2021/issued/part-a/conceptual-framework-for-financial-reporting.pdf",
+          "OpenStax. Principles of Accounting, Volume 1, 3.5. https://openstax.org/books/principles-financial-accounting/pages/3-5-use-journal-entries-to-record-transactions-and-post-to-t-accounts"
         ]
       }
     },
@@ -1402,10 +1428,10 @@
       "kind": "content",
       "zh": {
         "title": "信息传播史：从口传到网络",
-        "sha256": "a7f04e365997b059b480432124e486840c1bff96adf6832c4412ca2ee76d5b25",
-        "graph_sha256": "d7ea9e34c73089a305934bb632a92d3dd962890743d2f165f08074f4c3a6c63f",
+        "sha256": "de5418a8294269c62db2972fb5a322605f01efe9a4fcfc8c22fe841551a89eb6",
+        "graph_sha256": "014d23ed6b0136e49b4255829e15c1f14d03a8e710d02e5eefea97134068eec4",
         "criteria": {
-          "explain-media-shift": "能说明五个传播阶段及每种媒介的优势与盲区"
+          "explain-media-shift": "比较五种传播方式的优势和局限，用同一消息区分复制成本、覆盖范围和可信度"
         },
         "models": [
           "scale-thinking",
@@ -1418,10 +1444,10 @@
       },
       "en": {
         "title": "A History of Information Diffusion: From Word of Mouth to Networks",
-        "sha256": "f0b028cbb83b32133590ed9d2cac028fbbbf0e6e4612889f0bdb51face3aa7ee",
-        "graph_sha256": "341d507057c8f51720dc1adc3e58127c4af60b3521fe09ba9bdf0fbf67796cdf",
+        "sha256": "9ade61d2f346135f3f5f1a82e11aa9d17f893c0da8c5c76f1a8c772c5bf706ea",
+        "graph_sha256": "843ce8b91b9ea94a17e5b3e34375985575b39d249f6974cc46307c5b6522ee13",
         "criteria": {
-          "explain-media-shift": "Can explain the five spread stages and each medium's advantages and blind spots"
+          "explain-media-shift": "Compare strengths and limits of five media forms and distinguish copying cost, reach and credibility for one message"
         },
         "models": [
           "scale-thinking",
@@ -1437,8 +1463,8 @@
       "kind": "content",
       "zh": {
         "title": "信息素养：在噪声中判断",
-        "sha256": "e2ef1a40908b0fbcc4527f0b7a0c86868274260de5f4a6a985a583bfa90245bc",
-        "graph_sha256": "d7ea9e34c73089a305934bb632a92d3dd962890743d2f165f08074f4c3a6c63f",
+        "sha256": "a9f0aed9aa66e0a437ae7d3daa6e68593ff07368c40b2bab1e07f9d3c6e75f4d",
+        "graph_sha256": "014d23ed6b0136e49b4255829e15c1f14d03a8e710d02e5eefea97134068eec4",
         "criteria": {
           "evaluate-information-credibility": "能用来源验证、交叉验证和基础比率判断一条信息的可信度"
         },
@@ -1453,8 +1479,8 @@
       },
       "en": {
         "title": "Information Literacy: Judging in the Noise",
-        "sha256": "2c05964062408681f2f505f58aab876026e437de9a2ac1e8ed959dc7f8eebacb",
-        "graph_sha256": "341d507057c8f51720dc1adc3e58127c4af60b3521fe09ba9bdf0fbf67796cdf",
+        "sha256": "a4c0ce6ac63140f98d113a63278b5365a4a3399fa63b735b73a39555001c4240",
+        "graph_sha256": "843ce8b91b9ea94a17e5b3e34375985575b39d249f6974cc46307c5b6522ee13",
         "criteria": {
           "evaluate-information-credibility": "Can use source verification, cross-verification, and base rate judgment to assess a piece of information's credibility"
         },
@@ -1472,8 +1498,8 @@
       "kind": "content",
       "zh": {
         "title": "制度与协作：社会如何解决问题",
-        "sha256": "337cef6ef1b6fdb2a79842a55865c681d061d464284120fd42643a5f8c4f2c7f",
-        "graph_sha256": "d7ea9e34c73089a305934bb632a92d3dd962890743d2f165f08074f4c3a6c63f",
+        "sha256": "dbf922fe4c88deef6549e56d3ab039fca66ed6b766f323344dc2ddc70217b8d4",
+        "graph_sha256": "014d23ed6b0136e49b4255829e15c1f14d03a8e710d02e5eefea97134068eec4",
         "criteria": {
           "explain-institution-design": "能举例比较道德承诺与制度安排如何影响合作，并指出规则生效的条件"
         },
@@ -1488,8 +1514,8 @@
       },
       "en": {
         "title": "Institutions and Cooperation: How Societies Solve Problems",
-        "sha256": "d54c27d3ec572a5f4b564e8ec69d4de27e516bc582648224d5b0ad97d8a96b9f",
-        "graph_sha256": "341d507057c8f51720dc1adc3e58127c4af60b3521fe09ba9bdf0fbf67796cdf",
+        "sha256": "b8be212d69f7c2c05c4d90725e25b084e3e21059bc6b56889d8a78ef4f6f5695",
+        "graph_sha256": "843ce8b91b9ea94a17e5b3e34375985575b39d249f6974cc46307c5b6522ee13",
         "criteria": {
           "explain-institution-design": "Can compare how moral commitments and rules affect cooperation in an example and identify a condition for the rule to work"
         },
@@ -1507,8 +1533,8 @@
       "kind": "review",
       "zh": {
         "title": "社会综合复习：从交易到制度",
-        "sha256": "b3ca8f5614f083719425bdf665a792e70298f04150b364be7176aee27b7043bb",
-        "graph_sha256": "d7ea9e34c73089a305934bb632a92d3dd962890743d2f165f08074f4c3a6c63f",
+        "sha256": "94583aeb05f8954b36e4290f9c3f8eb68effe65ace7c9491fb304080ab77b8d2",
+        "graph_sha256": "014d23ed6b0136e49b4255829e15c1f14d03a8e710d02e5eefea97134068eec4",
         "criteria": {
           "society-path-mastery": "能不用套概念，重新解释货币、债务、周期、记账、信息、制度的核心直觉及其相互关系"
         },
@@ -1524,8 +1550,8 @@
       },
       "en": {
         "title": "Society Comprehensive Review: From Exchange to Institutions",
-        "sha256": "a7336d80331dc97a8e0d679ed7da70225cac186a9e21fd0635a6f6b5d196d33a",
-        "graph_sha256": "341d507057c8f51720dc1adc3e58127c4af60b3521fe09ba9bdf0fbf67796cdf",
+        "sha256": "fa1f8c703ee0a2a9f33baa3187c7673799bd6fa73ecfdfbb6578ea712a2f38db",
+        "graph_sha256": "843ce8b91b9ea94a17e5b3e34375985575b39d249f6974cc46307c5b6522ee13",
         "criteria": {
           "society-path-mastery": "Can re-explain the core intuitions of money, debt, cycles, bookkeeping, information, and institutions and their interrelationships without relying on memorized concepts"
         },
@@ -1544,8 +1570,8 @@
       "kind": "content",
       "zh": {
         "title": "ABZ 理论：为不确定准备三种计划",
-        "sha256": "f42c488bbf1b9a31b9d73f6d31fa8f90ae5c0644f1c2ceafd6aaff68c54540c5",
-        "graph_sha256": "60d6f1642db63ba98a95ef3d23ca8df4f7c3bd1a5af3a4160f9d75d04dc44212",
+        "sha256": "f87807a934ca39c820f3cea22ff902feef527ae11a94462d98c6a127bf766897",
+        "graph_sha256": "6c510fc72b488b6fde5b67a9a1234a555492fc05910dfb6c7cfcb4561cd4cb0a",
         "criteria": {
           "design-abz-plan": "能为一件具体的事写出 A、B、Z 三个方案并区分可逆与不可逆决策"
         },
@@ -1561,8 +1587,8 @@
       },
       "en": {
         "title": "ABZ Planning: Preparing Three Plans for Uncertainty",
-        "sha256": "01eb9836f7b06878117b28f88e63891345e78605964c3904e5fb1edfdc38c89a",
-        "graph_sha256": "0c64f688b035a3479717df9baac7828592e6a86b1ea43202bdc263576ffb7075",
+        "sha256": "d430b7803a84cd1a78dfea15fec232c7b9cf9e7333bab855e00e6c42db9bfd15",
+        "graph_sha256": "66ef9f0ff4d7bef6baf3336c02df4679207bc2ba27a3ae0f3dc307ab6f5245fd",
         "criteria": {
           "design-abz-plan": "Can write out A, B, and Z plans for a specific matter and distinguish reversible from irreversible decisions"
         },
@@ -1581,32 +1607,34 @@
       "kind": "content",
       "zh": {
         "title": "冰山模型：看见水面下的部分",
-        "sha256": "bc47d4110e9c808acbbfc951e9715235044dce65829f1037ef672f32f5a73671",
-        "graph_sha256": "60d6f1642db63ba98a95ef3d23ca8df4f7c3bd1a5af3a4160f9d75d04dc44212",
+        "sha256": "cba0dee554492a07426ff9743e7382b13302e24721a117132844b1848c4c9b67",
+        "graph_sha256": "6c510fc72b488b6fde5b67a9a1234a555492fc05910dfb6c7cfcb4561cd4cb0a",
         "criteria": {
-          "identify-hidden-structure": "能用四层冰山模型分析一个具体行为或事件"
+          "identify-hidden-structure": "用冰山四层区分记录和推测，提出可比较的情境和至少一种替代解释"
         },
         "models": [
           "map-is-not-territory"
         ],
         "sources": [
           "Donella Meadows, Thinking in Systems: A Primer (2008)",
-          "Daniel Kahneman, Thinking, Fast and Slow (2011)"
+          "Daniel Kahneman, Thinking, Fast and Slow (2011)",
+          "Ecochallenge. Iceberg Model. https://ecochallenge.org/iceberg-model/"
         ]
       },
       "en": {
         "title": "The Iceberg Model: Seeing Below the Surface",
-        "sha256": "d8b23116515acafc6d8ca94a4fbb9b8b866cdba8d69c5abf1c9534908fbc1317",
-        "graph_sha256": "0c64f688b035a3479717df9baac7828592e6a86b1ea43202bdc263576ffb7075",
+        "sha256": "2f987456ca94b8aba08510f5e0acc51cc9c4a07ec6b39e10e7bf0c5e4e6b7f5c",
+        "graph_sha256": "66ef9f0ff4d7bef6baf3336c02df4679207bc2ba27a3ae0f3dc307ab6f5245fd",
         "criteria": {
-          "identify-hidden-structure": "Can analyze a specific behavior or event using the four-layer iceberg model"
+          "identify-hidden-structure": "Use four iceberg levels to separate observations from conjectures and propose a comparison and a rival explanation"
         },
         "models": [
           "map-is-not-territory"
         ],
         "sources": [
           "Donella Meadows, Thinking in Systems: A Primer (2008)",
-          "Daniel Kahneman, Thinking, Fast and Slow (2011)"
+          "Daniel Kahneman, Thinking, Fast and Slow (2011)",
+          "Ecochallenge. Iceberg Model. https://ecochallenge.org/iceberg-model/"
         ]
       }
     },
@@ -1614,10 +1642,10 @@
       "kind": "content",
       "zh": {
         "title": "认知突围：拆掉看不见的边界",
-        "sha256": "f3f3d49066609218abb9c52a4170ed584081c998c393466f67cf2f9a91d160b0",
-        "graph_sha256": "60d6f1642db63ba98a95ef3d23ca8df4f7c3bd1a5af3a4160f9d75d04dc44212",
+        "sha256": "f91efff71b0fdf71c33eb0f10e116aa8e87da14b3b54488de9d7d3beda8f3f6d",
+        "graph_sha256": "6c510fc72b488b6fde5b67a9a1234a555492fc05910dfb6c7cfcb4561cd4cb0a",
         "criteria": {
-          "identify-cognitive-boundary": "能用反向提问找到隐藏的竞争性承诺"
+          "identify-cognitive-boundary": "区分能力、机会和动机，提出一次只改一个条件的尝试，说明何时改查另一种解释。"
         },
         "models": [
           "first-principles",
@@ -1625,15 +1653,16 @@
         ],
         "sources": [
           "Carol Dweck, Mindset: The New Psychology of Success (2006)",
-          "Robert Kegan & Lisa Lahey, Immunity to Change (2009)"
+          "Robert Kegan & Lisa Lahey, Immunity to Change (2009)",
+          "Michie, van Stralen & West (2011). The behaviour change wheel. https://pmc.ncbi.nlm.nih.gov/articles/PMC3096582/"
         ]
       },
       "en": {
         "title": "Cognitive Breakthrough: Breaking Invisible Boundaries",
-        "sha256": "73181447c05d7a59bc0c20e20dc1d5853afed824d2526e0cfba665bc80ea2f7b",
-        "graph_sha256": "0c64f688b035a3479717df9baac7828592e6a86b1ea43202bdc263576ffb7075",
+        "sha256": "bc176b74823718ef41b61699786135c60e98f4234e2955c7dead306fbc2898e7",
+        "graph_sha256": "66ef9f0ff4d7bef6baf3336c02df4679207bc2ba27a3ae0f3dc307ab6f5245fd",
         "criteria": {
-          "identify-cognitive-boundary": "Can use reverse questioning to find hidden competing commitments"
+          "identify-cognitive-boundary": "Distinguish capability, opportunity and motivation. Vary one condition and explain when to revisit an alternative."
         },
         "models": [
           "first-principles",
@@ -1641,7 +1670,8 @@
         ],
         "sources": [
           "Carol Dweck, Mindset: The New Psychology of Success (2006)",
-          "Robert Kegan & Lisa Lahey, Immunity to Change (2009)"
+          "Robert Kegan & Lisa Lahey, Immunity to Change (2009)",
+          "Michie, van Stralen & West (2011). The behaviour change wheel. https://pmc.ncbi.nlm.nih.gov/articles/PMC3096582/"
         ]
       }
     },
@@ -1649,8 +1679,8 @@
       "kind": "content",
       "zh": {
         "title": "复盘：从经历中提取知识",
-        "sha256": "dda885a8bbb16006d7cf3dc834c5e55a72cd1969c62a326b7a93aada835535b6",
-        "graph_sha256": "60d6f1642db63ba98a95ef3d23ca8df4f7c3bd1a5af3a4160f9d75d04dc44212",
+        "sha256": "726a4d1adb5f92fbb2bf26a3bf8b87db3e9359a68fb4669f2ef7072210822257",
+        "graph_sha256": "6c510fc72b488b6fde5b67a9a1234a555492fc05910dfb6c7cfcb4561cd4cb0a",
         "criteria": {
           "conduct-after-action-review": "能把事实和解释分开并写出复盘四步"
         },
@@ -1665,8 +1695,8 @@
       },
       "en": {
         "title": "After-Action Review: Extracting Knowledge from Experience",
-        "sha256": "3f8357daa8b752f6a094df2597c8dc9d484fa0195f35e9fafa537eeebb05d268",
-        "graph_sha256": "0c64f688b035a3479717df9baac7828592e6a86b1ea43202bdc263576ffb7075",
+        "sha256": "d88d9185e2ac1fb89af03016b49c1f49e4f81308f5998ae9a9e6850bf23b8c7e",
+        "graph_sha256": "66ef9f0ff4d7bef6baf3336c02df4679207bc2ba27a3ae0f3dc307ab6f5245fd",
         "criteria": {
           "conduct-after-action-review": "Can separate facts from interpretations and write out the four review steps"
         },
@@ -1684,10 +1714,10 @@
       "kind": "content",
       "zh": {
         "title": "领导力：影响他人与承担责任",
-        "sha256": "0a29a2bf750ddd1433dbeb405885be12cb3a013e835d1ce1d9e3d0d8818b7e9b",
-        "graph_sha256": "60d6f1642db63ba98a95ef3d23ca8df4f7c3bd1a5af3a4160f9d75d04dc44212",
+        "sha256": "9375ce62b33d9998e343b45fe39e4e98868eee8043a41a0de67b0ee8be13cf8a",
+        "graph_sha256": "6c510fc72b488b6fde5b67a9a1234a555492fc05910dfb6c7cfcb4561cd4cb0a",
         "criteria": {
-          "explain-leadership-without-authority": "能区分权力与影响力并说明授权和反馈的关键"
+          "explain-leadership-without-authority": "区分职权和影响力，在资源可比的条件下检验授权范围并设计反馈"
         },
         "models": [
           "inversion",
@@ -1695,15 +1725,16 @@
         ],
         "sources": [
           "Simon Sinek, Start with Why (2009)",
-          "Brené Brown, Dare to Lead (2018)"
+          "Brené Brown, Dare to Lead (2018)",
+          "Northouse, P. G. (2016). Leadership: Theory and Practice, 7th ed. Sage."
         ]
       },
       "en": {
         "title": "Leadership: Influencing Others and Taking Responsibility",
-        "sha256": "a779f56cc2ac6fe3d97682cd9f885c2d43e16d7f3758a120eb1317d8b6cd135c",
-        "graph_sha256": "0c64f688b035a3479717df9baac7828592e6a86b1ea43202bdc263576ffb7075",
+        "sha256": "86d11103bf4781dc09ca95dbea384a8f8d6026bc54dc9de13d1157d1db745bd9",
+        "graph_sha256": "66ef9f0ff4d7bef6baf3336c02df4679207bc2ba27a3ae0f3dc307ab6f5245fd",
         "criteria": {
-          "explain-leadership-without-authority": "Can distinguish power from influence and explain the keys to delegation and feedback"
+          "explain-leadership-without-authority": "Distinguish authority from influence, test delegation under comparable resources and design feedback"
         },
         "models": [
           "inversion",
@@ -1711,7 +1742,8 @@
         ],
         "sources": [
           "Simon Sinek, Start with Why (2009)",
-          "Brené Brown, Dare to Lead (2018)"
+          "Brené Brown, Dare to Lead (2018)",
+          "Northouse, P. G. (2016). Leadership: Theory and Practice, 7th ed. Sage."
         ]
       }
     },
@@ -1719,10 +1751,10 @@
       "kind": "content",
       "zh": {
         "title": "知识类别与知识沟：知道自己知道什么",
-        "sha256": "cbb69ab17b20e38e43fe332f5e677a333410d44eeaf2bc701e6427696c9d4da4",
-        "graph_sha256": "60d6f1642db63ba98a95ef3d23ca8df4f7c3bd1a5af3a4160f9d75d04dc44212",
+        "sha256": "75e51cfa00d351d131debe220e1500f3bbf857e46e5be092892b1c1592fcae71",
+        "graph_sha256": "6c510fc72b488b6fde5b67a9a1234a555492fc05910dfb6c7cfcb4561cd4cb0a",
         "criteria": {
-          "distinguish-explicit-tacit-knowledge": "能举出显性知识和隐性知识的例子并说明跨越知识沟的方法"
+          "distinguish-explicit-tacit-knowledge": "用具体任务区分显性规则和难以言明的线索，分别检查回忆、解释和独立执行"
         },
         "models": [
           "map-is-not-territory",
@@ -1735,10 +1767,10 @@
       },
       "en": {
         "title": "Knowledge Types and Gaps: Knowing What You Know",
-        "sha256": "592f33b283ecda4d7b8def7a5eca554e56c02cbe2e0d1b4992541b22813d4668",
-        "graph_sha256": "0c64f688b035a3479717df9baac7828592e6a86b1ea43202bdc263576ffb7075",
+        "sha256": "5a76d6ce23dfca78d71d6cf414d2a47d2327e74f77940e4d5c56dd1c43f28747",
+        "graph_sha256": "66ef9f0ff4d7bef6baf3336c02df4679207bc2ba27a3ae0f3dc307ab6f5245fd",
         "criteria": {
-          "distinguish-explicit-tacit-knowledge": "Can give examples of explicit and tacit knowledge and explain how to cross the knowledge gap"
+          "distinguish-explicit-tacit-knowledge": "Distinguish explicit rules from tacit cues in one task and check recall, explanation and execution separately"
         },
         "models": [
           "map-is-not-territory",
@@ -1754,10 +1786,10 @@
       "kind": "content",
       "zh": {
         "title": "幸福、关系与意义：生活的三个支点",
-        "sha256": "f905ad292ed479c14cfb9185421edcec3bdc55a996296e91a2b799476bdc65f4",
-        "graph_sha256": "60d6f1642db63ba98a95ef3d23ca8df4f7c3bd1a5af3a4160f9d75d04dc44212",
+        "sha256": "4b48e81696cf90f14550b6027c4e23002ac4043452e9d2e3fe46c1e8819a4a57",
+        "graph_sha256": "6c510fc72b488b6fde5b67a9a1234a555492fc05910dfb6c7cfcb4561cd4cb0a",
         "criteria": {
-          "evaluate-life-balance": "能用 PERMA 模型审视自己的生活重心"
+          "evaluate-life-balance": "对照两次心情预测和同一时刻的记录，分开判断情绪、关系和个人取舍。"
         },
         "models": [
           "compounding",
@@ -1765,15 +1797,16 @@
         ],
         "sources": [
           "Martin Seligman, Flourish (2011)",
-          "Robert Waldinger & Marc Schulz, The Good Life (2023)"
+          "Robert Waldinger & Marc Schulz, The Good Life (2023)",
+          "Wilson et al. (2000). Focalism: a source of durability bias in affective forecasting. https://pubmed.ncbi.nlm.nih.gov/10821192/"
         ]
       },
       "en": {
         "title": "Happiness, Relationships, and Meaning: Three Supports of Life",
-        "sha256": "5c871efedf914b95fa76a4fa3219d5d3917e8b46941e496d8049c5d6d314b177",
-        "graph_sha256": "0c64f688b035a3479717df9baac7828592e6a86b1ea43202bdc263576ffb7075",
+        "sha256": "9f023360fe1e13e6471563fffc2a972fc75e44d5dd9e3fe874ccb6de21186a94",
+        "graph_sha256": "66ef9f0ff4d7bef6baf3336c02df4679207bc2ba27a3ae0f3dc307ab6f5245fd",
         "criteria": {
-          "evaluate-life-balance": "Can examine life focus using the PERMA model"
+          "evaluate-life-balance": "Check two mood forecasts against one observation. Distinguish mood from relationships and priorities."
         },
         "models": [
           "compounding",
@@ -1781,7 +1814,8 @@
         ],
         "sources": [
           "Martin Seligman, Flourish (2011)",
-          "Robert Waldinger & Marc Schulz, The Good Life (2023)"
+          "Robert Waldinger & Marc Schulz, The Good Life (2023)",
+          "Wilson et al. (2000). Focalism: a source of durability bias in affective forecasting. https://pubmed.ncbi.nlm.nih.gov/10821192/"
         ]
       }
     },
@@ -1789,8 +1823,8 @@
       "kind": "review",
       "zh": {
         "title": "人生综合复习：把选择放回时间里",
-        "sha256": "00282bc35a90e11d930c2c9b97ee40ba5a3c21c5f9486941a3735c2f7eb10fb0",
-        "graph_sha256": "60d6f1642db63ba98a95ef3d23ca8df4f7c3bd1a5af3a4160f9d75d04dc44212",
+        "sha256": "eec26c85376b8feef9597434eb0143c52bd50f5f3d235c7182cfee07cc04f31f",
+        "graph_sha256": "6c510fc72b488b6fde5b67a9a1234a555492fc05910dfb6c7cfcb4561cd4cb0a",
         "criteria": {
           "integrate-life-path-concepts": "能把八篇概念串成一张地图并给三年后的自己写一页计划"
         },
@@ -1807,8 +1841,8 @@
       },
       "en": {
         "title": "Life Comprehensive Review: Putting Choices Back into Time",
-        "sha256": "7936d305ff5b56bdfd3076eada8a9b8f01d3dfefff9b5787b3c01b9c08b62c54",
-        "graph_sha256": "0c64f688b035a3479717df9baac7828592e6a86b1ea43202bdc263576ffb7075",
+        "sha256": "d5e801ce0c34224246c975701b0fe58c61237c91c83b0db8eb88fa0220663fb4",
+        "graph_sha256": "66ef9f0ff4d7bef6baf3336c02df4679207bc2ba27a3ae0f3dc307ab6f5245fd",
         "criteria": {
           "integrate-life-path-concepts": "Can string the eight pieces into one map and write a one-page plan for yourself in three years"
         },
@@ -1828,10 +1862,10 @@
       "kind": "content",
       "zh": {
         "title": "平衡生活：能量、节奏与取舍",
-        "sha256": "474515c4b1ac042f04867841e17a7823a3be97d6c106837a8e60ca247fd614b8",
-        "graph_sha256": "d4756ded13b0cfcfeb186db93ab29c151de890de0dee6064eff4bb22098986fd",
+        "sha256": "31896fca140bfbe7dfc6f500e1758e704822e3e9b4cc28ececf69f2feee2aa6c",
+        "graph_sha256": "fc7c4d88c6931c890a2659915000b09efa50df9c83ab036003b8b81ce8581651",
         "criteria": {
-          "explain-energy-vs-time": "能用自己的话说明为什么一小时并非总是一小时"
+          "explain-energy-vs-time": "在等时、难度可比的任务中比较表现，指出时段以外的解释并提出复测"
         },
         "models": [
           "marginal-thinking",
@@ -1839,15 +1873,16 @@
         ],
         "sources": [
           "Loehr, Jim & Schwartz, Tony, The Power of Full Engagement (2003)",
-          "Aristotle, Nicomachean Ethics, Book II (c. 350 BCE)"
+          "Aristotle, Nicomachean Ethics, Book II (c. 350 BCE)",
+          "Chronotype and synchrony effects in human cognitive performance: A systematic review (2025). https://pubmed.ncbi.nlm.nih.gov/40293205/"
         ]
       },
       "en": {
         "title": "Balanced Life: Energy, Rhythm, and Tradeoffs",
-        "sha256": "389b56dddf542f83e32ec91160a33c74716ce10289d7cb178874908510571cb7",
-        "graph_sha256": "a707025abcfc70611bb2514a558a230a2aace8aec904ae45ac80bac5c27897c4",
+        "sha256": "a07ec6bf52c5f26ce73048517ea1b7d59c4dc8c52cb2d090c1c2967b9104ff29",
+        "graph_sha256": "762fab887d432f099c5bd7532927fa171227957e93a973ccf1fa08c34335228b",
         "criteria": {
-          "explain-energy-vs-time": "Can explain in own words why one hour is not always one hour"
+          "explain-energy-vs-time": "Compare performance on matched tasks of equal duration, identify a rival explanation and propose a retest"
         },
         "models": [
           "marginal-thinking",
@@ -1855,7 +1890,8 @@
         ],
         "sources": [
           "Loehr, Jim & Schwartz, Tony, The Power of Full Engagement (2003)",
-          "Aristotle, Nicomachean Ethics, Book II (c. 350 BCE)"
+          "Aristotle, Nicomachean Ethics, Book II (c. 350 BCE)",
+          "Chronotype and synchrony effects in human cognitive performance: A systematic review (2025). https://pubmed.ncbi.nlm.nih.gov/40293205/"
         ]
       }
     },
@@ -1863,10 +1899,10 @@
       "kind": "content",
       "zh": {
         "title": "第二大脑：把记忆交给系统",
-        "sha256": "d415c66191fcc6fb8d1df53a513fab12f93e58de3c328fd1a67e46a040d1c26b",
-        "graph_sha256": "d4756ded13b0cfcfeb186db93ab29c151de890de0dee6064eff4bb22098986fd",
+        "sha256": "67832cd5623bb693947918f3138fdd239da82e9c1bfc31345adc76f2f25fdfc4",
+        "graph_sha256": "fc7c4d88c6931c890a2659915000b09efa50df9c83ab036003b8b81ce8581651",
         "criteria": {
-          "design-a-capture-system": "能设计一个包含收集箱、整理、表达的简单系统"
+          "design-a-capture-system": "设计收集、整理和表达流程，分别检验查找出处与脱离笔记独立作答"
         },
         "models": [
           "map-is-not-territory",
@@ -1875,15 +1911,16 @@
         "sources": [
           "Interruption, recall and resumption (2025). https://doi.org/10.1057/s41599-025-05000-w",
           "Ahrens, Sönke, How to Take Smart Notes (2017)",
-          "Zeigarnik, Bluma, 'On Finished and Unfinished Tasks' (1927)"
+          "Zeigarnik, Bluma, 'On Finished and Unfinished Tasks' (1927)",
+          "Karpicke & Roediger (2008). The critical importance of retrieval for learning. https://pubmed.ncbi.nlm.nih.gov/18276894/"
         ]
       },
       "en": {
         "title": "The Second Brain: Giving Memory to a System",
-        "sha256": "ae87321feffbe71f3b74c8aa5306f1414a9e8863773acf1256328a15b2221d3f",
-        "graph_sha256": "a707025abcfc70611bb2514a558a230a2aace8aec904ae45ac80bac5c27897c4",
+        "sha256": "8823d4e2a21054553d43d395e4df06a8fd2930c2384118dfd79e4769c5f02497",
+        "graph_sha256": "762fab887d432f099c5bd7532927fa171227957e93a973ccf1fa08c34335228b",
         "criteria": {
-          "design-a-capture-system": "Can design a simple system with inbox, organize, and express steps"
+          "design-a-capture-system": "Design a capture, organization and output process and test source retrieval separately from unaided answers"
         },
         "models": [
           "map-is-not-territory",
@@ -1892,7 +1929,8 @@
         "sources": [
           "Interruption, recall and resumption (2025). https://doi.org/10.1057/s41599-025-05000-w",
           "Ahrens, Sönke, How to Take Smart Notes (2017)",
-          "Zeigarnik, Bluma, 'On Finished and Unfinished Tasks' (1927)"
+          "Zeigarnik, Bluma, 'On Finished and Unfinished Tasks' (1927)",
+          "Karpicke & Roediger (2008). The critical importance of retrieval for learning. https://pubmed.ncbi.nlm.nih.gov/18276894/"
         ]
       }
     },
@@ -1900,8 +1938,8 @@
       "kind": "content",
       "zh": {
         "title": "写作：把想法说清楚",
-        "sha256": "772b2e0739355cb558428448fb5ecfc36131955a5e65b89f44f13c886406ded1",
-        "graph_sha256": "d4756ded13b0cfcfeb186db93ab29c151de890de0dee6064eff4bb22098986fd",
+        "sha256": "dc0bcc03016127fcaf60fcc70e9df7f0acad34d5e570ed5b778f5ad38bf1b01d",
+        "graph_sha256": "fc7c4d88c6931c890a2659915000b09efa50df9c83ab036003b8b81ce8581651",
         "criteria": {
           "restructure-a-paragraph": "能用结构-例子-修改三步法重写一段含糊的文字"
         },
@@ -1916,8 +1954,8 @@
       },
       "en": {
         "title": "Writing to Think: Making Ideas Clear",
-        "sha256": "953a1139027e8445f6d6ccbff260919bbe179c9665c17c819a92a2addab3415f",
-        "graph_sha256": "a707025abcfc70611bb2514a558a230a2aace8aec904ae45ac80bac5c27897c4",
+        "sha256": "4d46887a90c5a8343d4cad73e9b06f66a1a3c9ec58b16f5e96af812d41e42613",
+        "graph_sha256": "762fab887d432f099c5bd7532927fa171227957e93a973ccf1fa08c34335228b",
         "criteria": {
           "restructure-a-paragraph": "Can rewrite a vague paragraph using structure-example-revise"
         },
@@ -1935,8 +1973,8 @@
       "kind": "content",
       "zh": {
         "title": "小组协作：让分工可追踪",
-        "sha256": "be83abbd3646e89db773c656a1b239203b9789b4f2fd8144da22d09a858ef4ff",
-        "graph_sha256": "d4756ded13b0cfcfeb186db93ab29c151de890de0dee6064eff4bb22098986fd",
+        "sha256": "ebec3041fb0ee7a58c067ceb106e0685da7a76db682a59f4a4e972d46b4d6ed8",
+        "graph_sha256": "fc7c4d88c6931c890a2659915000b09efa50df9c83ab036003b8b81ce8581651",
         "criteria": {
           "design-a-handoff-protocol": "能设计一个包含分工、接口、记录、反馈的协作流程"
         },
@@ -1945,14 +1983,14 @@
           "map-is-not-territory"
         ],
         "sources": [
-          "Harvard Business Review, 'How to Make Meetings Work' (2022)",
-          "Bezos, Jeff, 2017 Annual Shareholder Letter (2017)"
+          "Smith, Adam (1776). The Wealth of Nations, Book I, chapter I. https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+          "Bezos, Jeff. 2017 Letter to Shareholders. https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders"
         ]
       },
       "en": {
         "title": "Group Collaboration: Making Work Trackable",
-        "sha256": "aecef02e989536366c5069035b1c2565a7cf2aae005af44cdd2b261185b54fce",
-        "graph_sha256": "a707025abcfc70611bb2514a558a230a2aace8aec904ae45ac80bac5c27897c4",
+        "sha256": "c9ba9e7ab68084d0ff44224be2d96fb8e3a811c14c86bfed41820186caecbddf",
+        "graph_sha256": "762fab887d432f099c5bd7532927fa171227957e93a973ccf1fa08c34335228b",
         "criteria": {
           "design-a-handoff-protocol": "Can design a collaboration flow with division, interfaces, records, and feedback"
         },
@@ -1961,8 +1999,8 @@
           "map-is-not-territory"
         ],
         "sources": [
-          "Harvard Business Review, 'How to Make Meetings Work' (2022)",
-          "Bezos, Jeff, 2017 Annual Shareholder Letter (2017)"
+          "Smith, Adam (1776). The Wealth of Nations, Book I, chapter I. https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+          "Bezos, Jeff. 2017 Letter to Shareholders. https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders"
         ]
       }
     },
@@ -1970,10 +2008,10 @@
       "kind": "content",
       "zh": {
         "title": "真实性：做自己与值得信赖",
-        "sha256": "ae855a772606f1adbaf33d686193588984736f89b7868f62362269be1e25b8fe",
-        "graph_sha256": "d4756ded13b0cfcfeb186db93ab29c151de890de0dee6064eff4bb22098986fd",
+        "sha256": "db57f16135b8d0a5af399aba8c81c458ffde27bbface064ab33500d9bbb4ba14",
+        "graph_sha256": "fc7c4d88c6931c890a2659915000b09efa50df9c83ab036003b8b81ce8581651",
         "criteria": {
-          "identify-authenticity-tension": "能在具体情境中区分真实性与冲动表达"
+          "identify-authenticity-tension": "按约定核对信息涉及谁、由谁发给谁、传什么以及附带条件，说明何时应暂停。"
         },
         "models": [
           "inversion",
@@ -1981,15 +2019,16 @@
         ],
         "sources": [
           "Frankfurt, Harry, On Bullshit (2005)",
-          "Goffman, Erving, The Presentation of Self in Everyday Life (1959)"
+          "Goffman, Erving, The Presentation of Self in Everyday Life (1959)",
+          "Nissenbaum (2022), Stewardship of privacy, or private capture of a public value? – A Note, section C. https://nissenbaum.tech.cornell.edu/papers/Stewardship_of_privacy.pdf#page=14"
         ]
       },
       "en": {
         "title": "Authenticity: Being Yourself and Being Trustworthy",
-        "sha256": "60db2df1fca30744cf3c8c27b256bc258ae41407d7699b570d51be08e4b608c8",
-        "graph_sha256": "a707025abcfc70611bb2514a558a230a2aace8aec904ae45ac80bac5c27897c4",
+        "sha256": "fe0f83886cae1119362c04a5ed46ed50baa70fee6a3ea0d6523b6fd6354faafd",
+        "graph_sha256": "762fab887d432f099c5bd7532927fa171227957e93a973ccf1fa08c34335228b",
         "criteria": {
-          "identify-authenticity-tension": "Can distinguish authenticity from impulsive expression in specific situations"
+          "identify-authenticity-tension": "Check subject, sender, recipient, content and conditions against a promise. Explain when to pause."
         },
         "models": [
           "inversion",
@@ -1997,7 +2036,8 @@
         ],
         "sources": [
           "Frankfurt, Harry, On Bullshit (2005)",
-          "Goffman, Erving, The Presentation of Self in Everyday Life (1959)"
+          "Goffman, Erving, The Presentation of Self in Everyday Life (1959)",
+          "Nissenbaum (2022), Stewardship of privacy, or private capture of a public value? – A Note, section C. https://nissenbaum.tech.cornell.edu/papers/Stewardship_of_privacy.pdf#page=14"
         ]
       }
     },
@@ -2005,8 +2045,8 @@
       "kind": "content",
       "zh": {
         "title": "信息与工具：不被工具牵着走",
-        "sha256": "ce8b1c8a40eb0b2150ff72ca769698eb80acbe228cf8b450bbb21bbb0820bd74",
-        "graph_sha256": "d4756ded13b0cfcfeb186db93ab29c151de890de0dee6064eff4bb22098986fd",
+        "sha256": "738642aea07b6c9f769a32ea330264d7f3ae88bbc6e2b0eacbb63c705840408a",
+        "graph_sha256": "fc7c4d88c6931c890a2659915000b09efa50df9c83ab036003b8b81ce8581651",
         "criteria": {
           "audit-your-attention": "能记录并分类自己的主动使用和被动使用时间"
         },
@@ -2021,8 +2061,8 @@
       },
       "en": {
         "title": "Information and Tools: Not Being Led by Your Tools",
-        "sha256": "8c063b635c41d6664053a2f8e41eb8565e9169a2b081d09e6909570b42783aca",
-        "graph_sha256": "a707025abcfc70611bb2514a558a230a2aace8aec904ae45ac80bac5c27897c4",
+        "sha256": "64ecce14fb27d5831cd39cd95359445ca73d91ebf517b8a346a1104a1782e20d",
+        "graph_sha256": "762fab887d432f099c5bd7532927fa171227957e93a973ccf1fa08c34335228b",
         "criteria": {
           "audit-your-attention": "Can record and classify active vs. passive attention use"
         },
@@ -2040,10 +2080,10 @@
       "kind": "content",
       "zh": {
         "title": "生活系统：习惯、环境与选择",
-        "sha256": "634eb2711e8eb02f9652de247f50f8900f0b1e79c2b261589e2f9870417b4e43",
-        "graph_sha256": "d4756ded13b0cfcfeb186db93ab29c151de890de0dee6064eff4bb22098986fd",
+        "sha256": "719918631991815a7ae6b1b8872f26b716cea710ea5b9abd574e729fba725e33",
+        "graph_sha256": "fc7c4d88c6931c890a2659915000b09efa50df9c83ab036003b8b81ce8581651",
         "criteria": {
-          "design-a-habit-environment": "能为一个新习惯设计触发器、行为和奖励"
+          "design-a-habit-environment": "设计触发器、行为和可选奖励，保持目标相同并比较不同线索下的开始与完成情况"
         },
         "models": [
           "compounding",
@@ -2051,15 +2091,17 @@
         ],
         "sources": [
           "Clear, James, Atomic Habits (2018)",
-          "Duhigg, Charles, The Power of Habit (2012)"
+          "Duhigg, Charles, The Power of Habit (2012)",
+          "Wood & Rünger (2016). Psychology of Habit. https://pubmed.ncbi.nlm.nih.gov/26361052/",
+          "Lally et al. (2010). How are habits formed: Modelling habit formation in the real world. https://doi.org/10.1002/ejsp.674"
         ]
       },
       "en": {
         "title": "Life Systems: Habits, Environment, and Choices",
-        "sha256": "5fd8338b9f23da4d3ceba9c85fbde6ba1b824a9f8a6453970babdd38581fda3a",
-        "graph_sha256": "a707025abcfc70611bb2514a558a230a2aace8aec904ae45ac80bac5c27897c4",
+        "sha256": "9ce2f7176ef7000747c88a9721b8e60039e02c4f8ae0293a47a8a9b417f19223",
+        "graph_sha256": "762fab887d432f099c5bd7532927fa171227957e93a973ccf1fa08c34335228b",
         "criteria": {
-          "design-a-habit-environment": "Can design cue, routine, and reward for a new habit"
+          "design-a-habit-environment": "Plan a cue, behavior and optional reward and compare starts and completions under different cues with the same goal"
         },
         "models": [
           "compounding",
@@ -2067,7 +2109,9 @@
         ],
         "sources": [
           "Clear, James, Atomic Habits (2018)",
-          "Duhigg, Charles, The Power of Habit (2012)"
+          "Duhigg, Charles, The Power of Habit (2012)",
+          "Wood & Rünger (2016). Psychology of Habit. https://pubmed.ncbi.nlm.nih.gov/26361052/",
+          "Lally et al. (2010). How are habits formed: Modelling habit formation in the real world. https://doi.org/10.1002/ejsp.674"
         ]
       }
     },
@@ -2075,8 +2119,8 @@
       "kind": "review",
       "zh": {
         "title": "实践综合复习：把方法放回日常",
-        "sha256": "184fc5aa3608b2d2b2cbba294f75e645b087c0789261fcb67956adfe2ca3bb06",
-        "graph_sha256": "d4756ded13b0cfcfeb186db93ab29c151de890de0dee6064eff4bb22098986fd",
+        "sha256": "80e96061d3e2b53666883678ee9ddc683c38e942d16159626df0f4560697d232",
+        "graph_sha256": "fc7c4d88c6931c890a2659915000b09efa50df9c83ab036003b8b81ce8581651",
         "criteria": {
           "design-a-personal-daily-system": "能设计一个整合能量管理、第二大脑、写作、协作、真实性、注意力和习惯的日常系统"
         },
@@ -2092,8 +2136,8 @@
       },
       "en": {
         "title": "Practice Comprehensive Review: Putting Methods Back into Daily Life",
-        "sha256": "70333ecf639ce7d75aeabe15c4f50b0a97efe1df73872950939bca64bdc34d4c",
-        "graph_sha256": "a707025abcfc70611bb2514a558a230a2aace8aec904ae45ac80bac5c27897c4",
+        "sha256": "821542e45b6320f89080d964e4a6b996be50eb1ee6eb1511333b7481b0c6aa46",
+        "graph_sha256": "762fab887d432f099c5bd7532927fa171227957e93a973ccf1fa08c34335228b",
         "criteria": {
           "design-a-personal-daily-system": "Can design a daily system integrating energy management, second brain, writing, collaboration, authenticity, attention, and habits"
         },

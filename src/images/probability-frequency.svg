@@ -1,29 +1,70 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
-  <title id="title">抛硬币：相对频率随次数增加收敛到 0.5</title>
-  <desc id="desc">示意图：随着抛硬币次数增加，正面出现的相对频率逐渐围绕 0.5 上下波动并收敛。</desc>
-  <rect width="720" height="420" fill="#ffffff"/>
-  <text x="360" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2937">抛硬币：相对频率会收敛到 0.5</text>
-  <line x1="80" y1="350" x2="680" y2="350" stroke="#374151" stroke-width="2"/>
-  <line x1="80" y1="70" x2="80" y2="350" stroke="#374151" stroke-width="2"/>
-  <line x1="80" y1="210" x2="680" y2="210" stroke="#9ca3af" stroke-dasharray="6 5" stroke-width="1.5"/>
-  <text x="690" y="214" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#6b7280">0.5</text>
-  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#6b7280">
-    <text x="70" y="355" text-anchor="end">0</text>
-    <text x="70" y="215" text-anchor="end">0.5</text>
-    <text x="70" y="75" text-anchor="end">1.0</text>
-    <text x="80" y="372" text-anchor="middle">1</text>
-    <text x="230" y="372" text-anchor="middle">10</text>
-    <text x="380" y="372" text-anchor="middle">100</text>
-    <text x="530" y="372" text-anchor="middle">1000</text>
-    <text x="680" y="372" text-anchor="middle">10000</text>
-    <text x="380" y="398" text-anchor="middle">抛硬币次数</text>
-    <text x="30" y="210" text-anchor="middle" transform="rotate(-90 30 210)">相对频率</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 384" role="img" aria-labelledby="title desc" data-n="1 2 3 5 10 20 50 100 200 500 1000 2000 5000 10000">
+  <title id="title">Fₙ · 抛硬币的三个例子 / Three illustrative coin records</title>
+  <desc id="desc">A: 1/1, 1/2, 2/3, 4/5, 7/10, …, 52/100, …, 503/1000, …, 4976/10000.</desc>
+  <rect width="690" height="384" rx="8" fill="#fff"/>
+  <!-- Checkpoint n, heads H: x = 74 + 136 log10(n), y = 312 − 260 H/n. -->
+  <g stroke="#cedce5" fill="none">
+    <path d="M74 52H618M74 117H618M74 247H618M210 52V312M346 52V312M482 52V312M618 52V312"/>
+    <path d="M74 182H618" stroke="#495566" stroke-dasharray="6 5" stroke-width="2"/>
+    <path d="M74 45V312H624" stroke="#35445c" stroke-width="2"/>
   </g>
-  <line x1="80" y1="160" x2="680" y2="160" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="80" y1="280" x2="680" y2="280" stroke="#e5e7eb" stroke-width="1"/>
-  <polyline points="80,340 150,120 230,290 310,145 390,255 470,170 550,225 630,195 680,208" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
-  <polyline points="80,110 150,305 230,155 310,275 390,135 470,240 550,185 630,222 680,212" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round"/>
-  <polyline points="80,240 150,210 230,235 310,195 390,225 470,200 550,215 630,205 680,209" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linejoin="round"/>
-  <text x="400" y="80" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#6b7280">三条示意序列：早期波动大，后期接近 0.5（非真实实验数据）</text>
+  <g font-family="system-ui, sans-serif" font-size="21" fill="#203550">
+    <g text-anchor="end"><text x="57" y="60">1</text><text x="57" y="190">0.5</text><text x="57" y="319">0</text></g>
+    <g text-anchor="middle">
+      <text x="74" y="344">1</text><text x="210" y="344">10</text><text x="346" y="344">100</text><text x="482" y="344">1 000</text><text x="618" y="344">10 000</text>
+    </g>
+    <text x="58" y="30" font-style="italic">Fₙ</text><text x="653" y="319" font-style="italic">n</text>
+    <text x="232" y="31" fill="#135ea8">● A</text><text x="332" y="31" fill="#b04623">■ B</text><text x="432" y="31" fill="#006959">▲ C</text>
+  </g>
+  <g id="C" fill="#006959" data-heads="0 1 1 3 5 10 26 55 98 256 514 1015 2497 4982">
+    <polyline stroke="#006959" stroke-width="2.4" stroke-dasharray="3 4" fill="none" stroke-linejoin="round" points="74,312 114.94,182 138.89,225.333 169.06,156 210,182 250.94,182 305.06,176.8 346,169 386.94,184.6 441.06,178.88 482,178.36 522.94,180.05 577.06,182.156 618,182.468"/>
+    <path d="M74 312m0 -5 5 10h-10Z"/>
+    <path d="M114.94 182m0 -5 5 10h-10Z"/>
+    <path d="M138.89 225.333m0 -5 5 10h-10Z"/>
+    <path d="M169.06 156m0 -5 5 10h-10Z"/>
+    <path d="M210 182m0 -5 5 10h-10Z"/>
+    <path d="M250.94 182m0 -5 5 10h-10Z"/>
+    <path d="M305.06 176.8m0 -5 5 10h-10Z"/>
+    <path d="M346 169m0 -5 5 10h-10Z"/>
+    <path d="M386.94 184.6m0 -5 5 10h-10Z"/>
+    <path d="M441.06 178.88m0 -5 5 10h-10Z"/>
+    <path d="M482 178.36m0 -5 5 10h-10Z"/>
+    <path d="M522.94 180.05m0 -5 5 10h-10Z"/>
+    <path d="M577.06 182.156m0 -5 5 10h-10Z"/>
+    <path d="M618 182.468m0 -5 5 10h-10Z"/>
+  </g>
+  <g id="B" fill="#b04623" data-heads="0 0 1 1 3 8 22 44 89 246 489 995 2516 5027">
+    <polyline stroke="#b04623" stroke-width="2.4" stroke-dasharray="9 5" fill="none" stroke-linejoin="round" points="74,312 114.94,312 138.89,225.333 169.06,260 210,234 250.94,208 305.06,197.6 346,197.6 386.94,196.3 441.06,184.08 482,184.86 522.94,182.65 577.06,181.168 618,181.298"/>
+    <rect x="70" y="308" width="8" height="8"/>
+    <rect x="110.94" y="308" width="8" height="8"/>
+    <rect x="134.89" y="221.333" width="8" height="8"/>
+    <rect x="165.06" y="256" width="8" height="8"/>
+    <rect x="206" y="230" width="8" height="8"/>
+    <rect x="246.94" y="204" width="8" height="8"/>
+    <rect x="301.06" y="193.6" width="8" height="8"/>
+    <rect x="342" y="193.6" width="8" height="8"/>
+    <rect x="382.94" y="192.3" width="8" height="8"/>
+    <rect x="437.06" y="180.08" width="8" height="8"/>
+    <rect x="478" y="180.86" width="8" height="8"/>
+    <rect x="518.94" y="178.65" width="8" height="8"/>
+    <rect x="573.06" y="177.168" width="8" height="8"/>
+    <rect x="614" y="177.298" width="8" height="8"/>
+  </g>
+  <g id="A" fill="#135ea8" data-heads="1 1 2 4 7 12 23 52 106 246 503 974 2469 4976">
+    <polyline stroke="#135ea8" stroke-width="3.5" fill="none" stroke-linejoin="round" points="74,52 114.94,182 138.89,138.667 169.06,104 210,130 250.94,156 305.06,192.4 346,176.8 386.94,174.2 441.06,184.08 482,181.22 522.94,185.38 577.06,183.612 618,182.624"/>
+    <circle cx="74" cy="52" r="4.5"/>
+    <circle cx="114.94" cy="182" r="4.5"/>
+    <circle cx="138.89" cy="138.667" r="4.5"/>
+    <circle cx="169.06" cy="104" r="4.5"/>
+    <circle cx="210" cy="130" r="4.5"/>
+    <circle cx="250.94" cy="156" r="4.5"/>
+    <circle cx="305.06" cy="192.4" r="4.5"/>
+    <circle cx="346" cy="176.8" r="4.5"/>
+    <circle cx="386.94" cy="174.2" r="4.5"/>
+    <circle cx="441.06" cy="184.08" r="4.5"/>
+    <circle cx="482" cy="181.22" r="4.5"/>
+    <circle cx="522.94" cy="185.38" r="4.5"/>
+    <circle cx="577.06" cy="183.612" r="4.5"/>
+    <circle cx="618" cy="182.624" r="4.5"/>
+  </g>
 </svg>

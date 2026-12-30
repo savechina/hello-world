@@ -1,3 +1,4 @@
+# Ignore mdBook builds at every depth, including old/*/book/.
 book/
 __pycache__/
 *.pyc
@@ -20,3 +21,5 @@ Thumbs.db
 *.tmp
 .vscode/
 .idea/
+
+output

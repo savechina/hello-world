@@ -8,18 +8,22 @@ import unittest
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-VALIDATOR = REPO_ROOT / "scripts" / "validate_book.py"
+M1 = REPO_ROOT / "old/m1"
+FIXTURES = REPO_ROOT / "tests/m1"
+VALIDATOR = FIXTURES / "validate_book.py"
 
 
 class ValidatorTests(unittest.TestCase):
     def setUp(self):
         self.temp_dir = tempfile.TemporaryDirectory()
         self.root = Path(self.temp_dir.name)
-        shutil.copytree(REPO_ROOT / "src", self.root / "src")
+        shutil.copytree(M1 / "src", self.root / "src")
         shutil.copytree(
             REPO_ROOT / "docs" / "specs" / "001-general-knowledge" / "contracts",
             self.root / "docs" / "specs" / "001-general-knowledge" / "contracts",
         )
+        for file in FIXTURES.glob("*.schema.json"):
+            shutil.copy2(file, self.root / "docs/specs/001-general-knowledge/contracts" / file.name)
         for rel in (
             "AGENTS.md",
             "docs/style-guide.md",
@@ -30,13 +34,13 @@ class ValidatorTests(unittest.TestCase):
             target = self.root / rel
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(REPO_ROOT / rel, target)
-        shutil.copytree(REPO_ROOT / "assets", self.root / "assets")
-        shutil.copytree(REPO_ROOT / "theme", self.root / "theme")
+        shutil.copytree(M1 / "assets", self.root / "assets")
+        shutil.copytree(M1 / "theme", self.root / "theme")
         book_dir = self.root / "book"
         (book_dir / "images").mkdir(parents=True)
         (book_dir / "assets" / "js").mkdir(parents=True)
         shutil.copytree(
-            REPO_ROOT / "src" / "assets" / "css" / "fonts",
+            M1 / "src" / "assets" / "css" / "fonts",
             book_dir / "assets" / "css" / "fonts",
         )
         shutil.copy2(
@@ -81,6 +85,24 @@ class ValidatorTests(unittest.TestCase):
                 "</body></html>",
                 encoding="utf-8",
             )
+
+        templates = {lang: (book_dir / lang / "introduction.html").read_text() for lang in ("zh", "en")}
+        for source in (self.root / "src").glob("*/*/[0-9][0-9]-*.md"):
+            rel = source.relative_to(self.root / "src")
+            target = book_dir / rel.with_suffix(".html")
+            target.parent.mkdir(parents=True, exist_ok=True)
+            q, a = (("停下来想一想", "你刚才发现了什么") if rel.parts[0] == "zh"
+                    else ("Stop and Think", "What did you just discover?"))
+            count = source.read_text().count(f"> **{q}**")
+            pair = (f"<blockquote><p><strong>{q}</strong> 1?</p></blockquote>"
+                    f"<p><strong>{a}</strong> 1.</p>")
+            template = templates[rel.parts[0]]
+            target.write_text(template.replace("</body>", f'<main>{pair * count}<div class="chapter-sources">Ref</div></main></body>'))
+
+    def test_missing_rendered_chapter(self):
+        chapter = self.root / "book/zh/math/01-probability-intuition.html"
+        chapter.unlink(missing_ok=True)
+        self.assertIn("missing built chapter", self.run_validator().stderr)
 
     def tearDown(self):
         self.temp_dir.cleanup()
@@ -423,6 +445,29 @@ class ValidatorTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("does not link the local Mermaid init script", result.stderr)
 
+    def test_mentions_and_fenced_examples_do_not_count(self):
+        path = self.chapter_path("04-logarithms.md")
+        text = path.read_text().replace("> **停下来想一想**", "回看停下来想一想")
+        path.write_text(text + "\n```md\n> **停下来想一想**：例子？\n```\n")
+        self.assertIn("need at least 2, found 0", self.run_validator("--skip-html").stderr)
+
+    def test_each_prompt_requires_its_own_insight(self):
+        path = self.chapter_path("04-logarithms.md")
+        path.write_text(path.read_text().replace("**你刚才发现了什么**", "原来", 1))
+        self.assertIn("missing insight naming", self.run_validator("--skip-html").stderr)
+
+    def test_formula_before_first_discovery_fails(self):
+        path = self.chapter_path("04-logarithms.md")
+        path.write_text(path.read_text().replace("> **停下来想一想**", "$$x=1$$\n\n> **停下来想一想**", 1))
+        self.assertIn("formula before discovery", self.run_validator("--skip-html").stderr)
+
+    def test_previous_insight_does_not_cover_later_formula(self):
+        path = self.chapter_path("04-logarithms.md")
+        blocks = path.read_text().split("**你刚才发现了什么**")
+        blocks[1] += "$$x=1$$\n\n"
+        path.write_text("**你刚才发现了什么**".join(blocks))
+        self.assertIn("formula before discovery", self.run_validator("--skip-html").stderr)
+
     def test_missing_discovery_block_fails(self):
         path = self.chapter_path("04-logarithms.md")
         self.remove_lines_containing(path, "停下来想一想")
@@ -636,7 +681,7 @@ class ValidatorTests(unittest.TestCase):
             self.assertIn(marker, help_text)
 
     def test_fix_book_urls_prefix_and_exit_codes(self):
-        script = REPO_ROOT / "scripts" / "fix_book_urls.py"
+        script = M1 / "scripts" / "fix_book_urls.py"
         missing = subprocess.run(
             [sys.executable, str(script), "--book-dir", str(self.root / "missing-book")],
             text=True,
@@ -655,7 +700,7 @@ class ValidatorTests(unittest.TestCase):
         self.assertTrue(ok.stdout.startswith("OK — "), msg=ok.stdout)
 
     def test_mathpunc_compat_error_prefix_and_exit_code(self):
-        script = REPO_ROOT / "scripts" / "mathpunc_compat.py"
+        script = M1 / "scripts" / "mathpunc_compat.py"
         result = subprocess.run(
             [sys.executable, str(script)],
             input="not-json",
@@ -941,27 +986,35 @@ class ValidatorTests(unittest.TestCase):
         self.assertEqual(verbose.returncode, 0, msg=verbose.stderr)
         self.assertIn("INFO: zero-skip advisory counts:", verbose.stdout)
 
+    def spec_revision(self):
+        spec = self.root / "docs" / "specs" / "001-general-knowledge" / "spec.md"
+        dates = re.findall(r"(?m)^\*\*Updated\*\*: (\d{4}-\d{2}-\d{2})", spec.read_text(encoding="utf-8"))
+        self.assertEqual(len(dates), 1, "fixture needs one spec revision")
+        return dates[0]
+
     def test_freshness_stamp_missing_fails(self):
         tasks = self.root / "docs" / "specs" / "001-general-knowledge" / "tasks.md"
-        self.remove_lines_containing(tasks, "synced-to-spec: 2026-12-26")
+        revision = self.spec_revision()
+        self.remove_lines_containing(tasks, f"synced-to-spec: {revision}")
         result = self.run_validator("--skip-html")
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("missing 'synced-to-spec:' stamp", result.stderr)
         self.assertIn(str(tasks), result.stderr)
-        self.assertIn("(spec Updated: 2026-12-26)", result.stderr)
+        self.assertIn(f"(spec Updated: {revision})", result.stderr)
 
     def test_freshness_stamp_stale_fails(self):
         agents = self.root / "AGENTS.md"
+        revision = self.spec_revision()
+        text = agents.read_text(encoding="utf-8")
+        self.assertIn(f"synced-to-spec: {revision}", text)
         agents.write_text(
-            agents.read_text(encoding="utf-8").replace(
-                "synced-to-spec: 2026-12-26", "synced-to-spec: 2026-12-24", 1
-            ),
+            text.replace(f"synced-to-spec: {revision}", "synced-to-spec: 2000-01-01", 1),
             encoding="utf-8",
         )
         result = self.run_validator("--skip-html")
         self.assertNotEqual(result.returncode, 0)
-        self.assertIn("'synced-to-spec: 2026-12-24' does not match the spec", result.stderr)
-        self.assertIn("(Updated: 2026-12-26)", result.stderr)
+        self.assertIn("'synced-to-spec: 2000-01-01' does not match the spec", result.stderr)
+        self.assertIn(f"(Updated: {revision})", result.stderr)
         self.assertIn("refresh its stamp after a real sync", result.stderr)
 
     def test_missing_kernel_support_page_fails(self):

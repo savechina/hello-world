@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 574" role="img" aria-labelledby="title desc" font-size="22" font-family="system-ui,sans-serif" text-anchor="middle" fill="#18344c">
+  <title id="title">三次相同读数，三种进水过程 · Three rate graphs through the same readings</title>
+  <desc id="desc">圆圈是第零、二、四分钟的流速读数。A 一直上升，B 在第一到第二分钟保持不变，C 多保持了一分钟。The rates at minutes zero, two and four are circled. A rises steadily. B stays level between minutes one and two, C until minute three.</desc>
+  <rect width="460" height="574" fill="#fff" rx="10"/>
+  <defs>
+    <g id="scale">
+      <path d="M52 0V-120M104 0V-120M156 0V-120M208 0V-120M0-60H208M0-120H208" stroke="#95a9b8" stroke-dasharray="4 4" stroke-width="1.4"/>
+      <path d="M0-132V0H224" fill="none" stroke="#18344c" stroke-width="2"/>
+      <text x="-27" y="-113">8</text><text x="-27" y="-53">4</text>
+      <text x="-23" y="8">0</text><text x="0" y="27">0</text>
+      <text x="52" y="27">1</text><text x="104" y="27">2</text>
+      <text x="156" y="27">3</text><text x="208" y="27">4</text>
+      <text x="263" y="27">min</text><text x="47" y="-95">L/min</text>
+    </g>
+    <g id="readings" stroke="#7b490a" fill="#ffdf88" stroke-width="2.5">
+      <circle r="6"/><circle cx="104" cy="-60" r="6"/><circle cx="208" cy="-120" r="6"/>
+    </g>
+  </defs>
+  <g id="run-A" transform="translate(64 149)">
+    <polygon points="0,0 208,-120 208,0" fill="#d8ecfc"/>
+    <use href="#scale"/>
+    <polyline points="0,0 208,-120" stroke="#204d78" stroke-linejoin="round" stroke-width="4" fill="none"/>
+    <use href="#readings"/>
+    <text x="303" y="-90" font-weight="bold">A</text>
+    <text x="303" y="-52">5 + 16</text>
+    <text x="303" y="-22" font-weight="bold">= 21 L</text>
+  </g>
+  <g id="run-B" transform="translate(64 339)">
+    <polygon points="0,0 52,-60 104,-60 208,-120 208,0" fill="#ceefde"/>
+    <use href="#scale"/>
+    <polyline points="0,0 52,-60 104,-60 208,-120" stroke="#086750" stroke-linejoin="round" stroke-width="4" fill="none"/>
+    <use href="#readings"/>
+    <text x="303" y="-90" font-weight="bold">B</text>
+    <text x="303" y="-52">5 + 18</text>
+    <text x="303" y="-22" font-weight="bold">= 23 L</text>
+  </g>
+  <g id="run-C" transform="translate(64 529)">
+    <polygon points="0,0 52,-60 156,-60 208,-120 208,0" fill="#d8ecfc"/>
+    <use href="#scale"/>
+    <polyline points="0,0 52,-60 156,-60 208,-120" stroke="#204d78" stroke-linejoin="round" stroke-width="4" fill="none"/>
+    <use href="#readings"/>
+    <text x="303" y="-90" font-weight="bold">C</text>
+    <text x="303" y="-52">5 + 16</text>
+    <text x="303" y="-22" font-weight="bold">= 21 L</text>
+  </g>
+  <path d="M20 189H440M20 379H440" stroke="#c7d5da"/>
+</svg>

@@ -5,8 +5,9 @@ lang: en
 difficulty: intermediate
 order: 11
 prerequisites:
+  - "03-exponential-growth.md"
   - "10-quadratic-families.md"
-estimated_read_minutes: 14
+estimated_read_minutes: 18
 concepts:
   - functions-as-models
   - inverse-variation
@@ -23,166 +24,249 @@ misconceptions:
   - "A formula can predict everything"
   - "The domain is only a formal requirement for exams"
 sources:
+  - "OpenStax, Algebra and Trigonometry 2e §6.7 https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-7-exponential-and-logarithmic-models"
+  - "OpenStax, Precalculus §3.9 https://openstax.org/books/precalculus/pages/3-9-modeling-using-variation"
+  - "NIST/SEMATECH e-Handbook §4.4.4 https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm"
+  - "OpenStax, College Algebra Ch. 3, Key Concepts https://openstax.org/books/college-algebra/pages/3-key-concepts"
+  - "Steven Strogatz, Infinite Powers https://www.stevenstrogatz.com/books/infinite-powers"
+  - "WorldCat, Empirical Model-Building and Response Surfaces https://search.worldcat.org/title/13218699"
   - "Strogatz, Infinite Powers (2019)"
   - "Box & Draper, Empirical Model-Building and Response Surfaces (1987)"
+  - "MacTutor, The function concept, https://mathshistory.st-andrews.ac.uk/HistTopics/Functions/"
 ---
 
 # Functions and Modeling: Putting Reality into Relationships
 
 ## Who this is for
 
-You can solve function problems, but you rarely ask: what is this function actually for? If you want to fit a real problem into a formula, this chapter will teach you to label it first, before you start. You will learn to write down what range the formula covers and what conditions it depends on.
+Two taxi receipts show the same distance but different totals. Did someone add them up wrong? Did our estimate leave something out? Bring both possibilities to this chapter.
 
 ## What you will learn
 
 By the end of this chapter, you will be able to write a model's domain and assumptions, tell a formula from the reality it maps, and use inverse variation for fixed-product problems.
 
-- Re-derive what a function is: a rule that returns an output when given an input.
-- State the domain and assumptions for a model, and know when it stops holding.
-- Tell the map from the territory, so a formula never becomes reality.
-- Walk through the full modeling process with one daily-life example.
+- Decide whether a rule assigns one output to each allowed input.
+- State a model’s domain and assumptions, and identify a reason to revise them.
+- Compare predictions with records and test which omitted details matter.
+- Sketch inverse variation starting with a fixed product.
 
 ## Prerequisites
 
-Prior chapter: [10-quadratic-families.md](10-quadratic-families.md). This is chapter 11 in the path, difficulty intermediate, estimated reading time 14 minutes. You learned the linear function $y=kx+b$ in middle school. Estimating a taxi fare is really using it. This chapter upgrades that into a full modeling method.
+Recall how an interval can give a fixed factor in [Growth](03-exponential-growth.md). Then revisit [Quadratics](10-quadratic-families.md). Chapter 11 of 14 is at the intermediate level. Estimated reading time: 18 minutes. Recall $y=kx+b$ and the two chances to photograph a ball at one height. Is finding height from time the same as finding time from height?
 
 ## Opening
 
-Before you call a taxi, you already have a rough estimate in your head: "ten kilometers, about thirty dollars."
+A friend expects to pay about thirty dollars for a ten-kilometer taxi ride. Try this invented tariff. Starting the meter costs 13 dollars and covers the first 3 kilometers. Each extra kilometer costs 2.5 dollars, with fractions charged proportionally.
 
-> **Stop and Think**: Where does that "about" come from? What are you computing in your head? Describe your estimating process before reading on.
-> Answer from intuition before reading on.
+> **Stop and Think** Quote fares for two, three and ten kilometers. If a receipt says 13 dollars, can you work out the exact distance?
 
-You probably thought something like this: the base fare is 13 dollars and covers 3 kilometers. Past 3 kilometers, each kilometer costs 2.5 dollars. Ten kilometers minus 3 is 7, and $7 \times 2.5 = 17.5$. Add the base fare: $13 + 17.5 = 30.5$. About thirty.
+Two and three kilometers both cost 13 dollars. Ten leaves seven extra kilometers, costing $7\times2.5=17.5$. Add the base fare for $13+17.5=30.5$ dollars. A receipt for 13 cannot distinguish the first two trips.
 
-**What did you just discover?** You were already using a rule that turns an input (kilometers) into an output (fare). That rule is a function. You have been using it all along. You never gave it a name.
+**What did you just discover?** For each allowed distance this table gives exactly one fare. Such a rule is a function. Different inputs may share an output, so running the table backward need not give a unique distance.
 
 > Recall: In Chapter 09, when we took arguments apart, we kept asking "where is the hidden premise?" In this chapter, the premise changes its name to "assumption," and you are asked to write it out on purpose, next to the formula.
 
 ## Historical context
 
-The idea of a function moved slowly from a loose word for a relationship to a precise rule about inputs and outputs. The word "function" was first used by Leibniz. Euler later put it into textbooks, and the notation $f(x)$ spread from there. In 1837, Dirichlet gave the definition of function that is still used today. The modern definition requires each input to have a unique output. This rule is taught as an established fact in Strogatz's *Infinite Powers*.
+For a function, each allowed input has exactly one output. It took time to distinguish a function from a formula used to represent it. The early dates below follow the [MacTutor history of functions](https://mathshistory.st-andrews.ac.uk/HistTopics/Functions/).
 
 ```mermaid
 timeline
     title A Timeline of Functions and Modeling
-    1684 : Leibniz uses the word "function"
-    1755 : Euler spreads f(x) in textbooks
-    1837 : Dirichlet gives the modern definition of function
-    1987 : Box and Draper publish their book on experimental modeling
-    2019 : Strogatz publishes Infinite Powers, popularizing the modeling story
+    1673 : Leibniz uses function in its ordinary sense
+    1748 : Euler makes functions central to analysis
+    1829 : Dirichlet helps distinguish functions from representations
+    1987 : Box and Draper publish their book on empirical modeling
+    2019 : Strogatz publishes Infinite Powers, on calculus and its uses
 ```
 
-The better a formula works, the bolder people get with it. Forget to mark the formula's edges, and trouble follows. Use a linear model to extrapolate population growth, ignore the resource ceiling, and the prediction drifts further and further from reality.
+The 1748 publication of Euler’s *Introductio in analysin infinitorum* is an established fact. He described a function using an analytic expression. Today we might give several formulas or a table. Does the table cover every allowed input? Can one input give two different answers?
 
 ## Core concepts
 
 ### A Function Is a Conversion Rule from Input to Output
 
-A function is a conversion machine: give it an input, and it gives back one output. Think back over your estimating process. What was the input? Kilometers. What was the output? Fare. What was the rule? Base fare plus the extra kilometers times the per-kilometer rate. Write those three things more tightly:
+Call distance $x$ and the quoted fare $y$. We have $(2,13)$, $(3,13)$ and $(10,30.5)$. Add $(10,35.5)$ and ten kilometers returns two prices. To use both entries we might need more information in the input.
+
+Call the original fare rule $f$. Write $f(10)$ for the ten-kilometer estimate. We found $f(10)=30.5$. For any allowed distance write
 
 $$y=f(x)$$
 
-$x$ is the input (kilometers), $f$ is the rule (the pricing method), $y$ is the output (fare). A function is a conversion machine: you give it an input, and it gives you back an output.
+The input $x$ is the independent variable. The output $y$ is the dependent variable. Read $f(x)$ as the result of applying rule $f$ to $x$. A fare that stays at 13 between two and three kilometers is still a function of distance.
 
-> **Stop and Think**: Can your estimating formula handle every input? If someone asks "how much for negative five kilometers," plug $x=-5$ into the formula. Does it give a number? Does that number mean anything? Think first before reading on.
-> Answer from intuition before reading on.
+> **Stop and Think** The meter has started, but the car has yet to move. What is the fare at zero? If the driver reverses, can the billed distance go negative? What would a fare for minus five kilometers mean?
 
-Plugging in does give a number. The formula does not complain. It computes away. But the number means nothing. Nobody drives backwards. Negative distance does not exist in reality. The range of inputs the formula can take is called the domain.
+Here zero costs 13. If it backs up five meters, it still travels five meters. With forward taken as positive, displacement can be negative. The distance used for a fare can only increase or stay the same. The allowed inputs form the domain.
 
-$$\text{dom}(f)=\{x \mid x \text{ has real meaning and can be used}\}$$
+**What did you just discover?** A negative value can make sense for displacement and fail as a fare distance. Before you substitute, ask what the input measures. This estimator accepts any nonnegative distance. In the notation below, $\mathbb{R}$ denotes the real numbers and the condition follows the vertical bar.
 
-**What did you just discover?** A formula has edges. Past the edges, the numbers it gives are garbage. The domain is the pass that reality hands to the model.
+$$\text{dom}(f)=\{x\in\mathbb{R}\mid x\geq 0\}$$
 
 If you forget this notation, walk back through the taxi estimate and rebuild it.
 
 ### A Model Starts from the Relationship That Matters
 
-A model starts by asking which quantities change, what follows what, and what rule the change follows.
+Our model keeps the distance and tariff. Assume fixed rates, no charge for waiting and no night fee. Congestion changes this estimate only if it changes a relevant input or rule, for example through a detour or a charge for waiting.
 
-When would your estimate go wrong? Traffic making the meter jump? Surge pricing? A late-night surcharge? Those "ways it would go wrong" that you listed are the assumptions.
-
-A model is a relationship that reality has been simplified into. Modeling from [first principles](../mental_models.md#first-principles-first-principles) asks three questions: which quantities are changing? What follows what? What rule does the change follow? Write the answers to those three questions on paper, and you get a function relationship. But how long that relationship holds depends on what you left out.
+Start with [first principles](../mental_models.md#first-principles-first-principles). Which amounts can you read off the receipt? Which add up to the total? When can you omit a line? An assumption states the condition you count on. A waiting charge on the receipt is evidence that one assumption failed.
 
 ### The Map Remains Different from the Territory
 
-A model is a map, and the territory always contains details the map left out. Your taxi estimate is a map. What did the map leave out? Traffic, surge pricing, weather, road conditions. When does what was left out bite you? When you think the formula still works, but reality has changed.
+A map of main roads might help you head toward the station and still leave out the alley to its back entrance. Estimating a fare for a friend and checking a bill line by line call for different precision.
 
-Once the relationship is built, there is one thing to remember: the formula is the map, reality is the territory. The map is useful because it leaves out a great deal. But leaving out is not the same as those details going away. A model always has some gap with reality. Its value is that the gap is acceptable. This is a scientific theory put forward by Box and Draper in their empirical modeling book, and it is the basic agreement among all model builders. Remember "[the map is not the territory](../mental_models.md#map-is-not-territory-map-is-not-territory)," and you will not worship the formula.
+[The map is not the territory](../mental_models.md#map-is-not-territory-map-is-not-territory). Suppose we allow an error of at most 2 dollars. A bill of 35.5 minus a prediction of 30.5 gives a residual of 5, outside our tolerance. The residual is the observation minus the prediction. It calls for a check but alone cannot identify the extra 5 dollars.
+
+<a id="choose-receipt"></a>Suppose you recover billed waiting times on the two ten-kilometer receipts. The fare came to 30.5 dollars with no wait and 35.5 with ten minutes. The tariff is hidden. A guesses 0.5 per minute. B guesses 5 for any positive wait. Can these two receipts distinguish them?
+
+Your friend has twenty more such receipts, one per whole minute from 1 through 20. Everything else matches. An estimate passes if it is within 2 dollars of the bill. Choose a receipt so at most one estimate can pass. Write your choice and both predictions. Can you find every suitable receipt?
+
+<details><summary>Try a fairly wide gap</summary>
+
+Both predict 30.5 without waiting. For ten minutes A adds 0.5 × 10 = 5, matching B. At eighteen minutes A predicts 30.5 + 9 = 39.5 against B’s 35.5. At 37.5 both miss by exactly 2 and pass.
+
+</details>
+
+<details><summary>Draw both acceptable ranges</summary>
+
+Extend each estimate by 2 each way. At a gap of 4 the intervals touch. A must predict below 35.5 − 4 = 31.5 or above 35.5 + 4 = 39.5.
+
+Subtract 30.5. The waiting fee must be below 1 or above 9. At 0.5 per minute that takes under 2 minutes or over 18. Choose 1, 19 or 20 minutes.
+
+At one minute A predicts 31 and B predicts 35.5. A bill of 33.2 misses by 2.2 and 2.3. Both fail.
+
+</details>
 
 ### Writing Down the Assumptions Is Part of the Model
 
-Writing the assumptions down is part of the model, and assumptions state what stays the same and what is being ignored. Once you know the map is not the territory, the next step is to write down what was left out. These are the assumptions. Assumptions are the conditions you say out loud: "what stays the same, what I am ignoring." A model that is handed over properly should carry four things:
+Write the assumptions so someone else can check the model against records. My estimate would include four things.
 
-- The relationship: $y=f(x)$;
-- The domain: what range $x$ takes;
-- The assumptions: what conditions stay the same, what is left out;
-- A failure warning: what situations mean you need to re-estimate.
+- Relationship. Distance $x$ in kilometers goes in, estimated fare $f(x)$ in dollars comes out.
+- Domain. Distance starts at zero after the meter starts. An unstarted ride is a different case.
+- Assumptions. This tariff uses actual distance, with no extras or discounts.
+- A failure warning. A bill at the same distance lists an extra charge. Check the details before revising.
 
-Writing the domain and the assumptions clearly is part of using the model, not a decoration.
+If the receipt charges 0.5 dollars per minute of waiting, ten minutes add 5. Include billed waiting time as an input. The two ten-kilometer fares now fit zero and ten minutes of waiting. Try predicting a new receipt before you see its total.
 
 ### Inverse Variation Keeps the Product Constant
 
-Inverse variation describes two quantities whose product stays fixed, so when one rises by a factor the other falls by the same factor. Change the scene, and walk through the modeling process again. Run a fixed 600-meter course at a steady speed. The speed $v$ and the time $t$ are nailed down by that 600 meters: $v \times t = 600$. The harder you run, the less time you use. The slower you go, the more the speed has to drop. Laying a tablecloth of fixed area in the kitchen is the same idea. The product of length and width is a constant. Every bit the length gains, the width has to give back.
+Start with positive quantities. Two runners cover 600 meters, one at 2 m/s and the other at 3 m/s. Find the time for each. Write the two speeds beside the times. What operation recovers the same number in both rows?
 
-> **Stop and Think**: The distance is fixed at 600 meters. You triple your speed. How much time is left? Write down your guess before reading on.
-> Answer from intuition before reading on.
+The times are $600/2=300$ and $600/3=200$ seconds. Try products. Both $2\times300$ and $3\times200$ give 600. Repeat the test for tablecloth designs measuring 3 by 2 meters and 4 by 1.5 meters.
 
-“Faster means less time” leaves one question open. How much less? Plug it into $t=600/v$ and work it out: speed times 3, time divides by 3, and only a third is left. One quantity goes up by some factor, the other has to go down by the same factor. Neither can get away from it.
+Both tablecloths cover 6 square meters. The length increases by 1 meter, from 3 to 4. The width falls by half a meter, from 2 to 1.5. Cutting a whole meter off the width would leave only 4 × 1 = 4 square meters. Back on the track, how can we keep the distance at 600 meters?
 
-**What did you just discover?** Two quantities are tied together by a product that is not allowed to change. When one goes up, the other has to go down, and they move by the same factor in sync.
+> **Stop and Think** Run the same 600 meters at a constant speed on each run. Triple your speed. What fraction of the original time will the run take? Do you need to know your starting speed? Try two choices.
+
+At 2 meters per second the run takes 300 seconds. At 6 meters per second it takes 600 ÷ 6 = 100 seconds. The new time is 100 ÷ 300 = 1/3 of the old time. Write $v$ for speed and $t$ for time. On each run $vt=600$.
+
+Divide both sides by the positive speed $v$ to get $t=600/v$. Replace $v$ by $3v$. The new time is $600/(3v)=(600/v)/3$. We can find the ratio without knowing the original speed.
+
+**What did you just discover?** Two positive quantities whose product stays fixed vary inversely. Multiply one by a factor and divide the other by that same factor. The cloth length grew by a factor of 4/3, so its width became 2 ÷ (4/3) = 1.5 meters.
+
+Call the fixed product $k$. For nonzero $k$ and $x$, divide $xy=k$ by $x$ to get the inverse variation rule. If we allow negative values, must an increase in one quantity still mean a decrease in the other?
 
 What you just found, written in math, is:
 
 $$y=\frac{k}{x}\qquad(k\ne 0)$$
 
-That product that is not allowed to change is the $k$ in the formula. Draw this relationship on a coordinate grid, and the curve you get is called a hyperbola. When $k>0$, the two branches fall in the first and third quadrants. When $k<0$, they fall in the second and fourth. On either branch, as $x$ grows, $y$ keeps getting smaller. The curve gets closer and closer to the axes but never touches them.
+Take $k=6$, then $-6$. Plot these points. Leave the two sides separate at zero.
 
-This curve needs to be seen next to the ones from earlier chapters to be clear. The [scale thinking](04-logarithms.md) in Chapter 04 watches the ratio stay fixed and asks "how many times bigger?" Inverse variation watches the product stay fixed and asks "who gives way for whom?" The [exponential growth](03-exponential-growth.md) in Chapter 03 is what happens when the ratio is fixed and the quantity keeps rolling up. Its direction is the opposite of inverse variation. One guards the product, one guards the ratio. Three kinds of "staying the same" grow into three different curves.
+| $x$ | −3 | −2 | −1 | 1 | 2 | 3 |
+|---|---|---|---|---|---|---|
+| $6/x$ | −2 | −3 | −6 | 6 | 3 | 2 |
+| $-6/x$ | 2 | 3 | 6 | −6 | −3 | −2 |
+
+Each curve is a hyperbola. Positive product means like signs in quadrants one and three. Negative product means unlike signs in quadrants two and four. Move from 1 to 2 on the second curve. Its output rises from $-6$ to $-3$.
+
+Does this direction hold on a whole branch? Take $u<v$ there, say $-3$ and $-2$. They share a sign, so $uv>0$. Subtract the earlier output from the later one. A common denominator gives $k/v-k/u=k(u-v)/(uv)$. Since $u-v<0$, each branch decreases for $k>0$ and increases for $k<0$.
+
+Compare earlier tools. With a positive start and fixed factor above one, [exponential growth](03-exponential-growth.md) multiplies by that factor over equal steps. A [log scale](04-logarithms.md) gives equal spacing to equal factors. Inverse variation fixes a product. At inputs 1, 2, 3 the row for $6/x$ first halves and then takes two thirds of the previous value. The factor changes.
 
 If you forget the graph of inverse variation, walk back through the fixed-distance run and rebuild it.
-
-For more on how different kinds of knowledge fill different gaps, see [../life/06-knowledge-types-and-gaps.md](../life/06-knowledge-types-and-gaps.md), where the gap between knowing a recipe and cooking a dish is the same kind of gap as the one between a formula and its domain.
-
-For a look at how models and assumptions connect to the way institutions manage cooperation, see [../society/07-institutions-and-cooperation.md](../society/07-institutions-and-cooperation.md), where every rule also carries hidden assumptions about what stays the same.
 
 ## Common misconceptions
 
 **Misconception one: A formula can predict everything.**
 
-Formulas always work in exercises, so it is easy to feel they cover everything. But real data has noise, and conditions drift over time. The right understanding is: a formula is an approximation with conditions. When the conditions change, fix the assumptions first, then talk about prediction. This kind of prudence is not a killjoy. It is taking responsibility for the result.
+A rule can calculate a posted fare exactly. Predicting the next actual bill also requires checking conditions. Did you copy the distance wrongly, or did the tariff change? Prudence means looking for records that can separate these explanations.
 
 **Misconception two: The domain is only a formal requirement for exams.**
 
-In class, the domain is often a free point: the denominator is not zero, the expression under the root is not negative, done and forgotten. It feels like it has nothing to do with reality. In fact, the domain is the pass that reality hands to the model. Negative distance, negative age: no matter how pretty the formula, they are not allowed in. Mark the domain clearly, and absurd results are kept at the door.
+Division by zero is undefined. Real square roots require nonnegative inputs. Other restrictions come from meaning. Age measured from birth cannot be negative, but yesterday may be day $-1$ if today is the time origin.
 
 **Misconception three: The graph of inverse variation looks like a straight line getting closer to the axes.**
 
-The two branches of the hyperbola do get closer and closer to the axes as they go on. They look like they are "approaching" them. But there is always a gap between the curve and the axes. No matter how close $x$ gets to 0, it never touches the vertical axis. It is also not a slanted straight line. A straight line goes straight on. A hyperbola curves on each branch. As $x$ grows, $y$ keeps getting smaller but never reaches 0. Which two quadrants the curve falls in is decided by the sign of $k$. $k>0$ puts it in the first and third quadrants. $k<0$ puts it in the second and fourth. Change the sign, and the two branches swap sides.
+In $6/x$, equal steps from 1 to 2 to 3 give drops of 3 and then 1, ruling out a line. Try 60, 600 and 6000. The heights are $6÷60=0.1$, $6÷600=0.01$ and $6÷6000=0.001$. As $|x|$ grows, $|6/x|$ shrinks. Neither number can be zero and keep the product at 6.
+
+Now take $x=0.1,0.01,0.001$. The points approach the vertical axis while their heights reach 60, 600 and 6000. Name the axis and what happens in the other direction.
 
 ## Examples
 
-**Example 1: Taxi fare, a daily model.** The base fare is 13 dollars and covers 3 kilometers. Past that, each kilometer costs 2.5 dollars. The fare function is:
+**Example 1. Taxi fare.** Start with the basic charge. From zero through three kilometers the fare is 13. One more kilometer gives $13+2.5=15.5$. Above three, count only the extra $x-3$ kilometers at the extra rate. Different formulas on different parts of the domain make this a piecewise function.
 
-$$f(x)=\begin{cases}13 & 0<x\le 3\\ 13+2.5(x-3) & x>3\end{cases}$$
+$$f(x)=\begin{cases}13 & 0\le x\le 3\\ 13+2.5(x-3) & x>3\end{cases}$$
 
-The domain is $x>0$, because distance cannot be negative. The assumptions include no traffic, no surge pricing, and no time charge. In reality, once the meter jumps from traffic, the model should be updated. Source: this example is adapted from daily pricing rules to illustrate the modeling steps.
+If you forget which rule to use, walk back to trips on either side of three and rebuild the rule. The second formula at two gives $13+2.5(2-3)=10.5$, below the starting charge. With $w$ billed minutes of waiting, estimate $f(x)+0.5w$, where both inputs are nonnegative.
 
-**Example 2: Hot water cooling.** Let the room temperature be $T_{\text{env}}$ and the initial water temperature be $T_0$. The water temperature over time is:
+**Example 2. Cooling water.** The room stays at 20 °C. Water starts at 40 °C and cools to 30 °C in ten minutes. One friend predicts another 10 °C drop. Another expects the gap above room temperature to halve again. Write both predictions for ten minutes later. What could the next reading tell you?
+
+<details><summary>Compare two cooling predictions</summary>
+
+A fixed drop gives $30-10=20$ °C. The gap started at 20 °C and fell to 10 °C. Halve it again to get 5 °C above the room, or $20+5=25$ °C. A reading of 25 °C favors the second prediction this time. Predict ten more minutes ahead.
+
+</details>
+
+Develop the second guess. Assume a constant room temperature, nearly uniform water temperature and no extra heating. Suppose the temperature gap shrinks by the same factor over equal intervals. Model that decay as continuous and exponential over the period of interest. This is one use of Newton’s law of cooling.
+
+Take 20, 40 and 30 °C and the times as exact. Suppose you saved a reading at five minutes. Keep it covered. A steady drop over ten minutes puts the halfway reading at 35 °C. How would you split a halving of the gap into two equal steps under the second model? Mark both predictions on a thermometer.
+
+<details><summary>Check what the middle reading could tell you</summary>
+
+The second model multiplies the difference by the same positive number every five minutes. Two multiplications give one half, so that number is $\sqrt{1/2}$, about 0.707. The predicted temperature is about $20+20×0.707=34.14$ °C.
+
+A reading of 34.6 °C with error at most 0.5 °C allows 34.1 to 35.1 °C. Both predictions fit. An extra reading need not distinguish them. Would you repeat the experiment with a smaller error bound or wait until minute twenty? Why?
+
+</details>
+
+Repeat under identical conditions. Read a better thermometer at minute 5, with error at most 0.4 °C. Or keep the old one and wait until minute 20. Which plan separates the possible readings?
+
+<details><summary>Shade the two ranges</summary>
+
+With the better thermometer, 35 °C allows readings down to 34.6 °C. Be careful with the rounded 34.14. Since $0.708^2=0.501264>0.5$, the multiplier is below 0.708. The second prediction is below $20+20×0.708=34.16$ °C, so the reading must fall below 34.56 °C. No overlap.
+
+At minute 20 even the old thermometer works. The ranges are 19.5 to 20.5 °C and 24.5 to 25.5 °C. What would you recheck if it read 22 °C, outside both? I’d check timing, room temperature and calibration before revising either model.
+
+</details>
+
+Every ten minutes multiply by $1/2$. In twenty minutes multiply twice. The gap after $t$ minutes is $20(1/2)^{t/10}$. Add room temperature. At 30 minutes we get $20+20/8=22.5$ °C.
+
+Recall $e$ and the natural logarithm from [Logarithms](04-logarithms.md). Since $e^{\ln 2}=2$, write $(1/2)^{t/10}$ as $e^{-(\ln 2)t/10}$. Call the decay coefficient $(\ln 2)/10$ per minute $k$. Another cup may have a different $k$.
+
+Write $T_0$ for the starting temperature and $T_{\text{env}}$ for the room temperature. Multiply the starting gap by $e^{-kt}$ and add the room temperature back.
 
 $$T(t)=T_{\text{env}}+(T_0-T_{\text{env}})\,e^{-kt}$$
 
-The domain is $t\ge 0$. The assumptions are constant room temperature and no extra heating of the cup. This relationship connects to the exponential knowledge from Chapter 3. Switch to a thermos, and $k$ changes with it. The parameters in the model need to be re-estimated.
+If you forget what shrinks, walk back to the first two readings and rebuild the gap. Use $t\ge0$ and $k>0$ with matching time units. At zero the factor is one, recovering the starting temperature. In the model the water approaches room temperature. Measure again for an insulated cup. The first two readings alone fit both guesses.
 
-**Example 3: The domain keeps out absurd results.** The distance is $s(t)=vt$. If someone plugs in $t<0$, the formula still spits out a number. That number has no meaning. Mark $t\ge 0$ as the domain, and the absurd result is kept at the door.
+**Example 3. Negative time.** Start counting distance at the start of a race. At a steady 3 m/s two seconds give $3\times2=6$ meters. At speed $v$ over $t$ seconds, distance is $s(t)=vt$. Elapsed time requires $t\ge0$. A video clock relative to the start could mark $-2$ seconds for two seconds before the signal.
 
-**Example 4: Fixed distance, speed trades for time.** A 600-meter course is described by $v\times t=600$. Speed up to 6 meters per second, and it is done in 100 seconds. Slow to 3 meters per second, and the same course takes 200 seconds. The domain is $v>0$. The assumption is steady speed for the whole course, no turning back and no rest. Source: this example is adapted from daily pace conversion to illustrate the constant-product relationship.
+**Example 4. Fixed distance.** At steady positive speed $v$, 600 meters takes 100 seconds at 6 m/s or 200 at 3 m/s. Pause for 20 seconds halfway while keeping a running speed of 6 m/s. Now allow $600/6+20=120$ seconds. Use the overall average speed $600/120=5$ m/s and the product works again.
 
 ## Author's note
 
-Loving formulas is a good thing. Loving their edges is better. Every time you write down $f(x)$, add a line of assumptions next to it. That small move takes a few seconds, but when the model goes wrong, it tells you where to look first. Curiosity gives you the courage to put reality into a formula. Prudence reminds you the formula only works under the conditions you wrote down. With both, the model is safe to take out.
+I used to check the formula first. If two runners report different times, I now ask them to mark the interval they counted on the same timeline. Until they agree on those twenty seconds of rest, the same formula can give different answers.
 
 ## Practical takeaways
+
+Make a fare sheet for a friend. Keep the tariff and a waiting charge of 0.5 dollars a minute. A new trip covers 5 kilometers with 6 billed minutes of waiting. Record your prediction and tolerance before checking this simulated receipt.
+
+<details><summary>Check a new receipt and revise your sheet</summary>
+
+The basic fare is $13+2.5\times(5-3)=18$ dollars. Waiting adds $0.5\times6=3$ dollars for a total of 21. Suppose the bill is 23, including a booking charge of 2. A tolerance of at most 2 would accept the estimate. An itemized check would reveal a missing charge.
+
+Add a booking box. Assume a fixed extra 2 for advance bookings only. Ask your friend to create two trips with identical distance and waiting time, varying only that box. Can the sheet now handle both? Try a different tariff next.
+
+</details>
 
 - When you meet a formula, ask the domain first, then plug in numbers.
 - When you write a report, list the assumptions next to the formula.
@@ -192,9 +276,17 @@ Loving formulas is a good thing. Loving their edges is better. Every time you wr
 
 ## Summary and next steps
 
-A function turns input into output. The domain and the assumptions are the instruction sheet for a model: write down what range it works in and what conditions it depends on, so others know when to trust it. The map is not the territory, and the formula is not reality. Once the labels are on, the formula is safe to go out.
+A function gives one output for each allowed input. To use it as a model, state the decision and what you left out. Check differences against records and test revisions on fresh cases.
 
-The next chapter, [12-calculus-rates.md](12-calculus-rates.md), starts calculus. The question we ask is: how does a relationship change over time?
+Last chapter, a time gave one height. To recover a unique time from a height of ten meters, specify ascent or descent.
+
+In [Calculus](12-calculus-rates.md) we will use pairs of readings again. Does the average speed for a whole run tell you the speed at a particular moment?
+
+## Cross-path connections
+
+Take the receipt to [Models and Uncertainty](../nature/07-models-and-uncertainty.md). Does one good estimate guarantee another? In [Money, Credit and Debt](../society/06-money-credit-and-debt.md), recording only incoming loan proceeds misses what simultaneous change?
+
+Compare recognizing a graph and drawing it from scratch in [Learning and Mastery](../craft/03-learning-and-mastery.md). Cover the table and sketch again. In [Institutions and Cooperation](../society/05-institutions-and-cooperation.md), what rule changes the payoff even when the people stay the same?
 
 ## Reinvent It Yourself
 
@@ -204,16 +296,28 @@ Close the book. Work through the tasks below on your own. The focus here is on t
 2. Work out $f(2)$ and $f(10)$ from Example 1, and say what each means.
 3. For "monthly phone bill = 58 dollars + data unit price $\times$ extra usage," write the domain and two assumptions.
 4. Name a formula you have seen that was used past its breaking point, and say which assumption it broke.
-5. Use "the map is not the territory" to explain: why does real data slap a model down?
+5. A map may omit side roads. Give an example of a detail a model leaves out. What records could reveal whether that omission matters?
+
+**Try a new case** Each box holds at most six pins. What is the minimum number of boxes for 20 pins? What does dividing by six leave out? Before checking, rate your confidence.
 
 <details>
 <summary>Reference points</summary>
 
-1. The domain marks the real-world validity of the input. It is the direct expression of the assumptions.
+1. The domain specifies allowed inputs. Billed distance may be zero after the meter starts but cannot be negative.
 2. $f(2)=13$ (has not passed the base distance); $f(10)=13+2.5\times7=30.5$ (ten kilometers costs 30.5 dollars).
 3. Domain: extra usage $\ge 0$. Assumptions: monthly fee is fixed, unit price does not change, no coupons considered.
-4. Example: using a linear trend to extrapolate population, ignoring resources and policy changes. The assumptions no longer hold.
-5. The map leaves out terrain details. The model leaves out noise and variables. Past the range where it applies, it naturally distorts.
+4. Suppose population grew by 100 each year. A straight-line projection assumes the same net increase. Recheck it against records if resources, policy or migration change.
+5. A fare model based on distance alone may omit waiting fees. Compare itemized fares and waiting times for trips of equal length on the same tariff. If the extra charge is a night surcharge, check departure times instead.
+
+**Check and retry** Three boxes hold 18 and two pins remain. You need four. Revisit what the output represents. Boxes come in whole units. Try 18 pins. Exactly three boxes suffice.
+
+</details>
+
+**Try again** A box holds at most six. Red and blue pieces must stay separate. What is the minimum number of boxes for seven red and five blue?
+
+<details><summary>Check the second attempt</summary>
+
+Six red fill one box and the remaining red needs another. Blue takes a third. Using only the total would confuse this case with six of each color. A split of six each needs only two boxes. Allow mixing and two boxes also fit seven red and five blue.
 
 </details>
 
@@ -221,7 +325,7 @@ Close the book. Work through the tasks below on your own. The focus here is on t
 
 **Thinking moves you practiced in this chapter**: pull out hidden assumptions + return to experience
 
-When you estimated the taxi fare, you pulled out the conditions that would break the formula: traffic, surge pricing, late-night fees. Those are the assumptions. If you forget what the domain is, walk back to "how much for negative five kilometers" and rebuild it.
+The difference between the two ten-kilometer fares was a clue. Writing down the assumption of no waiting charge told you where to check. To recall the domain, compare zero kilometers with minus five.
 
 ---
 

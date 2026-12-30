@@ -186,3 +186,57 @@ test('buildTargetUrl works for root and file-style paths', () => {
     '/Users/example/book/en/life/02-iceberg-model.html'
   );
 });
+
+test('an injected language registry works in both directions through URL construction', () => {
+  const languages = [...core.LANGUAGES, {code: 'fr', homePath: 'fr/introduction.html'}];
+  const routeIndex = core.buildRouteIndex(['fr/learning_path.html', 'en/learning_path.html'], languages);
+  for (const [from, targetLang] of [['fr', 'en'], ['en', 'fr']]) {
+    const pathname = '/hello-world/' + from + '/learning_path.html';
+    const result = core.resolveLanguageSwitch({pathname, targetLang, routeIndex, languages});
+    const expected = '/hello-world/' + targetLang + '/learning_path.html';
+    assert.equal(result.resolution, 'exact');
+    assert.equal(result.href, expected);
+    assert.equal(core.buildTargetUrl(pathname, targetLang, result.targetPath, languages), expected);
+  }
+});
+
+test('neutral missing URLs honor the document base', () => {
+  for (const pathname of ['/hello-world/missing.html', '/hello-world/a/b/']) {
+    assert.equal(core.resolveLanguageSwitch({
+      pathname, bookBase: '/hello-world/', targetLang: 'en'
+    }).href, '/hello-world/en/introduction.html');
+  }
+});
+
+test('only the first segment under an explicit book base identifies the language', () => {
+  for (const bookBase of ['/hello-world/', '/en/books/']) {
+    const options = {
+      bookBase, targetLang: 'en', search: '?from=404',
+      routeIndex: {en: ['introduction.html', 'math/01-start.html']}
+    };
+    for (const [path, lang, target] of [
+      ['lost/zh/missing.html', null, 'introduction.html'],
+      ['lost/zh/math/01-start.html', null, 'introduction.html'],
+      ['zh/math/01-start', 'zh', 'math/01-start.html'],
+      ['zh/math/02-missing.html', 'zh', 'math/01-start.html']
+    ]) {
+      const pathname = bookBase + path;
+      const result = core.resolveLanguageSwitch({...options, pathname});
+      assert.equal(core.detectLanguage(pathname, core.LANGUAGES, bookBase), lang);
+      assert.equal(result.currentLang, lang);
+      assert.equal(result.href, bookBase + 'en/' + target + '?from=404');
+    }
+  }
+});
+
+test('pretty URLs match canonical chapters for highlighting and switching', () => {
+  for (const route of ['learning_path', 'math/12-calculus-rates']) {
+    const pathname = '/hello-world/zh/' + route;
+    assert.equal(core.normalizePage(pathname), core.normalizePage(pathname + '.html'));
+    const result = core.resolveLanguageSwitch({
+      pathname, targetLang: 'en', routeIndex: {en: [route + '.html']}
+    });
+    assert.equal(result.resolution, 'exact');
+    assert.equal(result.href, '/hello-world/en/' + route + '.html');
+  }
+});

@@ -1,8 +1,8 @@
 # Content Authoring Contract
 
-**Feature**: `001-general-knowledge` | **Version**: 2.11 | **Date**: 2026-12-26
+**Feature**: `001-general-knowledge` | **Version**: 2.14 | **Date**: 2026-12-30
 
-**Freshness**: `synced-to-spec: 2026-12-26`
+**Freshness**: `synced-to-spec: 2026-12-30`
 
 Machine-checkable interface contract for authors and future tooling. Normative keywords: MUST, SHOULD, MAY.
 
@@ -13,6 +13,12 @@ Machine-checkable interface contract for authors and future tooling. Normative k
 - **v2.8 (2026-12-26)**: completed the §8.3 faded-completion operationalization into the full worked example → faded completion → self-check progression per the spec 章节重建 Q&A mandate (FR-036/FR-016): a corrective answer MUST follow each reveal immediately, and the chapter-end self-check MUST carry a from-numbers chain re-walk tied to the named steps plus a model answer or self-assessment criteria and a confidence/self-score prompt; recorded the T262 zero-skip machine heuristics (numeric-first antecedent before lim/Σ/derivative/integral display formulas in math chapters; digit presence in derivation-verb self-check answers) as live advisory warnings in `scripts/validate_book.py`.
 - **v2.7 (2026-12-25)**: extended §8 with §8.4 style-canon rules — pyramid × reconstruction unified structure (FR-021: SCQA opening + operational apex preview, two sanctioned section shapes, claim headings, vertical Q&A), Feynman restatement of every taught term + 初三 comprehension bar + jargon-density review (FR-024), zero-skipped-step chain continuity trio (FR-016: numeric-first, named moves, chain re-walk, tiered scope), signature-voice vs AI-slop red-lines (SC-019), and the FR-037 style-canon reading chain; operationalized worked example → faded completion (渐变完成) in §8.3 (FR-036 / spec 章节重建 Q&A); fixed the §2.11 practice-project field set (scenario verb gloss, no timebox — timebox lives on the linked brief, per FR-033); fixed the §2.11 validator overclaim (the orphan/unlisted-markdown check is queued as T224, not built); added the R1 `common-sense` display-label naming note in §1.
 
+
+## Main workspace · 2026-12-30
+
+The 59-pair edition has moved to the main `src/` tree. Use `old/m1/` for the registered 54 pairs and `old/published/` for the earlier public site. Preserve the M1 instruments and scores. The workspace move changes no learner outcome or release decision. Earlier references to a separate candidate describe the migration workspace before 2026-12-30.
+
+
 ## 1. File locations and naming
 
 - Chapters MUST live at `src/<lang>/<path>/<NN>-<slug>.md`.
@@ -20,7 +26,7 @@ Machine-checkable interface contract for authors and future tooling. Normative k
   - Use `math`, `philosophy`, `nature`, `society`, `life` and the edition-specific sixth ID below.
   - `<NN>` is a zero-padded order number (`01`, `02`, …), matching frontmatter `order`.
   - `<slug>` is lowercase ASCII kebab-case.
-- **Edition boundary**: keep 实践 / Practice (`common-sense`) through SC-030. Migrate to 创造 / Craft (`craft`) in both languages together. Apply navigation contract §5.
+- **Edition boundary**: keep 实践 / Practice (`common-sense`) in the pilot through SC-030. Migrate to 创造 / Craft (`craft`) in both languages together. Apply navigation contract §5.
 - Each path MUST have `src/<lang>/<path>/graph.json` (canonical; `.yml` permitted by spec) and `src/<lang>/<path>/frontier.md`.
 - Supporting pages per language MUST live at: `src/<lang>/{about-hello,introduction,learning_path,faq,glossary,mental_models,values}.md` in the baseline, with the Decision 23 target set adding `world_logic.md` and `independent_capability.md` (nine total).
 - Static images MUST live under `src/images/` and be referenced with relative paths (e.g., `../../images/parabola.svg`).
@@ -78,8 +84,9 @@ Both templates apply to every chapter in both languages (`zh`/`en`). The standar
 
 - `prerequisites` MUST list prior chapter links; `estimated_read_minutes` MUST equal the SC-008 prose estimate rounded up separately per language. Run `python3 scripts/sync_reading_times.py` to align chapter text, metadata and index. Chapter sources are rendered after the body by the frontmatter preprocessor.
 - `learning_path.md` MUST display each chapter's prerequisites, difficulty, estimated read time, and checkpoints aligned with learning objectives/knowledge check; include static printable progress checklists per path (FR-029).
+- In the candidate, keep the branch order in [the domain review](../../../../review/domains.md), chapter prerequisites, graph edges and learning table aligned. Record the step the reader needs. Preserve the linear contents and a shorter entry by problem. Route an error back to the step that would fix it. Test both language versions of the changed case before opening the comparison. A changed primary model needs its own comparison and seven scores, even if an earlier trial remains useful for a secondary skill.
 - Each path MUST include a mid-path stage review **section** at the end of the `order: 5` chapter (or closest midpoint): collapsible core points + comprehensive self-check; the order-5 chapter may be a content chapter carrying this section. The review covers chapters 1–5 and routes remediation through graph prerequisite edges.
-- Each path MUST include a path-end comprehensive review/self-check chapter (counts within the 8–14-piece budget; math: `14-comprehensive-self-check.md`, order 14; Decision 22 target non-math: order 9, `09-comprehensive-review.md`).
+- Count the final review within the chapter budget. Math ends at `14-comprehensive-self-check.md`. The candidate’s Craft project ends at `09-deliver-and-review.md`. The other four non-math paths end at `09-comprehensive-review.md`. Preserve the frozen edition’s original addresses.
 - Both reviews use static retrieval prompts (no interactive quiz UI).
 
 ### 2.4 Knowledge graph and assessment points (FR-027)
@@ -87,8 +94,8 @@ Both templates apply to every chapter in both languages (`zh`/`en`). The standar
 - `graph.json` MUST conform to `contracts/graph.schema.json`.
 - Nodes MUST cover `concept`, `mental_model`, and `assessment_point`; edges MUST use `prerequisite`, `related`, or `cross_path` (with `target_path`).
 - Every chapter MUST reference ≥1 `concept` and ≥1 `assessment_point` resolving to this path's graph nodes; every node's `chapter` must exist.
-- Prerequisite edges MUST be acyclic; `cross_path` targets MUST exist in the target path graph.
-- A Mermaid diagram rendered from the graph data MUST be included at path level (e.g., in the path's front matter/review or `learning_path.md`); its nodes and edges MUST match `graph.json` (SC-022).
+- Each declared concept and assessment belongs to its chapter. Project prerequisite edges between distinct chapters onto the earlier chapter links in frontmatter and require the same pairs. Prerequisite edges MUST be acyclic; `cross_path` targets MUST exist in the target path graph.
+- In `learning_path.md`, include one Mermaid flowchart in each path’s H2 section alongside its chapter table. Match `graph.json` (SC-022) with one statement per line. Use `n_normalized_id["label"]`, replacing punctuation in IDs with underscores. Keep source and target in order. Use `-->` for prerequisite, `-.->` for related, and `==>` for cross_path with target `n_path__n_id`. Do not rely on line order.
 
 ### 2.5 Frontier & Expert Perspective (FR-028)
 
@@ -158,7 +165,7 @@ The validator enforces page presence, required headings, glossary anchors/links,
 ### 2.11 Practice-feedback, AI verification, and independent taste (FR-033/SC-027; Decision 23)
 
 - Full protocols, domain cards, checklists/templates, and six path project briefs MUST live on `independent_capability.md`; chapter/review additions are compact pointers/prompts to protect SC-008 tiered reading-time and readability budgets. No runtime AI, online service, interactive quiz/scoring, or required external tool/link.
-- Every path’s final review chapter MUST include a compact `## 路径实践项目` / `## Path Practice Project` block before its closing knowledge check/self-check, displaying at most six compact fields as a small table — scenario 在哪儿用 (one verb gloss from 向内生长/向外创造/安顿日常, never a noun label that collides with path names), goal, deliverable, success criteria, feedback source, and a link to the full brief in `independent_capability.md#...`; timebox, AI-use rules, safety/privacy notes, and other details stay on the linked brief, not in the block (FR-033). `learning_path.md` lists the projects/checkpoints. Add after Decision 22’s order-9/final-order-9 structure (or in the same implementation wave), never against the 8-chapter baseline.
+- Every path’s final review chapter MUST include a compact `## 路径实践项目` / `## Path Practice Project` block before its closing knowledge check/self-check, displaying five compact fields as a small table — scenario 在哪儿用 (one verb gloss from 向内生长/向外创造/安顿日常, never a noun label that collides with path names), goal, deliverable, success criteria, and feedback source. Include a link in the scenario field to the full brief in `independent_capability.md#...`; timebox, AI-use rules, safety/privacy notes, and other details stay on the linked brief, not in the block (FR-033). `learning_path.md` lists the projects/checkpoints. Add after Decision 22’s order-9/final-order-9 structure (or in the same implementation wave), never against the 8-chapter baseline.
 - New/reshaped content modules MUST include one compact practice-feedback prompt inside the existing `## 实践应用` / `## Practical Takeaway` (bold lead-in `**实践反馈**` / `**Practice feedback**`; do not rename the heading). Prompt pattern: independent prediction/question → small action/experiment → external feedback (person/data/test/benchmark/primary source; solitary fallback) → internal reflection (signal not truth) → revision/re-test. Baseline backfill is tracked separately; math integrates with `自己重新发明`/`Reinvent It Yourself` rather than adding a competing practice block.
 - AI-output verification protocol MUST include: independent-first/spec/success criteria; decompose claims/definitions/assumptions/provenance/citations; domain checks (proof steps, units/conservation/bounds/counterexamples, experiment controls/replication, causal identification, tests/formal/differential tests/constraints); independent reproduction/tool/person/model-family; distinguish verifiable vs unfalsifiable vs value claims; stop/escalation rules; appropriate reliance (accept verified, reject unverified, know when to defer to experts); never treat another model output as ground truth. Examples carry status/date labels and no promise of instant expert verification.
 - Taste is diagnostic and domain-specific: validity is a pass/fail gate; criteria include explanatory depth, simplicity/elegance, robustness/constraints, evidence quality, fit, problem framing, originality; use exemplar comparison and stated rationale, no weighted total score; taste is built through exemplars and feedback, not contrarian preference. Printable checklists/templates must be print-friendly (avoid `<details>` for worksheets) and carry safety/privacy notes.
@@ -249,6 +256,8 @@ These elements are required in **every chapter** across all six paths and both l
 
    These go in the opening and core-concept sections. The question MUST be answerable from the reader's own experience, not from prior specialized knowledge.
 
+   Use a nonempty quoted bold prompt at the start of its own line. Prose reminders and fenced examples do not count. Place a standalone bold insight with its explanation after each question and before the next question or display formula. A later answer cannot fill an earlier gap. Check the reasoning separately against the [review ledger](../reconstruction-review.md).
+
 2. **Insight naming**: After each stop-and-think block, reveal the reader's likely prediction, then the surprising fact, then name the insight.
 
    Chinese (`zh`): `**你刚才发现了什么**：[insight]`
@@ -319,6 +328,12 @@ Style canon note (FR-037): this spec is the sole authority for style; `docs/styl
 
 **Signature voice vs AI-slop red-lines (SC-019, 2026-12-25 slop round).** Keep the signature voice: reconstruction "让我们" guidance, 仁言曰 teacher's voice, colloquial plain language, and self-question/self-answer. Remove AI slop: journey/puzzle aphorisms (an aphorism position keeps its actionable claim but drops mystical symmetry and empty elevation); template count leakage (stale counts such as math/14's "前八篇"); AI-vocabulary tics (e.g., "crucial" → "central"; zh "至关重要" is idiomatic and stays); title-only slug stubs (no pure-H1 `.md` stub pages under `src/`). Editorial voice review applies this boundary alongside the FR-024 prose metrics (§10).
 
+#### Independent attempt (FR-016(d), FR-020, FR-036, SC-019)
+
+Use the existing static self-check. Keep a guided replay and an unaided case distinct. Change a condition that affects the reasoning. Put any scaffold, key and worked correction after the attempt. Ask for confidence before opening the key. Include one observable check, a likely false step, a precise return point and a retry. Use the domain-appropriate evidence in FR-016(d). Review chapters may reuse the transfer task.
+
+Record chapter, language, prompt location, essential reasoning, check, likely error, recovery, retry and editorial verdict. Compare the paired keys. Hold the item until a reviewer can reproduce the answer from the stated prerequisites and distinguish a tempting wrong answer. A validator pass cannot establish this. No extra heading, metadata or public scoring system is required.
+
 ### 8.5 Hamming methodology intake (FR-016/FR-021/FR-029/FR-032/FR-033/FR-035; Session 2026-12-26)
 
 Editorial rules from 《The Art of Doing Science and Engineering》 (zero new paths/pages/frontmatter/machine gates):
@@ -346,8 +361,11 @@ Editorial rules from 《The Art of Doing Science and Engineering》 (zero new pa
 
 ## 10. Build invariants (testable)
 
+Each numbered chapter must have an HTML counterpart. Within main, require the same number of visible question and explanation pairs as in the source, with visible text after each label in the same paragraph (SC-019).
+
 | Check | Expected |
 |---|---|
+| Edition inputs | Run `python3 scripts/editions.py verify` from the repository root. The root contains the active book, assets, theme and scripts. Check the inputs under `old/m1/` and `old/published/` against their separate inventories. |
 | `mdbook build` | exits 0 |
 | Chapter frontmatter | validates against chapter JSON Schema; matches directory path/lang/order; required keys present; list fields ≥1 where required |
 | `math` chapters | `self_check: true`, closing self-check section present |
@@ -369,6 +387,7 @@ Editorial rules from 《The Art of Doing Science and Engineering》 (zero new pa
 | Mermaid | source blocks retained in Markdown; `src/assets/js/mermaid.min.js` copied to `book/assets/js/mermaid.min.js`; `assets/js/mermaid-init.js` linked and lazy-loads the runtime only on diagram pages; no external CDN |
 | SUMMARY | level-1 Part Titles only; README, seven support pages, ordered chapters, and frontier listed once per language in the approved order; committed targets exist. Slice mode requires no `/en/` entries; full-book mode requires both language sections |
 | Language navigation | language menu lists all supported languages with active marker; sidebar TOC dynamically replaces the rendered bilingual TOC with only the active language's sections (plus neutral root overview) while preserving mdBook active/fold/scroll/on-this-page state; switch resolves equivalent page → nearest same-path page → target-language home; root selection opens target-language home; built HTML links language-nav assets and each language home exists (`contracts/navigation-contract.md`) |
+| Missing address in the candidate | Use the default `src/404.md` input outside the contents. Provide four direct book-relative links in the page body. Check the base, both languages, keyboard access and the closed and open no-script contents at 320 px. A fragment-only link would point at the book home. |
 | Prose style | natural connected paragraphs (usually 2–5 sentences); no rigid ≤20-character cap or staccato fragment style; average Chinese sentence length ≥20 characters, ≤30% sentences of ≤12 characters, ≤15% sentences over 60 characters; plain-language chain of explanation; no 显然/简单/只需 or obviously/simply/just |
 | Readability | ≥90% of chapters meet SC-002 (English Flesch-Kincaid Grade ≤ 12; Chinese FR-024 natural-prose metrics: mean sentence length ≥20 chars, ≤30% ≤12-char, ≤15% >60-char; formulas/tables/diagrams/code exempt); SC-019 path-level FR-024 aggregate also passes |
 | Bilingual parity | zh/en mirror slugs, order, difficulty, prerequisites, graph node/edge IDs, frontier structure, and support-page sets |
@@ -390,3 +409,29 @@ Editorial rules from 《The Art of Doing Science and Engineering》 (zero new pa
 - **Knowledge graph (FR-027)**: Each path has a machine-readable graph file (JSON/YAML) with concept/model/assessment nodes and prerequisite/related/cross-path edges; chapters reference nodes via frontmatter; Mermaid diagrams render from the same data.
 - Preserve inline and display formula delimiters in source only. Check the offline rendering and absence of leaked delimiters. The graph file and chapter references follow §§1–2. Use the same nodes and edges for the reader diagram.
 - Run `python3 scripts/sync_reading_times.py` after chapter prose changes. Verify the three displayed or stored estimates with `python3 scripts/sync_reading_times.py --check`. SC-030 uses timed observations.
+
+### Discovery and assessment integrity · 2026-12-27
+
+Under FR-016 and SC-019 each structured question has one explicit insight. Use ordinary explanatory prose for subsequent steps. Keep questions out of comments, examples and collapsed answers. Check the rendered chapter as well as the source. The author checks whether the setup gives away the result and whether the inference follows. FR-027 requires a nonblank `GraphNode.criteria` for each assessment point. In project checks allow agreement, conflict and inconclusive evidence. Require an observation that can change the next decision.
+
+## Candidate editorial contract (FR-040–043)
+
+Keep FR-016 markers and headings. In each non-math summary, explain the model in the case, then add a chapter-specific **回忆** or **Recall** task before the knowledge check. End with a practiced thinking move. Preserve the ordered C03 card above its first attempt. If that example changes, review both translations and update its sentinel deliberately. See the [workflow](../../../../review/workflow.md) for claim records, independent review and frontier dates. The candidate harness never accepts its own output as a new baseline.
+
+### Craft · product cases under FR-038
+
+State a real use and a way the product could hurt or exclude someone. Have the reader choose a test and write the first version before showing the sample. Trace one request from a user's words to an outcome. Test a collision between two requests, missing data and a handoff. Ask who can change the authoritative record and how people can keep working when a tool is unavailable. Use simulated messages offline and separate artifact quality from user outcomes.
+
+### Candidate migration checks · FR-041
+
+Place the setup in Opening before the first quoted question. Rework an old example with the answer hidden. Record what the new case preserves or corrects and how a different explanation could fit. Compare the two languages before changing the edition digest. See the [review procedure](../../../../review/workflow.md).
+
+### Three editions and an independent attempt · 2026-12-28
+
+- When moving an activity, keep the operation that makes it teachable. In [C06](../../../../src/zh/craft/06-quality-and-taste.md#repeat-rows) the reader can first work by hand, find the shortest failing test, look up a missing default and fix the program. In [the next case](../../../../src/zh/faq.md#talk-log), test what the same alert can establish and write instructions someone else can try. Keep programs legible on a narrow screen and separate checks of the rule, the implementation and the learner.
+
+- Write ongoing revisions in `src/`. Retain useful source prose by default. Check the earlier candidate for any extra case, question, misconception, transfer task or way to verify that the new text would discard. For each change point from the source argument to its bilingual destination, including a moved premise or a deliberately corrected conclusion. Preserve the reader's way to reconstruct it.
+- Walk both versions of each problem with the solution closed. A reader should be able to give a first answer, state what would change it, find a mistake or limitation, and try a new case. Record any help. A title, graph, illustration, summary or caption can leak the answer. Make the independent task solvable from its own data or let the reader identify the missing data.
+- A source question should give the reader a concrete operation such as checking a denominator, a corrected line or a comparison group. Provide the checkable answer, any boundary and a working way back. Keep explanations and calculations readable offline. A new source or an updated source requires reassessment before the affected page digest can be refreshed.
+- Use the five-field candidate project table and keep the full-brief link within the scenario. The original pilot separately lists its link. Reuse the existing static project sheet. Separate the learner's preparation from what a tester sees. Record a solo check and an actual handoff separately.
+- Compare `review/reading/`, `attempts.md`, `attributions.md` and `sources.json` against the changed chapter, either guide or a frontier, then use the [local replay](../../../../review/workflow.md). No automatic acceptance, learner tracking or runtime dependency on external services.

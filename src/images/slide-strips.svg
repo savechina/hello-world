@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 176" width="170mm" height="44mm" role="img" aria-labelledby="title desc">
+  <title id="title">补刻度的两张纸尺 / Two unfinished slide-rule strips</title>
+  <desc id="desc">两张纸条都只印 1、2、3、5、10。沿外框剪下，带刻度的一边相对。 Cut around both rectangles. Each facing edge has only 1, 2, 3, 5 and 10.</desc>
+  <rect width="680" height="176" fill="white"/>
+  <g fill="none" stroke="#425364" stroke-width="1.2">
+    <rect x="4" y="6" width="672" height="68"/>
+    <rect x="4" y="102" width="672" height="68"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="25" font-weight="600" text-anchor="middle">
+    <g id="top" fill="#94351c" stroke="#94351c" stroke-width="2">
+      <g transform="translate(28,74)"><path d="M0 0V-24"/><text y="-33" stroke="none">1</text></g>
+      <g transform="translate(215.8427,74)"><path d="M0 0V-24"/><text y="-33" stroke="none">2</text></g>
+      <g transform="translate(325.7237,74)"><path d="M0 0V-24"/><text y="-33" stroke="none">3</text></g>
+      <g transform="translate(464.1573,74)"><path d="M0 0V-24"/><text y="-33" stroke="none">5</text></g>
+      <g transform="translate(652,74)"><path d="M0 0V-24"/><text y="-33" stroke="none">10</text></g>
+    </g>
+    <g id="bottom" fill="#0e537a" stroke="#0e537a" stroke-width="2">
+      <g transform="translate(28,102)"><path d="M0 0V24"/><text y="52" stroke="none">1</text></g>
+      <g transform="translate(215.8427,102)"><path d="M0 0V24"/><text y="52" stroke="none">2</text></g>
+      <g transform="translate(325.7237,102)"><path d="M0 0V24"/><text y="52" stroke="none">3</text></g>
+      <g transform="translate(464.1573,102)"><path d="M0 0V24"/><text y="52" stroke="none">5</text></g>
+      <g transform="translate(652,102)"><path d="M0 0V24"/><text y="52" stroke="none">10</text></g>
+    </g>
+  </g>
+</svg>

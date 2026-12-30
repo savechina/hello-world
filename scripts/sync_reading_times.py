@@ -5,13 +5,13 @@ from pathlib import Path
 import re
 
 if __package__:
-    from .validate_book import READING_SPEED, measured_reading_units
+    from .validate_book import READING_SPEED, frontmatter_parts, measured_reading_units
 else:
-    from validate_book import READING_SPEED, measured_reading_units
+    from validate_book import READING_SPEED, frontmatter_parts, measured_reading_units
 
 ROOT = Path(__file__).resolve().parents[1]
 LABEL = re.compile(r"(预计阅读(?:时间)?[： ]*|estimated reading time[: ]+)(\d+)(?= 分钟| minutes)", re.I)
-TABLE = re.compile(r"^(\| \[\d+\]\(([^)]+)\) \| [^|]+ \| [^|]+ \| )\d+(?= min \|)", re.M)
+TABLE = re.compile(r"^(\| \[\d+\]\(([^)]+)\) \| [^|]+ \| [^|]+ \| )\d+(?= (?:min|分钟) \|)", re.M)
 
 
 def estimate(lang, body):
@@ -25,7 +25,7 @@ def updates(root):
         times = {}
         for path in sorted(base.glob("*/[0-9][0-9]-*.md")):
             text = path.read_text(encoding="utf-8")
-            _, meta, body = text.split("---", 2)
+            meta, body = frontmatter_parts(text)
             minutes = str(estimate(lang, body))
             times[path.relative_to(base).as_posix()] = minutes
             meta, fields = re.subn(r"(?m)^estimated_read_minutes: \d+$", "estimated_read_minutes: " + minutes, meta)

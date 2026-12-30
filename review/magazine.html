@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校刊交稿日 · At the magazine desk | Hello World</title>
+<style>
+@page {size:A4;margin:0}
+* {box-sizing:border-box}
+body {margin:0;background:#e7efef;color:#1f3341;font:12pt/1.47 system-ui,"PingFang SC",sans-serif}
+.sheet {display:flex;flex-direction:column;width:210mm;height:296mm;margin:6mm auto;
+        padding:12mm 16mm 11mm;break-after:page;background:#fff;
+        print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.sheet:last-child {break-after:auto}
+header,footer {display:flex;justify-content:space-between;gap:4mm;align-items:center;
+               font-weight:600;font-size:10.4pt;line-height:1.4;color:#185a58}
+header {border-bottom:.52mm solid;padding-bottom:2.8mm}
+footer {border-top:.28mm solid #91a6a7;padding-top:2.8mm}
+header b {border-inline-start:2.4mm solid #c45738;padding-left:2.6mm}
+header span,footer span:last-child {white-space:nowrap}
+main {flex:1;display:flex;flex-direction:column;justify-content:space-evenly;gap:3mm;padding:4mm 0}
+h1,h2,p,figure,blockquote {margin:0}
+h1 {font:700 25pt/1.17 Georgia,"Songti SC",serif;letter-spacing:-.015em}
+h2 {font:650 13pt/1.3 system-ui,"PingFang SC",sans-serif;color:#185a58;margin-bottom:1.4mm}
+h2 b {font-size:11pt;color:#a73d27;display:inline-block;min-width:9mm}
+h1+p {margin-top:3mm}
+.lead,.quote {font-size:12.3pt;border-inline-start:1.4mm solid #bf5534;padding-left:3mm}
+.journal,.quote {background:#fcf5e6;padding:3.2mm 4.5mm}
+.journal {border:.28mm solid #c18d67;border-radius:2.1mm}
+.journal p+p {margin-top:2mm}
+.lines {display:grid;padding-top:8.5mm;gap:8.5mm}
+.lines i {height:0;border-bottom:.27mm solid #97abb0}
+.slip {border-top:.45mm dashed #425b6e;position:relative;padding-top:4mm}
+.slip small {position:absolute;inset-inline-end:0;top:0;transform:translateY(-54%);font-size:10pt;
+             font-weight:600;background:white;color:#415867;padding:0 1.6mm}
+.slip .lines {gap:9.3mm;padding-top:9.3mm}
+.quote+p,table+p {margin-top:2mm}
+.size {white-space:nowrap}
+.sheet.author footer {position:relative;border-top:.45mm dashed #425b6e}
+.sheet.author footer span:first-child {font-weight:500}
+.files {display:grid;gap:2mm}
+.files figure {display:flex;gap:8mm;border-top:.3mm solid #a6b9bb;padding:2.4mm 0;align-items:center}
+.files img {width:72mm;max-width:100%;height:auto;border-radius:1.6mm}
+figcaption {display:grid;grid-template-columns:auto 1fr;align-items:center;gap:1mm 7mm}
+figcaption b {grid-row:1/3;font:700 27pt/1 Georgia,serif;color:#984327}
+figcaption strong {font-size:13pt}
+.grid {display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.grid div {min-width:0}
+.panel {border:.35mm dashed #849e9f;border-radius:1mm;height:56mm;margin-top:1.8mm}
+.grid small {font-size:10.5pt;color:#204e55;display:block;font-weight:600}
+table {table-layout:fixed;width:100%;margin-top:2mm;text-align:center;border-collapse:collapse}
+td,th {border:.3mm solid #849b9e;padding:1mm 1.4mm}
+td {height:12mm}
+th {font-size:11pt;line-height:1.36;font-weight:600;background:#edf5f4;color:#215451}
+tbody th {background:white}
+@media screen and (max-width:805px) {
+  .sheet {width:100%;height:auto;padding:1.3em;margin:.8em auto}
+  h1 {font-size:1.8em}
+  main {gap:1.5em;padding:1.3em 0}
+  header, footer {flex-wrap:wrap}
+  .files figure {gap:1em}
+  .files img {width:45%}
+  figcaption {gap:.25em .5em}
+  figcaption b {font-size:1.6em}
+  th {font-size:.9em;overflow-wrap:anywhere}
+}
+@media screen and (max-width:500px) {
+  .files figure {display:grid;gap:.5em}
+  .files img {width:min(100%,280px)}
+  .grid {grid-template-columns:1fr}
+  .sheet {padding:1em}
+}
+@media print {body {background:#fff}.sheet {margin:0}}
+</style>
+</head>
+<body>
+<article class="sheet author" lang="zh">
+<header><b>创造　/　校刊交稿日</b><span>作者留底</span></header>
+<main>
+<div><h1>十一点，我得去排练</h1><p class="lead">周六上午十点半。校刊编辑要用你画的《操场》做跨页插图。十一点你就要离开。没法指着屏幕告诉同伴选哪张，你会给他留什么？</p></div>
+<section class="journal"><h2>你的画稿记录</h2><p>第一稿右下角的跑道上只有一个人。第二稿添了一个等着接棒的人。两张原图都是 <span class="size">1200 × 800</span> 像素。你还把第二稿做成 240 × 160 像素的缩略图。文件夹里只有这三份。</p><p>中午前，同伴要把第二稿原图和右下角的人数交给编辑。下午两点前，编辑要回话确认打开的是哪一稿。</p></section>
+<section><h2><b>01</b>把第 2 页扣在桌上</h2><p>先在下方写好纸条。再在这里记下你最担心哪一步出错，什么迹象能让你看出来。</p><div class="lines"><i></i><i></i></div></section>
+<section><h2><b>02</b>把解释留到试完以后</h2><p>同伴只看交稿条和第 2 页。把他最先问的那句话照原样记下。若是自己演练，这一栏先空着。</p><div class="lines"><i></i></div></section>
+<section class="slip"><small>沿虚线剪下</small><h2>校刊　/　交稿条</h2><div class="lines"><i></i><i></i><i></i><i></i><i></i></div></section>
+</main>
+<footer><span>沿虚线剪下交稿条。只把它和第 2 页交给同伴。</span><span>01　/　04</span></footer>
+</article>
+
+<article class="sheet reader" lang="zh">
+<header><b>创造　/　校刊交稿日</b><span>接手人</span></header>
+<main>
+<div><h1>文件夹里的《操场》</h1><p>时间是放进文件夹的时刻。三张图印得一样宽，文件尺寸在旁边。圈出你会先打开的那张。</p></div>
+<div class="files">
+<figure><img src="../src/images/field-a.png" alt="右下角一人举着接力棒，另一人伸手。"><figcaption><b>A</b><span>放入时间　10:24</span><strong>240 × 160 像素</strong></figcaption></figure>
+<figure><img src="../src/images/field-b.png" alt="右下角一人举着接力棒，另一人伸手。"><figcaption><b>B</b><span>放入时间　10:22</span><strong><span class="size">1200 × 800</span> 像素</strong></figcaption></figure>
+<figure><img src="../src/images/field-c.png" alt="右下角只有一人举着接力棒。"><figcaption><b>C</b><span>放入时间　10:27</span><strong>1200 × 800 像素</strong></figcaption></figure>
+</div>
+<section><h2>你会交给编辑什么？</h2><p>写下你的选择、理由和给编辑的话。没把握时可以先停下，写出你想问的一句话。</p><div class="lines"><i></i><i></i><i></i></div></section>
+</main>
+<footer><span>只用纸条和这一页。选完再和作者核对。</span><span>02　/　04</span></footer>
+</article>
+
+<article class="sheet evidence" lang="zh">
+<header><b>创造　/　校刊交稿日</b><span>两人核对</span></header>
+<main>
+<div><h1>回了“收到”，就够了吗？</h1><p class="lead">圈出同伴用过的词，给求助处画星。独自演练时只记自己的判断。</p></div>
+<section><h2><b>01</b>给这条模拟的 AI 建议挑错</h2><blockquote class="quote">“选最后放进文件夹的那张。数清人数，对方回个‘收到’，这件事就办完了。”</blockquote><p>按它的建议走一遍。哪张图能让你看出问题？你希望编辑怎样回话？</p><div class="lines"><i></i><i></i></div></section>
+<section><h2><b>02</b>换一批文件</h2><p>两张回执都写着“第二稿，右下角两人，1200 × 800”，编号分别是 D 和 E。图打不开。一份是原图，另一份是放大后另存的缩略图。填出两种解释。</p><table><thead><tr><th>可能的经过</th><th>原图编号</th><th>放大版编号</th></tr></thead><tbody><tr><th>第一种</th><td></td><td></td></tr><tr><th>第二种</th><td></td><td></td></tr></tbody></table><p>还想找哪条记录？若找不到，你会怎么做？</p><div class="lines"><i></i><i></i></div></section>
+<section><h2><b>03</b>修改交稿条</h2><p>抄下你改的一句。下次换人试，怎样才算改动有用？什么结果会让你改回去？</p><div class="lines"><i></i><i></i><i></i></div></section>
+</main>
+<footer><span>先保留第一张纸条，重写时只改一处。</span><span>03　/　04</span></footer>
+</article>
+
+<article class="sheet make" lang="zh">
+<header><b>创造　/　校刊交稿日</b><span>自由创作</span></header>
+<main>
+<div><h1>只改一处，能换个意思吗？</h1><p class="lead">可以画一个人走过门口，第一张让人看出他在进去，第二张让人看出他在出来。也可以自己想一对动作。先别写图注。</p></div>
+<div class="grid"><div><small>第一稿</small><div class="panel"></div></div><div><small>第二稿</small><div class="panel"></div></div></div>
+<section><h2><b>01</b>给作品找一位读者</h2><p>把下面的记录遮住。先让同伴说说每张图里发生了什么。记下他的原话，再说你本来想画什么。若还没人试，只写自己的预测。</p><div class="lines"><i></i><i></i></div></section>
+<section><h2><b>02</b>再做一张容易拿错的小样</h2><p>沿虚线剪下两幅画，别带上稿号。另画一张小样。打乱三张画，给新读者留张纸条。怎样分开查他选了哪张、看懂了什么？</p><div class="lines"><i></i><i></i></div></section>
+<section><h2><b>03</b>根据这次结果，先改画还是先改纸条？</h2><p>保留第一稿。写下准备改的细节、下次试用日期和打算观察的动作。</p><div class="lines"><i></i><i></i></div></section>
+</main>
+<footer><span>隔几天换一幅画，打乱顺序，重新试一次。</span><span>04　/　04</span></footer>
+</article>
+
+<article class="sheet author" lang="en">
+<header><b>Craft　/　The magazine desk</b><span>For the artist</span></header>
+<main>
+<div><h1>Rehearsal starts at eleven</h1><p class="lead">It’s 10:30 on Saturday. The school magazine wants your drawing, Playground, for a two-page spread. You leave at eleven. How will your friend choose the file without you pointing at the screen?</p></div>
+<section class="journal"><h2>From your sketchbook</h2><p>Draft one had a single runner at bottom right. For draft two you added someone waiting for the baton. Both originals are 1200 × 800 pixels. You made a small 240 × 160 preview of draft two. The folder holds just these three files.</p><p>Before noon your friend must give the editor the original of draft two and the head count at bottom right. By 2 p.m. the editor should confirm which draft opened.</p></section>
+<section><h2><b>01</b>Leave page 2 face down</h2><p>Write the slip below. Where might your friend get stuck? What would you notice if that happened?</p><div class="lines"><i></i><i></i></div></section>
+<section><h2><b>02</b>Save your explanation for later</h2><p>Give your friend the slip and page 2. Copy their first question here. If you rehearse alone, leave this line blank.</p><div class="lines"><i></i></div></section>
+<section class="slip"><small>Cut along the dotted lines</small><h2>Magazine　/　Handoff slip</h2><div class="lines"><i></i><i></i><i></i><i></i><i></i></div></section>
+</main>
+<footer><span>Cut out the slip. Hand over only the slip and page 2.</span><span>01　/　04</span></footer>
+</article>
+
+<article class="sheet reader" lang="en">
+<header><b>Craft　/　The magazine desk</b><span>For the next person</span></header>
+<main>
+<div><h1>The Playground folder</h1><p>Times show when files arrived. The previews are printed at the same width. Each file’s dimensions are listed beside it. Circle the letter of the first file you would open.</p></div>
+<div class="files">
+<figure><img src="../src/images/field-a.png" alt="Two runners on the right, one holding a baton."><figcaption><b>A</b><span>Added 10:24</span><strong>240 × 160 pixels</strong></figcaption></figure>
+<figure><img src="../src/images/field-b.png" alt="Two runners on the right, one holding a baton."><figcaption><b>B</b><span>Added 10:22</span><strong>1200 × 800 pixels</strong></figcaption></figure>
+<figure><img src="../src/images/field-c.png" alt="One runner on the right holds a baton."><figcaption><b>C</b><span>Added 10:27</span><strong>1200 × 800 pixels</strong></figcaption></figure>
+</div>
+<section><h2>What would you give the editor?</h2><p>Write your final choice, why you chose it and what you would tell the editor. If you need to stop, write the question you want answered.</p><div class="lines"><i></i><i></i><i></i></div></section>
+</main>
+<footer><span>Use just the slip and this sheet. Compare notes afterward.</span><span>02　/　04</span></footer>
+</article>
+
+<article class="sheet evidence" lang="en">
+<header><b>Craft　/　The magazine desk</b><span>Compare notes</span></header>
+<main>
+<div><h1>Is “Received” enough?</h1><p class="lead">Circle words your friend used. Mark where you helped and why. Working alone? Record only your own judgment.</p></div>
+<section><h2><b>01</b>Test a simulated AI suggestion</h2><blockquote class="quote">“Pick the last file added to the folder. Count the people. Once the editor replies ‘Received,’ you’re done.”</blockquote><p>Try the advice. Which card exposes a problem? What would you like the editor to say in reply?</p><div class="lines"><i></i><i></i></div></section>
+<section><h2><b>02</b>A new folder</h2><p>Two receipts both say “Draft two, two people at bottom right, 1200 × 800.” The IDs are D and E. Neither file opens. One is the original, the other an enlarged copy of the preview. Complete both possible histories.</p><table><thead><tr><th>History</th><th>Original ID</th><th>Enlarged copy ID</th></tr></thead><tbody><tr><th>First</th><td></td><td></td></tr><tr><th>Second</th><td></td><td></td></tr></tbody></table><p>What other record would help? What if you can’t find it?</p><div class="lines"><i></i><i></i></div></section>
+<section><h2><b>03</b>Revise one sentence</h2><p>Write it here. In a trial with a new reader, what would count as an improvement? What would make you undo the change?</p><div class="lines"><i></i><i></i><i></i></div></section>
+</main>
+<footer><span>Keep the first slip. Try changing just one thing.</span><span>03　/　04</span></footer>
+</article>
+
+<article class="sheet make" lang="en">
+<header><b>Craft　/　The magazine desk</b><span>Your own drawing</span></header>
+<main>
+<div><h1>One detail, two meanings</h1><p class="lead">Draw a person in a doorway. Can one change make an arrival look like a departure? Or choose your own pair of actions. Leave off the captions for now.</p></div>
+<div class="grid"><div><small>First draft</small><div class="panel"></div></div><div><small>Second draft</small><div class="panel"></div></div></div>
+<section><h2><b>01</b>Find a reader</h2><p>Cover your notes. Ask a friend what’s happening in each picture. Record their words before explaining your idea. On your own, write only your prediction.</p><div class="lines"><i></i><i></i></div></section>
+<section><h2><b>02</b>Make a small copy someone might pick by mistake</h2><p>Cut along the dashed lines, leaving off the labels. Draw a small copy. Shuffle all three and write a slip for a fresh reader. How will you check which they pick and what it means to them?</p><div class="lines"><i></i><i></i></div></section>
+<section><h2><b>03</b>What needs work first, the picture or the note?</h2><p>Keep your first draft. Name a change, set a date and write down what you’ll watch for at the next trial.</p><div class="lines"><i></i><i></i></div></section>
+</main>
+<footer><span>In a few days, shuffle a new set of drawings and try again.</span><span>04　/　04</span></footer>
+</article>
+</body>
+</html>

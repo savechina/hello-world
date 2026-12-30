@@ -5,8 +5,8 @@ lang: en
 difficulty: intermediate
 order: 9
 prerequisites:
-  - "08-rotation-projection.md"
-estimated_read_minutes: 12
+  - "02-statistics-judgment.md"
+estimated_read_minutes: 16
 concepts:
   - deductive-logic
   - proof-and-counterexample
@@ -24,171 +24,271 @@ misconceptions:
   - "Fluent speech means sound reasoning"
   - "One example is enough to prove a rule"
 sources:
+  - "The Lean Language Reference, Elaboration and Compilation. https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/"
+  - "Smithsonian, How Things Fly, penguins. https://howthingsfly.si.edu/ask-an-explainer/i-know-birds-can-fly-why-not-penguins"
+  - "OpenStax, Contemporary Mathematics §2.7, Logical Arguments. https://openstax.org/books/contemporary-mathematics/pages/2-7-logical-arguments"
+  - "OpenStax, Introduction to Philosophy §5.4, Types of Inferences. https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences"
+  - "Open Logic Project, The Material Conditional. https://builds.openlogicproject.org/open-logic-complete.pdf"
+  - "Stanford Encyclopedia of Philosophy, The Church-Turing Thesis. https://plato.stanford.edu/archives/spr2026/entries/church-turing/index.html"
+  - "Stanford Encyclopedia of Philosophy, Gödel’s Incompleteness Theorems. https://plato.stanford.edu/entries/goedel-incompleteness/"
+  - "Stanford Encyclopedia of Philosophy, Principia Mathematica. https://plato.stanford.edu/entries/principia-mathematica/"
+  - "Stanford Encyclopedia of Philosophy, Frege, chronological catalog. https://plato.stanford.edu/entries/frege/catalog.html"
+  - "Stanford Encyclopedia of Philosophy, Gottlob Frege, §2.2.2 Quantified Statements. https://plato.stanford.edu/entries/frege/"
+  - "Stanford Encyclopedia of Philosophy, George Boole. https://plato.stanford.edu/entries/boole/"
+  - "Stanford Encyclopedia of Philosophy, School of Names. https://plato.stanford.edu/entries/school-names/index.html"
+  - "Stanford Encyclopedia of Philosophy, Mohist Canons. https://plato.stanford.edu/entries/mohist-canons/"
+  - "Stanford Encyclopedia of Philosophy, Aristotle's Logic, The Syllogistic. https://plato.stanford.edu/entries/aristotle-logic/"
   - "Copi, Cohen & McMahon, Introduction to Logic (2016)"
   - "Polya, How to Solve It (1945)"
-  - "AlphaProof (Nature, Nov 2025)"
+  - "AlphaProof (2025), Olympiad-level formal mathematical reasoning with reinforcement learning. https://www.nature.com/articles/s41586-025-09833-y"
+  - "H. Helfgott, The ternary Goldbach problem. https://publications.mfo.de/bitstream/handle/mfo/429/Snapshot-2014-003-Helfgott.pdf"
+  - "Stanford Encyclopedia of Philosophy, Kurt Gödel. https://plato.stanford.edu/entries/goedel/"
 ---
 
 # Logic and Argument: Making Conclusions Hold Up to Questions
 
 ## Who this is for
 
-If you often hear a passage of speech that sounds smooth but cannot say what is actually right about it, this chapter is for you. You do not need to have studied philosophy or formal logic. You need to be willing to take a conclusion apart and look inside. We will give you a plain set of checking tools. The tools themselves are not hard. What is hard is building the habit of using them every time.
+When someone says “I checked everything,” what would you ask next? Even if every check on the list is real, the conclusion might go too far. Identify the step you doubt.
 
 ## What you will learn
 
 By the end of this chapter, you will be able to break an argument into premises, structure, and conclusion, tell valid from sound, and overturn a universal rule with one counterexample.
 
 - Re-derive the three parts of an argument and check each part in order.
-- Separate valid reasoning structure from sound premises, and explain why the two are distinct.
-- Overturn a rule that looks like it holds, using a single counterexample.
+- Distinguish a valid inference from a sound argument. Name the facts that still need checking.
+- Refute a universal claim with a counterexample.
 - Write a chain of reasoning in symbols, so that slippery wording loses its cover.
 
 ## Prerequisites
 
-Prior chapter: [08-rotation-projection.md](08-rotation-projection.md). This is chapter 9 in the path, difficulty intermediate, estimated reading time 12 minutes. You used "because" and "therefore" when writing geometry proofs in middle school. This chapter takes that reasoning apart so you can see how it works.
-
-For a wider view of how evidence and method shape what we accept as true, see [../philosophy/07-scientific-method-evidence.md](../philosophy/07-scientific-method-evidence.md), where the same habit of testing conclusions runs through every scientific claim.
+For practice with counterexamples, revisit [Statistics](02-statistics-judgment.md). Can you find two different distributions with the same mean? Chapter 9 of 14 is at the intermediate level. Estimated reading time: 16 minutes. Recall two objects with matching outlines. Did that mean the objects were identical?
 
 ## Opening
 
-A friend says: "I know three people who stay up late and are in good health. So staying up late is not harmful."
+Your club is about to leave. A friend tries three of the four bike lights in a box, one by one. All three turn on. “Every light in the box works. Let’s go.” One light remains at the bottom.
 
-> **Stop and Think**: Do you see a problem with this argument? Where does it go wrong — are there too few examples, or is the direction itself off? Think first before reading on.
-> Answer from intuition before reading on.
+> **Stop and Think** Keep the three results exactly as recorded. Write two different endings. Is your friend right in both? What single check would tell them apart?
 
-Some people's first reaction is "too few examples; find more and it will hold." But think again: even if you found a hundred people who stay up late and are healthy, would the hundred-and-first person be healthy for sure? Piling up positive cases never fills out the words "all people."
+If the fourth light turns on, you have checked the whole set. If it stays dark, the first three results still stand, but “all four turned on” is false. Tomorrow's performance is a separate question.
 
-**What did you just discover?** Positive cases never fill out a universal claim, but a single counterexample can kill the whole sentence. There is a deep asymmetry between proving and overturning, and this is where [inversion](../mental_models.md#inversion-inversion) earns its keep.
+**What did you just discover?** A universal claim says something holds for every member of a set. A member that fails the test is a counterexample. One is enough to refute the claim. Asking which light might fail is [inversion](../mental_models.md#inversion-inversion).
 
-> Recall: In Chapter 01, when we talked about the gambler's fallacy, we said a single example cannot set a rule. At that point you only had the feel for it. This chapter gives that feel a frame you can work with.
+> Recall Chapter 01. Could a run of outcomes settle the next one? Here there is another question. Have you checked the whole set or only part of it?
 
 ## Historical context
 
-Logic gained a repeatable shape more than two thousand years ago, when Aristotle gathered the syllogism into the *Organon* and argument became something that could be repeated and checked. Around the same period in China's Warring States era, Gongsun Long and the Mohists debated the relation between names and realities: what a word points to, and what counts as saying something clearly.
+In the *Prior Analytics*, Aristotle examined what conclusions follow from two premises in a syllogism. During China’s Warring States period, later Mohists studied names and what they refer to. Gongsun Long was also known for disputation. Do “the lights I tested” and “the lights in the box” name the same set?
 
-By the nineteenth century, Boole and Frege turned reasoning into symbolic calculation. By the end of the nineteenth century, symbolic logic had taken shape, and reasoning could be written as a strict calculus. This is an established fact confirmed in Copi, Cohen, and McMahon's *Introduction to Logic*.
+In the nineteenth century Boole used algebra to study logic. His *Mathematical Analysis of Logic* appeared in 1847. Frege’s *Begriffsschrift* appeared in 1879. These dates are established facts. Frege could express both “every” and “there exists” in notation different from ours.
+
+<a id="one-light"></a>Can you express “At least one light came on” using only “every light” and negation? Someone offers “Not every light came on.” Write your version. Draw a box of lights that could distinguish the two claims.
+
+<details><summary>Check what each “not” covers</summary>
+
+With all four on, “At least one came on” holds but “Not every light came on” fails. With all four dark, the verdicts reverse. Testing only three bright and one dark would let both pass.
+
+First deny “At least one came on.” That gives “Every light stayed dark.” Deny that whole sentence to get “Not every light stayed dark.” Frege expressed existence using universal statements and negation, without a separate symbol for existence.
+
+</details>
 
 ```mermaid
 timeline
     title A Timeline of Logic and Argument
-    c. 384 BCE : Aristotle's Organon establishes the syllogism
-    Warring States : Gongsun Long and the Mohists debate names and realities
+    4th century BCE : Aristotle studies syllogisms
+    Warring States : Gongsun Long on names : Later Mohists on names and things
     1847 : Boole publishes The Mathematical Analysis of Logic
-    1879 : Frege's Begriffsschrift lays the foundation for symbolic logic
-    1910 : Russell and Whitehead publish Principia Mathematica
+    1879 : Frege publishes Begriffsschrift
+    1910 to 1913 : Three volumes of Principia Mathematica appear
     1931 : Gödel publishes the incompleteness theorems
-    1936 : Turing defines computability
+    1936 : Rosser refines the incompleteness result : Turing models computation with machines
 ```
 
-In 1931, Gödel's incompleteness theorems drew a boundary for logic: in any formal system strong enough, there will always be true statements that it cannot prove. Knowing this boundary is there keeps you from treating logic as a key that opens every door.
+In 1931 Gödel studied the limits of formal proof. State the starting assumptions as axioms and specify the allowed steps. You can now check a proposed proof. Does this mean the rules settle every question?
+
+A rough version of the first incompleteness theorem incorporates Rosser’s 1936 improvement. Suppose a formal system has axioms a procedure can enumerate, includes enough basic arithmetic and cannot derive a contradiction. Some arithmetic statements then have neither a proof nor a disproof within it. Changing axioms can change what is provable. Our finite puzzle with four lights does not need this theorem.
 
 ## Core concepts
 
-### One Counterexample Overturns a Universal Claim
+### A counterexample must belong to the set
 
-A single counterexample is enough to bring down a universal claim, while any number of positive examples cannot prove it.
+Suppose all four lights pass. A classmate finds a broken light in another box.
 
-> **Stop and Think**: Now you play the other side. Your friend says "staying up late is not harmful." Can you think of one person who stayed up late and had a problem? Only one.
+> **Stop and Think** Can that light refute “Every light in the first box turned on”? What about “Every light tested today turned on”?
 > Answer from intuition before reading on.
 
-You probably thought of one right away — a news story about someone collapsing from lack of sleep, a friend with dark circles, an abnormal result on a medical report. Any one of them is enough.
+The other light falls outside the first set. If you tried it today and it stayed dark, it refutes the second claim.
 
-**What did you just discover?** A counterexample is the natural enemy of a universal claim. Your friend said "all people who stay up late are fine" ($\forall x\, P(x)$). You found one person who stayed up late and was not fine ($\neg P(a)$), and the whole sentence falls.
+**What did you just discover?** Fix the set of lights tested today. Let $P(x)$ mean “light $x$ turned on” and let $a$ be the failed light. The sign $\neg$ means “not” and $\forall$ means “for every member.”
 
-What you just found, written in math, is:
+Light $a$ stayed dark, so it is false that every light turned on. Write $\vdash$ for “we can deduce” to record that step.
 
-$$\forall x\, P(x) \quad \xrightarrow{\text{one }\neg P(a)} \quad \text{overturned}$$
+$$\neg P(a) \quad\vdash\quad \neg(\forall x\, P(x))$$
 
-To overturn "for all $n$, $n^2+n+41$ is prime," you need to find a single $n$ where the formula fails. Take $n=40$:
+A classmate puts 0, 1 and 2 into $n^2+n+41$ and gets 41, 43 and 47. He claims every whole number starting at zero gives a prime. A prime is an integer greater than one with exactly two positive divisors, one and itself. Do those three tests settle it? Try to decide the claim on paper. Explain your first step.
 
-$$40^2+40+41=1681=41^2$$
+<details><summary>A hint if you need a different approach</summary>
 
-1681 is composite, and the rule falls at once. Pile up as many positive cases as you like; they never cover all situations. One counterexample is enough to flip a universal claim. Settling a question with a single case is the sharpest edge of inversion.
+Write the first two terms as $n(n+1)$. Could this product share a divisor with the last term? Look for a divisor greater than one and smaller than the final result.
 
-If you forget this symbol, walk back through your friend's bad argument and rebuild it.
+</details>
+
+<details><summary>Check one way to choose a number</summary>
+
+Switch to whole numbers starting at zero. Someone claims that $n^2+n+41$ is prime for every such $n$. A prime is an integer greater than one whose only positive divisors are one and itself. Try $n=40$. Square it, then add 40 and 41.
+
+$$40^2+40+41=1600+40+41=1681=41\times41$$
+
+The extra divisor 41 makes 1681 composite. Since 40 is in the stated set, this one case refutes the claim.
+
+Why 40? It makes the second factor $n+1$ equal to 41. Set the first factor $n$ to 41 instead. The product is $41×42$, and adding another 41 gives $41\times43$. At zero the result is only 41.
+
+</details>
+
+If you forget the symbols, walk back through the light test and rebuild the argument. You can finish checking four lights. There is no last whole number. A proof about all of them needs a reason that covers the entire range.
 
 ### An Argument Must Be Checked in Three Parts
 
-Checking an argument requires separating its premises, its structure, and its conclusion, then testing each part. When you overturned your friend's claim, you were already doing "argument analysis." Think back over your steps: first you found what they wanted you to believe (the conclusion), then you looked at what they had to support it (the premises), and finally you checked whether the path between them held. Those three steps are:
+Go back to the box. Your friend wants you to believe that every light works. The reason is that all three tested lights worked. Take the argument apart to see where the leap occurs.
 
 Argument = premises + structure + conclusion
 
-The premises are the reasons that hold up the conclusion. The conclusion is the sentence the speaker wants you to believe. The structure is the path from premises to conclusion. This teardown is first principles at work: instead of accepting a ready-made conclusion, you go back to the bare facts — the premises — and re-derive the path step by step.
+Premises are the reasons offered for a conclusion. Structure is how we get from one to the other. Work from first principles. What did you check yourself and what did you assume?
 
-When you check an argument, the order matters. First find the conclusion, and ask yourself "what do they want me to believe?" Then find the premises, and ask "what are they leaning on?" Last, check whether the structure holds. Many arguments that go on and on turn out to be two sides talking past each other's premises, never having lined up the structure.
+I start with the conclusion. What am I being asked to believe? Copy out the statements offered in support. Then repeat the light test. Keep those premises and try to make the conclusion false.
 
 ### Symbols Strip Away the Distracting Wording
 
-Writing an argument in symbols reveals its logical shape without the distracting phrasing. Now you have the feel for taking arguments apart. Try compressing "if it rains, then the ground is wet" into the shortest form you can. How would you write it?
+“If it rains, the ground gets wet.” Fix the place and observation period. Try pairing weather and ground conditions in four records. For rain, write one row with wet ground and another with dry ground. Do the same for no rain. Which record directly breaks the promise?
 
-Call "it rains" $P$, call "the ground is wet" $Q$, and write "if ... then ..." as $\to$:
+Only the second has the condition met and the promised result missing. Give each statement a letter. Each can be true or false.
 
 $$P = \text{rain},\quad Q = \text{ground wet}$$
 
+Draw an arrow from the condition to the result. Call $P$ the antecedent and $Q$ the consequent.
+
 $$P \to Q \qquad (\text{if } P, \text{then } Q)$$
 
-The other symbols follow the same pattern: $\neg P$ means "not raining," $P \land Q$ means "raining and ground wet," $P \lor Q$ means "raining or ground wet (at least one holds)." Once you write it in symbols, the logical shape of a sentence cannot hide. You look at the relations between the symbols, and the wording stops pulling you along.
+A truth table lists every assignment of truth values. In classical propositional logic this arrow rules out exactly one row, a true antecedent and a false consequent.
+
+| Rain P | Wet ground Q | $P \to Q$ |
+|---|---|---|
+| True | True | True |
+| True | False | False |
+| False | True | True |
+| False | False | True |
+
+Neither dry-weather row breaks the conditional. A sprinkler could account for the third row. That row tells you neither that rain caused wet ground nor what will happen next time it rains.
+
+$\neg P$ means no rain. $P \land Q$ means rain and wet ground. $P \lor Q$ means rain or wet ground, including both. The last two expressions are both true in the first row.
 
 ### Affirming the Antecedent Is a Valid Form
 
-Affirming the antecedent is a valid reasoning form: if $P \to Q$ and $P$ both hold, then $Q$ must hold. The symbols are in place. Now look at the most common chain of reasoning in daily life. From "if it rains, then the ground is wet" ($P \to Q$) and "it did rain" ($P$), what can you conclude?
+Suppose the ground is exposed to rain. Take “If it rains, the ground gets wet” as a premise. It has rained here. What follows?
 
-"The ground is wet" ($Q$), of course. Written in symbols, this chain is:
+Cross out the two rows with no rain. The row with rain and dry ground breaks the first premise, so cross it out too. Only the first row remains. The ground is wet. Write both premises to the left of the deduction sign.
 
 $$(P \to Q) \land P \ \vdash\ Q$$
 
-When the premises are all true, the conclusion must be true. A reasoning like this is called valid. Valid means the shape of the reasoning is right.
+This is modus ponens, or affirming the antecedent. An inference is valid when there is no possible case with all premises true and the conclusion false.
 
-Valid is not the same as sound. This is an established fact in logic. Sound asks for one more thing than valid: the premises themselves must be true (Copi et al., 2016).
+Keep “If it rains, the ground gets wet.” Does dry ground imply no rain? Does wet ground imply rain? Does no rain imply dry ground? Each time, cross out rows that violate a premise. Can any remaining row refute the conclusion?
+
+<details><summary>Compare the rows you crossed out</summary>
+
+| Second premise | Proposed conclusion | Which row has true premises and a false conclusion? |
+|---|---|---|
+| Dry ground | No rain | None. Row two breaks the first premise, leaving only row four |
+| Wet ground | Rain | Row three allows wet ground without rain |
+| No rain | Dry ground | Row three allows the sprinkler |
+
+The first move, denying the consequent or modus tollens, is valid too. The other two, affirming the consequent and denying the antecedent, are invalid. Under the assumed conditional, $P$ is sufficient for $Q$ and $Q$ is necessary for $P$. Even in “It rained only if the ground is wet,” the arrow runs from rain to wet ground.
+
+</details>
+
+Who checked the premises? A sound argument has a valid inference and true premises. Invalid means the reasons do not guarantee the conclusion. The fourth light might still turn on.
 
 ### Three Questions Decide Whether an Argument Holds
 
-Three ordered questions decide whether an argument holds: whether its premises are true, whether its structure is valid, and whether a hidden premise is missing. With valid forms and counterexamples as your two tools, when you meet a full argument, you can ask them in sequence. Only when all three pass does the conclusion earn the word "holds." Hidden premises are often the real focus of a dispute. Behind "expensive phones all have good signal" hides "price stands for antenna design."
+Check the premises, look for a case with true premises and a false conclusion, then try to supply a missing assumption. Suppose all I tell you is that three distinct lights from the box passed. Add “Those three are the entire contents” and you have a valid argument for the whole box. Now uncover the packing list. It held four lights, so the added premise is false and the argument unsound.
 
 ## Common misconceptions
 
 **Misconception one: Fluent speech means sound reasoning.**
 
-Smooth delivery, long sentences, and many technical terms create a feeling of familiarity, and the brain often mistakes familiarity for correctness. Speeches and long sentences both use this. Do not look at the delivery. Look at the premises and the structure. Write the argument in symbols, and slippery wording loses its cover at once.
+A fluent answer can omit a condition. When someone says “I tested them all,” ask which lights they tested.
 
 **Misconception two: One example is enough to prove a rule.**
 
-One positive case only says "this rule has not been overturned by this example." The direction is wrong from the start: positive cases cannot hold up a universal claim, but a counterexample can kill it. It feels like "find more and it will hold," but quantity does not change direction. The right model is: proof must cover all cases, while denial needs only one counterexample.
+Three successes settle the question for a box of three if you checked each light once. With a fourth still untested, the same evidence leaves the claim open. Start by naming the set. If the claim is “At least one turns on,” a single working light from the box settles it. To refute that claim you would have to rule out all four.
 
 ## Examples
 
-**Example 1: Evaluating an argument.** The premise is "all birds can fly," and the conclusion is "penguins can fly." The structure is valid, but the premise is false, so the conclusion is not sound. Split the argument into premises and structure, and the fault is clear at a glance.
+**Example 1. Check the premises.** Suppose all birds fly and all penguins are birds. It follows that all penguins fly. The inference is valid. Penguins are flightless birds, which falsifies the first premise and makes the argument unsound.
 
-**Example 2: Finding a counterexample for a hypothesis.** "Every even number can be written as the sum of two primes" is Goldbach's conjecture. It has neither been proved nor overturned to this day. For a claim like this, the honest thing to say is "no counterexample has been found in the range that has been checked." This kind of caution comes from Polya's advice on problem solving. Source: Polya, *How to Solve It* (1945).
+**Example 2. Check the range.** Can every positive even integer be written as a sum of two primes? Try 2. The smallest prime is 2, so the sum is at least 4. In his account of the ternary problem, Helfgott distinguishes two claims. The strong Goldbach conjecture asks whether **every even integer greater than 2** is a sum of two primes. The number 2 refutes our opening claim but lies outside the conjecture.
 
-For more on how financial claims get tested against evidence, see [../society/03-financial-cycles.md](../society/03-financial-cycles.md), where the same asymmetry between proof and counterexample shows up in every boom-and-bust story.
+Test the claim that a borrower with positive equity can always pay on time. Which numbers in [Financial Cycles](../society/08-financial-cycles.md) refute it? Compare a balance sheet with the cash available on the due date.
 
-**Example 3: Misuse of affirming the antecedent.**
+**Example 3. Denying the antecedent.** Suppose rain implies wet ground. Today it did not rain, but a sprinkler wet the ground. So no rain does not imply dry ground. Write $\nvdash$ for “does not entail.”
 
-$$P \to Q,\ \neg P\ \nvdash\ Q$$
+$$P \to Q,\ \neg P\ \nvdash\ \neg Q$$
 
-From "it did not rain," you cannot conclude "the ground is not wet," because a sprinkler might have made it wet. This mistake is called denying the antecedent, and it shows up in daily conversation all the time.
+Check the symbols against the scene. With $P$ false and $Q$ true, both premises on the left hold while $\neg Q$ on the right is false. Contrast denying the consequent. Given the same conditional and a false $Q$, we can rule out $P$.
 
-**Example 4: What makes a machine proof trustworthy.** AlphaProof, an AI system reported in Nature in 2025, runs the checks you practiced — split premises, test the structure, separate valid from sound: the proof is written as step-by-step formal statements, and a small Lean kernel verifies each one independently. Only checked steps count — an established fact (source: AlphaProof, Nature 2025). One honest boundary: formal validity is not a faithful translation of the original problem, and that translation is a separate human check.
+**Example 4. Check a machine proof.** A 2025 paper in *Nature* describes AlphaProof. Experts translated the five non-geometry problems from the 2024 International Mathematical Olympiad into Lean. AlphaProof solved three of them. It produced formal proofs checked by Lean's kernel. Whether the statements capture the intended problems needs a separate check.
+
+<a id="two-certificates"></a>Back to the box. You must sign “All four lit up in this test.” You have records for A, B and C only. Two proofs have passed a checker.
+
+One says, “Given that A, B and C lit up, the first three lit up.” The other says, “Given that A, B and C lit up, and that D lit up, all four lit up.”
+
+Does either proof justify signing? Circle every difference from the records or the claim on the form. Write a statement you could hand over.
+
+<details><summary>Line up the records, premises and conclusion</summary>
+
+Try leaving D dark. All three records still hold. The claim on the form fails. The first proof dropped a light from the goal. The second kept the goal but added “D lit up” to the premises. Even with D dark, “If all four lit up, all four lit up” remains true.
+
+I can sign “A, B and C confirmed in this test. D still to check.” To fill that last box I need D’s actual result. Can rerunning either proof supply it?
+
+</details>
 
 ## Author's note
 
-Logic is not for winning arguments. Its real use is to be harder on your own conclusions: hand your argument over to your own attack first, find the premises that will not hold, and only then show it to someone else. Being willing to say "this premise of mine is not hard enough yet" is both careful and honest. That is much harder than winning one argument.
+I try to say what would change my mind before I hear an objection. Otherwise it is easy to change the scope of my claim halfway through the discussion.
 
 ## Practical takeaways
 
+Someone claims that any two positive integers have a sum smaller than their product. Give a supporting example and a counterexample. If you can change one condition, how would you make a true statement? Circle the change.
+
+<details><summary>Check the counterexamples and prove a repair</summary>
+
+Consider the claim that the sum of any two positive integers is less than their product. Three and four give seven below twelve. This checks one pair. Two and two give equality at four, refuting strict inequality. If the claim changes to “no greater than”, one and two give three above two. A changed claim may need a different counterexample.
+
+Can you keep the strict inequality and narrow the range? Try integers at least 3. For 3 and 4, the product exceeds the sum by $12-7=5$. Subtract 1 from each number before multiplying. You get $2\times3=6$, exactly one more.
+
+Expand $(a-1)(b-1)$ to get $ab-a-b+1$. Subtract 1 from both sides. The product minus the sum is $ab-(a+b)=(a-1)(b-1)-1$. Each factor is at least 2, so the difference is at least $2\times2-1=3$. It is positive throughout the revised range.
+
+That condition is stronger than necessary. Try 2 and 3. If both numbers are at least 2, each factor is at least 1 and the difference cannot be negative. Equality requires both factors to be 1, so both numbers must be 2. If either number is 1, the sum exceeds the product by 1. Can you now list exactly which positive pairs give strict inequality?
+
+Compare your version. The strict inequality holds exactly when both numbers are at least 2 and they are not both 2. Turn this into a challenge for a friend. Say what kind of counterexample you would accept before seeing their pair.
+
+</details>
+
 - When you receive a conclusion, write it down first, find the premises, and then judge.
-- Translate a spoken argument into the shape $P \to Q$, and look at the structure only.
-- When you want to test an empirical rule, look for counterexamples first, not positive cases.
+- For an if–then argument, write the condition and conclusion. Check which way the arrow points.
+- For “all,” fix the set and seek a counterexample. For “usually,” compare proportions.
 - In discussion, keep the words "valid" and "sound" apart. Do not mix them.
 - When you meet a speech with a lot of force, say the three questions to yourself: premises, structure, hidden premises.
 
 ## Summary and next steps
 
-Logic gives you a way to make conclusions hold up: arguments break into premises, structure, and conclusion; valid forms differ from soundness; and one counterexample can overturn a universal rule. Writing in symbols is the tool that makes these checks workable. Once a sentence is in symbols, slippery wording has nowhere to hide.
+Define the set and separate the cases you checked from those still open. Then write down the premises and conclusion. Try to make all the premises true and the conclusion false. If you can, you have exposed a gap.
 
-In the next chapter, [10-quadratic-families.md](10-quadratic-families.md), we turn to the family of square relations: starting from a parabola, we see how equations, functions, and roots grow from the same stem.
+Try [projection](08-rotation-projection.md). Can a shallow box and a deep one have identical front outlines? Carry that habit into [Quadratics](10-quadratic-families.md). Does every quadratic equation have two distinct real solutions? Which one would you test first?
+
+## Cross-path connections
+
+In [Evidence and Science](../philosophy/03-evidence-and-science.md) could a measurement error explain an unexpected result? In [Information, Media and Networks](../society/07-information-media-and-networks.md) does a statement repeated ten times have ten independent sources? Draw the links before counting.
 
 ## Reinvent It Yourself
 
@@ -197,18 +297,30 @@ Close the book. Do not look ahead. Use your own words to finish the tasks below.
 1. Draw the relation between "valid" and "sound" from scratch, and mark the difference.
 2. Without looking at the book, write the symbolic form of affirming the antecedent, and say the reason out loud.
 3. Find a slogan you hear often. Rewrite it as $P \to Q$, and find the hidden premise.
-4. Find a counterexample to "for all $n$, $n^2+1$ is prime," and show the calculation.
-5. In two or three sentences, say thank you to the rotation and projection chapter from the last stop:
-   why do some relations stay the same when you rotate or project a figure, while others change?
+4. Find a counterexample to "for all positive integers $n$, $n^2+1$ is prime," and show the calculation.
+5. A classmate says that both rotation and projection preserve length.
+   Give a case that tests the claim.
+
+**Try a new case** All choir members may enter the rehearsal room. Qing has permission to enter. Must Qing be a choir member? Give your reasoning and mark how sure you are.
 
 <details>
 <summary>Reference points</summary>
 
 1. Sound implies valid, not the other way around. Sound = valid structure + all premises true.
-2. $(P \to Q) \land P \vdash Q$: when the premises are true, the conclusion must be true. This is affirming the antecedent.
-3. Example: "expensive phones all have good signal" becomes $P \to Q$; hidden premise: price stands for antenna design.
+2. $(P \to Q) \land P \vdash Q$. Suppose $Q$ were false. Since $P$ is true, this would make the conditional false, contradicting the first premise. So $Q$ must be true.
+3. “Buy an expensive phone and you will get reception.” Let $P$ mean you bought one and $Q$ mean you have reception. Write $P \to Q$. Does price determine antenna design? Does the area have network coverage? In a tunnel without coverage, even a costly phone loses service.
 4. When $n=3$, $3^2+1=10$, which is composite. The claim is overturned.
-5. Rotation changes only the direction, not the shape, so side lengths and angles stay the same; projection flattens a solid onto a plane, so lengths and visible or hidden edges change with the viewing direction.
+5. Rotate a pencil about its center and its length stays fixed. Project along its axis and both ends land on the same point.
+
+**Check and retry** Qing could be a teacher with permission who does not sing in the choir. Check the direction of the implication. Try the rule “Only choir members may enter.” Permission now implies membership.
+
+</details>
+
+**Try again** Only registered people are eligible to collect a key. Yu registered. Must she be eligible? Now add “Everyone registered is eligible.” Must she already have collected a key?
+
+<details><summary>Check the second attempt</summary>
+
+The first rule takes you from eligibility to registration. A registrant still waiting for approval could be ineligible. The second rule does establish Yu’s eligibility. She might still have left before collecting the key. Check her collection record or obtain evidence that every registrant collected a key.
 
 </details>
 
@@ -216,7 +328,7 @@ Close the book. Do not look ahead. Use your own words to finish the tasks below.
 
 **Thinking moves you practiced in this chapter**: find a counterexample + pull out hidden assumptions
 
-Your friend's three examples of staying up late and being healthy: you overturned them with one counterexample. Looking back, the argument hid an unspoken assumption: "three examples are enough to prove a universal rule."
+All three tested lights did turn on. You can now point to the gap between “these three” and “the whole box.”
 
 ---
 

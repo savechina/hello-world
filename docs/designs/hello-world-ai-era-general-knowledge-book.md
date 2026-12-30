@@ -6,9 +6,11 @@ Repo: savechina/hello-world
 Original slice status: APPROVED
 Mode: Builder
 
-## Current design · 2026-12-26
+## Current design · 2026-12-30
 
 [Specification](../specs/001-general-knowledge/spec.md) governs the reader experience. [Plan](../specs/001-general-knowledge/plan.md) and Decision 34 in [research](../specs/001-general-knowledge/research.md) define the migration. The original slice evidence below remains historical.
+
+A reader should be able to set aside the example and solve a changed case. The chapter demonstrates the method, leaves a step for the reader, then asks for an independent result or justified decision. Feedback identifies a likely mistake and offers a retry. This applies to all six paths under FR-016(d) and SC-019.
 
 | Reader question | Paths and outcomes | Target per language |
 |---|---|---|
@@ -16,7 +18,7 @@ Mode: Builder
 | 理解世界 · How the World Works | Nature explains mechanisms. Society tests how incentives, roles and institutions change outcomes. | 9 + 9 |
 | 生活与创造 · How We Live and Create | Life revises a personal choice. Craft delivers and retests work another person can use. | 9 + 9 |
 
-The current edition has 54 chapters per language, nine guides, six graphs and six frontiers. Keep 实践 / Practice and `common-sense` during the single-path SC-030 pilot. Use observed elapsed time for that pilot. Only a recorded pass permits the 59-chapter edition per language and 创造 / Craft at `craft`. Transfer bookmarks by subject, including moves to Life. Preserve practical exercises on every path.
+The [public edition](../../old/README.md) has 14 Chinese math chapters. The frozen bilingual M1 pilot has 54 chapters per language and keeps 实践 / Practice at `common-sense`. Use observed elapsed time for that pilot. The [editable candidate](../../REVIEW.md) has 59 chapters per language and uses 创造 / Craft at `craft`. Both bilingual books have nine guides, six graphs and six frontiers per language. Preserve practical exercises and transfer bookmarks by subject, including moves to Life. Review the [paths and their alternatives](../../review/domains.md) before recording the [release decision](../specs/001-general-knowledge/quickstart.md#edition-decision). A verified SC-030 pass on M1 is required for replacement.
 
 ### One missed deadline, two reader outcomes
 

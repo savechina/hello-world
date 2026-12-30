@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 600" role="img" aria-labelledby="title desc">
+  <title id="title">同一个角的两种画法 / Two triangles with the same angle at O</title>
+  <desc id="desc">P 在 O 右六格、上三格。半径为四格的圆在射线 OX 上交出 X 和 Y。下图把两种画法分开。 The circle centered at P, six across and three up from O, has radius four and meets the ray at X and Y. Below, OPX and OPY are drawn separately at the same scale.</desc>
+  <rect width="580" height="600" fill="white" rx="8"/>
+  <g font-family="system-ui,sans-serif" text-anchor="middle" font-size="22" font-weight="600" fill="#152943">
+    <g id="both">
+      <path stroke="#d6e4ee" stroke-width="1.15" d="M42 15v396M86 15v396M130 15v396M174 15v396M218 15v396M262 15v396M306 15v396M350 15v396M394 15v396M438 15v396M482 15v396M526 15v396M42 411h484M42 367h484M42 323h484M42 279h484M42 235h484M42 191h484M42 147h484M42 103h484M42 59h484M42 15h484"/>
+      <circle cx="306" cy="235" r="176" fill="none" stroke-width="2.5" stroke="#467686"/>
+      <path d="M42 367L306 235 422.4131 367Z" fill="#f9e4c9" stroke="none"/>
+      <path d="M42 367L306 235 189.5869 367Z" fill="#cce4f0" stroke="none"/>
+      <path d="M306 235V367" stroke="#284255" stroke-width="2" stroke-dasharray="6 6"/><path d="M294 367v-12h12" fill="none" stroke="#284255" stroke-width="1.7"/>
+      <path d="M42 367H526" stroke="#30425b" stroke-width="3"/>
+      <path d="M42 367L306 235" stroke="#12558e" stroke-width="4"/>
+      <path d="M306 235L189.5869 367M306 235L422.4131 367" stroke="#a93d17" stroke-width="4"/>
+      <path d="M72 367a30 30 0 0 0 -3.1672 -13.4164" fill="none" stroke="#213448" stroke-width="2.5"/>
+      <circle data-name="O" cx="42" cy="367" r="4"/><text x="34" y="397" font-size="27">O</text>
+      <circle data-name="P" cx="306" cy="235" r="4"/><text x="306" y="225" font-size="27">P</text>
+      <circle data-name="X" cx="189.5869" cy="367" r="4"/><text x="189.5869" y="397" font-size="27">X</text>
+      <circle data-name="Y" cx="422.4131" cy="367" r="4"/><text x="422.4131" y="397" font-size="27">Y</text>
+    </g>
+    <path d="M30 431H550" stroke="#a3bccc" stroke-width="1.6"/>
+    <g id="near">
+      <path d="M40 551L220 461 140.6275 551Z" fill="#cce4f0" stroke="none"/>
+      <path d="M40 551H140.6275" stroke="#30425b" stroke-width="3"/>
+      <path d="M40 551L220 461" stroke="#12558e" stroke-width="4"/>
+      <path d="M220 461L140.6275 551" stroke="#a93d17" stroke-width="4"/>
+      <path d="M70 551a30 30 0 0 0 -3.1672 -13.4164" fill="none" stroke="#213448" stroke-width="2.5"/>
+      <circle data-name="O" cx="40" cy="551" r="4"/><text x="32" y="581" font-size="27">O</text>
+      <circle data-name="P" cx="220" cy="461" r="4"/><text x="220" y="451" font-size="27">P</text>
+      <circle data-name="X" cx="140.6275" cy="551" r="4"/><text x="140.6275" y="581" font-size="27">X</text>
+    </g>
+    <g id="far">
+      <path d="M288 551L468 461 547.3725 551Z" fill="#f9e4c9" stroke="none"/>
+      <path d="M288 551H547.3725" stroke="#30425b" stroke-width="3"/>
+      <path d="M288 551L468 461" stroke="#12558e" stroke-width="4"/>
+      <path d="M468 461L547.3725 551" stroke="#a93d17" stroke-width="4"/>
+      <path d="M318 551a30 30 0 0 0 -3.1672 -13.4164" fill="none" stroke="#213448" stroke-width="2.5"/>
+      <circle data-name="O" cx="288" cy="551" r="4"/><text x="280" y="581" font-size="27">O</text>
+      <circle data-name="P" cx="468" cy="461" r="4"/><text x="468" y="451" font-size="27">P</text>
+      <circle data-name="Y" cx="547.3725" cy="551" r="4"/><text x="547.3725" y="581" font-size="27">Y</text>
+    </g>
+  </g>
+</svg>

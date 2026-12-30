@@ -1,92 +1,691 @@
-# 思维模型：跨路径格栅
+# 思维模型：跨路径的思考工具 {#思维模型跨路径格栅}
 
-七个模型撑起整本书的六条路径：每一篇都在其中一两个模型上用力，读得多了你会发现它们反复出现。这些模型不是别人告诉你的——每一章你都在用"先猜再验证、推向极端、找反例、拆假设、回到经验"这五个思考动作，亲手把它们发明出来。这一页把它们集中成一张跨路径的格栅，方便你随时回来查。
+这周读了五十页，下周能读多少？先写一个数，再想出两份都合计五十页、却会让你改变预测的阅读记录。你还想问读书的人什么？
 
-格栅的设计是开放的：每条路径都会在总表里留下自己的例子。数学路径从概率、增长、几何与微积分里把它们推出来；思想、社会、人生、生活与自然路径则把它们带进判断、制度、选择、日常系统与复杂现象。
+<details><summary>核对两份记录</summary>
+
+周一到周五每天十页，和周日一口气读五十页，都说得通。若每天有同样的空档，前一份记录让人想再猜五十页。若只有周日有空，下周日又要搬家，后一份记录就给了你改口的理由。两次猜测都得等下周的记录来核对。
+
+</details>
+
+先猜再验证、推向极端、找反例、拆假设、回到经验，这五个思考动作可以在不同路径上反复用。下面先试七种常用的问法。也可以[从手边的问题找模型](#按问题查找领域模型)，先做一题，再看它在哪些条件下管用。
 
 ## 模型总表
 
-总表把七个模型压成一行一个：第二列是它的一句话含义，第三列是它在哪几章正式登场，第四列是它迁移到其他领域之后的用法。读某一章之前先扫一眼这一行，能帮你带着问题进正文。
+第一列可以跳到例子。第三列列出练习这件事或容易混淆的数学章节。第四列给你换个场景，先想好得满足什么条件。
 
-| 模型 ID | 一句话含义 | 出处章 | 跨领域用法 |
+| 问法 | 用来做什么 | 数学练习与对照 | 换个地方问 |
 |---|---|---|---|
-| `probabilistic-thinking` | 把不确定写成分布，不给唯一答案 | [01](math/01-probability-intuition.md)、[02](math/02-statistics-judgment.md) | 医学检查、天气预报、投资风险 |
-| `compounding` | 小的持续变化，重复作用出大结果 | [03](math/03-exponential-growth.md)、[07](math/07-circles.md)、[10](math/10-quadratic-families.md)、[13](math/13-calculus-accumulation.md) | 利息、习惯复利、知识积累 |
-| `scale-thinking` | 在数量级之间移动，看相对变化 | [04](math/04-logarithms.md)、[03](math/03-exponential-growth.md)、[05](math/05-similar-triangles.md) | 地震震级、声音分贝、字节单位 |
-| `first-principles` | 回到定义与约束，重建结论 | [05](math/05-similar-triangles.md)–[10](math/10-quadratic-families.md)、[11](math/11-functions-modeling.md)、[09](math/09-logic-argumentation.md) | 工程设计、成本拆解、论证审查 |
-| `inversion` | 从反面出发，检验哪里会失败 | [08](math/08-rotation-projection.md)、[09](math/09-logic-argumentation.md)、[14](math/14-comprehensive-self-check.md) | 反证法、风险排查、目标倒推 |
-| `map-is-not-territory` | 模型只留有用关系，不等于现实 | [11](math/11-functions-modeling.md)、[02](math/02-statistics-judgment.md) | 地图、报表、任何简化假设 |
-| `marginal-thinking` | 只看再加一单位的变化 | [12](math/12-calculus-rates.md)、[13](math/13-calculus-accumulation.md) | 定价决策、时间分配、边际成本 |
+| [概率思维](#probabilistic-thinking-概率思维) | 列出可能结果和各自的机会 | [01](math/01-probability-intuition.md)、[02](math/02-statistics-judgment.md)、[14](math/14-comprehensive-self-check.md) | 检查结果、天气预报、投资风险 |
+| [复利与累积](#compounding-复利与累积) | 查明原来的增量能否再带来增长 | [03](math/03-exponential-growth.md)、[04](math/04-logarithms.md)、[07](math/07-circles.md)、[10](math/10-quadratic-families.md)、[13](math/13-calculus-accumulation.md)、[14](math/14-comprehensive-self-check.md) | 利息、定额存款、阅读量 |
+| [尺度思维](#scale-thinking-尺度思维) | 先选基准，再比较倍数和差值 | [04](math/04-logarithms.md)、[03](math/03-exponential-growth.md)、[05](math/05-similar-triangles.md) | 地震震级、分贝、字节单位 |
+| [第一性原理](#first-principles-第一性原理) | 从定义与约束重新推导 | [05](math/05-similar-triangles.md)、[06](math/06-pythagorean-theorem.md)、[07](math/07-circles.md)、[08](math/08-rotation-projection.md)、[09](math/09-logic-argumentation.md)、[10](math/10-quadratic-families.md)、[11](math/11-functions-modeling.md)、[14](math/14-comprehensive-self-check.md) | 工程设计、成本拆解、论证审查 |
+| [逆向思考](#inversion-逆向思考) | 从反面找会失败的情形 | [08](math/08-rotation-projection.md)、[09](math/09-logic-argumentation.md)、[14](math/14-comprehensive-self-check.md) | 反证法、风险排查、目标倒推 |
+| [地图不是疆域](#map-is-not-territory-地图不是疆域) | 查模型为方便省略了什么 | [11](math/11-functions-modeling.md)、[02](math/02-statistics-judgment.md) | 地图、报表、简化假设 |
+| [边际思维](#marginal-thinking-边际思维) | 问下一步会多出什么，分清步子大小 | [12](math/12-calculus-rates.md)、[13](math/13-calculus-accumulation.md)、[14](math/14-comprehensive-self-check.md) | 定价、时间分配、成本 |
 
 ## 逐个拆开
 
-### `probabilistic-thinking` 概率思维
+### 概率思维 {#probabilistic-thinking-概率思维}
 
-直觉喜欢确定的答案，现实却常常给不出。概率思维的做法是把结果写成一组可能，再给每种可能一个权重，用分布去代替唯一答案。你在 [01](math/01-probability-intuition.md) 会从频率出发建立这个习惯，在 [02](math/02-statistics-judgment.md) 会看到它如何救回被直觉带偏的误判。
+盒里只有三张一样大的签，两红一蓝。混匀后每张被抽到的机会相同，抽后放回。第一张是红的。第二次再混匀。若每张仍有相同机会，能抽到哪些颜色，机会各是多少？
 
-### `compounding` 复利与累积
+<details><summary>核对放回这个条件</summary>
 
-一次翻倍并不稀奇，持续的小增长反复作用，才会滚出惊人的结果。它在 [03](math/03-exponential-growth.md) 首次登场，[07](math/07-circles.md) 用它看圆面积与扇形的累积，[10](math/10-quadratic-families.md) 用它看平方关系和最值，到 [13](math/13-calculus-accumulation.md) 变成面积与积分；读到后面你会看到，这些算法说的其实是同一件事。
+假设上次抽到什么都不改变下一次每张被抽中的机会。第二次仍有三张，红占两张，蓝占一张。红的概率是 2/3，蓝是 1/3，合起来是 1。这组可能性和各自的概率就是分布。若不放回，第二次只余一红一蓝。抽到几次红是记录，和预期相差多少要另算。见[抽签](math/01-probability-intuition.md)与[怎样读数据](math/02-statistics-judgment.md)。
 
-### `scale-thinking` 尺度思维
+轮到比赛改期，十场没改期的比赛里有一场误报。收到提醒就有九成把握真改期吗？先想两种赛程，让这个误报比例不变，再核对[两组提醒](society/07-information-media-and-networks.md#同样的提醒哪一组更常报错)。
 
-同样差 90，放在 100 里很大，放在 1 亿里就几乎可以忽略。比较之前先问差几个数量级，这是尺度思维的起点。[04](math/04-logarithms.md) 教你用对数移动尺度，[03](math/03-exponential-growth.md) 让你看见尺度翻转的时刻，[05](math/05-similar-triangles.md) 让你用影子把高度的尺度搬到地面上。
+</details>
 
-### `first-principles` 第一性原理
+### 复利与累积 {#compounding-复利与累积}
 
-别急着套现成结论，先把定义写清楚、把约束列完整，再从头推一遍。[11](math/11-functions-modeling.md) 用它搭模型，[09](math/09-logic-argumentation.md) 用它审论证，[05](math/05-similar-triangles.md) 到 [10](math/10-quadratic-families.md) 的几何与二次各章也都靠它把定义与约束写清楚。
+两本账都从 100 开始。甲每期固定加 10，乙每期按期初余额加 10%。第一期末都是 110。第二期各有多少？扇形拼成圆也用同一条规则吗？
 
-### `inversion` 逆向思考
+<details><summary>比较复利、累积和平方</summary>
 
-正着想容易一顺到底，反着问「怎样一定会失败」往往更快暴露问题。把失败条件一条条排掉，剩下的路才稳。[08](math/08-rotation-projection.md) 用它把“看不见的背面”翻出来，[09](math/09-logic-argumentation.md) 的反例就是它的近亲，[14](math/14-comprehensive-self-check.md) 用它做全路径的总检查。
+甲到 120。乙按 110 算出 11，得到 121。上次多的 10 也参加了这次计算，这才有[复利](math/03-exponential-growth.md)。每天存十元、不计息，十天多一百元，只是相加。[扇形拼圆](math/07-circles.md)和[把连续流速按时间累积](math/13-calculus-accumulation.md)也都无须利滚利。[正方形的面积](math/10-quadratic-families.md)随边长翻倍变成四倍，更不必经过几轮。
 
-### `map-is-not-territory` 地图不是疆域
+把利息换成练习。今天改正一处抄错的书号，明天确实可以从这里再练。要把进步也算成[每天增加百分之一](life/02-motivation-goals-and-habits.md#每天进步百分之一能算出一年后的水平吗)，你还得量什么？试着在[值班记录](craft/03-learning-and-mastery.md#关掉提示以后卡在哪一步)里找一找。
 
-地图为了好用会省略地形，模型也一样：它保留对目标有用的关系，却会丢掉别的东西。知道省略了什么，才不会把模型当成现实本身。[11](math/11-functions-modeling.md) 谈定义域与假设，[02](math/02-statistics-judgment.md) 谈平均数掩盖的风险，讲的都是这个道理。
+</details>
 
-### `marginal-thinking` 边际思维
+### 尺度思维 {#scale-thinking-尺度思维}
 
-问「平均多少」容易迷路，问「再多一个会怎样」就清楚了。[12](math/12-calculus-rates.md) 把它变成导数，[13](math/13-calculus-accumulation.md) 把它累积成总量；边际和总量在这里接上了头。
+两份报告都写“差了 90”。一份以 100 为准，另一份以 1 亿为准。把差值都写成每一百万份里差多少，你会怎样判断？
+
+<details><summary>把两个差值换到同一尺度</summary>
+
+90 占 100 的九成，每百万差 90 万。1 亿里有 100 个一百万，每百万只差 90÷100＝0.9。相对差距小也可能刚好越过安全余量。换尺度前先问用哪个数作基准。再看[对数尺](math/04-logarithms.md)怎样让每一格代表同一倍数、[翻倍](math/03-exponential-growth.md)怎样跨过数量级，以及[塔影](math/05-similar-triangles.md)怎样按比例反推高度。
+
+两个群各记到三十次点击。一个群只有三十人，另一个有三百人。假设点击的人都读过，读过的人都至少点了一次，可以重复。能据此算出有多少人没读吗？再看[四十次点击](society/07-information-media-and-networks.md#四十份通知送到了几份)的例子，分别按一个人全点了和每人只点一次来算。
+
+</details>
+
+### 第一性原理 {#first-principles-第一性原理}
+
+杆高 1.5 米，影长 2 米，塔影长 6 米。有人按相差半米算塔高 5.5 米。要检验他，图上有什么关系在放大后仍该不变？
+
+<details><summary>检查图形和前提</summary>
+
+假设地面水平、杆和塔竖直，阳光方向相同。两幅直角三角形有相同的锐角，放大保持对应边的比。塔影是杆影的 6÷2＝3 倍，塔高是 1.5×3＝4.5 米。要是坡度不同，得重画图。从定义和条件重建推理，还可以试[面积证明](math/06-pythagorean-theorem.md)、[论证](math/09-logic-argumentation.md)和[函数的取值条件](math/11-functions-modeling.md)。
+
+换到印刷店。要是约定只写了[谁能改箱号](craft/07-collaboration-and-coordination.md)，你能从这句话推出谁能叫停机器吗？试写两份都守约、却让不同人叫停的分工。碰到含糊的[还书指令](craft/04-writing-and-communication.md)，也能用这招。
+
+</details>
+
+### 逆向思考 {#inversion-逆向思考}
+
+只要正面图一样，就能照图买一个同样深的盒子吗？试着画出一张正面图，让它能对应两只装东西时差别很大的盒子。
+
+<details><summary>看漏掉的那一面</summary>
+
+两个长方体盒子正面都宽 4 厘米、高 3 厘米，深度却可以是 1 厘米和 8 厘米。正面投影把深度藏起来了。再要一张带尺寸的[侧视图](math/08-rotation-projection.md)。找一个会让承诺落空的情形，和[用反例检验推理](math/09-logic-argumentation.md)相通。找不到反例还需要证明。到[综合自测](math/14-comprehensive-self-check.md)试试容量限制。
+
+回到社团。人人都守约，为什么还有人找不到[画笔](society/05-institutions-and-cooperation.md#画笔明明还了怎么还找不到)？在纸上写出每次易手的经过，请同伴找出第一处没法核对的交接。
+
+</details>
+
+### 地图不是疆域 {#map-is-not-territory-地图不是疆域}
+
+两天一共送来十份午餐，每天要五份，剩的不能隔天用。报表只给日均五份。你能造一份没人挨饿的记录，再造一份有人午餐不够的记录吗？
+
+<details><summary>找报表省略的记录</summary>
+
+每天五份刚好够。先三份后七份，第一天却缺两份。日均保留了总量和天数之间的关系，省略了先后。要配餐，得看[每日记录](math/02-statistics-judgment.md)。若允许储存，先七份后三份就能调剂，先三份后七份却不行。用平均数配餐前先查[模型的适用条件](math/11-functions-modeling.md)。另见[模型与不确定性](nature/07-models-and-uncertainty.md)。
+
+借用[两次校对](craft/03-learning-and-mastery.md#一小时为什么换不来同样的进展)，另编两个人的记录。如果报告只写“各漏了两处”，你能让两人读得一样多吗？要让一人只读另一人的一半，又得怎么安排？
+
+</details>
+
+### 边际思维 {#marginal-thinking-边际思维}
+
+假设总成本的元数等于件数的平方。已经做了三件，平均每件多少钱？现在追加一整件要付多少钱？若产量能连续变动，只多做 0.1 个单位呢？
+
+<details><summary>分清平均、整件增量和局部变化率</summary>
+
+三件共 9 元，平均 9÷3＝3 元。四件共 16 元，要多付 16−9＝7 元。若同一条规则也适用于小数，3.1 个单位共花 3.1×3.1＝9.61 元。多花的 0.61 元只买到 0.1 个单位，折合每单位 0.61÷0.1＝6.1 元。
+
+把这一步改成 h 个单位。新成本 (3＋h)² 展开是 9＋3h＋3h＋h²。减掉原来的 9，变化量是 6h＋h²。只要 h 不为零，除以 h 就得 (6h＋h²)÷h＝6＋h。取 h＝1，正好回到刚才的 7。
+
+让 h 从正负两边趋近 0，6＋h 就趋近 6。这个每单位 6 元的[局部变化率](math/12-calculus-rates.md)叫作导数。若产量只能取整数，还得按整件算价。要从连续的变化率[还原总量](math/13-calculus-accumulation.md)，先累积变化，再加起始量。
+
+多看一条消息，可能拦下一批错印的通知。再看一条呢？在[截稿前的十分钟](craft/08-tools-and-ai.md)里，写出能让你改变主意的两类消息。这里可以逐条比较，没必要假定有连续的变化率。
+
+</details>
 
 ## 逆向思考与检查清单
 
-每个模型都有反面用法，先想反面，再用正面，能少踩很多坑。下面的清单建议读每篇前后各过一遍：读之前用它提醒自己别犯这些错，读完之后再用它检查刚才有没有犯。
+挑一条问自己，章前写下最担心的错误，章后拿原来的答案核对。若实际错在别处，把新问题也添上。
 
-- [ ] `probabilistic-thinking`：我是否把不确定硬说成了确定？
-- [ ] `compounding`：我是否低估了长期重复的威力？
-- [ ] `scale-thinking`：我是否在错误的数量级上比较？
-- [ ] `first-principles`：我是否在套用没检验过的结论？
-- [ ] `inversion`：我是否找出过「怎样会失败」？
-- [ ] `map-is-not-territory`：我是否把模型当成了现实？
-- [ ] `marginal-thinking`：我是否该问「再多一个」而非「平均多少」？
+- [ ] [概率思维](#probabilistic-thinking-概率思维)：我是否把不确定硬说成了确定？
+- [ ] [复利与累积](#compounding-复利与累积)：我能指出上次的增量怎样改变了这次的增量吗？
+- [ ] [尺度思维](#scale-thinking-尺度思维)：我是否在错误的数量级上比较？
+- [ ] [第一性原理](#first-principles-第一性原理)：我是否在套用没检验过的结论？
+- [ ] [逆向思考](#inversion-逆向思考)：我是否找出过「怎样会失败」？
+- [ ] [地图不是疆域](#map-is-not-territory-地图不是疆域)：我是否把模型当成了现实？
+- [ ] [边际思维](#marginal-thinking-边际思维)：我问的是平均、加一整件，还是局部变化率？
 
 ## 六条路径里的同一批模型
 
-同一个模型换一条路径，会换一种说法，但动作没有变。下面这些入口可以帮你把模型迁移到别的领域：
+<a id="map-handoff"></a>
+校刊小组要在一周内读完五十页校史材料，交一张带新同学去看展览的图。只剩五天，全组一天最多读十页。主编看完排期说能按时交图。你愿意答应吗？先把你还想问的事写下来。
 
-- 思想路径：[思维框架](philosophy/01-thinking-frameworks.md) 用 `first-principles` 拆问题，[认知偏见](philosophy/03-cognitive-biases.md) 用 `inversion` 检查直觉的漏洞。
-- 社会路径：[金融周期](society/03-financial-cycles.md) 用 `compounding` 看信贷扩张，[信息素养](society/06-information-literacy.md) 用 `probabilistic-thinking` 判断噪声。
-- 人生路径：[ABZ 理论](life/01-abz-planning.md) 用 `inversion` 准备备选计划，[复盘](life/04-after-action-review.md) 用 `compounding` 积累经验。
-- 实践路径：[平衡生活](common-sense/01-balanced-life.md) 用 `marginal-thinking` 判断再投入一小时值不值，[第二大脑](common-sense/02-second-brain.md) 用 `map-is-not-territory` 管理外部记忆，[生活系统](common-sense/07-life-systems.md) 用 `compounding` 设计习惯。
-- 自然路径：[系统之美](nature/01-systems-beauty.md) 用 `map-is-not-territory` 看反馈回路，[网络科学](nature/04-network-science.md) 用 `scale-thinking` 看传播。
+展览就在图书馆。校园只有一个十字路口。图书馆在路口西边，礼堂在东边，南门和北门都能直走到路口。主编从三篇旧报道中摘出同一句话，“到路口左转”。假如这是图上唯一的指示，哪些人能走对？
+
+画一张两个入口都能用的图。先选一条最担心出错的路，在图背写下你的预测。只交图，不解释。请同伴拿一枚棋子，从他选的门开始走。第一处偏离你预想的位置在哪里？如果他没走错，下一次换什么条件？
+
+<details><summary>先写下你的查法，再看看六条路各能问什么</summary>
+
+- **数学**。用[日均数](math/02-statistics-judgment.md)查工作量。若还剩五天，每天十页够吗？碰上两天没空会怎样？
+- **思想**。怎样才算读完？先[界定问题](philosophy/01-problem-framing.md)，再从反面想想自己是不是[只记了顺利的几次](philosophy/04-cognitive-biases.md)。
+- **社会**。对照[信息传播](society/07-information-media-and-networks.md)，追查三条引文是否抄自同一份记录。若有人把阅读进度比作[信贷扩张](society/08-financial-cycles.md)，请他指出类似本金、利息和还款的量分别是什么。
+- **人生**。用 [ABZ 计划](life/07-life-strategy-under-uncertainty.md)留一个交不出图时的退路。比较[多花一小时](life/06-meaning-values-and-wellbeing.md)的得失。试着给[每天动笔](life/02-motivation-goals-and-habits.md)找一个提醒。[复盘](life/04-learning-from-experience.md)时检查上次练习究竟改变了下一次的什么。
+- **创造**。[存下的笔记好找](craft/03-learning-and-mastery.md)，就能画对路吗？先做[纸样](craft/05-making-and-engineering.md)，让新读者试着走。若走错，记录第一个岔口。
+- **自然**。若走错会触发修图，修图又改变下一次走法，就能画出[反馈回路](nature/01-systems-and-feedback.md)。再看[网络](nature/06-networks-and-contagion.md)，图被转发五十次，有多少不同的人收到？
+
+</details>
+
+<details><summary>核对两条走法和交稿日期</summary>
+
+把北画在纸上方，西就在左边。让棋子先从南门朝北走，到路口左转，到了图书馆。从北门朝南走，人的左手却指向东，棋子会走到礼堂。三篇报道即使来源各自独立，若作者都从南门进，也没试过北门。
+
+图上可以把两个门、路口和图书馆都标出，画两条从入口到路口、再通向同一栋楼的箭头。把纸转半圈，让同伴换个入口再走一次。若图上对了，现场仍可能认错楼。要确认的是哪一种本领，该到哪里去试？
+
+五天最多读 5 × 10 = 50 页。若每天真的读满，读完正好赶上期限。画图和试走能否同时进行？若这两件事合起来另占一天，且全组只能先读完再开工，就只剩四天能读，4 × 10 = 40 页，还差十页。把你答应的交期和它依赖的条件写在一起。
+
+</details>
+
+过几天，在图上添一道西门，改从西门进，朝东走到路口，再去北边的新展室。旧图上哪些标记还能留，哪些会带错路？请没看过上一版的人试用，留下他第一次走的路线和你的下一稿。
 
 ## 七模型与 5+1 内核的归属图
 
-如果你在想“为什么一件事会越做越快”，可以从复利与累积入手，再去[世界内核与思维地图](world_logic.md)找反馈回路。想检验自己的解释，就用[独立能力](independent_capability.md)里的核对卡。下表把七个模型和它们能帮你回答的问题放在一起。
+做得越来越快，也许是练熟了，也许只是后面的页数虽多，字却少。先用[世界内核的五组问题](world_logic.md#最小内核五个不变量与一个成长循环)找不同解释，再用[独立能力的核对卡](independent_capability.md#分领域验证卡)查证。下面七行把这些读法和求证循环接起来。
 
 | 思维模型 | 从哪里入手 | 还可以检查什么 |
 |---|---|---|
-| `probabilistic-thinking` | 不变量 5「信息、模型与意义」（不确定性、基率与概率判断） | 求证循环的独立预测与置信校准 |
-| `compounding` | 不变量 2「因果与反馈」（正反馈与累积回路） | 求证循环的间隔重测与长期迭代 |
-| `scale-thinking` | 求证循环的预测/检验步（尺度与量级检查） | 不变量 1「约束与流动」、不变量 3「变异与选择」 |
-| `first-principles` | 求证循环的框定与独立建模步（拆出假设与约束） | 不变量 1「约束与流动」、不变量 5「信息、模型与意义」 |
-| `inversion` | 求证循环的检验步（反问、反例、逆向检验） | 不变量 2「因果与反馈」 |
-| `map-is-not-territory` | 不变量 5「信息、模型与意义」（模型是地图，不是现实） | 求证循环的修正步 |
-| `marginal-thinking` | 求证循环的预测/检验步（小步变化与边际取舍） | 不变量 1「约束与流动」 |
+| [概率思维](#probabilistic-thinking-概率思维) | 不变量 5「信息、模型与意义」（不确定性、基率与概率判断） | 求证循环的独立预测与置信校准 |
+| [复利与累积](#compounding-复利与累积) | 不变量 2「因果与反馈」（在正利率下，留存利息又会带来利息） | 求证循环的间隔重测与长期迭代 |
+| [尺度思维](#scale-thinking-尺度思维) | 求证循环的预测/检验步（尺度与量级检查） | 不变量 1「约束与流动」、不变量 3「变异与选择」 |
+| [第一性原理](#first-principles-第一性原理) | 求证循环的框定与独立建模步（拆出假设与约束） | 不变量 1「约束与流动」、不变量 5「信息、模型与意义」 |
+| [逆向思考](#inversion-逆向思考) | 求证循环的检验步（反问、反例、逆向检验） | 不变量 2「因果与反馈」 |
+| [地图不是疆域](#map-is-not-territory-地图不是疆域) | 不变量 5「信息、模型与意义」（模型是地图，不是现实） | 求证循环的修正步 |
+| [边际思维](#marginal-thinking-边际思维) | 求证循环的预测/检验步（小步变化与边际取舍） | 不变量 1「约束与流动」 |
 
+再看路灯。问能买几盏，要查预算和价格。问每家都等邻居出钱会怎样，就到了第四组问题，能动与策略互动。想换个例子，试试[激励](#incentives-激励)和[集体行动](#collective-action-集体行动)。
 
-拿路灯举例。先问装灯要花多少钱，能看清资源约束。再问每家都等邻居出钱会怎样，就能看见人与人之间的影响。同一个问题，换个角度就多了一项可以检查的条件。
+## 按问题查找领域模型
+
+想查数学推导，回到[模型总表](#模型总表)。下面的例子用来选方法。算出来的结果依赖题设，现实的解释要复查，取舍还需要说明理由。每题的核对里都有回到正文的入口。
+
+| 我想查什么 | 可以从哪儿开始 |
+|---|---|
+| 思想 · 理由够不够？ | [问题界定](#problem-framing-问题界定)、[论证结构](#argument-anatomy-论证结构)、[因果推断](#causal-inference-因果推断)、[启发式与偏差](#heuristics-and-biases-启发式与偏差)、[证据与信心校准](#epistemic-calibration-证据与信心校准)、[价值多元](#value-pluralism-价值多元)、[期望与风险](#expected-value-and-risk-期望与风险)、[控制二分](#dichotomy-of-control-控制二分) |
+| 社会 · 谁受规则影响？ | [机会成本](#opportunity-cost-机会成本)、[供求关系](#supply-and-demand-供求关系)、[外部性](#externalities-外部性)、[比较优势](#comparative-advantage-比较优势)、[集体行动](#collective-action-集体行动)、[激励](#incentives-激励)、[信用与时间价值](#credit-and-time-value-信用与时间价值)、[信息传播](#information-diffusion-信息传播)、[金融周期](#financial-cycles-金融周期) |
+| 人生 · 我能怎样选择？ | [自我校准](#metacognitive-calibration-自我校准)、[自主与动机](#self-determination-自主与动机)、[情绪调节](#emotion-regulation-情绪调节)、[经验学习](#experiential-learning-经验学习)、[社会联结](#social-connection-社会联结)、[意义与幸福](#eudaimonic-wellbeing-意义与幸福)、[保留选择](#real-options-保留选择)、[利益相关者](#stakeholder-analysis-利益相关者) |
+| 创造 · 别人用得上吗？ | [目标与手段](#means-ends-analysis-目标与手段)、[功能分解](#functional-decomposition-功能分解)、[提取练习](#retrieval-practice-提取练习)、[读者视角](#audience-design-读者视角)、[原型测试](#prototype-testing-原型测试)、[多标准选择](#multi-criteria-decision-多标准选择)、[团队协调](#team-coordination-团队协调)、[人机分工](#function-allocation-人机分工)、[自动化偏差](#automation-bias-自动化偏差) |
+| 自然 · 什么过程留下了这些记录？ | [反馈回路](#feedback-loops-反馈回路)、[涌现](#emergence-涌现)、[能量守恒](#energy-conservation-能量守恒)、[自然选择](#natural-selection-自然选择)、[地球系统循环](#earth-system-cycles-地球系统循环)、[网络扩散](#network-diffusion-网络扩散)、[测量误差](#measurement-error-测量误差)、[临界点](#tipping-points-临界点) |
+
+### 问题界定 {#problem-framing-问题界定}
+
+小禾 12:00 进图书馆，12:04 选好书入队，12:07 开始办理，12:10 离开。校方只想缩短排队时间。你带秒表站在哪里，计哪一段？
+
+<details><summary>核对起止点</summary>
+
+站在既看得见队尾又看得见柜台的地方。从加入队尾到管理员接手，共 3 分钟。从进门算起的 10 分钟还包括选书和办理。若目标改成赶在上课前回来，离馆后的路程也得算进去。 回到[问题拆解：先把问题问对](philosophy/01-problem-framing.md)。
+
+</details>
+
+### 论证结构 {#argument-anatomy-论证结构}
+
+规定队员都有投票权，其他人没有。已知所有队员都有徽章，小禾也有。能让她投票吗？画两张都符合已知条件的名单。
+
+<details><summary>对照两张名单</summary>
+
+小禾可以是有徽章的队员，也可以是有徽章却没入队的教练。后一张名单让已知条件全都成立，结论却落空。要判断她实际能否投票，还要查队员名单。 回到[论证与推理：让理由支撑结论](philosophy/02-arguments-and-reasoning.md)。
+
+</details>
+
+### 因果推断 {#causal-inference-因果推断}
+
+自愿参加晨读的同学平均分高。若下学期取消晨读，原来两组同学的差距一定会消失吗？找两种都说得通的解释。
+
+<details><summary>查共同原因</summary>
+
+晨读可能帮了忙。取消晨读，已经学会的东西也未必会忘。还可能是爱读书的人更愿意早来，平日也读得多。查参加前的成绩和阅读记录，再看停办后两组各自怎样变化。两种原因还能同时存在，只看一次分组均分无法分开它们。 回到[证据与科学方法：我们怎样知道](philosophy/03-evidence-and-science.md)。 再试试[给十个人填两栏](#one-try)。
+
+</details>
+
+### 启发式与偏差 {#heuristics-and-biases-启发式与偏差}
+
+你认定左边的队快。每次两人各排一队，同时开始，先办完的一边赢。你的本子上只写着三次“左边赢”。左队赢得更多吗？什么记录能让答案翻转？
+
+<details><summary>补回漏掉的场次</summary>
+
+假设没有平局。若同伴的全表是左赢三次、右赢两次，左队在五次里占优。若是左赢三次、右赢四次，左队在七次里反而落后。漏记不利结果可能是[确认偏差](https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf)，也可能是误听了任务。找到全表能补齐次数，还要问记录的人以为自己该记什么。 回到[认知偏见：判断的捷径何时会出错](philosophy/04-cognitive-biases.md)。
+
+</details>
+
+### 证据与信心校准 {#epistemic-calibration-证据与信心校准}
+
+预报员在十个不同的晚上都说，第二天早六点到中午学校至少下一毫米雨的机会是八成。十次里下够一毫米的有四次，昨天就是其中一次。怎样判断预报说得有多准？
+
+<details><summary>核对这批预报</summary>
+
+这批达到雨量门槛的占 4÷10＝40%，比 80% 低 40 个百分点。昨天确实下够了，单看这一天还是判断不了八成合不合适。十次也很少，下次还要对齐地点、季节、[时段](https://forecast.weather.gov/glossary.php?word=probability+of+precipitation)和提前多久预报，另查一批八成预报。 回到[知识、证词与专长](philosophy/05-knowledge-and-expertise.md)。
+
+</details>
+
+### 价值多元 {#value-pluralism-价值多元}
+
+你已答应把排练厅最后一小时留给甲。乙明天比赛，今天还没上台试过。两人各需整整一小时。你把钥匙给谁？给落选的人写一句理由。
+
+<details><summary>比较两种理由</summary>
+
+给甲能守住承诺，给乙能照顾眼前的急需。说清你先保护了什么，谁因此付出了代价。若甲愿意换时间，能否找到同等条件的场地？若你把钥匙交给甲，可以这样跟乙说，“我答应过甲先留给他，我愿意和你一起找别的场地。” 回到[伦理与价值冲突：怎样面对“应该”](philosophy/06-ethics-and-values.md)。
+
+</details>
+
+### 期望与风险 {#expected-value-and-risk-期望与风险}
+
+每张券可稳拿四枚，或抽到十枚或零枚，各有一半机会，每次放回混匀。一百张券只求预期总数大，选哪边？若只有一张且进门要四枚呢？
+
+<details><summary>换目标再选</summary>
+
+抽签每次的期望是 10×1/2＋0×1/2＝5 枚，一百次预期 500 枚，稳拿只有 400 枚。实际未必赢五十次。若唯一目标是确保这一回进门，就拿四枚。 回到[不确定性下的决策](philosophy/07-decisions-under-uncertainty.md)。
+
+</details>
+
+### 控制二分 {#dichotomy-of-control-控制二分}
+
+8:50，下雨了，三十位报名者只到两位。你可以改时间，也能调整座位。8:55 前你能承诺什么？写完再想，怎样查承诺兑现没有？
+
+<details><summary>分开能做的和还要查的</summary>
+
+你可以决定是否改期、挪近座位并检查音响。若答应 8:55 前发通知，就查发送记录。发出也不能保证大家都收到，更不能断定没来的人不想听。把行动、渠道和对方的决定分开核对。 回到[斯多葛与实践智慧](philosophy/08-stoicism-and-practical-wisdom.md)。
+
+</details>
+
+### 机会成本 {#opportunity-cost-机会成本}
+
+午休只剩半小时，只有三种安排可选，排练、打球、整理书架都免费，各要半小时。你最想排练，其次是打球，最后才是整理。选择排练，放弃的是哪一项的价值？
+
+<details><summary>去掉首选再排</summary>
+
+排练取消时你会选打球，所以机会成本是打球的价值。不能把两件做不完的事都加上。若球场关了，重新在可行选项里排一次。 回到[稀缺与选择：每个选择都有代价](society/01-scarcity-and-choice.md)。
+
+</details>
+
+### 供求关系 {#supply-and-demand-供求关系}
+
+一包贴纸卖两分，十人都愿意也能付，每人想买一包。摊主按这个价愿卖六包。还差几包？若三人只带一分，也不能借钱呢？
+
+<details><summary>核对能买和愿卖的数量</summary>
+
+当前价格下，能付又愿买的数量减去愿卖的数量，先是 10−6＝4 包，后来是 7−6＝1 包。愿望不变，支付能力却变了。换一个价格还得重问双方。 回到[市场与价格：分散信息如何协调](society/02-markets-and-prices.md)。
+
+</details>
+
+### 外部性 {#externalities-外部性}
+
+鼓手现在排练，隔壁就要花二十分钟重录。鼓手等十分钟再练，双方都能完成，隔壁不用重录。各人只算自己多花的时间，谁会希望等一等？合计呢？
+
+<details><summary>分开个人和合计用时</summary>
+
+鼓手自己省下十分钟，却会让隔壁多花二十分钟。决定排练时漏掉的这项他人损失是负外部性。合起来，等一等少花十分钟。谁该承担等待，还要听双方的理由。 回到[市场失灵：外部性、公共品与公地](society/03-market-failures.md)。
+
+</details>
+
+### 比较优势 {#comparative-advantage-比较优势}
+
+甲一小时能做四张卡或四个盒，乙能做两张卡或一个盒。速度不变，半成品能留着。谁做一张卡放弃的盒子少？
+
+<details><summary>把分钟换成盒子</summary>
+
+甲用 15 分钟，可做一个盒。乙用 30 分钟，只够做半个盒。甲两样都快，乙做卡的机会成本却更低，因而有比较优势。交接太慢时，分工节省的时间也会被吃掉。 回到[分工、贸易与增长](society/04-trade-and-growth.md)。
+
+</details>
+
+### 集体行动 {#collective-action-集体行动}
+
+两人合写手册，每人各有一页要核对。核对一页，自己花三分，两人各得两分，得分可以是负数。只做这一次。若各人只求自己的净得分最高，不管对方怎么选，自己会怎么做？两人都这样做结果如何？
+
+<details><summary>算一方，再算双方</summary>
+
+自己核对总比不核对少 3−2＝1 分。两人都不核对各得 0 分，两人都核对却各得 2＋2−3＝1 分。这是个人选择和共同利益冲突的一例。若约好以后轮流核对，要重看未来得失。 回到[制度变迁与协作](society/05-institutions-and-cooperation.md)。
+
+</details>
+
+### 激励 {#incentives-激励}
+
+校刊从全组同分改成每署名一篇得一分。小禾写一条短讯和替同学核对一次比分都用一节课，后者不署名。先猜哪件事可能少人做。还要留下哪些记录？
+
+<details><summary>查规则改了哪一项回报</summary>
+
+写短讯能多得一分，核对比分却不能。这种回报差异改变了激励，小禾可能少做核对。一个人当了主持人才话多，也该先查职责，再判断她是不是变外向了。同时查署名、核对和改错记录，还得查报道了几场比赛。若下期根本没有球赛报道，核对次数减少就有别的解释。 回到[制度变迁与协作](society/05-institutions-and-cooperation.md#每人单独计分谁还愿意帮忙)。
+
+</details>
+
+### 信用与时间价值 {#credit-and-time-value-信用与时间价值}
+
+社团借来十枚代币，约好下周还十一枚。把收到的十枚记成义卖收入，账上哪一边会错？
+
+<details><summary>把今天和到期日分开</summary>
+
+当天能花的代币和欠的本金各多十枚。这笔借款没有给社团赚来十枚。按约定，多还的一枚是提前使用这笔钱的代价。若真卖了书，还要记少了的书。 回到[货币、信用与债务](society/06-money-credit-and-debt.md)。
+
+</details>
+
+### 信息传播 {#information-diffusion-信息传播}
+
+三个群转发同一场活动取消的消息，连图上的错字都一样。你有几份独立消息？画出两条可能的来路。
+
+<details><summary>追到原始消息</summary>
+
+可能有人一图发三群，也可能第一群传第二群，第二群传第三群。两种情况都可能只有一个出处。查时间、最早能找到的原帖和主办方记录。转发能说明消息流动，不能证明它是真的。 回到[信息、媒体与网络](society/07-information-media-and-networks.md)。
+
+</details>
+
+### 金融周期 {#financial-cycles-金融周期}
+
+甲出一百分买设备，乙出二十、借八十买同样设备。现价九十，债务不变，不计利息。用现价减去欠款，各自剩多少？谁损失的比例大？
+
+<details><summary>换成自己的净值作分母</summary>
+
+两人都少十分。甲由 100 到 90，损失 10%。乙扣掉 80 只剩 10，原来的 20 少了一半。借款放大了净值的相对变化。若被迫出售又压低价格，才可能形成进一步的反馈。单看借款额不能预言危机。 回到[金融周期：杠杆、繁荣与收缩](society/08-financial-cycles.md)。
+
+</details>
+
+### 自我校准 {#metacognitive-calibration-自我校准}
+
+昨天四人一组，四次轮到你，你提问三次。今天开二十人的会。每轮每人最多问一次。预测今天你会问几次。散会后若只问了一次，该怎么核对？
+
+<details><summary>对照预测和机会</summary>
+
+先把预测和理由留在纸上，再查实际轮到几次。只轮到一次就问了一次，和轮到四次只问一次，含义不同。分别检查你对机会和对自己选择的估计，再换一次相似的会试。 回到[自知与校准：知道自己知道什么](life/01-self-knowledge-and-calibration.md)。
+
+</details>
+
+### 自主与动机 {#self-determination-自主与动机}
+
+老师选了曲子，你把琴挪到饭后常坐的椅子旁，第二天果然练了。哪一步可能受琴的位置影响？能否据此判断你是自愿练的？
+
+<details><summary>区分提醒和动机</summary>
+
+看见琴可能提醒你开始。愿意为合奏学会这首曲子，即使曲子由别人选，也可能[出于自主](https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_IntExtDefs.pdf)。问自己为什么练，再分别记是否开始、弹不弹得来、合奏时有没有归属感。一次开始回答不了这几个问题。 回到[动机、目标与习惯](life/02-motivation-goals-and-habits.md)。
+
+</details>
+
+### 情绪调节 {#emotion-regulation-情绪调节}
+
+你发给同伴的故事结尾一天没收到回复。你想“他看不起我”，生气得想删稿。如果把这一天拍下来，哪些事能一起核对？你准备先查什么？
+
+<details><summary>分开事件、解释、感受与行动</summary>
+
+可以一起查收件箱。“被轻视”是解释，生气是感受，删稿是一个还没做的选择。先保存草稿，问一句对方是否收到了。就算收到，沉默的原因也得另问。 回到[情绪、压力与韧性](life/03-emotions-stress-and-resilience.md)。
+
+</details>
+
+### 经验学习 {#experiential-learning-经验学习}
+
+终场 46 比 50。你总觉得最后投丢的两分决定了胜负。只改这一球，会怎样？若对方只得 47 分呢？
+
+<details><summary>检查只改一球的结果</summary>
+
+补上两分得到 48，仍输给 50，却胜过 47。最难忘的一幕未必能解释结果。这里固定了其余得分。若讨论早些时候的一次失误，还得问后来双方会不会改变打法。 回到[复盘：从经历中提取知识](life/04-learning-from-experience.md)。
+
+</details>
+
+### 社会联结 {#social-connection-社会联结}
+
+第一次独自出门，家人还想替你收拾全部行李。你说“我自己来”。可能出于哪两种理由？要怎样问才知道帮到哪一步？
+
+<details><summary>把猜测交给对方核对</summary>
+
+可能想练习独立安排，也可能想保护隐私，或只是怕漏拿重要物件。先问希望哪一步自己做、哪一步有人核对。等换了陌生器材，再问一次。年龄和一句回答都不足以指定帮助方式。 回到[毕生发展与关系](life/05-relationships-and-communication.md)。
+
+</details>
+
+### 意义与幸福 {#eudaimonic-wellbeing-意义与幸福}
+
+周六两点，既想按约看电影，又想带新同学认路，时间撞了。两件事都让你高兴，你还会比较什么？
+
+<details><summary>比较眼前感受和长远意义</summary>
+
+把今晚的感受与一个月后想保留的回忆分开写。休息、守约、归属和贡献都值得考虑。先问两边能否改期。若只能选一项，说明哪条承诺或哪种意义更重要，过一月再看自己的预期。 回到[意义、价值与幸福](life/06-meaning-values-and-wellbeing.md)。
+
+</details>
+
+### 保留选择 {#real-options-保留选择}
+
+本周三可以试排，下周一才决定是否入团。琴可买也可借，担心第二天上课没精神。怎样在买琴前多知道一点？什么条件会让等待变得昂贵？
+
+<details><summary>检查退出条件</summary>
+
+借一次，参加整场排练，记来回时间和次日精力。这样保留了退出的选择。若试排后才决定会错过报名，或借琴费用太高，等待也有代价。一次试排还可能恰好特别轻松。 回到[不确定中的生活策略](life/07-life-strategy-under-uncertainty.md)。
+
+</details>
+
+### 利益相关者 {#stakeholder-analysis-利益相关者}
+
+你只答应试一次社团活动，后来又在“下周三你也来吗”下面回了“好”。如今想退出，名字却在值班表上。哪些事能改，谁的时间已经花掉了？
+
+<details><summary>找齐受影响的人</summary>
+
+先把加入社团、参加活动和承担值班分开确认。问组织者如何理解那句“好”。排班者已花时间排过一次。若要另找人，接替者可能得调时间，组织者还得重排。列出已付出的代价和仍能补救的部分。 回到[选择与责任](life/08-choices-and-responsibility.md)。
+
+</details>
+
+### 目标与手段 {#means-ends-analysis-目标与手段}
+
+小禾把书放进门边箱子，当天却收到催还通知。门边收捐赠，转角才是还书处。有人建议改一张更快的登记表。你先查什么，看到什么才算改得有用？
+
+<details><summary>先查能否达到目的</summary>
+
+从读者进门开始走一遍。若第一步就投错箱，更快的表也没机会用。先改岔口提示，看新来的人能否投对箱、登记一次。若箱子没错，再去查登记是否漏了。 回到[选择问题](craft/01-choosing-problems.md)。
+
+</details>
+
+### 功能分解 {#functional-decomposition-功能分解}
+
+箱子明天搬家，登记步骤不变。你只有两张纸，一张贴在岔口，另一张随箱子走。怎样写，搬家时才不必两张都重画？
+
+<details><summary>把会变和暂时不变的部分分开</summary>
+
+岔口放方向，箱上留稳定的箱号和登记步骤。搬家后可能只要改箭头。画两种布置验一遍。若搬到另一个楼层，光转箭头未必够用。一张总图便于看全程，却有更多位置要更新。 回到[设计与抽象](craft/02-design-and-abstraction.md)。
+
+</details>
+
+### 提取练习 {#retrieval-practice-提取练习}
+
+读一遍值班卡，再把这行字遮住。“核对书号，写入日期，把登记表夹回写字板。”有人来还书。你先做什么，最后做什么？把中间那步也写上。
+
+<details><summary>检查遗漏和顺序</summary>
+
+把答案逐项同原卡对照，圈出漏项和换序。看着卡片点头时，顺序已经摆在那里。拿走卡片得自己把顺序找回来，[这叫提取](https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf)。明天换一本书再做，能背出顺序还要查实际有没有把表夹回板上。 回到[学习与掌握](craft/03-learning-and-mastery.md)。
+
+</details>
+
+### 读者视角 {#audience-design-读者视角}
+
+桌上有书、借阅卡和登记簿，你刚用完笔。说明写着“登记完，把它放在旁边”。画出两种读法。怎样改一句话，让下一位知道笔该放在哪里？
+
+<details><summary>对照摆法，重写指代</summary>
+
+有人把笔放在登记簿旁，有人把卡放在书旁。若要留笔，可改成“登记后，请把笔放回登记簿右侧”。第一次来的人看不到作者心里那张桌子。请另一人只读改稿，再摆一次。 回到[写作与沟通](craft/04-writing-and-communication.md)。
+
+</details>
+
+### 原型测试 {#prototype-testing-原型测试}
+
+还书说明贴在投书口翻盖上。掀开盖子、手里的书正要松开时，读者还能核对箱号吗？怎样在印两百份前花一分钟试试？
+
+<details><summary>动手走一遍</summary>
+
+用废纸画出等大的字，贴在拟用位置，拿书真的掀一次盖。若字随盖转走，把纸移到固定处再测。纸样要保留这次检验的尺寸和位置。用它判断不了正式印件经不经得起雨淋。 回到[制作与工程](craft/05-making-and-engineering.md)。
+
+</details>
+
+### 多标准选择 {#multi-criteria-decision-多标准选择}
+
+甲卡有大图小字，拿在手里容易认，在两米外读不清箱号。乙卡图小，箱号在两米外也能认。你给走廊选哪张？给读者手里的卡也这样选吗？
+
+<details><summary>先看必须满足的条件</summary>
+
+若必须远看就选对箱，甲先出局。手里的卡要按实际距离重试。能读清的版本才比扫读时间、留白和图案是否抢眼。换一批人，再查有人会不会把箱号读错。 回到[质量与品味](craft/06-quality-and-taste.md)。
+
+</details>
+
+### 团队协调 {#team-coordination-团队协调}
+
+画箱号和印卡片的人都发来“好了”。实物是二号，卡片却写三号。为什么各自核对过也会错？谁该在印两百份前做什么？
+
+<details><summary>在交接处核对实物</summary>
+
+两人可能拿着不同时间的清单，各自都对得上。交接时请接手者拿卡走到箱前，回读箱号、核对生效记录。约定谁能叫停、谁有权改号。无人能确认时先别印。 回到[协作与协调](craft/07-collaboration-and-coordination.md)。
+
+</details>
+
+### 人机分工 {#function-allocation-人机分工}
+
+修理店的助手能读报修条，能推荐零件，还能直接下单。今晚仓库关了，库存表停在昨天。让它先做哪一步？你愿意放开什么权限？
+
+<details><summary>把建议和下单分开试</summary>
+
+可以先按原话整理故障，列出待核实的型号。定零件前要对实物，发订单前查现货和谁有权花钱。拿一件停产的零件试试。整理和核对足够可靠后，再单独决定能否下单。回到[做产品时，哪些事交给 AI？](craft/08-tools-and-ai.md)，把零件换成一台待借的机器。
+
+</details>
+
+### 自动化偏差 {#automation-bias-自动化偏差}
+
+还书表只剩一列书号，三行依次是甲、甲、乙。没有姓名和时间。校报问“今天有多少人还书？”先写一句能确认的话。你还缺什么记录？
+
+<details><summary>核对一行代表什么</summary>
+
+假如 AI 总结“今天有三个人还了书”，先别发稿。能肯定的是三行、两个不同书号。一个人可以一次还几本。若按书名编号，两册还可能共用一个号。因为信任自动生成的摘要就跳过核对，可能是[自动化偏差的一种表现](https://doi.org/10.1006/ijhc.1999.0252)。要报人数，先查日期和能去重的汇总记录，不要猜人名。 回到[做产品时，哪些事交给 AI？](craft/08-tools-and-ai.md#chart-check)。
+
+</details>
+
+### 反馈回路 {#feedback-loops-反馈回路}
+
+水槽原有五升水，没漏也没满，每分钟进三升、出两升。到七升时浮球会让进水降到每分钟两升。若阀门晚一分钟才调低，两分钟末和三分钟末各有多少水？
+
+<details><summary>把读数和开关时间排在一起</summary>
+
+每分钟净增一升，依次有 6、7、8 升。若没有延迟，第三分钟就能保持 7 升。水量改变浮球位置，浮球调进水，进水再改水量，这才绕成反馈回路。查读数和动作的时间，不能只凭越线认定阀门坏了。 回到[系统与反馈：看见回路、存量与延迟](nature/01-systems-and-feedback.md)。
+
+</details>
+
+### 涌现 {#emergence-涌现}
+
+六张牌依次编号一至六，每张的箭头指向下一张，六指回一。从一出发走十步，会离开圈吗？停在哪张？
+
+<details><summary>追一遍局部规则</summary>
+
+每一步都指向圈内。走六步回到一，再走四步停在五。每张只规定下一步，合起来却有重复绕行的模式。要解释这个整体模式，得说明箭头如何连接。若把六接到圈外，原来的循环就会断。 回到[复杂性与涌现](nature/02-complexity-and-emergence.md)。
+
+</details>
+
+### 能量守恒 {#energy-conservation-能量守恒}
+
+密封冰水瓶里少了十克冰、多了十克液态水，温度仍在熔点附近。两次都把外壁擦干。整瓶会轻十克吗？没升温能说明没吸热吗？
+
+<details><summary>分别记质量和能量</summary>
+
+普通秤上，冰少的十克和水多的十克相抵。密封能防水漏出，瓶壁仍可传热。[熔化时能量可以用来改变物质的状态](https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes)。要核对能量守恒，得把瓶内能量的变化和穿过边界的能量都列出来。称重不能代替量热。 回到[物质、能量与转化](nature/03-energy-matter-and-transformation.md)。
+
+</details>
+
+### 自然选择 {#natural-selection-自然选择}
+
+上一代甲虫深色、浅色各十只，下一代分别三十只和十只。深色比例怎么变？你还要查什么，才有理由说深色在这里更利于繁殖？
+
+<details><summary>分开比例、遗传与繁殖结果</summary>
+
+由 10/20＝1/2 变成 30/40＝3/4。先查颜色差异能否遗传，再比较相近条件下两类甲虫平均每只留下多少后代。也可能有深色甲虫迁入。
+
+同一个基因的不同版本叫等位基因。哪些个体恰好留下更多后代，也能让这些版本在种群里的比例随机改变，这叫[遗传漂变](https://openstax.org/books/biology-2e/pages/19-1-population-evolution)。单看颜色计数无法把它排除。若两年都只查树干上看得见的甲虫，还要问是不是漏看了更多浅色的。漏看会改动记录，未必改变种群。 回到[演化与遗传：变异、选择与信息](nature/04-evolution-and-genetics.md)。
+
+</details>
+
+### 地球系统循环 {#earth-system-cycles-地球系统循环}
+
+秋天落了一地的叶子，春天只剩薄薄一层。只称剩下的叶子，能判断整片林地少了多少碳吗？画三条原来的碳可能走的路。
+
+<details><summary>沿着碳的去向画图</summary>
+
+有的留在土里，有的进入分解者体内，有的[经呼吸以二氧化碳回到空气](https://openstax.org/books/microbiology/pages/8-7-biogeochemical-cycles)，还可能被植物吸收。把林地内各处的转移同穿过边界的进出分开，才好算净变化。湿叶多出的重量也不能全算作新增的碳。 回到[生态与地球系统](nature/05-ecology-and-earth-systems.md)。
+
+</details>
+
+### 网络扩散 {#network-diffusion-网络扩散}
+
+起初只有甲知道消息。第一轮甲分别告诉乙和丙，第二轮乙和丙都只告诉丁。两轮共传了几次？有几个不同的新听众？
+
+<details><summary>数传递，再数人</summary>
+
+每轮各传两次，共四次。新听众是乙、丙、丁三人。若第二轮丙改为告诉戊，传递总数不变，新听众却有四人。只看传递次数，会漏掉联系是否重合。 回到[网络与传播：连接、扩散与阈值](nature/06-networks-and-contagion.md)。
+
+</details>
+
+### 测量误差 {#measurement-error-测量误差}
+
+两张灰纸放在不同底色上，左边的显得浅。只把两张灰纸交换位置，底色不动，仍然是左边显得浅。若要分清纸张、照明和背景的影响，下一步怎么摆？
+
+<details><summary>一次只换一个条件</summary>
+
+比纸张时，把两张轮流放在同一位置、同一底色上，用相同照明、角度和仪器测反射光。比背景时固定纸、位置和照明，只换底色。比照明时只换光源。每次都画两栏，一栏记仪器读数，一栏让观察者记下纸看起来有多浅。
+
+眼里的感光细胞[把光刺激转成神经信号](https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception)。[周围背景也会影响纸看起来有多浅](https://pubmed.ncbi.nlm.nih.gov/23664881/)。先说明要比读数还是感受。换个人按相反的次序看，若他两次都觉得一样，也记下来。 回到[模型与不确定性：地图不是疆域](nature/07-models-and-uncertainty.md)。
+
+</details>
+
+### 临界点 {#tipping-points-临界点}
+
+有两只碗，内外都圆滑，连底部也是弧面。一颗球静止在碗底，另一颗在倒扣的碗顶保持平衡。各向左挪一点，从静止松手。假设都能自由滚动，哪颗最初会向右？仅凭两张静止照片能判定稳定吗？
+
+<details><summary>先看受扰动后的方向</summary>
+
+碗内偏左的小球向右滚，碗顶偏左的继续向左。[沿坡的重力分量指向低处](https://openstax.org/books/university-physics-volume-1/pages/15-2-energy-in-simple-harmonic-motion)。要看靠近还是远离原位，得试小扰动。碗内若有阻力又不会卡住，球能逐渐停回底部。若另有一道脊，还得查怎样才会越过它。 回到[临界点与稳定性：系统何时会翻转](nature/08-tipping-points-and-stability.md)。
+
+</details>
+
+## 哪一版帮了忙？ {#one-try}
+
+十个人第一次拼模型，五人拿旧版说明书，三人拼完。另五人拿新版，两人拼完。编辑问：“如果当初十个人都拿新版，比起当初都拿旧版，到底会多几个人拼完？”
+
+在纸上画十行，每人一行。左栏写“当初拿旧版”，右栏写“当初拿新版”。自己给两组的同学编号。用钢笔填好实际结果，拼完画圈，没拼完画叉。假定同一种模型的材料和时间都一样，大家各拼各的，没人受别人的版本影响。每个人在每种安排下都有一个确定的结果。
+
+把空格用铅笔补上。能不能让全发新版更好？擦掉自己补的符号，还能让全发旧版更好？试试两边最多各赢几人。把一份补好的表交给同伴。告诉他两种笔迹分别代表什么，看他能否复算你说的差距。
+
+<details><summary>卡住了，先找出一格空白</summary>
+
+找一位拿旧版、拼完了的同学。右边填什么？给他新版再拼一次，还是头一次拼吗？
+
+</details>
+
+<details><summary>用两张表查两个尽头</summary>
+
+每个人只能有一次初试。另一个格子里要填的是同一个人[当初要是换了版本会怎样](https://imai.fas.harvard.edu/teaching/files/causal.pdf#page=2)。这个结果在这次试用里看不到，叫作**反事实**结果。左栏有三个已知的圈，右栏有两个，每栏各空五格。
+
+先让新版赢。右栏的空格全画圈，左栏的全画叉。这样新版有 2 + 5 = 7 人完成，旧版只有 3 人。新版最多赢 7 − 3 = 4 人。反过来补，旧版有 3 + 5 = 8 人，新版只有 2 人。旧版最多赢 8 − 2 = 6 人。
+
+还能让版本对谁都没影响。把每个人已知的符号抄到另一栏，两边就都是五个圈。我们只知道[效果可能落在哪一段](https://imai.fas.harvard.edu/teaching/files/obs.pdf#page=8)。两端都能摆出来，光凭眼前的记录不能再缩小范围。
+
+</details>
+
+同伴又说：“新版绝不会让原来能完成的人做不完。”把这条也当成条件，重新检查你填过的每一行。刚才的哪一个尽头还够得着？这条保证能从原记录里读出来吗？
+
+<details><summary>先查一行，再决定要不要接受保证</summary>
+
+左圈右叉就违反保证。删掉的是这样的填法，原来十个人的记录都要留着。保证成立时，旧版不可能赢。把每行的已知结果照抄到空格里可以打平，新版赢四人的填法也没有一行违规。原记录里，没有一个人留下两种结果。保证是额外假定。
+
+</details>
+
+若还想分难度比，擦掉铅笔印，把同一张表交给两所假想的学校。甲校先按难度分组，再在每组内抽签发说明书。乙校先抽签发说明书，学生读完自己选难度。你会向两校要同一张统计表吗？给各校写一句理由。
+
+<details><summary>把选难度的时刻画在纸上</summary>
+
+甲校抽签前就分好了难度。要问同一难度下改用新版会怎样，可以在每档内比较，两边都得有人。小组里偶然多几位熟手，结果仍可能偏得很远。
+
+乙校的新版也许让人更愿意挑战难题。若只看最后选难题的人，就可能把两批经验不同的人放在一起，还漏掉了版本影响选题的这条路。要问换版的整体效果，先按抽签时的版本比较全体学生的完成率，没拼完的也算进尝试人数。哪种比较合适，要看[事情是怎样发生的](https://plato.stanford.edu/entries/paradox-simpson/)。拿不到分组经过，就把疑问写在稿子里。
+
+拿[一副纸牌](learning_path.md#small-deck)试试。只改发牌的先后，不改牌上的数字，看同伴会不会跟着改报道。
+
+</details>
+
+<span id="shuffle-ten">**多拼完一人，能差多远？**</span> 回到最初那十个人。现在十人拼同一种模型，抽签决定谁拿旧版，每种五人组合被抽到的机会都一样。其余人拿新版。看结果前就说好，只比两组完成人数相差多少，哪组领先都算。
+
+先假设，无论分到哪一版，每个人的结果都不变。做十张有编号的小卡，按实际结果在五张上画圈，五张上画叉。把牌扣下洗匀，抽五张给旧版。另五张给新版。记下两边各有几个圈，再发几次。能让两边的圈一样多吗？
+
+<details><summary>把刚发的两手牌交换</summary>
+
+起先看见的是旧版三个圈、新版两个，相差一人。五个圈分成两份，没法分得一样多。所以无论怎样抽，差距至少有一人。若事先只问“旧版会不会领先”，把两手对调，每一次旧版领先都配得上一次新版领先，两种机会各占一半。
+
+</details>
+
+假如还是这五个圈，却全到了同一边呢？先估一估，给旧版挑五张有多少种挑法，其中几种能让两组相差五人？
+
+<details><summary>先数抽出的顺序，再去掉重复</summary>
+
+第一张有 10 种选法，第二张剩 9 种，一直数到第五张，得到 10 × 9 × 8 × 7 × 6 = 30,240 种顺序。同样五张牌内部调换顺序，有 5 × 4 × 3 × 2 × 1 = 120 种排法，都算同一手。于是有 30,240 ÷ 120 = 252 种挑法。没抽中的那五张已经归了另一组。
+
+只有旧版拿走全部五个圈或全部五个叉，才能差五人。机会是 2 ÷ 252 = 1/126。刚才差一人，每次抽签都会差这么多或更多。差五人也可能靠抽签产生，却很少见。
+
+[这样重抽](https://imai.fas.harvard.edu/teaching/files/tests.pdf#page=3)时，先假定没有谁会因换版而改变结果，再看这么大的差距有多常见。1/126 不能反过来读成“版本对谁都没影响的可能性”。如果原来在各个难度里分别抽签，重抽时也得遵守原来的分组和名额。
+
+</details>
+
+有人改口，“我只说十个人全拿新版和全拿旧版，拼完的总数一样。”你还能让五个圈跟着人走，怎么发牌都不变吗？挑两个人改动铅笔印试试。
+
+<details><summary>这两句话相差在哪儿？</summary>
+
+从旧版组找一位拼完的甲、一位没拼完的乙。假设改拿新版，甲会失败，乙反而成功。另八个人用哪版都一样。全发旧版或全发新版，确实都有五人拼完。
+
+若甲抽到旧版、乙抽到新版，两人都能完成，加上其余八人里的四个圈，这次就有六个圈。换过来只有四个。只保证总数相同，刚才那副固定五个圈的牌就未必能代表每次抽签了。请给下一位发牌的人写一句话，告诉他什么时候得换一副牌。
+
+</details>
 
 ## 接下来
 
-带着这张模型表去读[学习路径](learning_path.md)，你会更容易认出每章在练哪一个模型。模型和[价值观](values.md)是一体两面：模型管方法，价值观管方向。回到总入口，见[导言](introduction.md)。
+回到[学习路径](learning_path.md)，挑一道检查题，写下假设和一个反例。若结论取决于谁的利益更重要，去[普世价值](values.md)比较理由。也可以回[导言](introduction.md)换个入口。

@@ -8,7 +8,7 @@
   "properties": {
     "path": {
       "type": "string",
-      "enum": ["philosophy", "society", "life", "common-sense", "nature", "math"],
+      "enum": ["philosophy", "society", "life", "craft", "nature", "math"],
       "description": "Knowledge path id; must match directory."
     },
     "lang": {
@@ -27,6 +27,11 @@
       "items": {
         "type": "object",
         "required": ["id", "type", "label", "chapter"],
+        "if": { "properties": { "type": { "const": "assessment_point" } } },
+        "then": {
+          "required": ["criteria"],
+          "properties": { "criteria": { "pattern": "\\S" } }
+        },
         "properties": {
           "id": {
             "type": "string",
@@ -51,7 +56,7 @@
           },
           "criteria": {
             "type": "string",
-            "description": "Optional mastery criterion for assessment_point nodes (explain in own words / re-derive / give example)."
+            "description": "Nonblank mastery criterion required for assessment_point nodes."
           },
           "description": {
             "type": "string",
@@ -84,7 +89,7 @@
           },
           "target_path": {
             "type": "string",
-            "enum": ["philosophy", "society", "life", "common-sense", "nature", "math"],
+            "enum": ["philosophy", "society", "life", "craft", "nature", "math"],
             "description": "Target path id; required when type is cross_path."
           }
         },

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="424" viewBox="0 0 520 424" role="img" aria-labelledby="title desc" xml:lang="zh">
+  <title id="title">同样两小时，换模具前后</title>
+  <desc id="desc">圆圈表示用旧工具，菱形表示加了模具。两组点都在四张卡处转折，在十二张卡、零个盒处相遇。</desc>
+  <rect width="520" height="424" rx="12" fill="#fffdf8"/>
+  <g font-family="Helvetica Neue,Arial,PingFang SC,sans-serif" font-size="23" fill="#1e3341">
+    <text x="15" y="34" font-weight="600">折盒工作量（个）</text>
+    <circle cx="244" cy="25" r="7" fill="#fffdf8" stroke="#03578c" stroke-width="4"/>
+    <text x="259" y="33" fill="#03578c">旧工具</text>
+    <path d="M395 16l9 9 -9 9 -9 -9Z" fill="#9b4314"/>
+    <text x="410" y="33" fill="#9b4314">加模具</text>
+    <path stroke="#c6d1d6" stroke-width="1.5" fill="none" d="M60 308H492 M60 268H492 M60 228H492 M60 188H492 M60 148H492 M60 108H492 M60 68H492 M132 68V348 M204 68V348 M276 68V348 M348 68V348 M420 68V348 M492 68V348"/>
+    <path d="M60 56V348H505" stroke="#344754" stroke-width="2.5" fill="none"/>
+    <text x="41" y="356" text-anchor="end">0</text>
+    <text x="41" y="316" text-anchor="end">2</text>
+    <text x="41" y="276" text-anchor="end">4</text>
+    <text x="41" y="236" text-anchor="end">6</text>
+    <text x="41" y="196" text-anchor="end">8</text>
+    <text x="41" y="156" text-anchor="end">10</text>
+    <text x="41" y="116" text-anchor="end">12</text>
+    <text x="41" y="76" text-anchor="end">14</text>
+    <text x="60" y="382" text-anchor="middle">0</text>
+    <text x="96" y="382" text-anchor="middle">1</text>
+    <text x="132" y="382" text-anchor="middle">2</text>
+    <text x="168" y="382" text-anchor="middle">3</text>
+    <text x="204" y="382" text-anchor="middle">4</text>
+    <text x="240" y="382" text-anchor="middle">5</text>
+    <text x="276" y="382" text-anchor="middle">6</text>
+    <text x="312" y="382" text-anchor="middle">7</text>
+    <text x="348" y="382" text-anchor="middle">8</text>
+    <text x="384" y="382" text-anchor="middle">9</text>
+    <text x="420" y="382" text-anchor="middle">10</text>
+    <text x="456" y="382" text-anchor="middle">11</text>
+    <text x="492" y="382" text-anchor="middle">12</text>
+    <text x="276" y="412" text-anchor="middle" font-weight="600">卡片数</text>
+    <polyline id="old" points="60,148 96,158 132,168 168,178 204,188 240,208 276,228 312,248 348,268 384,288 420,308 456,328 492,348" fill="none" stroke="#03578c" stroke-width="3.5" stroke-linejoin="round"/>
+    <polyline id="jig" points="60,68 96,78 132,88 168,98 204,108 240,138 276,168 312,198 348,228 384,258 420,288 456,318 492,348" fill="none" stroke="#9b4314" stroke-width="3.5" stroke-linejoin="round"/>
+    <circle cx="60" cy="148" r="6" fill="#fffdf8" stroke="#03578c" stroke-width="3.5"/>
+    <circle cx="96" cy="158" r="6" fill="#fffdf8" stroke="#03578c" stroke-width="3.5"/>
+    <circle cx="132" cy="168" r="6" fill="#fffdf8" stroke="#03578c" stroke-width="3.5"/>
+    <circle cx="168" cy="178" r="6" fill="#fffdf8" stroke="#03578c" stroke-width="3.5"/>
+    <circle cx="204" cy="188" r="6" fill="#fffdf8" stroke="#03578c" stroke-width="3.5"/>
+    <circle cx="240" cy="208" r="6" fill="#fffdf8" stroke="#03578c" stroke-width="3.5"/>
+    <circle cx="276" cy="228" r="6" fill="#fffdf8" stroke="#03578c" stroke-width="3.5"/>
+    <circle cx="312" cy="248" r="6" fill="#fffdf8" stroke="#03578c" stroke-width="3.5"/>
+    <circle cx="348" cy="268" r="6" fill="#fffdf8" stroke="#03578c" stroke-width="3.5"/>
+    <circle cx="384" cy="288" r="6" fill="#fffdf8" stroke="#03578c" stroke-width="3.5"/>
+    <circle cx="420" cy="308" r="6" fill="#fffdf8" stroke="#03578c" stroke-width="3.5"/>
+    <circle cx="456" cy="328" r="6" fill="#fffdf8" stroke="#03578c" stroke-width="3.5"/>
+    <circle cx="492" cy="348" r="10" fill="#fffdf8" stroke="#03578c" stroke-width="3.5"/>
+    <path transform="translate(60 68)" d="M0 -8L8 0 0 8 -8 0Z" fill="#9b4314"/>
+    <path transform="translate(96 78)" d="M0 -8L8 0 0 8 -8 0Z" fill="#9b4314"/>
+    <path transform="translate(132 88)" d="M0 -8L8 0 0 8 -8 0Z" fill="#9b4314"/>
+    <path transform="translate(168 98)" d="M0 -8L8 0 0 8 -8 0Z" fill="#9b4314"/>
+    <path transform="translate(204 108)" d="M0 -8L8 0 0 8 -8 0Z" fill="#9b4314"/>
+    <path transform="translate(240 138)" d="M0 -8L8 0 0 8 -8 0Z" fill="#9b4314"/>
+    <path transform="translate(276 168)" d="M0 -8L8 0 0 8 -8 0Z" fill="#9b4314"/>
+    <path transform="translate(312 198)" d="M0 -8L8 0 0 8 -8 0Z" fill="#9b4314"/>
+    <path transform="translate(348 228)" d="M0 -8L8 0 0 8 -8 0Z" fill="#9b4314"/>
+    <path transform="translate(384 258)" d="M0 -8L8 0 0 8 -8 0Z" fill="#9b4314"/>
+    <path transform="translate(420 288)" d="M0 -8L8 0 0 8 -8 0Z" fill="#9b4314"/>
+    <path transform="translate(456 318)" d="M0 -8L8 0 0 8 -8 0Z" fill="#9b4314"/>
+    <path transform="translate(492 348)" d="M0 -8L8 0 0 8 -8 0Z" fill="#9b4314"/>
+  </g>
+</svg>

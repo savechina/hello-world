@@ -1,6 +1,6 @@
 import unittest
 
-from scripts.mdbook_frontmatter import render_chapter
+from old.m1.scripts.mdbook_frontmatter import render_chapter
 from scripts.sync_reading_times import ROOT, estimate, updates
 
 
