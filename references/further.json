@@ -1,0 +1,681 @@
+[
+  {
+    "work": "Kahneman, Slovic & Tversky (eds.), Judgment under Uncertainty: Heuristics and Biases (1982)",
+    "url": "https://www.cambridge.org/core/books/judgment-under-uncertainty/6F9E814794E08EC43D426E480A4B412C",
+    "label": [
+      "目录",
+      "Contents"
+    ],
+    "questions": {
+      "M01": [
+        "五次正面之后，哪一条假设能让你仍用原来的概率？",
+        "After five heads, what assumption lets you keep the original probability?"
+      ]
+    }
+  },
+  {
+    "work": "Gigerenzer, Reckoning with Risk (2002)",
+    "url": "https://www.penguin.co.uk/books/26623/reckoning-with-risk-by-gerd-gigerenzer/9780140297867",
+    "label": [
+      "2003 年平装版",
+      "2003 paperback"
+    ],
+    "questions": {
+      "M02": [
+        "把一份筛查结果画成两行人数，误报率和误报人数各要用哪一行？",
+        "Draw two rows of people in a screening example. Which row gives you both the false alarm rate and the count?"
+      ]
+    }
+  },
+  {
+    "work": "Taleb, The Black Swan (2007)",
+    "url": "https://www.penguinrandomhouse.com/books/176226/the-black-swan-second-edition-by-nassim-nicholas-taleb/",
+    "label": [
+      "出版资料",
+      "Publisher’s page"
+    ],
+    "questions": {
+      "M02": [
+        "给一组等候时间添一个极大的数，平均数和过线人数各改了多少？",
+        "Add one very long wait. How much do the mean and the count above your cutoff change?"
+      ]
+    }
+  },
+  {
+    "work": "Graunt, J. (1662). Natural and Political Observations upon the Bills of Mortality.",
+    "url": "https://wellcomecollection.org/works/ear22f7e",
+    "label": [
+      "馆藏影像",
+      "Digitized copy"
+    ],
+    "questions": {
+      "M02": [
+        "格朗特能直接从表上读到什么？估算人口时还添了什么假设？",
+        "What could Graunt read straight off the bills? What did he have to assume to estimate the population?"
+      ]
+    }
+  },
+  {
+    "work": "Meadows, Thinking in Systems (2008)",
+    "url": "https://www.chelseagreen.com/product/thinking-in-systems/",
+    "label": [
+      "出版资料",
+      "Publisher’s page"
+    ],
+    "questions": {
+      "M03": [
+        "水草铺满池塘前，哪种限制可能先让每天翻倍的猜想失效？",
+        "What might stop the plants doubling each day before they cover the pond?"
+      ],
+      "M14": [
+        "每天都有水流进水箱，怎样让水位仍在下降？",
+        "Can the water level fall even though water flows in each day?"
+      ]
+    }
+  },
+  {
+    "work": "Stewart, Precalculus: Mathematics for Calculus (2015), chapter on logarithmic functions",
+    "url": "https://books.google.com/books/about/Precalculus_Mathematics_for_Calculus.html?id=JD9TCwAAQBAJ",
+    "label": [
+      "斯图尔特、雷德林和沃森合著",
+      "Stewart, Redlin and Watson"
+    ],
+    "questions": {
+      "M04": [
+        "要从结果倒推指数，为什么底数不能取一？",
+        "Why does a base of one prevent you from recovering an exponent?"
+      ]
+    }
+  },
+  {
+    "work": "West, Scale: The Universal Laws of Growth (2017)",
+    "url": "https://www.penguinrandomhouse.com/books/314049/scale-by-geoffrey-west/9781101621509/",
+    "label": [
+      "完整书名与简介",
+      "Full title and overview"
+    ],
+    "questions": {
+      "M04": [
+        "两座城市人口相差一倍时，怎样用数据检验某项开销也会翻倍的猜想？",
+        "If one city is twice as populous as another, how could you test whether a particular cost also doubles?"
+      ]
+    }
+  },
+  {
+    "work": "Stewart, Precalculus: Mathematics for Calculus (2015)",
+    "url": "https://books.google.com/books/about/Precalculus_Mathematics_for_Calculus.html?id=JD9TCwAAQBAJ",
+    "label": [
+      "斯图尔特、雷德林和沃森合著",
+      "Stewart, Redlin and Watson"
+    ],
+    "questions": {
+      "M05": [
+        "影长之比等于高度之比，哪两对角给了你这个保证？",
+        "Which two pairs of angles let you use the shadow ratio for the height ratio?"
+      ],
+      "M06": [
+        "对角线切出的直角三角形里，换看另一个锐角，哪两条边交换了角色？",
+        "If you measure the other acute angle of the triangle cut by the diagonal, which two sides trade roles?"
+      ],
+      "M07": [
+        "同一个圆心角移到大一倍的圆上，弧长和弦长各怎么变？",
+        "Keep the central angle and double the radius. What changes in the arc and the chord?"
+      ],
+      "M08": [
+        "把单位圆上的点转半圈，怎样只凭图判断两个坐标的符号？",
+        "Turn a point halfway around the unit circle. What does the drawing tell you about the signs of its coordinates?"
+      ],
+      "M10": [
+        "若只能在几个给定时刻拍照，顶点能直接告诉你选哪张照片吗？",
+        "If the camera fires at a few fixed times, does the vertex alone tell you which picture to choose?"
+      ]
+    }
+  },
+  {
+    "work": "Euclid, Elements, Book VI (c. 300 BCE)",
+    "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookVI/bookVI.html",
+    "label": [
+      "英译和作图",
+      "Translation and diagrams"
+    ],
+    "questions": {
+      "M05": [
+        "试画一个满足边长条件的三角形和它的放大图。哪些条件保证对应的角相等？",
+        "Draw a triangle with given side lengths and a larger copy. What guarantees equal corresponding angles?"
+      ]
+    }
+  },
+  {
+    "work": "《周髀算经》（约公元前 1 世纪成书，赵爽 3 世纪注）",
+    "english": "Zhou Bi Suan Jing (c. 1st century BCE, Zhao Shuang commentary 3rd century CE)",
+    "url": "https://www.shidianguji.com/book/HY6491/chapter/1kumhmh3vz56z",
+    "label": [
+      "卷上及注",
+      "Text and commentary in Chinese"
+    ],
+    "questions": {
+      "M06": [
+        "哪些话是商高在对话里说的，哪些是注者后来解释的？",
+        "Which words belong to Shang Gao in the dialogue, and which to a later commentator?"
+      ]
+    }
+  },
+  {
+    "work": "《九章算术注》（刘徽，约公元 263 年）",
+    "english": "Liu Hui, Commentary on the Nine Chapters on the Mathematical Art (c. 263 CE)",
+    "url": "https://zh.wikisource.org/zh-hans/%E5%8A%89%E5%BE%BD%E5%89%B2%E5%9C%93%E8%A1%93",
+    "label": [
+      "割圆术节选",
+      "Excerpt in Chinese"
+    ],
+    "questions": {
+      "M07": [
+        "把圆内接六边形的边数翻倍，图上哪一块空隙缩小了？",
+        "Double the number of sides of the inscribed hexagon. Which gap in the picture shrinks?"
+      ]
+    }
+  },
+  {
+    "work": "《隋书·律历志》（记祖冲之圆周率）",
+    "english": "Book of Sui, Treatise on Music and Calendar (records Zu Chongzhi's pi)",
+    "url": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B716",
+    "label": [
+      "卷十六",
+      "Volume 16 in Chinese"
+    ],
+    "questions": {
+      "M07": [
+        "史书里哪几个数给出上下界，又给了哪两种近似比值？",
+        "Which numbers give bounds in the historical account, and which give a ratio?"
+      ]
+    }
+  },
+  {
+    "work": "Monge, Géométrie descriptive (1799)",
+    "url": "https://www.gabay-editeur.com/MONGE-Geometrie-descriptive-1799",
+    "label": [
+      "1989 年影印本介绍",
+      "1989 reprint"
+    ],
+    "questions": {
+      "M08": [
+        "如果只拿到杯子的正视图，哪一张补图最能帮你找到杯把？",
+        "Given only a front view of the cup, which extra view would help you locate its handle?"
+      ]
+    }
+  },
+  {
+    "work": "Copi, Cohen & McMahon, Introduction to Logic (2016)",
+    "url": "https://books.google.com/books/about/Introduction_to_Logic.html?id=1iUDDQAAQBAJ",
+    "label": [
+      "第十四版书目",
+      "Edition 14"
+    ],
+    "questions": {
+      "M09": [
+        "试写一条结论碰巧为真的推理。换到哪一种情况，它的漏洞才会露出来？",
+        "Write an argument whose conclusion happens to be true. What new case would reveal a gap?"
+      ]
+    }
+  },
+  {
+    "work": "Polya, How to Solve It (1945)",
+    "url": "https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it",
+    "label": [
+      "再版说明",
+      "Reissue"
+    ],
+    "questions": {
+      "M09": [
+        "要推翻“四盏灯全亮”，你最少得找出什么？",
+        "What is the least evidence you would need to refute “all four lamps work”?"
+      ],
+      "M14": [
+        "把题目的未知量换成另一个量，有没有哪道难题会变成你解过的题？",
+        "Could changing what you solve for turn the problem into one you already know?"
+      ]
+    }
+  },
+  {
+    "work": "Strogatz, Infinite Powers (2019)",
+    "url": "https://www.stevenstrogatz.com/books/infinite-powers",
+    "label": [
+      "作者介绍本书",
+      "Author’s page"
+    ],
+    "questions": {
+      "M10": [
+        "球到达最高点时，水平方向和竖直方向的运动各怎样？",
+        "At the top of the flight, what happens to the horizontal and vertical components of motion?"
+      ],
+      "M11": [
+        "从一张车费表猜出两条规则，要查哪一段里程才能分辨？",
+        "Two rules fit a fare table. Which trip length would distinguish them?"
+      ],
+      "M13": [
+        "只知道开始和结束时的流速，能画出两张进水总量不同的图吗？",
+        "Can you draw two flow histories with the same endpoints but different totals?"
+      ],
+      "M14": [
+        "同路同程、用时相同的两辆车，抵达那一刻能有多快？还缺什么记录？",
+        "Two cars travel the same route in the same time. What records would help you compare their speeds at arrival?"
+      ]
+    }
+  },
+  {
+    "work": "Box & Draper, Empirical Model-Building and Response Surfaces (1987)",
+    "url": "https://search.worldcat.org/title/13218699",
+    "label": [
+      "馆藏目录",
+      "Library catalog"
+    ],
+    "questions": {
+      "M11": [
+        "预测车费总比实付少一点，下一次该怎样选路来查原因？",
+        "If predicted fares keep coming in slightly low, which trip would you try next to find out why?"
+      ]
+    }
+  },
+  {
+    "work": "Stewart, Calculus: Early Transcendentals (2020)",
+    "url": "https://books.google.com/books?id=BCzLDwAAQBAJ",
+    "label": [
+      "斯图尔特、克莱格和沃森合著",
+      "Stewart, Clegg and Watson"
+    ],
+    "questions": {
+      "M12": [
+        "从差商里约去时间差之前，哪一条条件必须还成立？",
+        "What condition must hold before you cancel a time difference in a quotient?"
+      ]
+    }
+  },
+  {
+    "work": "Apostol, Calculus, Vol. 1 (1991)",
+    "url": "https://www.wiley.com/en-us/shop/general-introductory-mathematics/calculus-volume-1-2nd-edition-p-9780471000051",
+    "label": [
+      "出版社第二版目录",
+      "Contents of the second edition"
+    ],
+    "questions": {
+      "M13": [
+        "怎样用两种矩形把进水量夹住？还要说明哪一个差可以任意小？",
+        "Which two sets of rectangles bound the inflow? Which gap must you be able to shrink as far as you wish?"
+      ]
+    }
+  },
+  {
+    "work": "Ericsson, Krampe & Tesch-Römer (1993), The Role of Deliberate Practice in the Acquisition of Expert Performance.",
+    "url": "https://doi.org/10.1037/0033-295X.100.3.363",
+    "label": [
+      "原论文记录",
+      "Article record"
+    ],
+    "questions": {
+      "C04": [
+        "改同一张通知三次和独立写好下一张通知，要分别收集什么证据？",
+        "What evidence would distinguish improving this notice in three drafts from writing the next one well unaided?"
+      ]
+    }
+  },
+  {
+    "work": "OpenStax, Principles of Economics 3e (2022), chs. 2–3, 12–13, 16, 33",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/preface",
+    "label": [
+      "全书目录入口",
+      "Book and contents"
+    ],
+    "questions": {
+      "S01": [
+        "把三件午休活动都写上日程，最先撞上的限制是什么？",
+        "Put all three lunch activities on the calendar. Which constraint do you reach first?"
+      ],
+      "S02": [
+        "只改贴纸的标价，和改变愿意购买的人数，在图上该怎样分开表示？",
+        "How would your graph distinguish a change in the sticker price from a change in the number of buyers at every price?"
+      ],
+      "S03": [
+        "免费借教室时，鼓手的选择可能让谁多花时间？",
+        "Who might spend extra time because the drummer can book a room for free?"
+      ],
+      "S04": [
+        "若做卡片和盒子都变快了，两种工作的比较优势一定会互换吗？",
+        "If card making and box making both speed up, must comparative advantage switch?"
+      ],
+      "S06": [
+        "摊主肯收一张票，足以说明它下周还能换到同样多的东西吗？",
+        "If a vendor accepts a ticket today, will it buy the same amount next week?"
+      ],
+      "S09": [
+        "场地免费却空着，有哪些改变规则的办法能让排队的人更早进场？",
+        "The court is free but stands empty. What rule changes could get someone from the line onto the court sooner?"
+      ]
+    }
+  },
+  {
+    "work": "Ricardo (1817), On the Principles of Political Economy and Taxation, ch. 7",
+    "url": "https://www.econlib.org/book-chapters/chapter-ch-7-on-foreign-trade/",
+    "label": [
+      "1821 年第三版第七章",
+      "Chapter 7 in the 1821 third edition"
+    ],
+    "questions": {
+      "S01": [
+        "把布和酒换成卡片和盒子，怎么算每多做一张卡放弃了多少盒？",
+        "Replace cloth and wine with cards and boxes. What does one more card cost in boxes?"
+      ]
+    }
+  },
+  {
+    "work": "Marshall, Principles of Economics, Book V, ch. 3",
+    "url": "https://www.econlib.org/library/Marshall/marP.html?chapter_num=31",
+    "label": [
+      "第五卷第三章",
+      "Book V, chapter 3"
+    ],
+    "questions": {
+      "S02": [
+        "马歇尔用剪刀的两刃比喻什么？贴纸摊的例子另外假定了什么？",
+        "What do Marshall’s two blades stand for? What further assumptions do you need at the sticker stall?"
+      ]
+    }
+  },
+  {
+    "work": "Pigou, The Economics of Welfare, Part II",
+    "url": "https://www.econlib.org/library/NPDBooks/Pigou/pgEW.html?chapter_num=22",
+    "label": [
+      "第二编第九章",
+      "Part II, chapter 9"
+    ],
+    "questions": {
+      "S03": [
+        "比较门灯照亮街道和鼓声传进邻室。哪一些好处或损失没有落在作决定的人身上？",
+        "Compare a lamp lighting the street with drums heard next door. Which benefits or costs fall on someone else?"
+      ]
+    }
+  },
+  {
+    "work": "Mishkin (2016), The Economics of Money, Banking, and Financial Markets, 11th ed., Pearson. https://books.google.com/books?id=F7i_oQEACAAJ",
+    "url": "https://books.google.com/books?id=F7i_oQEACAAJ",
+    "label": [
+      "书目",
+      "Catalog record"
+    ],
+    "questions": {
+      "S06": [
+        "借来的十枚代币和卖东西赚到的十枚，为什么不能照同一种办法记账？",
+        "Why record ten borrowed tokens differently from ten received for a sale?"
+      ]
+    }
+  },
+  {
+    "work": "Pacioli, L. (1494). Summa de Arithmetica, Geometria, Proportioni et Proportionalita. Venice.",
+    "url": "https://www.icaew.com/library/library-collection/historical-accounting-literature/pacioli",
+    "label": [
+      "历史馆藏说明",
+      "Historical collection"
+    ],
+    "questions": {
+      "S06": [
+        "一本书写下了记账办法，还需要什么证据才能确定谁最早用过它？",
+        "A book describes a method of keeping accounts. What evidence would it take to establish who first used it?"
+      ]
+    }
+  },
+  {
+    "work": "Stanford Report (2017), Fact checkers outperform historians when evaluating online information. https://news.stanford.edu/stories/2017/10/fact-checkers-outperform-historians-evaluating-online-information",
+    "url": "https://news.stanford.edu/stories/2017/10/fact-checkers-outperform-historians-evaluating-online-information",
+    "label": [
+      "校方报道",
+      "University report"
+    ],
+    "questions": {
+      "S07": [
+        "离开原网页后，核查者先找了什么？两个网页会不会共用同一条材料？",
+        "What did the fact checkers look for outside the original page? Could two sites share a source?"
+      ]
+    }
+  },
+  {
+    "work": "Minsky, Stabilizing an Unstable Economy, first published 1986, Levy Institute reissue notice. https://www.levyinstitute.org/publications/stabilizing-an-unstable-economy/",
+    "url": "https://www.levyinstitute.org/publications/stabilizing-an-unstable-economy/",
+    "label": [
+      "再版说明",
+      "Reissue"
+    ],
+    "questions": {
+      "S08": [
+        "同样一台设备跌价，有借款的人还得在哪一天凑够多少钱？",
+        "After the same fall in equipment value, how much cash will the borrower need, and when?"
+      ]
+    }
+  },
+  {
+    "work": "OpenStax, Introduction to Philosophy, §5.4. https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences",
+    "url": "https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences",
+    "label": [
+      "推理类型",
+      "Types of inference"
+    ],
+    "questions": {
+      "P02": [
+        "如果两版校刊都出了，你能找出哪一步推理不再成立吗？",
+        "If both editions appeared, which step of the argument would fail?"
+      ]
+    }
+  },
+  {
+    "work": "OpenStax, Introduction to Philosophy (2022), chs. 2, 5, 7–9",
+    "url": "https://openstax.org/books/introduction-philosophy/pages/preface",
+    "label": [
+      "全书目录入口",
+      "Book and contents"
+    ],
+    "questions": {
+      "P02": [
+        "推理形式有效时，名单上的哪件事实仍得另查？",
+        "Even when the form of the argument is valid, what fact about the roster still needs checking?"
+      ],
+      "P03": [
+        "要判断晨读是否有用，除了两组均分还缺哪一次比较？",
+        "Which comparison is missing if you have only the two group averages for the reading program?"
+      ],
+      "P07": [
+        "两位同学面对相同的奖品和概率，为什么仍可能选择不同的摊位？",
+        "Why might two students facing the same prizes and probabilities still choose different stalls?"
+      ],
+      "P09": [
+        "一份支持速读的报告需要回答哪一种反对意见？",
+        "What objection would a report in favor of speed reading need to answer?"
+      ]
+    }
+  },
+  {
+    "work": "Lakatos (1970), Falsification and the Methodology of Scientific Research Programmes. https://doi.org/10.1017/CBO9781139171434.009",
+    "url": "https://doi.org/10.1017/CBO9781139171434.009",
+    "label": [
+      "论文集篇目",
+      "Chapter record"
+    ],
+    "questions": {
+      "P03": [
+        "修改一种解释后，它能预言哪一条还没见过的记录？",
+        "After you revise an explanation, what new observation can it predict?"
+      ]
+    }
+  },
+  {
+    "work": "Popper, The Logic of Scientific Discovery (1959).",
+    "url": "https://wellcomecollection.org/works/kqryrdjq",
+    "label": [
+      "1959 年英译本书目",
+      "1959 English edition"
+    ],
+    "questions": {
+      "P03": [
+        "试验开始以前，什么结果会让你放弃原来的猜想？",
+        "Before running the test, which outcome would make you abandon your conjecture?"
+      ]
+    }
+  },
+  {
+    "work": "Rawls (1971), A Theory of Justice, §24.",
+    "url": "https://openlibrary.org/books/OL23242293M/A_theory_of_justice",
+    "label": [
+      "版本记录",
+      "Editions"
+    ],
+    "questions": {
+      "P06": [
+        "如果还不知道自己是争用排练厅的哪一方，你会先同意哪条预约规则？",
+        "Before you know whose position you will be in, what booking rule would you accept?"
+      ]
+    }
+  },
+  {
+    "work": "OpenStax, University Physics Volume 2 (2016), ch. 3",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/preface",
+    "label": [
+      "全书目录入口",
+      "Book and contents"
+    ],
+    "questions": {
+      "N03": [
+        "圈定冰水和瓶子后，哪些能量仍能跨过这条边界？",
+        "Draw a boundary around the bottle and its contents. How can energy cross it?"
+      ]
+    }
+  },
+  {
+    "work": "OpenStax, Biology 2e (2018), chs. 6, 18–19, 46",
+    "url": "https://openstax.org/books/biology-2e/pages/preface",
+    "label": [
+      "全书目录入口",
+      "Book and contents"
+    ],
+    "questions": {
+      "N04": [
+        "一代里看到的颜色比例变了，怎样查遗传差异和迁入各起了什么作用？",
+        "The color counts have changed. Which records would help separate inherited differences from arrivals?"
+      ],
+      "N05": [
+        "沿着一片落叶追踪碳和能量，它们下一步各可能去哪儿？",
+        "Trace the carbon and energy in a fallen leaf. Where might each go next?"
+      ],
+      "N09": [
+        "要分清蝴蝶变少和更难看见，第二次观察该多记哪一项？",
+        "Which extra observation could help distinguish fewer butterflies from butterflies that are harder to spot?"
+      ]
+    }
+  },
+  {
+    "work": "Jearl Walker (2006), The Flying Circus of Physics, 2nd ed., Wiley. https://www.wiley.com/en-gb/shop/general-physics/the-flying-circus-of-physics-2nd-edition-p-9780471762737",
+    "url": "https://www.wiley.com/en-gb/shop/general-physics/the-flying-circus-of-physics-2nd-edition-p-9780471762737",
+    "label": [
+      "第二版出版资料",
+      "Second edition"
+    ],
+    "questions": {
+      "N06": [
+        "如果一块牌在倒下前先滑了一段，原来图里的哪一个点就得挪动？",
+        "If a tile slides before falling, which point in your drawing has to move?"
+      ]
+    }
+  },
+  {
+    "work": "OpenStax, University Physics Vol. 1, §12.1. https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
+    "label": [
+      "静力平衡条件",
+      "Conditions for equilibrium"
+    ],
+    "questions": {
+      "N06": [
+        "重力的作用线正好穿过支点时，力臂有多长？这样就能判定整块牌静止吗？",
+        "When the line of gravity passes through the pivot, what is its moment arm? Is that enough to establish rest?"
+      ]
+    }
+  },
+  {
+    "work": "Barabási (2002), Linked.",
+    "url": "https://wellcomecollection.org/works/phmexjb5",
+    "label": [
+      "2002 年版书目",
+      "2002 edition"
+    ],
+    "questions": {
+      "N06": [
+        "同一张关系图只改见面次序，消息还会到达同样多的人吗？",
+        "Keep the contacts but change their order. Will the message still reach the same number of people?"
+      ]
+    }
+  },
+  {
+    "work": "Ryan & Deci (2000), Self-Determination Theory, American Psychologist 55, 68–78",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+    "label": [
+      "论文摘要",
+      "Abstract"
+    ],
+    "questions": {
+      "L02": [
+        "同样练了十分钟，怎样问清是谁选的曲子，练琴的人又想达到什么目的？",
+        "Both students practised for ten minutes. How would you find out who chose the piece and why each student played it?"
+      ]
+    }
+  },
+  {
+    "work": "OpenStax, Psychology 2e (2020), chs. 8–12, 14",
+    "url": "https://openstax.org/books/psychology-2e/pages/preface",
+    "label": [
+      "全书目录入口",
+      "Book and contents"
+    ],
+    "questions": {
+      "L03": [
+        "同伴没有回信，你对事情的判断和对自己能做什么的判断有什么区别？",
+        "A message goes unanswered. How does your view of what happened differ from your view of what you can do?"
+      ],
+      "L05": [
+        "家人替你收行李的次数少了。怎样分开看能力、关系和出行机会的变化？",
+        "Your family packs for you less often. How might skill, relationships and chances to travel have changed?"
+      ],
+      "L06": [
+        "问演出有多开心，和问排练时最难的事是什么，会得到怎样不同的记录？",
+        "What might you learn by asking about the joy of performing and the hardest part of rehearsing separately?"
+      ],
+      "L09": [
+        "早起练口语多一天，怎样查自己到底学会了什么？",
+        "You got up early for one more day of speaking practice. What could you check to find out what you learned?"
+      ]
+    }
+  },
+  {
+    "work": "Seligman (2011), Flourish. https://ppc.sas.upenn.edu/learn-more/perma-theory-well-being-and-perma-workshops",
+    "url": "https://ppc.sas.upenn.edu/learn-more/perma-theory-well-being-and-perma-workshops",
+    "label": [
+      "宾大对模型的介绍",
+      "Penn’s account of the model"
+    ],
+    "questions": {
+      "L06": [
+        "看同一场演出，投入和成就感会怎样给出不同的评价？",
+        "How might engagement and accomplishment lead you to judge the same performance differently?"
+      ]
+    }
+  },
+  {
+    "work": "Aristotle, Nicomachean Ethics, Book I",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+    "label": [
+      "第一卷英译",
+      "Book I in translation"
+    ],
+    "questions": {
+      "L06": [
+        "拿“一次愉快的周末”和“一种值得过的生活”来比，判断时各要看多长时间？",
+        "How far would you need to look to judge an enjoyable weekend and a life worth living?"
+      ]
+    }
+  }
+]

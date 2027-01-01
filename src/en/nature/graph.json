@@ -1,0 +1,356 @@
+{
+  "path": "nature",
+  "lang": "en",
+  "updated": "2026-12-30",
+  "nodes": [
+    {
+      "id": "feedback-loops",
+      "type": "mental_model",
+      "label": "feedback loops",
+      "chapter": "01-systems-and-feedback.md",
+      "description": "Trace a change around the loop and check whether its effect reinforces or opposes it."
+    },
+    {
+      "id": "nature-case-1",
+      "type": "concept",
+      "label": "Systems and Feedback",
+      "chapter": "01-systems-and-feedback.md",
+      "description": "A rising float narrows the inlet. One minute of delay here still adds a litre."
+    },
+    {
+      "id": "check-nature-case-1",
+      "type": "assessment_point",
+      "label": "Check 1 · feedback loops",
+      "chapter": "01-systems-and-feedback.md",
+      "criteria": "Draw the boundary and calculate how much remains from records of what enters and leaves. Use a reading to adjust an action. Test what a delay changes.",
+      "worked_case": "Five books return and six leave daily. No other books move. Would more borrowing slots refill the shelf? Design a rule that responds to the number left. Five returns and six loans leave one fewer book each day. Extra slots put no books back. If loans rise to seven while returns stay at five, the shelf loses two a day. Six returns would only replace six loans. If fewer than eight remain, try limiting tomorrow’s loans to four. Five returns then add at least one book. With only three returns and four loans the shelf still loses one."
+    },
+    {
+      "id": "emergence",
+      "type": "mental_model",
+      "label": "emergence",
+      "chapter": "02-complexity-and-emergence.md",
+      "description": "Cars move forward but the wave of starts travels backward. Local interactions and update order shape the overall pattern."
+    },
+    {
+      "id": "nature-case-2",
+      "type": "concept",
+      "label": "Complexity and Emergence",
+      "chapter": "02-complexity-and-emergence.md",
+      "description": "A single arrow can change an entire route. Distinguish the exit, its sign and the rule for moving."
+    },
+    {
+      "id": "check-nature-case-2",
+      "type": "assessment_point",
+      "label": "Check 2 · emergence",
+      "chapter": "02-complexity-and-emergence.md",
+      "criteria": "Run one round in two orders from the same start. Compare the patterns and name a local move that would tell the rules apart.",
+      "worked_case": "Everyone uses one door. Is the other locked? An unlocked door could go unused if everyone follows one arrow. Check whether the door is passable. Then draw two usable routes on paper. Give two groups of newcomers maps differing only in the arrow direction. If choices shift with the arrow, investigate the sign. If people still choose the same side, check distance and visibility too."
+    },
+    {
+      "id": "energy-conservation",
+      "type": "mental_model",
+      "label": "energy conservation",
+      "chapter": "03-energy-matter-and-transformation.md",
+      "description": "Heat and work can transfer energy across a sealed system boundary. Including the base changes which transfers cross it."
+    },
+    {
+      "id": "nature-case-3",
+      "type": "concept",
+      "label": "Energy, Matter, and Transformation",
+      "chapter": "03-energy-matter-and-transformation.md",
+      "description": "Track matter and energy separately. When ice and water coexist, check the amount that melted."
+    },
+    {
+      "id": "check-nature-case-3",
+      "type": "assessment_point",
+      "label": "Check 3 · energy conservation",
+      "chapter": "03-energy-matter-and-transformation.md",
+      "criteria": "Draw a boundary, name the quantity and unit, then account for each destination. Say which explanations still fit a gap in the account.",
+      "worked_case": "An open cup loses water. Where would you look? Set the cup on a dry tray. Weigh cup and contents, then tray alone, then all together, then repeat after a while. Keep the scale precision and items the same. Avoid spilling while moving them. If cup and water lose three grams and the tray gains three, the combined loss is 3 − 3 = 0 grams. Water on the tray fits a spill but does not identify every drop’s source. If the whole setup loses mass, evaporation and a spill beyond the tray are both possible. Check the tabletop and moisture in the air before choosing an explanation."
+    },
+    {
+      "id": "natural-selection",
+      "type": "mental_model",
+      "label": "natural selection",
+      "chapter": "04-evolution-and-genetics.md",
+      "description": "Heritable differences that affect reproductive success can shift a population’s composition over generations. Check migration, drift and sampling."
+    },
+    {
+      "id": "nature-case-4",
+      "type": "concept",
+      "label": "Evolution and Genetics",
+      "chapter": "04-evolution-and-genetics.md",
+      "description": "Reconstruct one share with different family sizes, arrivals or photo boundaries. Then switch from individuals to gene copies."
+    },
+    {
+      "id": "check-nature-case-4",
+      "type": "assessment_point",
+      "label": "Check 4 · natural selection",
+      "chapter": "04-evolution-and-genetics.md",
+      "criteria": "Recalculate a trait's frequency for a different sampling area. Specify what records across generations would support an explanation by natural selection.",
+      "worked_case": "By day the few dark beetles here all hide under stones and some pale beetles are on leaves. What dark fraction will a count on leaves alone give? Can you report it for both sites combined? No dark beetles appear among the beetles counted on leaves, so the observed fraction is zero. Include those under stones and the fraction becomes positive. Both counts could come from the same day and generation. To compare generations, match sites and times of day. Check whether both colours are equally easy to spot. Then examine surviving offspring counts by parental color and whether offspring color tracks parental color."
+    },
+    {
+      "id": "earth-system-cycles",
+      "type": "mental_model",
+      "label": "earth system cycles",
+      "chapter": "05-ecology-and-earth-systems.md",
+      "description": "Matter can cycle between living things, soil, water and air. Internal transfers cancel in the total. Count external flows separately. Photosynthesis still needs light."
+    },
+    {
+      "id": "nature-case-5",
+      "type": "concept",
+      "label": "Ecology and Earth Systems",
+      "chapter": "05-ecology-and-earth-systems.md",
+      "description": "Track the carbon in a batch of leaves and compare the sum of changes in individual stores with flows across a boundary."
+    },
+    {
+      "id": "check-nature-case-5",
+      "type": "assessment_point",
+      "label": "Check 5 · earth system cycles",
+      "chapter": "05-ecology-and-earth-systems.md",
+      "criteria": "Track one substance across compartments. Mark the boundary and flows through it, then check each gain or loss for double counting.",
+      "worked_case": "Fewer algae are visible at the surface. Have nutrients left the pond? Pick one nutrient, phosphorus. Visible algae alone cannot tell you its mass. Suppose the surface algae lose two grams of phosphorus while the sediment gains two. That could happen without any phosphorus leaving the pond. Check the amounts dissolved in water, other organisms and sediment. Even an unchanged total could hide equal inflow and outflow. Check inlet and outlet records separately."
+    },
+    {
+      "id": "network-diffusion",
+      "type": "mental_model",
+      "label": "network diffusion",
+      "chapter": "06-networks-and-contagion.md",
+      "description": "Track each round from those already informed and merge repeated arrivals. Degree counts alone do not determine reach."
+    },
+    {
+      "id": "nature-case-6",
+      "type": "concept",
+      "label": "Networks and Contagion",
+      "chapter": "06-networks-and-contagion.md",
+      "description": "Four messages reach three new people. Check route overlap, origin, thresholds and delay for who hears, who forwards and when."
+    },
+    {
+      "id": "check-nature-case-6",
+      "type": "assessment_point",
+      "label": "Check 6 · network diffusion",
+      "chapter": "06-networks-and-contagion.md",
+      "criteria": "Choose endpoints and units for spread. Count the steps between them. Change one link and check who could now receive a message.",
+      "worked_case": "Two rows of ten dominoes each take four seconds from the first tilt to the last. Thickness and clear gap are 2 and 18 cm in one row, 1 and 9 cm in the other. Same front speed? Ten tiles span nine intervals. Measure from front face to front face. The intervals are 2 + 18 = 20 cm and 1 + 9 = 10 cm. Over 9 × 20 = 180 cm the average speed is 180 ÷ 4 = 45 cm per second. Over 9 × 10 = 90 cm it is 90 ÷ 4 = 22.5 cm per second. Same interval rate, different speeds."
+    },
+    {
+      "id": "measurement-error",
+      "type": "mental_model",
+      "label": "measurement error",
+      "chapter": "07-models-and-uncertainty.md",
+      "description": "Check consistency with repeats. Use a second reference to distinguish an offset from a scale error and fresh observations to test a correction."
+    },
+    {
+      "id": "nature-case-7",
+      "type": "concept",
+      "label": "Models and Uncertainty",
+      "chapter": "07-models-and-uncertainty.md",
+      "description": "Swap papers and backgrounds. Separate colour settings, measurements and impressions. Use split times to distinguish two explanations for a delay."
+    },
+    {
+      "id": "check-nature-case-7",
+      "type": "assessment_point",
+      "label": "Check 7 · measurement error",
+      "chapter": "07-models-and-uncertainty.md",
+      "criteria": "Give two models for the same discrepancy. Predict what each would show under a new condition and choose a measurement that could separate them.",
+      "worked_case": "A ten-minute walk takes fifteen. Suggest two explanations. Which extra record could distinguish them? Check the route and the timing points. Suppose 600 metres at 60 metres per minute gives 600 ÷ 60 = 10 minutes. Wait five more and the trip takes fifteen. Walk without stopping at 40 metres per minute, two thirds of the expected pace, and 600 ÷ 40 = 15 minutes too. Time movement and stops separately and measure the distance. The explanations predict the same total time but different waiting times."
+    },
+    {
+      "id": "tipping-points",
+      "type": "mental_model",
+      "label": "tipping points",
+      "chapter": "08-tipping-points-and-stability.md",
+      "description": "Distinguish a push across a ridge from tilting until a resting place disappears. Compare switching thresholds in both directions and check for slow recovery."
+    },
+    {
+      "id": "nature-case-8",
+      "type": "concept",
+      "label": "Tipping Points and Stability",
+      "chapter": "08-tipping-points-and-stability.md",
+      "description": "Track position and speed after a disturbance to distinguish staying near, settling back and moving away."
+    },
+    {
+      "id": "check-nature-case-8",
+      "type": "assessment_point",
+      "label": "Check 8 · tipping points",
+      "chapter": "08-tipping-points-and-stability.md",
+      "criteria": "Plot readings before and after a disturbance. Say what to keep measuring once conditions return and how a slow change could lead to a hasty verdict.",
+      "worked_case": "Does a sudden rise in water level prove that a pond has entered another stable state? A storm alone can raise the level abruptly. If inflow and drainage return to their earlier conditions and the level gradually returns too, a temporary disturbance can explain the jump. If the level stays high, check for a blocked outlet. Even under matched conditions, allow time for slow recovery before comparing long records from different starting levels. If both records slowly approach the same level, that weakens the case for two destinations."
+    },
+    {
+      "id": "nature-case-9",
+      "type": "concept",
+      "label": "Comprehensive Review",
+      "chapter": "09-comprehensive-review.md",
+      "description": "The recovery fits an observation effect. Compare other sites and records from the same season. Both changes could occur together."
+    },
+    {
+      "id": "check-nature-case-9",
+      "type": "assessment_point",
+      "label": "Check 9 · feedback loops",
+      "chapter": "09-comprehensive-review.md",
+      "criteria": "Design a repeatable observation. Match observation times or convert to a common unit. Write a conclusion and the new record that would overturn it.",
+      "worked_case": "Plan a bird-call check. Say where, when and how long you would listen and how to record; then name an observation that would make you doubt the decline. Find earlier records for the same place and time and agree what counts as one call. Keep one rule and listen for ten minutes on several days, logging calls, background noise, weather and missed visits. If no comparable old record exists, treat this round as a starting baseline. A disconfirming observation: after equalising time, calls per minute stay flat or rise, or the drop comes only from shorter/noisier checks. Birds may call at different rates, so calls alone cannot count them; call rate is not bird abundance."
+    }
+  ],
+  "edges": [
+    {
+      "source": "feedback-loops",
+      "target": "nature-case-1",
+      "type": "related"
+    },
+    {
+      "source": "check-nature-case-1",
+      "target": "nature-case-1",
+      "type": "related"
+    },
+    {
+      "source": "emergence",
+      "target": "nature-case-2",
+      "type": "related"
+    },
+    {
+      "source": "check-nature-case-2",
+      "target": "nature-case-2",
+      "type": "related"
+    },
+    {
+      "source": "nature-case-1",
+      "target": "nature-case-2",
+      "type": "prerequisite"
+    },
+    {
+      "source": "energy-conservation",
+      "target": "nature-case-3",
+      "type": "related"
+    },
+    {
+      "source": "check-nature-case-3",
+      "target": "nature-case-3",
+      "type": "related"
+    },
+    {
+      "source": "natural-selection",
+      "target": "nature-case-4",
+      "type": "related"
+    },
+    {
+      "source": "check-nature-case-4",
+      "target": "nature-case-4",
+      "type": "related"
+    },
+    {
+      "source": "earth-system-cycles",
+      "target": "nature-case-5",
+      "type": "related"
+    },
+    {
+      "source": "check-nature-case-5",
+      "target": "nature-case-5",
+      "type": "related"
+    },
+    {
+      "source": "nature-case-4",
+      "target": "nature-case-5",
+      "type": "prerequisite"
+    },
+    {
+      "source": "network-diffusion",
+      "target": "nature-case-6",
+      "type": "related"
+    },
+    {
+      "source": "check-nature-case-6",
+      "target": "nature-case-6",
+      "type": "related"
+    },
+    {
+      "source": "measurement-error",
+      "target": "nature-case-7",
+      "type": "related"
+    },
+    {
+      "source": "check-nature-case-7",
+      "target": "nature-case-7",
+      "type": "related"
+    },
+    {
+      "source": "tipping-points",
+      "target": "nature-case-8",
+      "type": "related"
+    },
+    {
+      "source": "check-nature-case-8",
+      "target": "nature-case-8",
+      "type": "related"
+    },
+    {
+      "source": "nature-case-7",
+      "target": "nature-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "feedback-loops",
+      "target": "nature-case-9",
+      "type": "related"
+    },
+    {
+      "source": "check-nature-case-9",
+      "target": "nature-case-9",
+      "type": "related"
+    },
+    {
+      "source": "nature-case-8",
+      "target": "nature-case-9",
+      "type": "prerequisite"
+    },
+    {
+      "source": "nature-case-1",
+      "target": "society-case-8",
+      "type": "cross_path",
+      "target_path": "society"
+    },
+    {
+      "source": "nature-case-1",
+      "target": "nature-case-3",
+      "type": "prerequisite"
+    },
+    {
+      "source": "nature-case-1",
+      "target": "nature-case-4",
+      "type": "prerequisite"
+    },
+    {
+      "source": "nature-case-3",
+      "target": "nature-case-5",
+      "type": "prerequisite"
+    },
+    {
+      "source": "nature-case-2",
+      "target": "nature-case-6",
+      "type": "prerequisite"
+    },
+    {
+      "source": "nature-case-1",
+      "target": "nature-case-7",
+      "type": "prerequisite"
+    },
+    {
+      "source": "nature-case-1",
+      "target": "nature-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "nature-case-5",
+      "target": "nature-case-9",
+      "type": "prerequisite"
+    },
+    {
+      "source": "nature-case-6",
+      "target": "nature-case-9",
+      "type": "prerequisite"
+    }
+  ]
+}

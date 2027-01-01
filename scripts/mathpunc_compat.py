@@ -62,4 +62,9 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        status = main()
+    except Exception as exc:
+        print(f"ERROR: mathpunc_compat crashed: {type(exc).__name__}: {exc}", file=sys.stderr)
+        status = 2
+    sys.exit(status)

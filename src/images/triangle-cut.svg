@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="554" height="332" viewBox="0 0 554 332" role="img" aria-labelledby="title desc">
+  <title id="title">△ABC → △ABD + △ADC</title>
+  <desc id="desc">AD cuts from A to a point D between B and C. The two angles at A are x and y. The two angles at D are p and q.</desc>
+  <rect width="554" height="332" rx="10" fill="#fff"/>
+  <polygon id="left" points="248,48 45,280 302,280" fill="#e2f4ee"/>
+  <polygon id="right" points="248,48 302,280 509,280" fill="#fff1da"/>
+  <g fill="none" stroke-width="3" stroke-linejoin="round">
+    <path d="M45 280L248 48 509 280Z" stroke="#263952"/>
+    <path id="cut" d="M248 48L302 280" stroke="#263952" stroke-dasharray="8 5"/>
+    <path d="M256.2 83.1A36 36 0 0 1 224.3 75.1M265 280A37 37 0 0 1 293.6 244" stroke="#05705e"/>
+    <path d="M280.9 77.2A44 44 0 0 1 258 90.9M291.6 235.2A46 46 0 0 1 348 280" stroke="#9f4b14"/>
+  </g>
+  <g fill="#263952" text-anchor="middle">
+    <circle cx="248" cy="48" r="4.5"/>
+    <circle cx="302" cy="280" r="4.5"/>
+    <g font-family="Arial, sans-serif" font-size="25" font-weight="bold">
+      <text x="248" y="33">A</text>
+      <text x="34" y="310">B</text>
+      <text x="520" y="310">C</text>
+      <text x="302" y="313">D</text>
+    </g>
+    <g font-family="Georgia, serif" font-size="32" font-style="italic">
+      <text x="231" y="126" fill="#005948">x</text>
+      <text x="285" y="118" fill="#853500">y</text>
+      <text x="246" y="243" fill="#005948">p</text>
+      <text x="347" y="232" fill="#853500">q</text>
+    </g>
+  </g>
+</svg>

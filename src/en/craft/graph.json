@@ -1,0 +1,374 @@
+{
+  "path": "craft",
+  "lang": "en",
+  "updated": "2026-12-30",
+  "nodes": [
+    {
+      "id": "means-ends-analysis",
+      "type": "mental_model",
+      "label": "means ends analysis",
+      "chapter": "01-choosing-problems.md",
+      "description": "A faster form does little for a reader who puts a loan in the donation bin. Walk the route and locate the first wrong turn."
+    },
+    {
+      "id": "craft-case-1",
+      "type": "concept",
+      "label": "Choosing Problems",
+      "chapter": "01-choosing-problems.md",
+      "description": "Start with everyone attempting a return. Count who reached the bin and who made a log entry. Even with fewer wrong turns, check whether the records match the books."
+    },
+    {
+      "id": "check-craft-case-1",
+      "type": "assessment_point",
+      "label": "Check 1 · means ends analysis",
+      "chapter": "01-choosing-problems.md",
+      "criteria": "Follow a first attempt. Locate the first wrong turn and choose an edit using a record that distinguishes two possible causes.",
+      "worked_case": "A poster draws twenty visitors but only two find the room. Would you print more? Hold off for now. More posters might draw a crowd. How many actually tried to find the room? Go back to the first column of your sheet. If all twenty tried, two arrivals give one in ten. If only two tried and both arrived, the route may be fine. Find out who tried, then locate the first wrong turn. If visitors stall at the stairs, add a direction sign and let new visitors try unaided from the same entrance. Compare arrivals per attempt before deciding what to change."
+    },
+    {
+      "id": "functional-decomposition",
+      "type": "mental_model",
+      "label": "functional decomposition",
+      "chapter": "02-design-and-abstraction.md",
+      "description": "A single map gives an overview but may need redrawing. Separate the entrance arrow from the log on the bin and you may only need to turn the arrow."
+    },
+    {
+      "id": "craft-case-2",
+      "type": "concept",
+      "label": "Design and Abstraction",
+      "chapter": "02-design-and-abstraction.md",
+      "description": "The arrow and the bin share an identifier. Match the numbers first. Change one alone and walk the route to see what fails."
+    },
+    {
+      "id": "check-craft-case-2",
+      "type": "assessment_point",
+      "label": "Check 2 · functional decomposition",
+      "chapter": "02-design-and-abstraction.md",
+      "criteria": "Sketch two parts that work together. Replace one part, have a newcomer try the pair and show which information needs to change.",
+      "worked_case": "A meal moves to a different counter. How would you update tickets and signs to prevent mix-ups? Give the meal and counter separate fields. Say meal 3 moves from counter 1 to counter 2. Keep “meal 3” on the ticket and change the location to “counter 2.” Remove the old offer at counter 1 and list meal 3 at counter 2. Ask a newcomer to name the meal, find the counter and check what they receive. A ticket already in someone’s pocket still sends them to counter 1. Think of the old arrow after the bin moved. Replace those tickets or add directions at the old counter. Test the route with an old ticket too."
+    },
+    {
+      "id": "retrieval-practice",
+      "type": "mental_model",
+      "label": "retrieval practice",
+      "chapter": "03-learning-and-mastery.md",
+      "description": "Recognition and recall both involve retrieval. Distinguish picking the original card from writing the steps with it hidden. Try an unaided return the next day and record any need for help."
+    },
+    {
+      "id": "craft-case-3",
+      "type": "concept",
+      "label": "Learning and Mastery",
+      "chapter": "03-learning-and-mastery.md",
+      "description": "Recall the steps unaided after two days, then return a book to see which steps you can carry out. With one person per practice method, prior experience may also explain a difference."
+    },
+    {
+      "id": "check-craft-case-3",
+      "type": "assessment_point",
+      "label": "Check 3 · retrieval practice",
+      "chapter": "03-learning-and-mastery.md",
+      "criteria": "Put the example away, redo the task and mark the first snag. Change the setting after a delay and say what that attempt tests.",
+      "worked_case": "How can you tell if you remember only the answer to a sum? Repeating an answer resembles recognizing a card. You still need to perform the task. Hide the example and change the numbers so the result changes. Explain each step. Check by a second method and find the first disagreement. Try a fresh problem tomorrow. Even a correct calculation leaves the choice of method to test."
+    },
+    {
+      "id": "audience-design",
+      "type": "mental_model",
+      "label": "audience design",
+      "chapter": "04-writing-and-communication.md",
+      "description": "The pronoun could mean the book or the card. The scene in the writer’s mind fills a gap for the writer alone."
+    },
+    {
+      "id": "craft-case-4",
+      "type": "concept",
+      "label": "Writing and Communication",
+      "chapter": "04-writing-and-communication.md",
+      "description": "Ask a newcomer to identify the loan card. Put “Keep your loan card” first and retest the instructions for the pen and book after checking the code."
+    },
+    {
+      "id": "check-craft-case-4",
+      "type": "assessment_point",
+      "label": "Check 4 · audience design",
+      "chapter": "04-writing-and-communication.md",
+      "criteria": "Rewrite an ambiguous notice so someone else can act on it. Ask two people to retell it separately and locate any remaining disagreement.",
+      "worked_case": "A notice says only “Give it to him when finished.” What needs clarifying before rewriting? State what is handed over, to whom, by when; ask sender if omitted. Before a new reader, set these three criteria; the retelling passes only if they say all three in their own words."
+    },
+    {
+      "id": "prototype-testing",
+      "type": "mental_model",
+      "label": "prototype testing",
+      "chapter": "05-making-and-engineering.md",
+      "description": "Sketch letters at actual size on scrap paper. Tape it to the lid and return a book. This prototype needs only the size and position being tested."
+    },
+    {
+      "id": "craft-case-5",
+      "type": "concept",
+      "label": "Making and Engineering",
+      "chapter": "05-making-and-engineering.md",
+      "description": "Try reading it seated and standing. Have someone stand in front of the bin. A move can trade one obstruction for another."
+    },
+    {
+      "id": "check-craft-case-5",
+      "type": "assessment_point",
+      "label": "Check 5 · prototype testing",
+      "chapter": "05-making-and-engineering.md",
+      "criteria": "Build the smallest sample that could reveal a consequential fault. Keep the first version and test record, then vary one condition in a comparison.",
+      "worked_case": "Should a paper bridge start with a painted deck? What are you testing? People choosing a pattern need to see it. To test load capacity, agree on span, load and duration. For example, span twenty centimetres and hold three identical coins at the centre for ten seconds without collapsing. Have a partner rebuild it from your notes. Painting before a load test can be like printing two hundred cards before lifting the lid. You may still have no answer to your main question. If paint softens the paper, retest with painted paper."
+    },
+    {
+      "id": "multi-criteria-decision",
+      "type": "mental_model",
+      "label": "multi criteria decision",
+      "chapter": "06-quality-and-taste.md",
+      "description": "Set the longest reading distance first. Exclude versions with unreadable numbers. Then compare scan time, spacing and distractions."
+    },
+    {
+      "id": "craft-case-6",
+      "type": "concept",
+      "label": "Quality and Taste",
+      "chapter": "06-quality-and-taste.md",
+      "description": "Shades of grey may still differ in a copy. Ask newcomers to distinguish returns from donations. Check legibility and whether the entrance explains each bin number."
+    },
+    {
+      "id": "check-craft-case-6",
+      "type": "assessment_point",
+      "label": "Check 6 · multi criteria decision",
+      "chapter": "06-quality-and-taste.md",
+      "criteria": "State the user and requirements before comparing two versions. Change one criterion and check whether your choice still holds.",
+      "worked_case": "Both programs are accurate. Which one helps first-time visitors find their seats more easily? How would you tell? Define “easy” first. For example, require no wrong seats before comparing times. Assign first-time visitors a version by lot. Start each at the same entrance and have them find the same seat in the same row. Let each leave before the next starts. Record success, wrong turns, help and time. Dropping people who give up repeats the mistake of timing only those who could read the number. If both versions misdirect people, revise and retest. A keepsake may call for different criteria."
+    },
+    {
+      "id": "team-coordination",
+      "type": "mental_model",
+      "label": "team coordination",
+      "chapter": "07-collaboration-and-coordination.md",
+      "description": "Two local records can each agree with a different plan. At handoff, have the recipient follow the printed card to the actual bin."
+    },
+    {
+      "id": "craft-case-7",
+      "type": "concept",
+      "label": "Collaboration and Coordination",
+      "chapter": "07-collaboration-and-coordination.md",
+      "description": "Agree who can renumber, pause printing or resume. In a conflict, date the obsolete copy and check the new number against the bin and approval record."
+    },
+    {
+      "id": "check-craft-case-7",
+      "type": "assessment_point",
+      "label": "Check 7 · team coordination",
+      "chapter": "07-collaboration-and-coordination.md",
+      "criteria": "Hand off a piece of work someone else can check unaided. Trace one change through every affected step and locate the first mismatch.",
+      "worked_case": "Two writers split a play and one renames the hero. How would you check the result? Check the cast list, dialogue and stage directions. Read across the scene break and have the next writer identify each speaker. Replacing every old name could erase a deliberate alias. Revisit the three “final” pictures. Who confirms intent?"
+    },
+    {
+      "id": "function-allocation",
+      "type": "mental_model",
+      "label": "function allocation",
+      "chapter": "08-tools-and-ai.md",
+      "description": "Separate acquisition, analysis, choice and action. Assign each job, identify the record to check and decide who takes over after an error."
+    },
+    {
+      "id": "automation-bias",
+      "type": "mental_model",
+      "label": "automation bias",
+      "chapter": "08-tools-and-ai.md",
+      "description": "Keep a judgement before reading the tool’s claim. If it changes without new evidence, check whether you let the recommendation replace a check of the original log."
+    },
+    {
+      "id": "craft-case-8",
+      "type": "concept",
+      "label": "What Can AI Do for a Product Team?",
+      "chapter": "08-tools-and-ai.md",
+      "description": "Try two lending procedures with the same slips. A tool drafts replies. The keeper checks the ticket before confirming. Audit a chart against three codes."
+    },
+    {
+      "id": "check-craft-case-8",
+      "type": "assessment_point",
+      "label": "Check 8 · function allocation",
+      "chapter": "08-tools-and-ai.md",
+      "criteria": "Allocate work on two requests and protect the right booking when a cancellation repeats. Read the record independently. Check the tool's claims one by one and use a separate record to test a detail the tool added.",
+      "worked_case": "A tool reports four orders delivered. The table has four payment times and no order IDs. What can you accept? What record would establish delivery? Only four payment times are certain. Fill four rows with one ID: could one order paid four times await dispatch? With four delivered IDs, hide them and compare tables. Check IDs, payment status and receipts; repeating adds no delivery evidence."
+    },
+    {
+      "id": "craft-case-9",
+      "type": "concept",
+      "label": "Deliver and Review",
+      "chapter": "09-deliver-and-review.md",
+      "description": "Enter the returned copy’s ID and date, then clip the log back to the desk. With new books and a fresh operator, check both bins and the log. Record any help needed."
+    },
+    {
+      "id": "check-craft-case-9",
+      "type": "assessment_point",
+      "label": "Check 9 · means ends analysis",
+      "chapter": "09-deliver-and-review.md",
+      "criteria": "Deliver a working version with conditions of use and signs of failure. Test it with the maker absent. Turn another person's feedback into one change you can check.",
+      "worked_case": "Design a trial for an unattended umbrella return. Suppose dry and wet umbrellas need separate bins. Write which goes where. Give each newcomer one umbrella to return unaided, including both kinds. Record first choice and final bin; final position alone hides self-corrections. Revisit the two book bins. Change only the sign and retest with new users."
+    }
+  ],
+  "edges": [
+    {
+      "source": "means-ends-analysis",
+      "target": "craft-case-1",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-1",
+      "target": "craft-case-1",
+      "type": "related"
+    },
+    {
+      "source": "functional-decomposition",
+      "target": "craft-case-2",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-2",
+      "target": "craft-case-2",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-1",
+      "target": "craft-case-2",
+      "type": "prerequisite"
+    },
+    {
+      "source": "retrieval-practice",
+      "target": "craft-case-3",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-3",
+      "target": "craft-case-3",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-2",
+      "target": "craft-case-3",
+      "type": "prerequisite"
+    },
+    {
+      "source": "audience-design",
+      "target": "craft-case-4",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-4",
+      "target": "craft-case-4",
+      "type": "related"
+    },
+    {
+      "source": "prototype-testing",
+      "target": "craft-case-5",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-5",
+      "target": "craft-case-5",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-4",
+      "target": "craft-case-5",
+      "type": "prerequisite"
+    },
+    {
+      "source": "multi-criteria-decision",
+      "target": "craft-case-6",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-6",
+      "target": "craft-case-6",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-5",
+      "target": "craft-case-6",
+      "type": "prerequisite"
+    },
+    {
+      "source": "team-coordination",
+      "target": "craft-case-7",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-7",
+      "target": "craft-case-7",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-6",
+      "target": "craft-case-7",
+      "type": "prerequisite"
+    },
+    {
+      "source": "function-allocation",
+      "target": "craft-case-8",
+      "type": "related"
+    },
+    {
+      "source": "automation-bias",
+      "target": "craft-case-8",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-8",
+      "target": "craft-case-8",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-7",
+      "target": "craft-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "means-ends-analysis",
+      "target": "craft-case-9",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-9",
+      "target": "craft-case-9",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-8",
+      "target": "craft-case-9",
+      "type": "prerequisite"
+    },
+    {
+      "source": "craft-case-8",
+      "target": "nature-case-7",
+      "type": "cross_path",
+      "target_path": "nature"
+    },
+    {
+      "source": "craft-case-5",
+      "target": "exponential-growth",
+      "type": "cross_path",
+      "target_path": "math"
+    },
+    {
+      "source": "craft-case-2",
+      "target": "craft-case-4",
+      "type": "prerequisite"
+    },
+    {
+      "source": "craft-case-1",
+      "target": "craft-case-6",
+      "type": "prerequisite"
+    },
+    {
+      "source": "craft-case-4",
+      "target": "craft-case-7",
+      "type": "prerequisite"
+    },
+    {
+      "source": "craft-case-2",
+      "target": "craft-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "craft-case-3",
+      "target": "craft-case-9",
+      "type": "prerequisite"
+    }
+  ]
+}

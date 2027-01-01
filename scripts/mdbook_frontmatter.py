@@ -5,13 +5,18 @@ mdBook renders a chapter's ``content`` verbatim as Markdown, so the YAML
 frontmatter delimiters (``---``) become visible horizontal rules and the
 fields become visible paragraph text in the built HTML. This preprocessor
 removes only the *leading* ``--- ... ---`` frontmatter block at build time
-so source files keep their frontmatter untouched. It is idempotent: content
-without frontmatter is passed through byte-for-byte.
+so source files keep their frontmatter untouched. Candidate presentation also
+adds bookmarks, study routes and sources, and pairs Chinese quotation marks.
 """
 
+from legacy import insert_aliases
+from study_map import add_practice_links, add_study_maps, open_bookmarks, pair_bookmarks
+from source_notes import extra_notes, render_notes
 import json
 import re
 import sys
+
+import yaml
 
 # Leading YAML frontmatter block: an opening "---" line, the YAML body, and a
 # closing "---" line. Anchored at the very start of the content so thematic
@@ -56,7 +61,45 @@ def strip_frontmatter(content):
     return LEADING_BLANK_LINES_RE.sub("", rest)
 
 
-def strip_item(item):
+def render_chapter(content):
+    """Expose citations without rendering private metadata or interpreting it as markup."""
+    body = strip_frontmatter(content)
+    if body == content:
+        return body
+    meta = yaml.safe_load(FRONTMATTER_RE.match(content).group(0)[4:].rsplit("---", 1)[0])
+    if not isinstance(meta, dict) or "order" not in meta or not meta.get("sources"):
+        return body
+    return render_notes(body, meta)
+
+
+def chinese_quotes(content):
+    """Disambiguate paired prose quotes before mdBook sees the next Han character.
+
+    Smart punctuation can turn both marks in 用"倍数"推算 into opening marks.
+    Leave code, attributes, link titles and unmatched delimiters alone.
+    """
+    lines = content.splitlines(keepends=True)
+    fence = None
+    for i, line in enumerate(lines):
+        start = line.lstrip()
+        if fence:
+            if start.startswith(fence) and not start.strip().strip(fence[0]):
+                fence = None
+            continue
+        block = re.match(r"\x60{3,}|~{3,}", start)
+        if block:
+            fence = block[0]
+            continue
+        if ('"' not in line or line.count('"') % 2 or line.startswith(('    ', '\t'))
+                or re.search(r'<[a-zA-Z/!]|\x60|\\\"|="|\]\([^)]*"', line)
+                or any('"' in expr for expr in line.split('$')[1::2])):
+            continue
+        lines[i] = re.sub(r'"([^"\n]*)"', lambda m: '“' + m[1] + '”'
+                          if re.search(r'[\u3400-\u9fff]', m[1]) else m[0], line)
+    return ''.join(lines)
+
+
+def strip_item(item, chapters):
     """Recursively strip frontmatter from one book item (chapter or container)."""
     if not isinstance(item, dict):
         return
@@ -65,22 +108,31 @@ def strip_item(item):
         return
     content = chapter.get("content")
     if isinstance(content, str):
-        chapter["content"] = strip_frontmatter(content)
+        page = chapter.get("path")
+        if page:
+            chapters[page] = chapter, open_bookmarks(content)
+        main = add_study_maps(page, insert_aliases(page, render_chapter(content)))
+        chapter["content"] = extra_notes(page, add_practice_links(page, main))
     sub_items = chapter.get("sub_items")
     if isinstance(sub_items, list):
         for child in sub_items:
-            strip_item(child)
+            strip_item(child, chapters)
 
 
 def strip_book(book):
     """Traverse the book in both mdBook 0.5 (``items``) and legacy (``sections``) shapes."""
     if not isinstance(book, dict):
         return
+    chapters = {}
     for key in ("items", "sections"):
         items = book.get(key)
         if isinstance(items, list):
             for item in items:
-                strip_item(item)
+                strip_item(item, chapters)
+    pair_bookmarks(chapters)
+    for page, (chapter, _) in chapters.items():
+        if page.startswith('zh/'):
+            chapter['content'] = chinese_quotes(chapter['content'])
 
 
 def fail(message):

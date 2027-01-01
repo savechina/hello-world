@@ -8,21 +8,26 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  pages: read
 
 concurrency:
-  group: pages
+  # A PR or manual check must never displace a pending main deployment.
+  group: ${{ github.event_name == 'push' && 'pages' || format('book-{0}-{1}', github.event_name, github.ref) }}
   cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      publish: ${{ steps.edition.outputs.publish }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - name: Install mdBook and preprocessors
@@ -33,30 +38,62 @@ jobs:
           cargo install mdbook-mathpunc --version 0.2.0 --locked
       - name: Install validation dependencies
         run: python3 -m pip install pyyaml==6.0.3 "jsonschema>=4.20,<5"
+      - name: Check chapter and index reading estimates
+        run: python3 scripts/sync_reading_times.py --check
       - name: Build book
         run: mdbook build
       - name: Normalize canonical and Open Graph URLs
         run: python3 scripts/fix_book_urls.py
-      - name: Validate Chinese math slice
-        run: python3 scripts/validate_book.py
-      - name: Run validator tests
-        run: python3 -m unittest discover -s tests -v
+      - name: Validate book
+        run: |
+          if [[ -f scripts/editions.py ]]; then
+            python3 scripts/validate_book.py
+          else
+            python3 scripts/validate_book.py --public
+          fi
+      - name: Run book and language navigation tests
+        run: |
+          python3 -m unittest discover -s tests -v
+          node --test tests/test_language_nav.mjs
+      # Only the clean public checkout can set a deployment output.
+      - name: Verify both editions and rehearse promotion (editorial checkout)
+        if: hashFiles('scripts/editions.py') != ''
+        run: |
+          test ! -e release.json
+          python3 scripts/harness.py
+          python3 scripts/editions.py rehearse
+          python3 scripts/editions.py publication
+      # The public project has the same src/ and build configuration. Keep the
+      # mdBook root and publish only its verified book/ directory.
+      - name: Verify bookmarks, release decision and promoted site
+        id: edition
+        if: hashFiles('scripts/editions.py') == ''
+        run: |
+          test -f release.json
+          test ! -e candidate
+          node scripts/test_routes.mjs
+          python3 scripts/pages.py >> "$GITHUB_OUTPUT"
       - name: Configure GitHub Pages
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.edition.outputs.publish == 'true'
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.edition.outputs.publish == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: book
       - name: Upload downloadable book artifact
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.edition.outputs.publish == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: hello-world-book
           path: book
+          if-no-files-found: error
+          # Match the verified site, including mdBook's .nojekyll marker.
+          # scripts/pages.py rejects all other hidden files and folders.
+          include-hidden-files: true
 
   deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.publish == 'true'
     needs: build
     runs-on: ubuntu-latest
     environment:

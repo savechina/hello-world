@@ -1,0 +1,374 @@
+{
+  "path": "craft",
+  "lang": "zh",
+  "updated": "2026-12-30",
+  "nodes": [
+    {
+      "id": "means-ends-analysis",
+      "type": "mental_model",
+      "label": "目标与手段",
+      "chapter": "01-choosing-problems.md",
+      "description": "如果有人把书塞进捐赠箱，一张更快的登记表帮不上忙。站在归还者的位置，先找第一次走错的地方。"
+    },
+    {
+      "id": "craft-case-1",
+      "type": "concept",
+      "label": "选择问题",
+      "chapter": "01-choosing-problems.md",
+      "description": "把所有尝试还书的人记在第一栏。分别统计找到箱子的人和完成登记的人。即使走错的人减少，也得查书和记录能否一一配上。"
+    },
+    {
+      "id": "check-craft-case-1",
+      "type": "assessment_point",
+      "label": "检验1 · 目标与手段",
+      "chapter": "01-choosing-problems.md",
+      "criteria": "跟着第一次尝试的人走一遍。指出他从哪一步开始走偏，用能区分两种原因的记录决定先改什么。",
+      "worked_case": "海报吸引了二十个人，只有两人找到活动室。你会再印一批吗？ 先别急着加印。多印也许能吸引更多人，眼前却连有几人真想进活动室都不清楚。回看三栏记录的第一栏。若二十人都试了，只有两人到达，到达率就是十分之一。若只有两人试了，两人都到达，找路可能很顺利。 问清谁试过，再找初访者第一次走错的地方。若都停在楼梯口，试加方向标记，让另一批人从同一入口独自找路。用到达人数除以尝试人数，再决定接下来该做什么。"
+    },
+    {
+      "id": "functional-decomposition",
+      "type": "mental_model",
+      "label": "功能分解",
+      "chapter": "02-design-and-abstraction.md",
+      "description": "一整张地图容易总览，却得随位置重画。把入口箭头和箱上登记条分开，搬家时可以只调箭头。"
+    },
+    {
+      "id": "craft-case-2",
+      "type": "concept",
+      "label": "设计与抽象",
+      "chapter": "02-design-and-abstraction.md",
+      "description": "箭头与箱子靠同一箱号衔接。先让号码对上，再单独换一处，走一遍看哪里失效。"
+    },
+    {
+      "id": "check-craft-case-2",
+      "type": "assessment_point",
+      "label": "检验2 · 功能分解",
+      "chapter": "02-design-and-abstraction.md",
+      "criteria": "把两样彼此配合的东西画出来。换掉其中一件，交给新手试用，指出哪条信息得跟着改。",
+      "worked_case": "一份套餐换到了另一个窗口。午餐券和窗口标牌怎样改，才能减少拿错餐的情况？ 把套餐号和窗口号分成两栏。比如三号套餐从一号窗口换到二号窗口，券上保留“三号套餐”，改印“二号窗口”。撤掉一号窗口的旧提示，在二号窗口标出“三号套餐”。请新人拿券，说出要领的餐，走到窗口，再核对拿到的餐。 若只改新券，已经发出去的旧券还会把人带到一号窗口。回想还书箱搬走后旧箭头的去向。换券或在原窗口加一张指路牌，再拿旧券试走一次。"
+    },
+    {
+      "id": "retrieval-practice",
+      "type": "mental_model",
+      "label": "提取练习",
+      "chapter": "03-learning-and-mastery.md",
+      "description": "从几张卡中认出原卡和遮住卡片默写都是提取。隔天再独自办一次归还，记录哪一步需要提示。"
+    },
+    {
+      "id": "craft-case-3",
+      "type": "concept",
+      "label": "学习与掌握",
+      "chapter": "03-learning-and-mastery.md",
+      "description": "隔两天独立写步骤查的是回忆。试着拿一本书实际归还，才能发现从复述到操作还差哪一步。每种练法只有一人时，起点也会影响结果。"
+    },
+    {
+      "id": "check-craft-case-3",
+      "type": "assessment_point",
+      "label": "检验3 · 提取练习",
+      "chapter": "03-learning-and-mastery.md",
+      "criteria": "合上示范重做，标出最早卡住的一步。隔一段时间换个情境再试，说明这次能检验什么。",
+      "worked_case": "你记得例题答案，怎样检查自己会算？ 照抄同一个答案，就像认出值班卡却还没值过班。合上例题，换一组会改变答案的数字，写下每步理由。再用另一种办法核对，找出第一处分歧。隔天换题重做。即使算对，也还要检查自己何时会选错方法。"
+    },
+    {
+      "id": "audience-design",
+      "type": "mental_model",
+      "label": "读者视角",
+      "chapter": "04-writing-and-communication.md",
+      "description": "“它”可能是书，也可能是卡。作者眼前的桌子替他补了信息，第一次来的人看不到那张桌子。"
+    },
+    {
+      "id": "craft-case-4",
+      "type": "concept",
+      "label": "写作与沟通",
+      "chapter": "04-writing-and-communication.md",
+      "description": "请新人指出借阅卡，把“借阅卡自己带走”移到开头再试。核对书号后按说明分别放好笔和书。"
+    },
+    {
+      "id": "check-craft-case-4",
+      "type": "assessment_point",
+      "label": "检验4 · 读者视角",
+      "chapter": "04-writing-and-communication.md",
+      "criteria": "把一条容易误读的通知改到别人能据此行动。请两个人分别复述，分析他们在哪一步仍会分歧。",
+      "worked_case": "通知只写了“做完交给他”。哪些信息需要先问清楚？ 圈出原话没交代的事：谁交，交什么，交给谁，最晚什么时候？原通知没写就问发通知的人。复述前把这三项定为标准；对方用自己的话说清，才算通过。"
+    },
+    {
+      "id": "prototype-testing",
+      "type": "mental_model",
+      "label": "原型测试",
+      "chapter": "05-making-and-engineering.md",
+      "description": "用废纸画出等大的字，贴上箱盖，真的开盖还一本书。纸样只需保留这次要检验的尺寸和位置。"
+    },
+    {
+      "id": "craft-case-5",
+      "type": "concept",
+      "label": "制作与工程",
+      "chapter": "05-making-and-engineering.md",
+      "description": "先试坐着和站着能否读到，再让一个人挡在箱前。改位置能消除一种遮挡，也可能引出另一种。"
+    },
+    {
+      "id": "check-craft-case-5",
+      "type": "assessment_point",
+      "label": "检验5 · 原型测试",
+      "chapter": "05-making-and-engineering.md",
+      "criteria": "做一个能暴露关键错误的最小样品。保留旧版和试验记录，安排一次只改一个条件的对照。",
+      "worked_case": "做纸桥前要不要先画漂亮的桥面？ 先看你想验证什么。如果要请人选图案，得让人看得到图案。若要验证承重，就先约定桥跨多远，承受多重、多久。比如跨二十厘米，中央放三枚同样的硬币，保持十秒不塌。请同伴照记录重搭。 还没搭就先涂满颜色，和没掀盖就印二百张说明一样，花了工夫还没回答最担心的问题。只在涂色后才变软的纸，则要用涂过的纸再测。"
+    },
+    {
+      "id": "multi-criteria-decision",
+      "type": "mental_model",
+      "label": "多标准选择",
+      "chapter": "06-quality-and-taste.md",
+      "description": "先确定最远阅读距离。认不出箱号的版本先淘汰，剩下的再比较扫读速度、留白和图案是否分散注意。"
+    },
+    {
+      "id": "craft-case-6",
+      "type": "concept",
+      "label": "质量与品味",
+      "chapter": "06-quality-and-taste.md",
+      "description": "复印后灰度也可能有深浅。让新人辨认归还和捐赠的去处，核对号能否看清、入口有没有说明号码的含义。"
+    },
+    {
+      "id": "check-craft-case-6",
+      "type": "assessment_point",
+      "label": "检验6 · 多标准选择",
+      "chapter": "06-quality-and-taste.md",
+      "criteria": "先说明谁要用、哪些条件必须满足，再比较两件作品。改一条标准，检查原来的选择还成立吗。",
+      "worked_case": "两份节目单的内容都准确。怎样判断哪份更方便初次到场的人找座位？ 先写下“方便”指什么。比如要求无人走错座位，达标后再比用时。让初次到场的观众抽签，各拿一版，从同一入口逐个出发，找同一排的同一个座位。上一人离开后下一人再试。记下是否找到、走错次数、有没有求助和用时。 若把找不到的人划掉，就会重犯只给读出号码的人计时的错误。两版都带错路，先改再测。若节目单是留作纪念，评判的条件可以改变。"
+    },
+    {
+      "id": "team-coordination",
+      "type": "mental_model",
+      "label": "团队协调",
+      "chapter": "07-collaboration-and-coordination.md",
+      "description": "两份局部记录可以各自一致。交接时得拿实物对照，让接手的人按卡走到对应的箱子。"
+    },
+    {
+      "id": "craft-case-7",
+      "type": "concept",
+      "label": "协作与协调",
+      "chapter": "07-collaboration-and-coordination.md",
+      "description": "改号、停印、恢复印刷的权限要分别约定。发生冲突，退回旧稿查时刻，按实物和核准记录确认新号。"
+    },
+    {
+      "id": "check-craft-case-7",
+      "type": "assessment_point",
+      "label": "检验7 · 团队协调",
+      "chapter": "07-collaboration-and-coordination.md",
+      "criteria": "交出一份让接手者独立验收的作品。让一次改动走完所有相关步骤，查出第一处没跟上的地方。",
+      "worked_case": "两位同学各写半份剧本，一人把主人公改了名。怎么验收？ 交接新旧名字对照表，查人物表、台词和舞台提示，再跨接缝连读两场。请接手人指出每句台词属于谁。若只做全文替换，可能连有意保留的别名也改了。回看三份终稿，找谁能确认原意。"
+    },
+    {
+      "id": "function-allocation",
+      "type": "mental_model",
+      "label": "人机分工",
+      "chapter": "08-tools-and-ai.md",
+      "description": "把获取信息、分析、选择和执行分开。逐步决定人和工具各做什么，查哪一份记录，出错时由谁接手。"
+    },
+    {
+      "id": "automation-bias",
+      "type": "mental_model",
+      "label": "自动化偏差",
+      "chapter": "08-tools-and-ai.md",
+      "description": "先留独立判断再读工具的说法。若没有新证据就改口，查有没有让工具代替自己核对原表。"
+    },
+    {
+      "id": "craft-case-8",
+      "type": "concept",
+      "label": "做产品时，哪些事交给 AI？",
+      "chapter": "08-tools-and-ai.md",
+      "description": "用同一批申请试两套借机办法。工具能拟回复，保管员核对预约票后才能确认。再用三行书号核验一张图。"
+    },
+    {
+      "id": "check-craft-case-8",
+      "type": "assessment_point",
+      "label": "检验8 · 人机分工",
+      "chapter": "08-tools-and-ai.md",
+      "criteria": "给两张申请分配工作，遇上重复取消仍能守住正确的预约。先独立读记录，再逐条核对工具的说法。挑一条可另行查证的记录，说明怎样发现工具补写的内容有误。",
+      "worked_case": "工具说四笔订单都送达，原表只有四个付款时间，没有订单号。你接受哪部分？什么记录能证明真的送达？ 只能确认付款时间。把同一订单号填满四行：一单四次付款、未发货也能留下这张表吗？四个不同号都签收；遮掉单号还能分辨吗？要查订单号、付款状态和签收凭据；重述不会多出送达证据。"
+    },
+    {
+      "id": "craft-case-9",
+      "type": "concept",
+      "label": "作品交付与复盘",
+      "chapter": "09-deliver-and-review.md",
+      "description": "要在登记表上写明还书的书号和日期，再夹回桌边。换书、换人核对两只箱子和登记表，记录哪里仍需帮忙。"
+    },
+    {
+      "id": "check-craft-case-9",
+      "type": "assessment_point",
+      "label": "检验9 · 目标与手段",
+      "chapter": "09-deliver-and-review.md",
+      "criteria": "交付作品，写清使用条件和失败迹象。创作者离场后再试，把另一人的反馈变成可复查的一次改动。",
+      "worked_case": "换成无人值守的雨伞归还点。设计一次能暴露错误的试用。 假设要把干伞和湿伞分开。先写下哪种伞该进哪只桶。请同意试用的新手各拿一把，干湿两种都要有人试，在没有提醒时试放。记下第一次选择和最后去向。若只查最后去向，会漏掉有人先选错又改正。回看两只还书箱的验收。只改提示牌，再换新人试两种伞，别修好一处又弄错另一处。"
+    }
+  ],
+  "edges": [
+    {
+      "source": "means-ends-analysis",
+      "target": "craft-case-1",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-1",
+      "target": "craft-case-1",
+      "type": "related"
+    },
+    {
+      "source": "functional-decomposition",
+      "target": "craft-case-2",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-2",
+      "target": "craft-case-2",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-1",
+      "target": "craft-case-2",
+      "type": "prerequisite"
+    },
+    {
+      "source": "retrieval-practice",
+      "target": "craft-case-3",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-3",
+      "target": "craft-case-3",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-2",
+      "target": "craft-case-3",
+      "type": "prerequisite"
+    },
+    {
+      "source": "audience-design",
+      "target": "craft-case-4",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-4",
+      "target": "craft-case-4",
+      "type": "related"
+    },
+    {
+      "source": "prototype-testing",
+      "target": "craft-case-5",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-5",
+      "target": "craft-case-5",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-4",
+      "target": "craft-case-5",
+      "type": "prerequisite"
+    },
+    {
+      "source": "multi-criteria-decision",
+      "target": "craft-case-6",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-6",
+      "target": "craft-case-6",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-5",
+      "target": "craft-case-6",
+      "type": "prerequisite"
+    },
+    {
+      "source": "team-coordination",
+      "target": "craft-case-7",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-7",
+      "target": "craft-case-7",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-6",
+      "target": "craft-case-7",
+      "type": "prerequisite"
+    },
+    {
+      "source": "function-allocation",
+      "target": "craft-case-8",
+      "type": "related"
+    },
+    {
+      "source": "automation-bias",
+      "target": "craft-case-8",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-8",
+      "target": "craft-case-8",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-7",
+      "target": "craft-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "means-ends-analysis",
+      "target": "craft-case-9",
+      "type": "related"
+    },
+    {
+      "source": "check-craft-case-9",
+      "target": "craft-case-9",
+      "type": "related"
+    },
+    {
+      "source": "craft-case-8",
+      "target": "craft-case-9",
+      "type": "prerequisite"
+    },
+    {
+      "source": "craft-case-8",
+      "target": "nature-case-7",
+      "type": "cross_path",
+      "target_path": "nature"
+    },
+    {
+      "source": "craft-case-5",
+      "target": "exponential-growth",
+      "type": "cross_path",
+      "target_path": "math"
+    },
+    {
+      "source": "craft-case-2",
+      "target": "craft-case-4",
+      "type": "prerequisite"
+    },
+    {
+      "source": "craft-case-1",
+      "target": "craft-case-6",
+      "type": "prerequisite"
+    },
+    {
+      "source": "craft-case-4",
+      "target": "craft-case-7",
+      "type": "prerequisite"
+    },
+    {
+      "source": "craft-case-2",
+      "target": "craft-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "craft-case-3",
+      "target": "craft-case-9",
+      "type": "prerequisite"
+    }
+  ]
+}

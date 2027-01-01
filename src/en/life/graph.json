@@ -1,0 +1,361 @@
+{
+  "path": "life",
+  "lang": "en",
+  "updated": "2026-12-30",
+  "nodes": [
+    {
+      "id": "metacognitive-calibration",
+      "type": "mental_model",
+      "label": "metacognitive calibration",
+      "chapter": "01-self-knowledge-and-calibration.md",
+      "description": "Keep the initial estimate. Check results at each confidence level. A correct total can hide two misses."
+    },
+    {
+      "id": "life-case-1",
+      "type": "concept",
+      "label": "Self-Knowledge and Calibration",
+      "chapter": "01-self-knowledge-and-calibration.md",
+      "description": "Record turns and questions separately. Two silences can have different explanations."
+    },
+    {
+      "id": "check-life-case-1",
+      "type": "assessment_point",
+      "label": "Check 1 · metacognitive calibration",
+      "chapter": "01-self-knowledge-and-calibration.md",
+      "criteria": "Record predictions before checking each outcome. Try a different way to measure error and decide how much slack to allow next time.",
+      "worked_case": "You expect to hand in work on time. A friend says you often get the timing wrong. What would you record to find out whether both statements can hold? Before starting, record when you expect to submit, your chance of being on time and the deadline. Log interruptions and actual submission. Say you predicted 5:10, the deadline was 5:30 and you submitted at 5:20. You were ten minutes later than predicted and still ten minutes early. One example shows both can hold. To check “often,” agree how far off counts as a miss, set the check date, then compare several similar tasks. Keep your original numbers when you make a new estimate."
+    },
+    {
+      "id": "self-determination",
+      "type": "mental_model",
+      "label": "self determination",
+      "chapter": "02-motivation-goals-and-habits.md",
+      "description": "Autonomy concerns endorsing a reason to practice. A guitar in sight can cue a start. Its location and the number of starts cannot establish motive."
+    },
+    {
+      "id": "life-case-2",
+      "type": "concept",
+      "label": "Motivation, Goals, and Habits",
+      "chapter": "02-motivation-goals-and-habits.md",
+      "description": "Vary cues on comparable days. Count opportunities, starts and completions separately. Ask about willingness independently of the count."
+    },
+    {
+      "id": "check-life-case-2",
+      "type": "assessment_point",
+      "label": "Check 2 · self determination",
+      "chapter": "02-motivation-goals-and-habits.md",
+      "criteria": "Turn a goal into a visible first action. Compare days with and without a prompt and check what else differs between them.",
+      "worked_case": "How could you test a reminder to sort photos? Use ten similar photos per session. Keep the time allowance fixed. Define completion first. Set the check date, vary reminders on comparable days, and count starts and finishes. Counting only alerts? Revisit Xia’s week."
+    },
+    {
+      "id": "emotion-regulation",
+      "type": "mental_model",
+      "label": "emotion regulation",
+      "chapter": "03-emotions-stress-and-resilience.md",
+      "description": "Test another interpretation and check how you feel. Hiding anger can look like feeling less of it."
+    },
+    {
+      "id": "life-case-3",
+      "type": "concept",
+      "label": "Emotions, Stress, and Resilience",
+      "chapter": "03-emotions-stress-and-resilience.md",
+      "description": "Separate the threat to a deadline from the help available. Track work and support across setbacks."
+    },
+    {
+      "id": "check-life-case-3",
+      "type": "assessment_point",
+      "label": "Check 3 · emotion regulation",
+      "chapter": "03-emotions-stress-and-resilience.md",
+      "criteria": "Separate a physical reaction, its interpretation and your next action. Find a contrary experience and say which claim it rules out.",
+      "worked_case": "Before a show your heart races. Your notebook says, “I’m sure to fail tonight.” Put the two statements side by side. What would you keep or change? How would you test it? Keep “My heart feels fast.” That alone cannot settle fear versus excitement or predict the result. Define failure, say, missing a line in Act Two. Rehearse briefly. Record feelings and missed lines separately. Check again after the show. A clean rehearsal cannot guarantee success."
+    },
+    {
+      "id": "experiential-learning",
+      "type": "mental_model",
+      "label": "experiential learning",
+      "chapter": "04-learning-from-experience.md",
+      "description": "Use experience to form a rule and test it elsewhere. No mistakes with no chances cannot show progress."
+    },
+    {
+      "id": "life-case-4",
+      "type": "concept",
+      "label": "Learning From Experience",
+      "chapter": "04-learning-from-experience.md",
+      "description": "Separate the goal and records, then propose an explanation and another test. Split the rates by pass type."
+    },
+    {
+      "id": "check-life-case-4",
+      "type": "assessment_point",
+      "label": "Check 4 · experiential learning",
+      "chapter": "04-learning-from-experience.md",
+      "criteria": "Use an experience to propose an explanation you can test next time. Change the denominator or a condition before deciding what to keep.",
+      "worked_case": "You used a checklist yesterday and forgot nothing. Would you use it again today? If it costs little, keep it for now. Yesterday’s items may have been unusually easy. Set the next check date. On comparable days with similar loads, track time and omissions with and without a list. In a trial, pack from memory, then note what the list adds. Check the actual contents before leaving either way. If the same item keeps getting missed, revise the list or move that item."
+    },
+    {
+      "id": "social-connection",
+      "type": "mental_model",
+      "label": "social connection",
+      "chapter": "05-relationships-and-communication.md",
+      "description": "Check what help someone welcomes. Accepting a check need not mean handing over the choice."
+    },
+    {
+      "id": "life-case-5",
+      "type": "concept",
+      "label": "Relationships and Communication",
+      "chapter": "05-relationships-and-communication.md",
+      "description": "Support can change with experience and circumstances. Ask who decides, acts and checks."
+    },
+    {
+      "id": "check-life-case-5",
+      "type": "assessment_point",
+      "label": "Check 5 · social connection",
+      "chapter": "05-relationships-and-communication.md",
+      "criteria": "Give two accounts of the same response. Offer an invitation the other person can decline and adapt the next contact to their reply.",
+      "worked_case": "An old friend rarely writes after moving. How could you stay in touch? Ask whether occasional messages or a short call would suit your friend. If both want to, try it, set a review date, then compare how the timing felt. Respect less contact. Silence gives neither a reason nor permission."
+    },
+    {
+      "id": "eudaimonic-wellbeing",
+      "type": "mental_model",
+      "label": "eudaimonic wellbeing",
+      "chapter": "06-meaning-values-and-wellbeing.md",
+      "description": "Rest, belonging and contribution can matter differently. Write what you expect tonight and what you hope to remember next month."
+    },
+    {
+      "id": "life-case-6",
+      "type": "concept",
+      "label": "Meaning, Values, and Wellbeing",
+      "chapter": "06-meaning-values-and-wellbeing.md",
+      "description": "Ask the same questions at both times. Tiredness can coexist with wanting to return. Greater enjoyment alone does not establish greater meaning."
+    },
+    {
+      "id": "check-life-case-6",
+      "type": "assessment_point",
+      "label": "Check 6 · eudaimonic wellbeing",
+      "chapter": "06-meaning-values-and-wellbeing.md",
+      "criteria": "Record how the experience felt and what still mattered later. Use two records to explain a choice and what you would still ask the person involved.",
+      "worked_case": "Two events fill the same Saturday afternoon. Would you enter a contest for a certificate or help someone organise materials anonymously? Pick one and name a condition that could change your mind. I would keep a promise to help. If someone else can help and the prize gives access to training I need, I might ask to reschedule. To check the need for training, [try without hints](../craft/03-learning-and-mastery.md#where-did-you-stall-without-prompts). You could start with the contest, say when you would withdraw, and set a review date. If you wrote “worth more”, would losing recognition or training change it?"
+    },
+    {
+      "id": "real-options",
+      "type": "mental_model",
+      "label": "real options",
+      "chapter": "07-life-strategy-under-uncertainty.md",
+      "description": "Borrow once. Attend a full rehearsal. Log travel and next-day energy. A small trial preserves the option to leave."
+    },
+    {
+      "id": "life-case-7",
+      "type": "concept",
+      "label": "Life Strategy Under Uncertainty",
+      "chapter": "07-life-strategy-under-uncertainty.md",
+      "description": "Compare trial cost, resale and missed deadlines. Keeping an option has a price. Set a date to continue, switch or exit."
+    },
+    {
+      "id": "check-life-case-7",
+      "type": "assessment_point",
+      "label": "Check 7 · real options",
+      "chapter": "07-life-strategy-under-uncertainty.md",
+      "criteria": "Mark the trial, results and exit deadline on a timeline. Move the deadline and check which news can still affect your choice.",
+      "worked_case": "A club wants a year’s commitment. How try it? Agree a three-week trial ending Friday of week three; log preparation, travel, duty time. Write one burden that changes your commitment, e.g. two weeks over six hours plus lost study, leading to leave or renegotiate."
+    },
+    {
+      "id": "stakeholder-analysis",
+      "type": "mental_model",
+      "label": "stakeholder analysis",
+      "chapter": "08-choices-and-responsibility.md",
+      "description": "Lin can help open up. Visitors relying on access also have a stake. Identify who can act and who bears the cost of a change, then check the agreement."
+    },
+    {
+      "id": "life-case-8",
+      "type": "concept",
+      "label": "Choices and Responsibility",
+      "chapter": "08-choices-and-responsibility.md",
+      "description": "Distinguish the trial from a separate promise to cover Wednesday. Check each duty against time, permission and who needs to hear of a change."
+    },
+    {
+      "id": "check-life-case-8",
+      "type": "assessment_point",
+      "label": "Check 8 · stakeholder analysis",
+      "chapter": "08-choices-and-responsibility.md",
+      "criteria": "Name who needs to know what when a promise changes. Arrange a handoff you can check and a remedy if delivery fails.",
+      "worked_case": "You withdraw a promise to lend a camera. What now? Write promptly: what changed, which plans depend on it, and your alternative (another time, device or lender). Ask the borrower to confirm receipt and the next step. Check what any substitute accepted, and get permission before lending someone else’s camera. Agree a solution, time, place and cost; set a review date and contact them again if nothing has arrived."
+    },
+    {
+      "id": "life-case-9",
+      "type": "concept",
+      "label": "Comprehensive Review",
+      "chapter": "09-comprehensive-review.md",
+      "description": "Predict attendance, shared practice and a friend’s waiting time separately. Compare both records before agreeing on another week."
+    },
+    {
+      "id": "check-life-case-9",
+      "type": "assessment_point",
+      "label": "Check 9 · metacognitive calibration",
+      "chapter": "09-comprehensive-review.md",
+      "criteria": "Turn an impression into a record you can check. Give two explanations for a blank, revise the recording method and set a review date.",
+      "worked_case": "You think you rarely forget to check a plant in your care. How could you check this impression on your own and decide whether to change next week’s routine? For instance, set the week’s dates, plan one check a day and predict how many of seven you will miss. Log inspection, action and reason separately. An inspection can end with no watering. If misses cluster at a busy hour, move the reminder and compare another week. If you counted watering alone, revisit attendance and practice time."
+    }
+  ],
+  "edges": [
+    {
+      "source": "metacognitive-calibration",
+      "target": "life-case-1",
+      "type": "related"
+    },
+    {
+      "source": "check-life-case-1",
+      "target": "life-case-1",
+      "type": "related"
+    },
+    {
+      "source": "self-determination",
+      "target": "life-case-2",
+      "type": "related"
+    },
+    {
+      "source": "check-life-case-2",
+      "target": "life-case-2",
+      "type": "related"
+    },
+    {
+      "source": "life-case-1",
+      "target": "life-case-2",
+      "type": "prerequisite"
+    },
+    {
+      "source": "emotion-regulation",
+      "target": "life-case-3",
+      "type": "related"
+    },
+    {
+      "source": "check-life-case-3",
+      "target": "life-case-3",
+      "type": "related"
+    },
+    {
+      "source": "experiential-learning",
+      "target": "life-case-4",
+      "type": "related"
+    },
+    {
+      "source": "check-life-case-4",
+      "target": "life-case-4",
+      "type": "related"
+    },
+    {
+      "source": "social-connection",
+      "target": "life-case-5",
+      "type": "related"
+    },
+    {
+      "source": "check-life-case-5",
+      "target": "life-case-5",
+      "type": "related"
+    },
+    {
+      "source": "eudaimonic-wellbeing",
+      "target": "life-case-6",
+      "type": "related"
+    },
+    {
+      "source": "check-life-case-6",
+      "target": "life-case-6",
+      "type": "related"
+    },
+    {
+      "source": "life-case-5",
+      "target": "life-case-6",
+      "type": "prerequisite"
+    },
+    {
+      "source": "real-options",
+      "target": "life-case-7",
+      "type": "related"
+    },
+    {
+      "source": "check-life-case-7",
+      "target": "life-case-7",
+      "type": "related"
+    },
+    {
+      "source": "life-case-6",
+      "target": "life-case-7",
+      "type": "prerequisite"
+    },
+    {
+      "source": "stakeholder-analysis",
+      "target": "life-case-8",
+      "type": "related"
+    },
+    {
+      "source": "check-life-case-8",
+      "target": "life-case-8",
+      "type": "related"
+    },
+    {
+      "source": "life-case-7",
+      "target": "life-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "metacognitive-calibration",
+      "target": "life-case-9",
+      "type": "related"
+    },
+    {
+      "source": "check-life-case-9",
+      "target": "life-case-9",
+      "type": "related"
+    },
+    {
+      "source": "life-case-8",
+      "target": "life-case-9",
+      "type": "prerequisite"
+    },
+    {
+      "source": "life-case-1",
+      "target": "craft-case-8",
+      "type": "cross_path",
+      "target_path": "craft"
+    },
+    {
+      "source": "life-case-1",
+      "target": "life-case-3",
+      "type": "prerequisite"
+    },
+    {
+      "source": "life-case-1",
+      "target": "life-case-4",
+      "type": "prerequisite"
+    },
+    {
+      "source": "life-case-3",
+      "target": "life-case-5",
+      "type": "prerequisite"
+    },
+    {
+      "source": "life-case-1",
+      "target": "life-case-6",
+      "type": "prerequisite"
+    },
+    {
+      "source": "life-case-4",
+      "target": "life-case-7",
+      "type": "prerequisite"
+    },
+    {
+      "source": "life-case-5",
+      "target": "life-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "life-case-2",
+      "target": "life-case-9",
+      "type": "prerequisite"
+    },
+    {
+      "source": "life-case-4",
+      "target": "life-case-9",
+      "type": "prerequisite"
+    }
+  ]
+}

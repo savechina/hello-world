@@ -1,0 +1,363 @@
+{
+  "path": "society",
+  "lang": "en",
+  "updated": "2026-12-30",
+  "nodes": [
+    {
+      "id": "opportunity-cost",
+      "type": "mental_model",
+      "label": "opportunity cost",
+      "chapter": "01-scarcity-and-choice.md",
+      "description": "If a game is your best alternative to rehearsal, its value to you is the opportunity cost of rehearsing."
+    },
+    {
+      "id": "society-case-1",
+      "type": "concept",
+      "label": "Scarcity and Choice",
+      "chapter": "01-scarcity-and-choice.md",
+      "description": "A closed court or a shorter break can rule out the best alternative."
+    },
+    {
+      "id": "check-society-case-1",
+      "type": "assessment_point",
+      "label": "Check 1 · opportunity cost",
+      "chapter": "01-scarcity-and-choice.md",
+      "criteria": "List the options still available and say what taking one would cost you. Reconsider if transfer rights change.",
+      "worked_case": "A free ticket expires tonight. Is the show free? The ticket costs nothing. Check time and travel costs. If only you can use the ticket and your options are a game or a film at the same time, compare the show with the more valuable of those alternatives. If you can transfer the ticket, include what that allows too. Do not deduct fares twice if you have already subtracted them from each plan."
+    },
+    {
+      "id": "supply-and-demand",
+      "type": "mental_model",
+      "label": "supply and demand",
+      "chapter": "02-markets-and-prices.md",
+      "description": "Hold other conditions fixed to distinguish a price change from a shift of a schedule. Sales also depend on stock and access."
+    },
+    {
+      "id": "society-case-2",
+      "type": "concept",
+      "label": "Markets and Prices",
+      "chapter": "02-markets-and-prices.md",
+      "description": "Compare quantities for the same good, place and period at each price. Even when they match, people must meet to trade."
+    },
+    {
+      "id": "check-society-case-2",
+      "type": "assessment_point",
+      "label": "Check 2 · supply and demand",
+      "chapter": "02-markets-and-prices.md",
+      "criteria": "Sketch two explanations for the same price and sales pattern. Name a record that can distinguish them and check stock levels.",
+      "worked_case": "Umbrella sales and prices rise in rain. Did higher prices cause more sales? Rain may attract buyers while sellers raise prices. Compare different prices under similar weather, location and stock conditions, then check why the prices differed. One seller may expect a crowd from a nearby game as it ends. Even in identical rain, that stall may see more visitors."
+    },
+    {
+      "id": "externalities",
+      "type": "mental_model",
+      "label": "externalities",
+      "chapter": "03-market-failures.md",
+      "description": "The recording group bears a loss left out of the rehearsal decision. That is a negative externality."
+    },
+    {
+      "id": "society-case-3",
+      "type": "concept",
+      "label": "Market Failures",
+      "chapter": "03-market-failures.md",
+      "description": "Light can serve many at once. If exclusion is hard it resembles a public good. Each sheet used leaves one less. Open access can deplete that stock."
+    },
+    {
+      "id": "check-society-case-3",
+      "type": "assessment_point",
+      "label": "Check 3 · externalities",
+      "chapter": "03-market-failures.md",
+      "criteria": "Identify who is affected, who has access and whom an extra user might crowd out. Change the resource and test what the old rule can still solve.",
+      "worked_case": "Rehearsal disrupts recording, nobody volunteers to fund shared lights and shared paper runs out. Would one rule solve all three? Noise affects others, so try staggered rehearsals. A hallway light also helps people who did not pay, so discuss sharing its cost. Each sheet used leaves one fewer, so track use and remaining stock, then make a plan to allocate and refill it. Count the effort each rule adds and who still lacks access."
+    },
+    {
+      "id": "comparative-advantage",
+      "type": "mental_model",
+      "label": "comparative advantage",
+      "chapter": "04-trade-and-growth.md",
+      "description": "At constant rates A gives up one box and B half a box. A is faster at both but B has comparative advantage in cards."
+    },
+    {
+      "id": "society-case-4",
+      "type": "concept",
+      "label": "Trade and Growth",
+      "chapter": "04-trade-and-growth.md",
+      "description": "At six cards the old tools permit at most six boxes in two hours. New tools can raise the limit. Terms of trade decide how gains are shared."
+    },
+    {
+      "id": "check-society-case-4",
+      "type": "assessment_point",
+      "label": "Check 4 · comparative advantage",
+      "chapter": "04-trade-and-growth.md",
+      "criteria": "Calculate what each person gives up to make one more unit. Use a time budget to check whether a proposed division of labor meets both targets.",
+      "worked_case": "A makes four cards or four boxes an hour. B makes two cards or one box an hour. Each makes one item at a time at a steady rate. Switching products takes no time. Each originally spent one hour on each product. Now B makes cards for two hours and A spends half an hour on handoff. Can they keep the card total and make more boxes? Originally they made six cards and five boxes. B makes four cards in two hours. A spends half an hour on two more and half an hour on handoff, leaving one hour for four boxes. That is one fewer."
+    },
+    {
+      "id": "collective-action",
+      "type": "mental_model",
+      "label": "collective action",
+      "chapter": "05-institutions-and-cooperation.md",
+      "description": "When two people share a manual, checking a page can cost more than it earns the checker. Checking together can leave both ahead. Compare the payoffs for each choice."
+    },
+    {
+      "id": "incentives",
+      "type": "mental_model",
+      "label": "Incentives",
+      "chapter": "05-institutions-and-cooperation.md",
+      "description": "Points for bylines change the relative rewards of reporting and checking. Compare bylines and checks in issues with similar sports coverage."
+    },
+    {
+      "id": "society-case-5",
+      "type": "concept",
+      "label": "Institutions and Cooperation",
+      "chapter": "05-institutions-and-cooperation.md",
+      "description": "Compare old minutes. Track chances to speak by role. Match topics and check membership changes."
+    },
+    {
+      "id": "check-society-case-5",
+      "type": "assessment_point",
+      "label": "Check 5 · collective action",
+      "chapter": "05-institutions-and-cooperation.md",
+      "criteria": "Predict who might do what under a new reward rule. Compare two measures of the outcome and identify the record you still need.",
+      "worked_case": "More short proposals came in after a reward for submission counts began. Is that progress? Lin submits one idea three times for 1 point each. How many points if the editor merges the entries? Changing the report leaves her 3. Award 1 point per distinct idea per person and she gets 1. Xiaohe independently suggests it and earns 1 too. Check duplicate and acceptance rates, problems solved and other rule changes."
+    },
+    {
+      "id": "credit-and-time-value",
+      "type": "mental_model",
+      "label": "credit and time value",
+      "chapter": "06-money-credit-and-debt.md",
+      "description": "Ten tokens borrowed add ten in cash and ten in principal owed. Earlier use comes with a future obligation."
+    },
+    {
+      "id": "society-case-6",
+      "type": "concept",
+      "label": "Money, Credit, and Debt",
+      "chapter": "06-money-credit-and-debt.md",
+      "description": "Eleven less six leaves five. The extra one in the promised total is interest. Tokens circulate by acceptance. The loan has a due date."
+    },
+    {
+      "id": "check-society-case-6",
+      "type": "assessment_point",
+      "label": "Check 6 · credit and time value",
+      "chapter": "06-money-credit-and-debt.md",
+      "criteria": "Record a loan from both sides. Reconcile amounts, dates and what changed hands. Explain which entries move when one term changes.",
+      "worked_case": "A loan has ten tokens due, with no interest. Both parties agree to an extra week. Is the debt gone? Only the date changes. The borrower still owes ten and the lender still has a claim for ten. Payment or forgiveness would reduce it."
+    },
+    {
+      "id": "information-diffusion",
+      "type": "mental_model",
+      "label": "information diffusion",
+      "chapter": "07-information-media-and-networks.md",
+      "description": "All may copy one image. Trace times and the earliest available original."
+    },
+    {
+      "id": "society-case-7",
+      "type": "concept",
+      "label": "Information, Media, and Networks",
+      "chapter": "07-information-media-and-networks.md",
+      "description": "They may share a notice. Separate routes need not mean independent sources. Check the organiser and update time."
+    },
+    {
+      "id": "check-society-case-7",
+      "type": "assessment_point",
+      "label": "Check 7 · information diffusion",
+      "chapter": "07-information-media-and-networks.md",
+      "criteria": "Specify whether you count messages, shares or people. Count unique readers, then bound the count when the overlap is unknown.",
+      "worked_case": "The number of times a message was shared doubled. Did the number of readers double too? Suppose one share reached ten readers yesterday. Two shares read by those same ten people today would leave the audience unchanged. Two disjoint groups of ten would give twenty. Check actual readership and aggregate overlap counts."
+    },
+    {
+      "id": "financial-cycles",
+      "type": "mental_model",
+      "label": "financial cycles",
+      "chapter": "08-financial-cycles.md",
+      "description": "Ignore interest. Both lose ten. A loses a tenth. B has ten after debt and loses half. Borrowing magnifies the equity change."
+    },
+    {
+      "id": "society-case-8",
+      "type": "concept",
+      "label": "Financial Cycles",
+      "chapter": "08-financial-cycles.md",
+      "description": "Check deadlines, cash and renewal terms. With few buyers, forced sales may lower prices and trigger more sales."
+    },
+    {
+      "id": "check-society-case-8",
+      "type": "assessment_point",
+      "label": "Check 8 · financial cycles",
+      "chapter": "08-financial-cycles.md",
+      "criteria": "Draw a timeline of receipts and payments due. Check each shortfall at different sale prices and identify one feedback that could increase pressure.",
+      "worked_case": "Equipment bought for 100 fetches only 65 in a rushed sale. If sellers have time again, must the price recover to 100? An obsolete model may lose buyers even when sellers can wait. Compare rushed and ordinary sales of the same model in similar condition around the same date. Low prices in both groups would weaken the case that waiting alone restores the old price."
+    },
+    {
+      "id": "society-case-9",
+      "type": "concept",
+      "label": "Comprehensive Review",
+      "chapter": "09-comprehensive-review.md",
+      "description": "Compare gate, booking and entry records to find alternative uses of idle time. Who might a deposit exclude?"
+    },
+    {
+      "id": "check-society-case-9",
+      "type": "assessment_point",
+      "label": "Check 9 · opportunity cost",
+      "chapter": "09-comprehensive-review.md",
+      "criteria": "Set a trial period for a rule. Check use, exclusion and who bears the costs. Give conditions for keeping or revising it.",
+      "worked_case": "People queue for a court while some bookings go unused. Design a one-week trial. How would you decide whether to keep the rule? For one week call the next group after a cancellation or five minutes of absence, provided the court is playable. Compare slots with similar hours and weather the previous week. Record applicant groups, idle minutes and waits. Continue the trial if idle time falls without longer waits or signs of exclusion. If people must arrive much earlier, revise the notification rule. Ask those waiting what costs you missed."
+    }
+  ],
+  "edges": [
+    {
+      "source": "opportunity-cost",
+      "target": "society-case-1",
+      "type": "related"
+    },
+    {
+      "source": "check-society-case-1",
+      "target": "society-case-1",
+      "type": "related"
+    },
+    {
+      "source": "supply-and-demand",
+      "target": "society-case-2",
+      "type": "related"
+    },
+    {
+      "source": "check-society-case-2",
+      "target": "society-case-2",
+      "type": "related"
+    },
+    {
+      "source": "society-case-1",
+      "target": "society-case-2",
+      "type": "prerequisite"
+    },
+    {
+      "source": "externalities",
+      "target": "society-case-3",
+      "type": "related"
+    },
+    {
+      "source": "check-society-case-3",
+      "target": "society-case-3",
+      "type": "related"
+    },
+    {
+      "source": "society-case-2",
+      "target": "society-case-3",
+      "type": "prerequisite"
+    },
+    {
+      "source": "comparative-advantage",
+      "target": "society-case-4",
+      "type": "related"
+    },
+    {
+      "source": "check-society-case-4",
+      "target": "society-case-4",
+      "type": "related"
+    },
+    {
+      "source": "collective-action",
+      "target": "society-case-5",
+      "type": "related"
+    },
+    {
+      "source": "incentives",
+      "target": "society-case-5",
+      "type": "related"
+    },
+    {
+      "source": "check-society-case-5",
+      "target": "society-case-5",
+      "type": "related"
+    },
+    {
+      "source": "credit-and-time-value",
+      "target": "society-case-6",
+      "type": "related"
+    },
+    {
+      "source": "check-society-case-6",
+      "target": "society-case-6",
+      "type": "related"
+    },
+    {
+      "source": "information-diffusion",
+      "target": "society-case-7",
+      "type": "related"
+    },
+    {
+      "source": "check-society-case-7",
+      "target": "society-case-7",
+      "type": "related"
+    },
+    {
+      "source": "financial-cycles",
+      "target": "society-case-8",
+      "type": "related"
+    },
+    {
+      "source": "check-society-case-8",
+      "target": "society-case-8",
+      "type": "related"
+    },
+    {
+      "source": "society-case-7",
+      "target": "society-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "opportunity-cost",
+      "target": "society-case-9",
+      "type": "related"
+    },
+    {
+      "source": "check-society-case-9",
+      "target": "society-case-9",
+      "type": "related"
+    },
+    {
+      "source": "society-case-8",
+      "target": "society-case-9",
+      "type": "prerequisite"
+    },
+    {
+      "source": "society-case-8",
+      "target": "philosophy-case-7",
+      "type": "cross_path",
+      "target_path": "philosophy"
+    },
+    {
+      "source": "society-case-1",
+      "target": "society-case-4",
+      "type": "prerequisite"
+    },
+    {
+      "source": "society-case-3",
+      "target": "society-case-5",
+      "type": "prerequisite"
+    },
+    {
+      "source": "society-case-1",
+      "target": "society-case-6",
+      "type": "prerequisite"
+    },
+    {
+      "source": "society-case-5",
+      "target": "society-case-7",
+      "type": "prerequisite"
+    },
+    {
+      "source": "society-case-6",
+      "target": "society-case-8",
+      "type": "prerequisite"
+    },
+    {
+      "source": "society-case-4",
+      "target": "society-case-9",
+      "type": "prerequisite"
+    },
+    {
+      "source": "society-case-5",
+      "target": "society-case-9",
+      "type": "prerequisite"
+    }
+  ]
+}

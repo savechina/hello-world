@@ -1,33 +1,36 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
-  <title id="title">勾股定理：两直角边上的正方形面积和等于斜边上的正方形面积</title>
-  <desc id="desc">示意图：直角三角形三条边上各画一个正方形，标注 a²、b²、c²，满足 a² + b² = c²。</desc>
-  <!-- 白底与标题 -->
-  <rect width="720" height="420" fill="#ffffff"/>
-  <text x="360" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2937">勾股定理：a² + b² = c²</text>
-  <!-- 三条边上的正方形 -->
-  <g stroke-width="2">
-    <rect x="230" y="160" width="120" height="120" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
-    <rect x="350" y="280" width="90" height="90" fill="#059669" fill-opacity="0.08" stroke="#059669"/>
-    <polygon points="350,160 440,280 560,190 470,70" fill="#dc2626" fill-opacity="0.08" stroke="#dc2626"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 380" role="img" aria-labelledby="title desc">
+  <title id="title">同一个斜边正方形的两种看法 / Two views of the square on the hypotenuse</title>
+  <desc id="desc">直角边长为 3 和 4。斜边上的正方形能放下四块面积各为 6 的三角形和一块面积为 1 的小正方形。Four copies of the triangle with legs 3 and 4 surround a unit square.</desc>
+  <rect width="650" height="380" rx="10" fill="#fff"/>
+  <path d="M315 24V355" stroke="#d8dee7" stroke-width="2"/>
+  <!-- Left panel, 27 units per grid step. -->
+  <g stroke-width="2.5" stroke-linejoin="round">
+    <polygon id="leg-a" points="102,122 102,203 21,203 21,122" fill="#e6f1ff" stroke="#155bad"/>
+    <polygon id="leg-b" points="102,203 210,203 210,311 102,311" fill="#dff8f1" stroke="#03695f"/>
+    <polygon id="hypotenuse" points="102,122 210,203 291,95 183,14" fill="#fff5e0" stroke="#a14318"/>
+    <polygon id="unit-triangle" points="102,122 102,203 210,203" fill="none" stroke="#273a54"/>
+    <path d="M102 191H114V203" stroke="#273a54" fill="none" stroke-width="2"/>
   </g>
-  <!-- 直角三角形本体与直角标记 -->
-  <polygon points="350,160 440,280 350,280" fill="#ffffff" stroke="#374151" stroke-width="2.5"/>
-  <path d="M 350 262 L 368 262 L 368 280" fill="none" stroke="#6b7280" stroke-width="1.5"/>
-  <!-- 边长标注 -->
-  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
-    <text x="363" y="225" font-size="14" fill="#2563eb">a</text>
-    <text x="396" y="272" font-size="14" fill="#059669">b</text>
+  <!-- Right panel, 39 units per step. One hypotenuse per outside edge. -->
+  <g id="tiles" stroke="#334765" stroke-width="2.3" stroke-linejoin="round">
+    <polygon points="459,22 615,139 459,139" fill="#dff8f1"/>
+    <polygon points="615,139 498,295 498,139" fill="#e6f1ff"/>
+    <polygon points="498,295 342,178 498,178" fill="#dff8f1"/>
+    <polygon points="342,178 459,22 459,178" fill="#e6f1ff"/>
+    <polygon points="459,139 498,139 498,178 459,178" fill="#ffdc96"/>
   </g>
-  <!-- 正方形面积标注 -->
-  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
-    <text x="290" y="228" font-size="20" font-weight="700" fill="#2563eb">a²</text>
-    <text x="395" y="332" font-size="20" font-weight="700" fill="#059669">b²</text>
-    <text x="455" y="182" font-size="20" font-weight="700" fill="#dc2626">c²</text>
-  </g>
-  <!-- 公式与说明 -->
-  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
-    <text x="575" y="345" font-size="18" font-weight="700" fill="#1f2937">a² + b² = c²</text>
-    <text x="360" y="400" font-size="13" fill="#6b7280">勾股定理：两直角边上正方形的面积和 = 斜边上正方形的面积</text>
+  <polygon id="whole" points="459,22 615,139 498,295 342,178" fill="none" stroke="#a14318" stroke-width="3"/>
+  <g text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="600" fill="#273a54">
+    <text x="62" y="172" fill="#155bad">9</text>
+    <text x="156" y="266" fill="#03695f">16</text>
+    <text x="196" y="118" fill="#9d3c16" font-size="32">?</text>
+    <text x="159" y="197" font-size="20">4</text>
+    <text x="115" y="170" font-size="20">3</text>
+    <text x="159" y="144" fill="#9d3c16" font-style="italic">c</text>
+    <text x="511" y="110">6</text><text x="537" y="202">6</text>
+    <text x="446" y="227">6</text><text x="420" y="124">6</text>
+    <text x="478.5" y="167" fill="#73330e">1</text>
+    <text x="156" y="354">3² + 4²</text>
+    <text x="479" y="354">4 × 6 + 1</text>
   </g>
 </svg>

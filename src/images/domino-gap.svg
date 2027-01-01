@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="344" viewBox="0 0 450 344" role="img" aria-labelledby="title desc">
+  <title id="title">10 cm × 2 cm</title>
+  <desc id="desc">A tile pivots at its lower right corner O. Over a gap of 10 cm its top edge reaches the next tile at A on the floor and B two centimetres higher.</desc>
+  <rect width="450" height="344" fill="#fff" rx="9"/>
+  <!-- 22 units per centimetre. O is fixed. The front corner traces a quarter circle. -->
+  <rect id="start" x="70" y="59" width="44" height="220" fill="#eff8f9" stroke="#007269" stroke-width="2.5" stroke-dasharray="7 4"/>
+  <rect id="next" x="334" y="59" width="44" height="220" fill="#e7eef8" stroke="#365276" stroke-width="2.5"/>
+  <rect x="70" y="59" width="44" height="220" transform="rotate(38 114 279)" fill="#e0f2ed" stroke="#08786f" stroke-width="2.5" stroke-dasharray="7 4"/>
+  <rect id="flat" x="114" y="235" width="220" height="44" fill="#c5e7e0" stroke="#006961" stroke-width="2.5"/>
+  <path d="M29 279H422" fill="none" stroke="#3f4f65" stroke-width="2.5"/>
+  <path id="sweep" d="M114 59A220 220 0 0 1 334 279" fill="none" stroke="#076a61" stroke-width="2.6"/>
+  <path d="M294 138L301 161 280 149Z" fill="#076a61"/>
+  <g fill="none" stroke="#586a7d" stroke-width="1.8">
+    <path d="M70 44V33H114V44M38 59H49M43 59V279M38 279H49"/>
+    <path d="M114 304V315H173M275 315H334V304"/>
+  </g>
+  <circle cx="114" cy="279" r="5.5" fill="#006961"/>
+  <g stroke="#a23819" fill="#a23819">
+    <path d="M70 59H114" stroke-width="4"/>
+    <path d="M70 59H114" stroke-width="4" transform="rotate(38 114 279)"/>
+    <path id="contact" d="M334 279V235" stroke-width="5"/>
+    <circle id="A" cx="334" cy="279" r="5.5"/>
+    <circle id="B" cx="334" cy="235" r="5.5"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="21" text-anchor="middle" fill="#253d56">
+    <text x="92" y="24">2 cm</text>
+    <text x="224" y="322">10 cm</text>
+    <text x="28" y="169" transform="rotate(-90 28 169)">10 cm</text>
+    <g font-weight="bold">
+      <text x="95" y="302" fill="#006961">O</text>
+      <text x="355" y="275" fill="#95361b">A</text>
+      <text x="355" y="239" fill="#95361b">B</text>
+    </g>
+  </g>
+</svg>

@@ -21,18 +21,20 @@
     var headings = getHeadings(content);
     if (!headings.length) return;
 
+    var lang = document.documentElement.getAttribute('data-active-lang') || document.documentElement.lang;
+    var label = lang === 'en' ? 'On this page' : '本页目录';
     var aside = document.createElement('aside');
     aside.className = 'sidetoc';
-    aside.setAttribute('aria-label', '本页目录');
+    aside.setAttribute('aria-label', label);
 
     var title = document.createElement('div');
     title.className = 'pagetoc-title';
-    title.textContent = '本页目录';
+    title.textContent = label;
     aside.appendChild(title);
 
     var nav = document.createElement('nav');
     nav.className = 'pagetoc';
-    nav.setAttribute('aria-label', '本页目录');
+    nav.setAttribute('aria-label', label);
 
     var links = [];
     headings.forEach(function (heading) {
@@ -47,6 +49,7 @@
     aside.appendChild(nav);
     document.body.appendChild(aside);
 
+    var lastActive;
     function updateActive() {
       var marker = window.scrollY + 120;
       var active = headings[0].id;
@@ -55,11 +58,20 @@
           active = heading.id;
         }
       });
+      if (active === lastActive) return;
+      lastActive = active;
       links.forEach(function (link) {
         var isActive = link.getAttribute('href') === '#' + active;
         link.classList.toggle('active', isActive);
         if (isActive) {
           link.setAttribute('aria-current', 'location');
+          // Move only the long page index. scrollIntoView can move the chapter too.
+          if (aside.clientHeight) {
+            var above = link.offsetTop - aside.scrollTop;
+            var below = above + link.offsetHeight - aside.clientHeight;
+            if (above < 0) aside.scrollTop += above;
+            else if (below > 0) aside.scrollTop += below;
+          }
         } else {
           link.removeAttribute('aria-current');
         }
@@ -77,7 +89,11 @@
     }
 
     window.addEventListener('scroll', scheduleActive, { passive: true });
-    window.addEventListener('resize', scheduleActive);
+    window.addEventListener('resize', function () {
+      lastActive = null;
+      scheduleActive();
+    });
+    content.addEventListener('toggle', scheduleActive, true);
     updateActive();
   }
 

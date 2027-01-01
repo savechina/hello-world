@@ -1,35 +1,47 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
-  <title id="title">圆周率 π = 周长 ÷ 直径</title>
-  <desc id="desc">示意图：圆心 O、半径 r、直径、一段加粗的弧长和一块阴影扇形，右侧给出 π = 周长除以直径、C = 2πr、S = πr²。</desc>
-  <!-- 白底与标题 -->
-  <rect width="720" height="420" fill="#ffffff"/>
-  <text x="360" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2937">圆周率：π = 周长 ÷ 直径</text>
-  <!-- 圆与阴影扇形 -->
-  <circle cx="250" cy="230" r="110" fill="none" stroke="#374151" stroke-width="2.5"/>
-  <path d="M 250 230 L 250 120 A 110 110 0 0 0 140 230 Z" fill="#2563eb" fill-opacity="0.12"/>
-  <!-- 直径与半径 -->
-  <line x1="140" y1="230" x2="360" y2="230" stroke="#6b7280" stroke-width="2"/>
-  <line x1="250" y1="230" x2="328" y2="152" stroke="#2563eb" stroke-width="2.5"/>
-  <!-- 加粗的弧长 -->
-  <path d="M 360 230 A 110 110 0 0 1 250 340" fill="none" stroke="#dc2626" stroke-width="4"/>
-  <!-- 圆心 -->
-  <circle cx="250" cy="230" r="4" fill="#1f2937"/>
-  <!-- 图内标注 -->
-  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
-    <text x="243" y="222" text-anchor="end" font-size="13" fill="#1f2937">O</text>
-    <text x="302" y="186" font-size="14" fill="#2563eb">r</text>
-    <text x="250" y="253" font-size="13" fill="#6b7280">直径 = 2r</text>
-    <text x="195" y="185" font-size="13" fill="#2563eb">扇形</text>
-    <text x="378" y="334" text-anchor="start" font-size="13" fill="#dc2626">弧长 l</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 368" role="img" aria-labelledby="title desc">
+  <title id="title">钟面与拱桥 / A clock face and a circular arch</title>
+  <desc id="desc">左图 A 和 B 在 12 点与 4 点。右图从圆心向弦作垂线。At left, radii bound a sector from 12 to 4. At right, the perpendicular from the center bisects the chord.</desc>
+  <rect width="704" height="368" rx="8" fill="#fff"/>
+  <path d="M346 21V347" stroke="#d5dee7" stroke-width="2"/>
+  <g stroke-width="2.5" stroke-linejoin="round">
+    <circle id="clock" cx="166" cy="180" r="126" fill="#fff" stroke="#455b73"/>
+    <path d="M166 180V54 A126 126 0 0 1 275.119 243Z" fill="#fff1d6"/>
+    <path d="M166 54 A126 126 0 0 1 275.119 243" fill="none" stroke="#a43d14" stroke-width="6"/>
+    <path d="M166 54V306" stroke="#15589d" stroke-dasharray="7 6"/>
+    <path d="M166 54V180L275.119 243" stroke="#15589d" fill="none" stroke-width="3.5"/>
+    <path d="M166 54L275.119 243" stroke="#007167" stroke-width="3"/>
+    <g fill="#263d59">
+      <circle cx="166" cy="54" r="5"/><circle cx="166" cy="180" r="5"/>
+      <circle cx="275.119" cy="243" r="5"/><circle cx="166" cy="306" r="5"/>
+      <circle cx="275.119" cy="117" r="5"/>
+    </g>
+    <circle id="arch" cx="522" cy="178" r="140" fill="#fff" stroke="#8292a5" stroke-dasharray="7 5"/>
+    <polygon id="section" points="522,178 522,66 606,66" fill="#e5f3ff" stroke="#15589d"/>
+    <path id="span" d="M438 66H606" stroke="#007167" stroke-width="3.5"/>
+    <path d="M438 66A140 140 0 0 1 606 66" stroke="#a43d14" stroke-width="6" fill="none"/>
+    <path d="M522 38V66" stroke="#a43d14" stroke-width="3.5"/>
+    <path d="M522 79H535V66" stroke="#263d59" fill="none" stroke-width="2"/>
+    <g fill="#263d59">
+      <circle cx="522" cy="178" r="5"/><circle cx="438" cy="66" r="5"/>
+      <circle cx="522" cy="66" r="4"/><circle cx="606" cy="66" r="5"/>
+    </g>
   </g>
-  <!-- 右侧公式 -->
-  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
-    <text x="560" y="150" font-size="17" font-weight="700" fill="#1f2937">π = 周长 ÷ 直径</text>
-    <text x="560" y="205" font-size="17" font-weight="700" fill="#2563eb">C = 2πr</text>
-    <text x="560" y="255" font-size="17" font-weight="700" fill="#2563eb">S = πr²</text>
-    <text x="560" y="295" font-size="13" fill="#6b7280">π ≈ 3.14159</text>
+  <g fill="#263d59" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="600">
+    <text x="166" y="36">A (12)</text>
+    <text x="149" y="187">O</text>
+    <text x="288" y="278">B (4)</text>
+    <text x="166" y="340">C₁ (6)</text>
+    <text x="292" y="94">C₂ (2)</text>
+    <text x="423" y="58">A</text><text x="619" y="58">B</text>
+    <text x="502" y="187">O</text><text x="503" y="91">M</text>
+    <g font-style="italic" font-size="24">
+      <text x="147" y="137" fill="#15589d">r</text>
+      <text x="231" y="106" fill="#a43d14">ℓ</text>
+      <text x="501" y="141" fill="#15589d">d</text>
+      <text x="578" y="130" fill="#15589d">r</text>
+      <text x="558" y="90" fill="#007167">a</text>
+      <text x="542" y="60" font-size="19" fill="#a43d14">h</text>
+    </g>
+    <text x="522" y="258">AB = 2a</text>
   </g>
-  <!-- 底部说明 -->
-  <text x="360" y="400" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#6b7280">圆：半径、弧长、扇形与圆周率</text>
 </svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="348" viewBox="0 0 600 348" role="img" aria-labelledby="title desc" xml:lang="zh">
+  <title id="title">排练室</title>
+  <desc id="desc">沿虚线折成屋脊。两个箭头都指向纸的右端。</desc>
+  <rect x="2" y="2" width="596" height="344" rx="4" fill="#fffdf6" stroke="#39495e" stroke-width="3"/>
+  <path id="fold" d="M2 174H598" stroke="#54667a" stroke-width="2" stroke-dasharray="10 8"/>
+  <g text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,sans-serif" font-size="54" font-weight="700" fill="#153454">
+    <text id="near" x="230" y="276">排练室</text>
+    <text id="far" x="230" y="276" transform="rotate(180 300 174)">排练室</text>
+  </g>
+  <g fill="#007064">
+    <path id="lower" d="M418 250H508V225L557 260L508 295V270H418Z"/>
+    <path id="upper" d="M44 78H134V53L183 88L134 123V98H44Z"/>
+  </g>
+</svg>
