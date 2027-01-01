@@ -1,0 +1,168 @@
+{
+  "path": "philosophy",
+  "lang": "en",
+  "updated": "2026-12-20",
+  "nodes": [
+    {
+      "id": "framework-thinking",
+      "type": "concept",
+      "label": "Framework Thinking: Build the Frame First",
+      "chapter": "01-thinking-frameworks.md"
+    },
+    {
+      "id": "decompose-problem",
+      "type": "assessment_point",
+      "label": "Decompose a Problem with First Principles",
+      "chapter": "01-thinking-frameworks.md",
+      "criteria": "Break a task into steps, identify parallel and dependent work and explain how a changed constraint affects completion time"
+    },
+    {
+      "id": "first-principles",
+      "type": "mental_model",
+      "label": "First Principles",
+      "chapter": "01-thinking-frameworks.md",
+      "description": "Return to definitions and constraints, then rebuild the conclusion"
+    },
+    {
+      "id": "map-is-not-territory",
+      "type": "mental_model",
+      "label": "The Map Is Not the Territory",
+      "chapter": "01-thinking-frameworks.md",
+      "description": "A model only keeps the relationships useful to its purpose; it cannot replace reality itself"
+    },
+    {
+      "id": "fact-vs-opinion",
+      "type": "concept",
+      "label": "Facts vs Opinions: Distinguishing Testable Statements",
+      "chapter": "02-seek-truth-from-facts.md"
+    },
+    {
+      "id": "identify-testable-claims",
+      "type": "assessment_point",
+      "label": "Identify Testable Claims",
+      "chapter": "02-seek-truth-from-facts.md",
+      "criteria": "Can judge whether a statement is fact or opinion and describe how to test it"
+    },
+    {
+      "id": "probabilistic-thinking",
+      "type": "mental_model",
+      "label": "Probabilistic Thinking",
+      "chapter": "02-seek-truth-from-facts.md",
+      "description": "Express uncertainty as a distribution, not a single answer"
+    },
+    {
+      "id": "cognitive-biases",
+      "type": "concept",
+      "label": "Cognitive Biases: When Shortcuts Fail",
+      "chapter": "03-cognitive-biases.md"
+    },
+    {
+      "id": "identify-anchoring-availability",
+      "type": "assessment_point",
+      "label": "Identify Anchoring and Availability Biases",
+      "chapter": "03-cognitive-biases.md",
+      "criteria": "Can point out anchoring or availability heuristic in everyday judgments and describe countermeasures"
+    },
+    {
+      "id": "inversion",
+      "type": "mental_model",
+      "label": "Inversion",
+      "chapter": "03-cognitive-biases.md",
+      "description": "Examine arguments from the opposite direction or from failure conditions"
+    },
+    {
+      "id": "mindware",
+      "type": "concept",
+      "label": "Mindware: Tools Installed in the Brain",
+      "chapter": "04-mindware.md"
+    },
+    {
+      "id": "distinguish-declarative-procedural",
+      "type": "assessment_point",
+      "label": "Distinguish Declarative from Procedural Knowledge",
+      "chapter": "04-mindware.md",
+      "criteria": "Compare recall of a rule with independent execution and choose a specific skill drill and retest"
+    },
+    {
+      "id": "compounding",
+      "type": "mental_model",
+      "label": "Compounding",
+      "chapter": "04-mindware.md",
+      "description": "Small sustained changes, repeated, produce nonlinear results"
+    },
+    {
+      "id": "stoic-dichotomy-control",
+      "type": "concept",
+      "label": "Stoic Dichotomy of Control",
+      "chapter": "05-stoicism-control.md"
+    },
+    {
+      "id": "apply-control-dichotomy",
+      "type": "assessment_point",
+      "label": "Apply the Dichotomy of Control",
+      "chapter": "05-stoicism-control.md",
+      "criteria": "Distinguish chosen actions, outcomes one can influence and current constraints, and explain when to adapt"
+    },
+    {
+      "id": "multi-perspective-thinking",
+      "type": "concept",
+      "label": "Multi-Perspective Thinking",
+      "chapter": "06-multi-perspective-thinking.md"
+    },
+    {
+      "id": "steelman-opposing-view",
+      "type": "assessment_point",
+      "label": "Steelman an Opposing View",
+      "chapter": "06-multi-perspective-thinking.md",
+      "criteria": "Restate the strongest reason, distinguish loss of support from contrary evidence and identify the remaining value choice."
+    },
+    {
+      "id": "scientific-method",
+      "type": "concept",
+      "label": "Scientific Method and Evidence",
+      "chapter": "07-scientific-method-evidence.md"
+    },
+    {
+      "id": "evaluate-research-claim",
+      "type": "assessment_point",
+      "label": "Evaluate a Research Claim",
+      "chapter": "07-scientific-method-evidence.md",
+      "criteria": "Can evaluate a research finding along four dimensions: sample, control group, correlation vs causation, and reproducibility"
+    },
+    {
+      "id": "philosophy-synthesis",
+      "type": "concept",
+      "label": "Philosophy Synthesis: Infrastructure of Thinking",
+      "chapter": "08-comprehensive-review.md"
+    },
+    {
+      "id": "philosophy-path-mastery",
+      "type": "assessment_point",
+      "label": "Philosophy Path Mastery",
+      "chapter": "08-comprehensive-review.md",
+      "criteria": "Can restate the core moves of all eight chapters without notes and give an example of applying all eight moves to one life problem"
+    }
+  ],
+  "edges": [
+    {"source": "framework-thinking", "target": "fact-vs-opinion", "type": "prerequisite"},
+    {"source": "fact-vs-opinion", "target": "cognitive-biases", "type": "prerequisite"},
+    {"source": "cognitive-biases", "target": "mindware", "type": "prerequisite"},
+    {"source": "mindware", "target": "stoic-dichotomy-control", "type": "prerequisite"},
+    {"source": "stoic-dichotomy-control", "target": "multi-perspective-thinking", "type": "prerequisite"},
+    {"source": "multi-perspective-thinking", "target": "scientific-method", "type": "prerequisite"},
+    {"source": "scientific-method", "target": "philosophy-synthesis", "type": "prerequisite"},
+    {"source": "framework-thinking", "target": "decompose-problem", "type": "related"},
+    {"source": "framework-thinking", "target": "first-principles", "type": "related"},
+    {"source": "framework-thinking", "target": "map-is-not-territory", "type": "related"},
+    {"source": "fact-vs-opinion", "target": "identify-testable-claims", "type": "related"},
+    {"source": "fact-vs-opinion", "target": "probabilistic-thinking", "type": "related"},
+    {"source": "cognitive-biases", "target": "identify-anchoring-availability", "type": "related"},
+    {"source": "cognitive-biases", "target": "inversion", "type": "related"},
+    {"source": "mindware", "target": "distinguish-declarative-procedural", "type": "related"},
+    {"source": "mindware", "target": "compounding", "type": "related"},
+    {"source": "stoic-dichotomy-control", "target": "apply-control-dichotomy", "type": "related"},
+    {"source": "multi-perspective-thinking", "target": "steelman-opposing-view", "type": "related"},
+    {"source": "scientific-method", "target": "evaluate-research-claim", "type": "related"},
+    {"source": "philosophy-synthesis", "target": "philosophy-path-mastery", "type": "related"}
+  ]
+}

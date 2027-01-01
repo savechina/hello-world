@@ -1,0 +1,324 @@
+sequence	zh	en
+M01	正面记 1 分	Give heads a score of 1
+M01	把正正那张卡复制一份	Copy the HH card
+M01	从负二分出发	Starting at −2
+M01	整副卡片的平方平均也多一	Each pair adds one
+M01	平方至少 400	square is at least 400
+M01	至多占四分之一	At most a quarter
+M02	缺席的十人补出两种	opposite rankings
+M02	8/10 = 80%	8/10 = 80%
+M02	8/20 = 40%	8/20 = 40%
+M02	(8 + 10)/20 = 90%	(8 + 10)/20 = 90%
+M02	11/20＝55%	11/20 = 55%
+M02	还得查当初谁选择了晨读	who chose to join
+M03	前两天的记录同时符合	Both rules fit the first two
+M03	排除第一条规则	rules out the first
+M03	哪天能把这条规则和翻倍区分开	daily count by
+M03	4＋3＝7	4 + 3 = 7
+M03	4 × 2＝8	4 × 2 = 8
+M04	纸条的左边缘	edge of the paper
+M04	不许接长纸条	without making a longer strip
+M04	上尺的 10 对准下尺的 4	upper 10 over the lower 4
+M04	4 × 5 ÷ 10	4 × 5 ÷ 10
+M04	3，还是 30	3 or 30
+M05	画出两份名单	two possible class lists
+M05	第二题那 9 人里	same nine names
+M05	55−9＝46	55 − 9 = 46
+M05	55−14＝41	55 − 14 = 41
+M05	还得查逐人的记录	individual records
+M05	直到 46 人	one at a time to 46
+M06	斜边长先空着	hypotenuse length blank
+M06	沿对角线各剪一刀	rectangles diagonally
+M06	外端对齐	matching their outer ends
+M06	4 − 3＝1	4 − 3 = 1
+M06	180° − 90°＝90°	180° − 90° = 90°
+M06	4 × 6＋1＝25	4 × 6 + 1 = 25
+M06	方孔就消失了	Equal legs leave no gap
+M07	桥拱不到半圆	smaller than a semicircle
+M07	半弦是 12 米	half-chord is 12 m
+M07	12^2+(r-4)^2=r^2	12^2+(r-4)^2=r^2
+M07	160=8r	160=8r
+M07	12^2+16^2=400	12^2+16^2=400
+M07	绝对值	absolute value
+M08	离地 6 米的点光源	point light 6 m
+M08	影长还是杆高的固定倍数吗	Does height alone fix
+M08	影尖的那个角	right triangles share
+M08	(4+s)/s=6/2=3	(4+s)/s=6/2=3
+M08	4=2s	4=2s
+M08	影长 4 米	shadow becomes 4 m
+M09	和与积都等于四	equality at four
+M09	三大于二	three above two
+M09	只改取值范围	narrow the range
+M09	ab-(a+b)=(a-1)(b-1)-1	ab-(a+b)=(a-1)(b-1)-1
+M09	每个因子至少是 1	each factor is at least 1
+M09	不同时为 2	not both 2
+M10	半秒时的速度	speed halfway through
+M10	恰好走 16 厘米吗	make it travel 16 cm
+M10	12.5 厘米	12.5 cm
+M10	(20+u)/4	(20+u)/4
+M10	u=32-15=17	u=32-15=17
+M10	36-15=21	36-15=21
+M10	10 到 20 之间	10 through 20
+M11	正好都过关	exactly 2 and pass
+M11	两段刚好碰头	intervals touch
+M11	少于 1 元或多于 9 元	below 1 or above 9
+M11	1、19、20 分钟	1, 19 or 20 minutes
+M11	2.2 和 2.3 元	2.2 and 2.3
+M12	9+3h+3h+h^2-9	9+3h+3h+h^2-9
+M12	h(6+h)	h(6+h)
+M12	约去非零	cancel nonzero
+M12	(-0.59)÷(-0.1)=5.9	(-0.59)÷(-0.1)=5.9
+M12	差距也就能任意小	as small as we like
+M12	s'(3)=6	s'(3)=6
+M12	单位不同	units differ
+M12.mark	两头一样远，前后各缩短一半也一样	The distances match even if we halve
+M12.mark	0 ÷ 0.2 = 0	0 ÷ 0.2 = 0
+M12.mark	−0.1 ÷ 0.1 = −1	−0.1 ÷ 0.1 = −1
+M12.mark	0.1 ÷ 0.1 = 1	0.1 ÷ 0.1 = 1
+M12.mark	位置的导数却始终是正一	Signed position has derivative +1
+M12.mark	当 $h$ 为负	For negative $h$
+M13	48/n	48/n
+M13	右端的读数从大到小排	right readings in decreasing order
+M13	16n×(4/n)=64	16n×(4/n)=64
+M13	真实水量只能是 32	Only 32 liters fits
+M13	24÷240=0.1	24÷240=0.1
+M13	分得更少，误差更大	Fewer intervals give a larger error
+M13	24÷241	24÷241
+M13.time	两次流速读数	two readings
+M13.time	5 × 1 + 8 × 1 = 13	5 × 1 + 8 × 1 = 13
+M13.time	5 × 0.5 + 8 × 0.5 = 6.5	5 × 0.5 + 8 × 0.5 = 6.5
+M14	(360+400)÷2×1=380	(360+400)÷2×1=380
+M14	(100+300)÷2=200	(100+300)÷2=200
+M14	200×9=1{,}800	200×9=1{,}800
+M14	(100+200)÷2×0.5=75	(100+200)÷2×0.5=75
+M14	200-75=125	200-75=125
+M14	250×0.5=125	250×0.5=125
+P01	画两种收纳图	Sketch two layouts
+P01	要开三盒	open three boxes
+P01	只开一盒	open one
+P01	两根线	two more cables
+P01	随身盒和留在家里的盒子	both the travel box
+P01	只开电线盒	only the cable box
+P02	所有队员都有徽章	All team members have badges
+P02	教练，有徽章，自己并不在队员名单上	coach who wears a badge without being a member
+P02	结论却不成立，这样的例子叫反例	conclusion fails is a counterexample
+P02	领取时是队员。她可能在今天退队	member at collection. Lin could have left today
+P02	签领当天的名册	roster on the date of collection
+P02	名单印好后入队	the day after printing
+P03	若没晨读	Without morning reading
+P03	78 − 66 = 12	78 − 66 = 12
+P03	8 − 6 = 2	8 − 6 = 2
+P03	70 + 6 = 76	70 + 6 = 76
+P03	晨读组还换了老师	teacher change
+P03	报名的人还有什么不同	how might volunteers differ
+P04	晚点更频繁吗	share of late trips rise
+P04	1/10 = 10%	1/10 = 10%
+P04	2/25 = 8%	2/25 = 8%
+P04	两趟晚点的分钟数	minutes on the two late trips
+P05	第一天和第六天	day one or day six
+P05	4 + 1 = 5	4 + 1 = 5
+P05	5/10 = 50%	5/10 = 50%
+P05	4/5 = 80%	4/5 = 80%
+P05	1/5 = 20%	1/5 = 20%
+P05	哪一天吗	which one from those counts
+P06	甲没有同意	A declines a swap
+P06	甲保留时段	keeps A first
+P06	乙先用	B priority
+P06	第二条规则无法决出先后	second rule leaves a tie
+P07	先写下进不去	what you would miss
+P07	剩下的币还能换材料	still buy supplies
+P07	画出所有能走到终点的路	sketch all paths
+P07	÷ 4 = 7.5	÷ 4 = 7.5
+P07	÷ 2 = 15	÷ 2 = 15
+P07	4 + 4 = 8	4 + 4 = 8
+P07	5 + 5 = 10	5 + 5 = 10
+P08	把纸分成两栏	Make two columns
+P08	提前一刻钟出发	Leave fifteen minutes earlier
+P08	请管理员确认	Call the caretaker
+P08	已拨电话	I called
+P08	门会准时开	door will open on time
+P08	事先约好	spare key in advance
+P09	两天在家办公	two days at home
+P09	60 × 5 = 300	60 × 5 = 300
+P09	50 × 2 × 3 = 300	50 × 2 × 3 = 300
+P09	300 − 200 = 100	300 − 200 = 100
+P09	下班时间	finishing times
+S01	钱不能退	no refund
+S01	40 + 18 = 58	40 + 18 = 58
+S01	40 + 12 = 52	40 + 12 = 52
+S01	58 − 52 = 6	58 − 52 = 6
+S01	沉没成本	sunk cost
+S01	18 − 8 = 10	18 − 8 = 10
+S02	学校不许转账	Transfers are forbidden
+S02	积分今晚到期	points expire tonight
+S02	纸券面值都是正整数	positive whole number
+S02	12 − 10 = 2	12 − 10 = 2
+S02	一张两分或两张一分	two-point voucher or two ones
+S03	三户合用一条暗巷	Three households share
+S03	净得一枚	leaving one each
+S03	3 − 1 = 2	3 − 1 = 2
+S03	三家各许一枚	one token apiece
+S03	灯却没装成	lane stays dark
+S04	60 ÷ 4 = 15	60 ÷ 4 = 15
+S04	60 ÷ 2 = 30	60 ÷ 2 = 30
+S04	所以只够做半个盒	those minutes would make half a box
+S04	五个和六个完整的盒子	five whole boxes with six
+S05	署名篇数得分	counts each pupil’s bylines
+S05	核对采访录音	checks an interview recording
+S05	署名仍是零	no byline
+S05	改错记录	corrections log
+S06	现金付出的 20 元写成 30 元	cash payment of 30 instead of 20
+S06	钱箱里却还有 80	till contains 80
+S06	整笔进货都没记	entire purchase went unrecorded
+S06	从账本找到进货单	Starting from the books
+S06	从进货单找回账本	Starting from invoices
+S07	每个人都附上	Everyone who replied
+S07	24 人确认收到	24 who confirm receipt
+S07	24 − 3 = 21	24 − 3 = 21
+S07	6 人没有回复	six silent recipients
+S07	看到了没回复	left it unanswered
+S08	10 ÷ 100 = 10%	10 ÷ 100 = 10%
+S08	100 − 80 = 20	100 − 80 = 20
+S08	90 − 80 = 10	90 − 80 = 10
+S08	10 ÷ 20 = 50%。两人都少十分	10 ÷ 20 = 50%. Both lose ten points
+S09	5 × 2 = 10	5 × 2 = 10
+S09	应退的钱	amount due back
+S09	10 − 8 = 2	10 − 8 = 2
+S09	退款还差八枚	shortfall of eight
+L01	先把估计和理由	Write your estimate
+L01	唯一的机会	your only chance
+L01	开了四轮	In four
+L01	三次没问	passed three times
+L01	分两栏记下	log questions and turns
+L02	书合上	keep it closed
+L02	桌上或书包里	desk and bag
+L02	坐下时看见书了吗	whether you saw it
+L02	是否开始读、是否读完	starts and completions separately
+L02	下一周调换顺序	swap the order
+L03	他看不起我的故事	story is beneath him
+L03	能和你确认哪些事	both confirm
+L03	都能查收件箱	both check for a reply
+L03	对这件事的解释	is your guess
+L03	生气是你感受到的	Anger is your feeling
+L03	还没做的选择	still a choice
+L04	三道题全空着	three questions are blank
+L04	没翻到背面	never turned the page
+L04	85 − 70 = 15	85 − 70 = 15
+L04	用到同一方法	using the same method
+L05	小周提出分工，五个人都点头	All five nod
+L05	报告正文仍然没人写	nobody is writing
+L05	先交什么、交给谁	deliver first and to whom
+L05	两行提纲	two-line outline
+L05	一人交来开头	opening paragraph
+L05	还缺哪张图	missing illustration
+L06	三小时空闲	three free hours
+L06	至少陪新同学一小时	at least an hour together
+L06	连续休息两小时	two uninterrupted hours
+L06	若只剩两小时	only two hours remain
+L06	一加二共三小时	one plus two hours
+L06	需要重新协商	Renegotiation is needed
+L07	两晚各有三小时	three hours on each
+L07	完成数和答对数	by attempts and by correct answers
+L07	30 − 9 = 21	30 − 9 = 21
+L07	25 − 2 = 23	25 − 2 = 23
+L07	难度相近的题	similar difficulty
+L08	试过的人都走对了	Everyone found the right door
+L08	哪些东西不能随稿走	what stays behind
+L08	只交文字	send only text
+L08	试走的人也换了	visitors changed too
+L08	不能单独证明	cannot isolate
+L09	先写下两个估计	wait in total
+L09	一周合计会等多少分钟	Write down both guesses
+L09	等得最久的日子却不同	longest wait on different days
+L09	5、5、5、5、20	5, 5, 5, 5, 20
+L09	20、5、5、5、5	20, 5, 5, 5, 5
+L09	先问他愿意等多久	how long they would wait
+L09.letter	希望三年后的我还能和朋友聊上半小时	talking with a friend three years from now
+L09.letter	下周五先拆一次信	Open the letter next Friday
+L09.letter	实际说了什么	actually said
+C01	填成两种样子	Fill out two versions
+C01	两行都写了 17	17 twice
+C01	一本 71，纸上多了一行 17	book 71 left over
+C01	两本书共用同一个编号	both copies share one code
+C02	箭头和登记条怎么配对	two bins be matched
+C02	同一个箱号	own number
+C02	故意只改一处	Change one label
+C02	同时数改动和错号	Count both during a move
+C03	各练十分钟	ten minutes each
+C03	两天后再默写	Two days later
+C03	每种练法只有一人	one person per method
+C03	一本书和一张登记表	a book and a return sheet
+C04	把通知写成一行	Write a one-line notice
+C04	三位不知情	three newcomers
+C04	7:59、8:00、8:01	7:59, 8:00 and 8:01
+C04	各自只看这一行	your line alone
+C04	答案依次是不用、要、要	no, yes, yes
+C04	不知道旧题的人	fresh readers
+C04	明天考试	Exam tomorrow
+C04.bus	乘客的上身相对车厢往前移	upper body moves forward relative to the bus
+C04.bus	合外力为零	zero net external force
+C04.bus	惯性本身不是一股推力	Inertia itself supplies no push
+C05	摆出两种投书的情形	Stage two returns
+C05	肩膀挡住	shoulder ahead
+C05	坐着和站着各试一次	try sitting and standing
+C06	二、二、二、二、七秒	two, two, two, two and seven
+C06	每次不超过五秒	every attempt
+C06	除以五是三秒	three seconds on average
+C06	只有乙合格	only B qualifies
+C07	200 ÷ 10 = 20	200 ÷ 10 = 20
+C07	15 × 10 = 150	15 × 10 = 150
+C07	同时领卡	all two hundred visitors
+C08	两个人来过	two people visited
+C08	书号一模一样	same codes
+C08	一个人也能还好几本书	One person can return several
+C08	人数应留空	Leave the count unknown
+C09	写下第一版说明	Write a first draft
+C09	登记表只添还书的一行	one new row
+C09	把登记表带走	takes the register home
+C09	把表夹回桌边	clip the sheet back
+C09	尚未由他人试用	awaiting a user trial
+N01	阀门开得更大	opens the valve wider
+N01	加强了原来的趋势	reinforce the original trend
+N01	正反馈	positive feedback
+N01	负反馈	negative feedback
+N01	阀门只有两档	only two settings
+N02	带岔口的环路	rings with one exit each
+N02	排除走不通的路	Ignore blocked paths
+N02	独立掷公平硬币	break ties independently
+N02	只拆墙，绕行	Remove the wall alone
+N02	机会才是一半	half chance
+N02	六次都掷出反面	Six tails
+N03	3,340 ÷ 334 = 10	3,340 ÷ 334 = 10
+N03	20,040 ÷ 334 = 60	20,040 ÷ 334 = 60
+N03	50 × 334 = 16,700	50 × 334 = 16,700
+N03	20,040 − 16,700 = 3,340	20,040 − 16,700 = 3,340
+N03	50 + 50 = 100	50 + 50 = 100
+N03	3,340 ÷ 420 ≈ 8	3,340 ÷ 420 ≈ 8
+N04	AA、AA、aa、aa	AA, AA, aa and aa
+N04	浅色那只只能是 aa	pale beetle must be aa
+N04	3/8	3/8
+N04	6/8	6/8
+N04	2 + 2 = 4	2 + 2 = 4
+N05	没烂完的叶片单列	remaining leaf pieces separate
+N05	40 + 15 + 30 = 85	40 + 15 + 30 = 85
+N05	100 − 85 = 15	100 − 85 = 15
+N05	15 − 10 = 5	15 − 10 = 5
+N05	边界扩到下游	Expand the boundary downstream
+N06	10 ÷ 4 = 2.5	10 ÷ 4 = 2.5
+N06	2 ÷ 4 = 0.5	2 ÷ 4 = 0.5
+N06	1 ÷ 4 = 0.25	1 ÷ 4 = 0.25
+N06	同一个计时标志	time the same event
+N07	读完一律减二	Always subtract two
+N07	20 + 2 = 22	20 + 2 = 22
+N07	20 × 1.2 = 24	20 × 1.2 = 24
+N07	标定值的不确定范围	reference uncertainty
+N07	校准一处	One point directly checks
+N08	7 − 2 = 5	7 − 2 = 5
+N08	直到四	Four brings
+N08	5 − 2 = 3	5 − 2 = 3
+N08	无卡时	Without it
+N08	把减二改成不减	Now subtract nothing
+N09	请先画两张不同的图	Sketch two different records
+N09	2 × 6 + 2 × 2 = 16	2 × 6 + 2 × 2 = 16
+N09	2 × 4 + 2 × 4 = 16	2 × 4 + 2 × 4 = 16
+N09	一只蝴蝶飞回来	A returning butterfly

@@ -1,0 +1,2934 @@
+[
+  {
+    "source": "common-sense/01",
+    "impact": "保留完整周三情境与答对数反转。在试排之前先分清指标和难度。",
+    "zh": {
+      "destination": "zh/life/07-life-strategy-under-uncertainty.md",
+      "heading": "把休息也算进同一段时间",
+      "blocks": [
+        "zh/common-sense/01-balanced-life.md:L42",
+        "zh/common-sense/01-balanced-life.md:L44",
+        "zh/common-sense/01-balanced-life.md:L46",
+        "zh/common-sense/01-balanced-life.md:L48"
+      ]
+    },
+    "en": {
+      "destination": "en/life/07-life-strategy-under-uncertainty.md",
+      "heading": "Count the break in the same time budget",
+      "blocks": [
+        "en/common-sense/01-balanced-life.md:L40",
+        "en/common-sense/01-balanced-life.md:L42",
+        "en/common-sense/01-balanced-life.md:L44",
+        "en/common-sense/01-balanced-life.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "common-sense/03",
+    "impact": "恢复原稿先让两个规则竞争的步骤，保留候选稿拿边界试读并精简措辞。",
+    "zh": {
+      "destination": "zh/craft/04-writing-and-communication.md",
+      "heading": "八点整算不算迟到？",
+      "blocks": [
+        "zh/common-sense/03-writing-to-think.md:L41",
+        "zh/common-sense/03-writing-to-think.md:L43",
+        "zh/common-sense/03-writing-to-think.md:L45",
+        "zh/common-sense/03-writing-to-think.md:L47"
+      ]
+    },
+    "en": {
+      "destination": "en/craft/04-writing-and-communication.md",
+      "heading": "Does eight o’clock count?",
+      "blocks": [
+        "en/common-sense/03-writing-to-think.md:L39",
+        "en/common-sense/03-writing-to-think.md:L41",
+        "en/common-sense/03-writing-to-think.md:L43",
+        "en/common-sense/03-writing-to-think.md:L45"
+      ]
+    }
+  },
+  {
+    "source": "common-sense/04",
+    "impact": "保留海报交接情境，把版本核对用于借书桌交接。",
+    "zh": {
+      "destination": "zh/craft/07-collaboration-and-coordination.md",
+      "heading": "三张图都叫最终版",
+      "blocks": [
+        "zh/common-sense/04-collaboration.md:L41",
+        "zh/common-sense/04-collaboration.md:L43",
+        "zh/common-sense/04-collaboration.md:L45",
+        "zh/common-sense/04-collaboration.md:L47"
+      ]
+    },
+    "en": {
+      "destination": "en/craft/07-collaboration-and-coordination.md",
+      "heading": "Three files called “final”",
+      "blocks": [
+        "en/common-sense/04-collaboration.md:L39",
+        "en/common-sense/04-collaboration.md:L41",
+        "en/common-sense/04-collaboration.md:L43",
+        "en/common-sense/04-collaboration.md:L45"
+      ]
+    }
+  },
+  {
+    "source": "life/03",
+    "impact": "保留权限对照，不把本次结果追溯到三次失败。",
+    "zh": {
+      "destination": "zh/life/01-self-knowledge-and-calibration.md",
+      "heading": "她会交稿，为什么还没交？",
+      "blocks": [
+        "zh/life/03-cognitive-breakthrough.md:L42",
+        "zh/life/03-cognitive-breakthrough.md:L44",
+        "zh/life/03-cognitive-breakthrough.md:L46",
+        "zh/life/03-cognitive-breakthrough.md:L48"
+      ]
+    },
+    "en": {
+      "destination": "en/life/01-self-knowledge-and-calibration.md",
+      "heading": "If she knows how, why is the draft missing?",
+      "blocks": [
+        "en/life/03-cognitive-breakthrough.md:L40",
+        "en/life/03-cognitive-breakthrough.md:L42",
+        "en/life/03-cognitive-breakthrough.md:L44",
+        "en/life/03-cognitive-breakthrough.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "nature/05",
+    "impact": "保留时间、位置、通行方式三个核验维度，再比较地铁图的用途。",
+    "zh": {
+      "destination": "zh/nature/07-models-and-uncertainty.md",
+      "heading": "绕行之前，先核对巷口",
+      "blocks": [
+        "zh/nature/05-map-is-not-territory.md:L43",
+        "zh/nature/05-map-is-not-territory.md:L45",
+        "zh/nature/05-map-is-not-territory.md:L47",
+        "zh/nature/05-map-is-not-territory.md:L49"
+      ]
+    },
+    "en": {
+      "destination": "en/nature/07-models-and-uncertainty.md",
+      "heading": "Check the alley before taking a detour",
+      "blocks": [
+        "en/nature/05-map-is-not-territory.md:L40",
+        "en/nature/05-map-is-not-territory.md:L42",
+        "en/nature/05-map-is-not-territory.md:L44",
+        "en/nature/05-map-is-not-territory.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "philosophy/07",
+    "impact": "恢复午休调查与上下界。英文去掉一句重复提示。保留新版能使 AI 标题一真一假的构造。",
+    "zh": {
+      "destination": "zh/philosophy/03-evidence-and-science.md",
+      "heading": "校刊调查证明了什么？",
+      "blocks": [
+        "zh/philosophy/07-scientific-method-evidence.md:L49",
+        "zh/philosophy/07-scientific-method-evidence.md:L51",
+        "zh/philosophy/07-scientific-method-evidence.md:L53",
+        "zh/philosophy/07-scientific-method-evidence.md:L55"
+      ]
+    },
+    "en": {
+      "destination": "en/philosophy/03-evidence-and-science.md",
+      "heading": "What did the school survey prove?",
+      "blocks": [
+        "en/philosophy/07-scientific-method-evidence.md:L47",
+        "en/philosophy/07-scientific-method-evidence.md:L52",
+        "en/philosophy/07-scientific-method-evidence.md:L54"
+      ]
+    }
+  },
+  {
+    "source": "philosophy/08",
+    "impact": "保留观察、原因与价值判断。删除旧七站章节计数。",
+    "zh": {
+      "destination": "zh/philosophy/09-comprehensive-review.md",
+      "heading": "延长开放时间值得吗？",
+      "blocks": [
+        "zh/philosophy/08-comprehensive-review.md:L46",
+        "zh/philosophy/08-comprehensive-review.md:L48",
+        "zh/philosophy/08-comprehensive-review.md:L50"
+      ]
+    },
+    "en": {
+      "destination": "en/philosophy/09-comprehensive-review.md",
+      "heading": "Should the library stay open later?",
+      "blocks": [
+        "en/philosophy/08-comprehensive-review.md:L44",
+        "en/philosophy/08-comprehensive-review.md:L46",
+        "en/philosophy/08-comprehensive-review.md:L48"
+      ]
+    }
+  },
+  {
+    "source": "society/08",
+    "impact": "保留义卖的两种账目解释。把旧七章概括拆回证言、押金和规则调整，逐段找证据。",
+    "zh": {
+      "destination": "zh/society/09-comprehensive-review.md",
+      "heading": "账上的三十元去哪儿了？",
+      "blocks": [
+        "zh/society/08-comprehensive-review.md:L44",
+        "zh/society/08-comprehensive-review.md:L46",
+        "zh/society/08-comprehensive-review.md:L48"
+      ]
+    },
+    "en": {
+      "destination": "en/society/09-comprehensive-review.md",
+      "heading": "Where did the missing thirty go?",
+      "blocks": [
+        "en/society/08-comprehensive-review.md:L42",
+        "en/society/08-comprehensive-review.md:L44",
+        "en/society/08-comprehensive-review.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "common-sense/02",
+    "impact": "沿用读书会笔记的两种检索线索，保留查找后的独立判断。删除连接一定优于分类的概括。",
+    "zh": {
+      "destination": "zh/craft/04-writing-and-communication.md",
+      "heading": "同一条笔记，下周还能找到吗？",
+      "blocks": [
+        "zh/common-sense/02-second-brain.md:L85",
+        "zh/common-sense/02-second-brain.md:L87",
+        "zh/common-sense/02-second-brain.md:L89"
+      ]
+    },
+    "en": {
+      "destination": "en/craft/04-writing-and-communication.md",
+      "heading": "Can you find the note next week?",
+      "blocks": [
+        "en/common-sense/02-second-brain.md:L83",
+        "en/common-sense/02-second-brain.md:L85",
+        "en/common-sense/02-second-brain.md:L87"
+      ]
+    }
+  },
+  {
+    "source": "common-sense/05",
+    "impact": "原稿获奖和新版落选共用一条判断，分开真假、接收人、许可和公布时间。",
+    "zh": {
+      "destination": "zh/life/08-choices-and-responsibility.md",
+      "heading": "知道结果就能公开祝贺吗？",
+      "blocks": [
+        "zh/common-sense/05-authenticity.md:L44",
+        "zh/common-sense/05-authenticity.md:L48"
+      ]
+    },
+    "en": {
+      "destination": "en/life/08-choices-and-responsibility.md",
+      "heading": "Can you announce a win?",
+      "blocks": [
+        "en/common-sense/05-authenticity.md:L42",
+        "en/common-sense/05-authenticity.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "common-sense/06",
+    "impact": "保留角标与等待回复两种解释。补上分母改变的反例，再衔接漏掉更正的代价。",
+    "zh": {
+      "destination": "zh/craft/frontier.md",
+      "heading": "点开次数少了，隐藏角标就有效吗？",
+      "blocks": [
+        "zh/common-sense/06-tools-and-attention.md:L43",
+        "zh/common-sense/06-tools-and-attention.md:L45",
+        "zh/common-sense/06-tools-and-attention.md:L47"
+      ]
+    },
+    "en": {
+      "destination": "en/craft/frontier.md",
+      "heading": "Did hiding the badge help?",
+      "blocks": [
+        "en/common-sense/06-tools-and-attention.md:L41",
+        "en/common-sense/06-tools-and-attention.md:L43",
+        "en/common-sense/06-tools-and-attention.md:L45"
+      ]
+    }
+  },
+  {
+    "source": "common-sense/07",
+    "impact": "沿用书与手机的两晚对照，删除提示读者凭直觉作答的套话。衔接吉他案例的线索、开始与完成。",
+    "zh": {
+      "destination": "zh/life/02-motivation-goals-and-habits.md",
+      "heading": "书放在桌上就会读吗？",
+      "blocks": [
+        "zh/common-sense/07-life-systems.md:L43",
+        "zh/common-sense/07-life-systems.md:L47",
+        "zh/common-sense/07-life-systems.md:L49"
+      ]
+    },
+    "en": {
+      "destination": "en/life/02-motivation-goals-and-habits.md",
+      "heading": "Will a book on the desk get read?",
+      "blocks": [
+        "en/common-sense/07-life-systems.md:L41",
+        "en/common-sense/07-life-systems.md:L45",
+        "en/common-sense/07-life-systems.md:L47"
+      ]
+    }
+  },
+  {
+    "source": "philosophy/05",
+    "impact": "同一场堵车，先查能否代讲，再查能否进门。把影响与直接控制的区别落到先后条件。",
+    "zh": {
+      "destination": "zh/philosophy/08-stoicism-and-practical-wisdom.md",
+      "heading": "请求发出后，还缺谁的答复？",
+      "blocks": [
+        "zh/philosophy/05-stoicism-control.md:L44",
+        "zh/philosophy/05-stoicism-control.md:L46",
+        "zh/philosophy/05-stoicism-control.md:L48",
+        "zh/philosophy/05-stoicism-control.md:L50"
+      ]
+    },
+    "en": {
+      "destination": "en/philosophy/08-stoicism-and-practical-wisdom.md",
+      "heading": "Whose reply is missing?",
+      "blocks": [
+        "en/philosophy/05-stoicism-control.md:L42",
+        "en/philosophy/05-stoicism-control.md:L44",
+        "en/philosophy/05-stoicism-control.md:L46",
+        "en/philosophy/05-stoicism-control.md:L48"
+      ]
+    }
+  },
+  {
+    "source": "society/05",
+    "impact": "补清回复均写门名的前提，否则不能由三人答错推出其余人都答对。衔接补发与印刷。",
+    "zh": {
+      "destination": "zh/society/07-information-media-and-networks.md",
+      "heading": "收到通知，怎么还会走错？",
+      "blocks": [
+        "zh/society/05-information-diffusion-history.md:L44",
+        "zh/society/05-information-diffusion-history.md:L46",
+        "zh/society/05-information-diffusion-history.md:L48"
+      ]
+    },
+    "en": {
+      "destination": "en/society/07-information-media-and-networks.md",
+      "heading": "Why did they go to the wrong place?",
+      "blocks": [
+        "en/society/05-information-diffusion-history.md:L42",
+        "en/society/05-information-diffusion-history.md:L44",
+        "en/society/05-information-diffusion-history.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "society/03",
+    "impact": "保留积分收紧的算例。明确领分先后与无息条件，补延期收费反例，连接商店现金流。",
+    "zh": {
+      "destination": "zh/society/08-financial-cycles.md",
+      "heading": "欠的一样多，谁会逾期？",
+      "blocks": [
+        "zh/society/03-financial-cycles.md:L46"
+      ]
+    },
+    "en": {
+      "destination": "en/society/08-financial-cycles.md",
+      "heading": "Who can repay on time?",
+      "blocks": [
+        "en/society/03-financial-cycles.md:L44"
+      ]
+    }
+  },
+  {
+    "source": "nature/01",
+    "impact": "保留关机后两种降温量的计算。统一目标温度，区分响应延迟与停机后的余效。",
+    "zh": {
+      "destination": "zh/nature/01-systems-and-feedback.md",
+      "heading": "关掉空调后，温度还会降多少？",
+      "blocks": [
+        "zh/nature/01-systems-beauty.md:L44",
+        "zh/nature/01-systems-beauty.md:L46",
+        "zh/nature/01-systems-beauty.md:L48"
+      ]
+    },
+    "en": {
+      "destination": "en/nature/01-systems-and-feedback.md",
+      "heading": "How far does the temperature fall after shutdown?",
+      "blocks": [
+        "en/nature/01-systems-beauty.md:L42",
+        "en/nature/01-systems-beauty.md:L44",
+        "en/nature/01-systems-beauty.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "philosophy/01",
+    "impact": "保留赶车装箱，补足清点时反转选择的条件。",
+    "zh": {
+      "destination": "zh/philosophy/01-problem-framing.md",
+      "heading": "明早要打开几个盒子？",
+      "blocks": [
+        "zh/philosophy/01-thinking-frameworks.md:L42",
+        "zh/philosophy/01-thinking-frameworks.md:L44",
+        "zh/philosophy/01-thinking-frameworks.md:L46",
+        "zh/philosophy/01-thinking-frameworks.md:L48"
+      ]
+    },
+    "en": {
+      "destination": "en/philosophy/01-problem-framing.md",
+      "heading": "How many boxes will you open?",
+      "blocks": [
+        "en/philosophy/01-thinking-frameworks.md:L40",
+        "en/philosophy/01-thinking-frameworks.md:L42",
+        "en/philosophy/01-thinking-frameworks.md:L44",
+        "en/philosophy/01-thinking-frameworks.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "life/05",
+    "impact": "保留五人等提纲的困境，区分行动证据与认同理由。",
+    "zh": {
+      "destination": "zh/life/05-relationships-and-communication.md",
+      "heading": "五个人都点头以后",
+      "blocks": [
+        "zh/life/05-leadership.md:L42",
+        "zh/life/05-leadership.md:L44",
+        "zh/life/05-leadership.md:L46",
+        "zh/life/05-leadership.md:L48"
+      ]
+    },
+    "en": {
+      "destination": "en/life/05-relationships-and-communication.md",
+      "heading": "Can all five start work?",
+      "blocks": [
+        "en/life/05-leadership.md:L40",
+        "en/life/05-leadership.md:L42",
+        "en/life/05-leadership.md:L44",
+        "en/life/05-leadership.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "society/02",
+    "impact": "保留同期限不同利息，接到实际回款和购买力。",
+    "zh": {
+      "destination": "zh/society/06-money-credit-and-debt.md",
+      "heading": "不收利息就没有代价吗？",
+      "blocks": [
+        "zh/society/02-debt-and-promises.md:L42",
+        "zh/society/02-debt-and-promises.md:L44",
+        "zh/society/02-debt-and-promises.md:L46",
+        "zh/society/02-debt-and-promises.md:L48"
+      ]
+    },
+    "en": {
+      "destination": "en/society/06-money-credit-and-debt.md",
+      "heading": "What does a free loan cost?",
+      "blocks": [
+        "en/society/02-debt-and-promises.md:L40",
+        "en/society/02-debt-and-promises.md:L42",
+        "en/society/02-debt-and-promises.md:L44",
+        "en/society/02-debt-and-promises.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "common-sense/08",
+    "impact": "保留采访稿两次交接检查，去掉旧路径章数，补查直接地址。",
+    "zh": {
+      "destination": "zh/craft/06-quality-and-taste.md",
+      "heading": "采访稿可以交了吗？",
+      "blocks": [
+        "zh/common-sense/08-comprehensive-review.md:L43",
+        "zh/common-sense/08-comprehensive-review.md:L45",
+        "zh/common-sense/08-comprehensive-review.md:L49",
+        "zh/common-sense/08-comprehensive-review.md:L51",
+        "zh/common-sense/08-comprehensive-review.md:L53"
+      ]
+    },
+    "en": {
+      "destination": "en/craft/06-quality-and-taste.md",
+      "heading": "Is the interview ready?",
+      "blocks": [
+        "en/common-sense/08-comprehensive-review.md:L41",
+        "en/common-sense/08-comprehensive-review.md:L43",
+        "en/common-sense/08-comprehensive-review.md:L47",
+        "en/common-sense/08-comprehensive-review.md:L49",
+        "en/common-sense/08-comprehensive-review.md:L51"
+      ]
+    }
+  },
+  {
+    "source": "nature/04",
+    "impact": "恢复座位传递，推到第二轮去重，区分可达与出席。",
+    "zh": {
+      "destination": "zh/nature/09-comprehensive-review.md",
+      "heading": "从哪个座位开始传通知？",
+      "blocks": [
+        "zh/nature/04-network-science.md:L44",
+        "zh/nature/04-network-science.md:L46",
+        "zh/nature/04-network-science.md:L48",
+        "zh/nature/04-network-science.md:L50"
+      ]
+    },
+    "en": {
+      "destination": "en/nature/09-comprehensive-review.md",
+      "heading": "Where should the notice start?",
+      "blocks": [
+        "en/nature/04-network-science.md:L41",
+        "en/nature/04-network-science.md:L43",
+        "en/nature/04-network-science.md:L45",
+        "en/nature/04-network-science.md:L47"
+      ]
+    }
+  },
+  {
+    "source": "life/01",
+    "impact": "保留暴雨时改计划，区分备选能否启用与能否安全出行。让读者自己写给同伴的决定和需要核对的条件。",
+    "zh": {
+      "destination": "zh/life/07-life-strategy-under-uncertainty.md",
+      "heading": "改去球馆还来得及吗？",
+      "blocks": [
+        "zh/life/01-abz-planning.md:L42",
+        "zh/life/01-abz-planning.md:L46",
+        "zh/life/01-abz-planning.md:L48"
+      ]
+    },
+    "en": {
+      "destination": "en/life/07-life-strategy-under-uncertainty.md",
+      "heading": "Can the group still switch to the gym?",
+      "blocks": [
+        "en/life/01-abz-planning.md:L40",
+        "en/life/01-abz-planning.md:L44",
+        "en/life/01-abz-planning.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "life/02",
+    "impact": "保留拍桌与睡眠线索，去掉猜测性格的预设答案。新问题要求实际改写判断，并留出只有对方能回答的问题。",
+    "zh": {
+      "destination": "zh/life/03-emotions-stress-and-resilience.md",
+      "heading": "听说他没睡好，你会改口吗？",
+      "blocks": [
+        "zh/life/02-iceberg-model.md:L42"
+      ]
+    },
+    "en": {
+      "destination": "en/life/03-emotions-stress-and-resilience.md",
+      "heading": "Would news of lost sleep change your mind?",
+      "blocks": [
+        "en/life/02-iceberg-model.md:L40"
+      ]
+    }
+  },
+  {
+    "source": "life/04",
+    "impact": "保留两次没考好的场景。原问只需回答是否懂得认真复习。改为让两人各执行十分钟，依照留下的记录决定怎样改。",
+    "zh": {
+      "destination": "zh/life/04-learning-from-experience.md",
+      "heading": "怎样看出这次复习改了什么？",
+      "blocks": [
+        "zh/life/04-after-action-review.md:L41"
+      ]
+    },
+    "en": {
+      "destination": "en/life/04-learning-from-experience.md",
+      "heading": "What changed in your revision?",
+      "blocks": [
+        "en/life/04-after-action-review.md:L39"
+      ]
+    }
+  },
+  {
+    "source": "life/06",
+    "impact": "保留看懂和独立解题的区分，修正单次卡住等于不会的推断。请读者出示独立尝试的记录，避免只要自称听懂。",
+    "zh": {
+      "destination": "zh/life/01-self-knowledge-and-calibration.md",
+      "heading": "看懂的那一步，合上书还能写吗？",
+      "blocks": [
+        "zh/life/06-knowledge-types-and-gaps.md:L41"
+      ]
+    },
+    "en": {
+      "destination": "en/life/01-self-knowledge-and-calibration.md",
+      "heading": "Can you start with the book closed?",
+      "blocks": [
+        "en/life/06-knowledge-types-and-gaps.md:L39"
+      ]
+    }
+  },
+  {
+    "source": "life/07",
+    "impact": "保留周末打分，拆开总分的组成，避免把个人偏好当统一公式。先构造同分却不愿再过的周末。",
+    "zh": {
+      "destination": "zh/life/06-meaning-values-and-wellbeing.md",
+      "heading": "两个周末都打八分，差在哪儿？",
+      "blocks": [
+        "zh/life/07-happiness-relationships-meaning.md:L42"
+      ]
+    },
+    "en": {
+      "destination": "en/life/06-meaning-values-and-wellbeing.md",
+      "heading": "Can two weekends earn the same score?",
+      "blocks": [
+        "en/life/07-happiness-relationships-meaning.md:L40"
+      ]
+    }
+  },
+  {
+    "source": "life/08",
+    "impact": "保留写信与散步，接到同伴愿望和下周回访。",
+    "zh": {
+      "destination": "zh/life/09-comprehensive-review.md",
+      "heading": "下雨后，信里的愿望还能实现吗？",
+      "blocks": [
+        "zh/life/08-comprehensive-review.md:L42",
+        "zh/life/08-comprehensive-review.md:L44",
+        "zh/life/08-comprehensive-review.md:L46",
+        "zh/life/08-comprehensive-review.md:L48"
+      ]
+    },
+    "en": {
+      "destination": "en/life/09-comprehensive-review.md",
+      "heading": "Does the plan survive the rain?",
+      "blocks": [
+        "en/life/08-comprehensive-review.md:L40",
+        "en/life/08-comprehensive-review.md:L42",
+        "en/life/08-comprehensive-review.md:L44",
+        "en/life/08-comprehensive-review.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "nature/03",
+    "impact": "保留行军蚁的假设机制，再用实测环路位移检验固定路线。",
+    "zh": {
+      "destination": "zh/nature/02-complexity-and-emergence.md",
+      "heading": "绕圈一定要有领队吗？",
+      "blocks": [
+        "zh/nature/03-ant-mill.md:L43",
+        "zh/nature/03-ant-mill.md:L45",
+        "zh/nature/03-ant-mill.md:L47",
+        "zh/nature/03-ant-mill.md:L49"
+      ]
+    },
+    "en": {
+      "destination": "en/nature/02-complexity-and-emergence.md",
+      "heading": "Does a circle need a leader?",
+      "blocks": [
+        "en/nature/03-ant-mill.md:L40",
+        "en/nature/03-ant-mill.md:L42",
+        "en/nature/03-ant-mill.md:L44",
+        "en/nature/03-ant-mill.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "nature/02",
+    "impact": "保留原稿的模拟反例，紧接候选稿的邻居选择实验。",
+    "zh": {
+      "destination": "zh/nature/02-complexity-and-emergence.md",
+      "heading": "没有领队能飞出队形吗？",
+      "blocks": [
+        "zh/nature/02-complexity.md:L45",
+        "zh/nature/02-complexity.md:L47"
+      ]
+    },
+    "en": {
+      "destination": "en/nature/02-complexity-and-emergence.md",
+      "heading": "Can a flock form without a leader?",
+      "blocks": [
+        "en/nature/02-complexity.md:L42",
+        "en/nature/02-complexity.md:L44"
+      ]
+    }
+  },
+  {
+    "source": "nature/06",
+    "impact": "恢复等间距与等用时的控制条件，区分转动和传播的量纲。",
+    "zh": {
+      "destination": "zh/nature/03-energy-matter-and-transformation.md",
+      "heading": "一块牌转得快，整排就传得快吗？",
+      "blocks": [
+        "zh/nature/06-domino-effect-physics.md:L44",
+        "zh/nature/06-domino-effect-physics.md:L46",
+        "zh/nature/06-domino-effect-physics.md:L48",
+        "zh/nature/06-domino-effect-physics.md:L50"
+      ]
+    },
+    "en": {
+      "destination": "en/nature/03-energy-matter-and-transformation.md",
+      "heading": "Does faster rotation mean faster spread?",
+      "blocks": [
+        "en/nature/06-domino-effect-physics.md:L41",
+        "en/nature/06-domino-effect-physics.md:L43",
+        "en/nature/06-domino-effect-physics.md:L45",
+        "en/nature/06-domino-effect-physics.md:L47"
+      ]
+    }
+  },
+  {
+    "source": "nature/07",
+    "impact": "保留原稿代际图和时间反例，移除无时点条件的疫情报道。",
+    "zh": {
+      "destination": "zh/nature/07-models-and-uncertainty.md",
+      "heading": "第三代落在哪一天？",
+      "blocks": [
+        "zh/nature/07-epidemics-evolution-biology.md:L71",
+        "zh/nature/07-epidemics-evolution-biology.md:L73"
+      ],
+      "target": "zh/nature/07-models-and-uncertainty.html#第三代落在哪一天"
+    },
+    "en": {
+      "destination": "en/nature/07-models-and-uncertainty.md",
+      "heading": "When does the third generation arrive?",
+      "blocks": [
+        "en/nature/07-epidemics-evolution-biology.md:L68",
+        "en/nature/07-epidemics-evolution-biology.md:L70"
+      ],
+      "target": "en/nature/07-models-and-uncertainty.html#when-does-the-third-generation-arrive"
+    }
+  },
+  {
+    "source": "nature/08",
+    "impact": "修正过时的七章计数，恢复回路和单向传播对照。",
+    "zh": {
+      "destination": "zh/nature/09-comprehensive-review.md",
+      "heading": "箭头会绕回起点吗？",
+      "blocks": [
+        "zh/nature/08-comprehensive-review.md:L46",
+        "zh/nature/08-comprehensive-review.md:L48"
+      ]
+    },
+    "en": {
+      "destination": "en/nature/09-comprehensive-review.md",
+      "heading": "Does the arrow come back?",
+      "blocks": [
+        "en/nature/08-comprehensive-review.md:L43",
+        "en/nature/08-comprehensive-review.md:L45"
+      ]
+    }
+  },
+  {
+    "source": "philosophy/02",
+    "impact": "保留窗口真假与是否应当增开的区分，用同一情境替代旧稿把感受和事实一概对立的开篇。",
+    "zh": {
+      "destination": "zh/philosophy/02-arguments-and-reasoning.md",
+      "heading": "事实主张也可能是错的",
+      "blocks": [
+        "zh/philosophy/02-seek-truth-from-facts.md:L71",
+        "zh/philosophy/02-seek-truth-from-facts.md:L73"
+      ]
+    },
+    "en": {
+      "destination": "en/philosophy/02-arguments-and-reasoning.md",
+      "heading": "A Factual Claim Can Be Wrong",
+      "blocks": [
+        "en/philosophy/02-seek-truth-from-facts.md:L70",
+        "en/philosophy/02-seek-truth-from-facts.md:L72"
+      ]
+    }
+  },
+  {
+    "source": "philosophy/03",
+    "impact": "恢复原价也可能提示质量的竞争解释，另作无关数字与成交价比较。",
+    "zh": {
+      "destination": "zh/philosophy/04-cognitive-biases.md",
+      "heading": "原价标签还透露了什么？",
+      "blocks": [
+        "zh/philosophy/03-cognitive-biases.md:L44",
+        "zh/philosophy/03-cognitive-biases.md:L46",
+        "zh/philosophy/03-cognitive-biases.md:L48",
+        "zh/philosophy/03-cognitive-biases.md:L50"
+      ]
+    },
+    "en": {
+      "destination": "en/philosophy/04-cognitive-biases.md",
+      "heading": "What else could a price tag suggest?",
+      "blocks": [
+        "en/philosophy/03-cognitive-biases.md:L42",
+        "en/philosophy/03-cognitive-biases.md:L44",
+        "en/philosophy/03-cognitive-biases.md:L46",
+        "en/philosophy/03-cognitive-biases.md:L48"
+      ]
+    }
+  },
+  {
+    "source": "philosophy/04",
+    "impact": "恢复绳结的三个检验，防止把左右手差异直接归为不理解。",
+    "zh": {
+      "destination": "zh/philosophy/05-knowledge-and-expertise.md",
+      "heading": "换一只手，还能打好这个结吗？",
+      "blocks": [
+        "zh/philosophy/04-mindware.md:L47",
+        "zh/philosophy/04-mindware.md:L49",
+        "zh/philosophy/04-mindware.md:L51"
+      ]
+    },
+    "en": {
+      "destination": "en/philosophy/05-knowledge-and-expertise.md",
+      "heading": "Can you tie the knot with the other hand?",
+      "blocks": [
+        "en/philosophy/04-mindware.md:L45",
+        "en/philosophy/04-mindware.md:L47",
+        "en/philosophy/04-mindware.md:L49"
+      ]
+    }
+  },
+  {
+    "source": "philosophy/06",
+    "impact": "保留原稿家庭择业分歧。第三方要替双方各写一句可被当事人改正的猜测，再决定该查工资还是见面时间。",
+    "zh": {
+      "destination": "zh/philosophy/06-ethics-and-values.md",
+      "heading": "家人反对的是哪一步？",
+      "blocks": [
+        "zh/philosophy/06-multi-perspective-thinking.md:L44"
+      ]
+    },
+    "en": {
+      "destination": "en/philosophy/06-ethics-and-values.md",
+      "heading": "Which part worries the family?",
+      "blocks": [
+        "en/philosophy/06-multi-perspective-thinking.md:L42"
+      ]
+    }
+  },
+  {
+    "source": "society/01",
+    "impact": "保留无零钱和物物交换，区分能否找零与是否接受。追问交换卡在哪一步。",
+    "zh": {
+      "destination": "zh/society/06-money-credit-and-debt.md",
+      "heading": "谁愿意收这张饭票？",
+      "blocks": [
+        "zh/society/01-money-from-where.md:L44",
+        "zh/society/01-money-from-where.md:L48",
+        "zh/society/01-money-from-where.md:L50"
+      ]
+    },
+    "en": {
+      "destination": "en/society/06-money-credit-and-debt.md",
+      "heading": "Who will accept the meal ticket?",
+      "blocks": [
+        "en/society/01-money-from-where.md:L42",
+        "en/society/01-money-from-where.md:L46",
+        "en/society/01-money-from-where.md:L48"
+      ]
+    }
+  },
+  {
+    "source": "society/04",
+    "impact": "沿用已有书摊进货算例，旧链接直达现金、存货和应付款的核对步骤。",
+    "zh": {
+      "destination": "zh/society/06-money-credit-and-debt.md",
+      "heading": "一笔进货留下几项记录？",
+      "blocks": [
+        "zh/society/04-double-entry-bookkeeping.md:L44",
+        "zh/society/04-double-entry-bookkeeping.md:L46",
+        "zh/society/04-double-entry-bookkeeping.md:L48",
+        "zh/society/04-double-entry-bookkeeping.md:L50"
+      ]
+    },
+    "en": {
+      "destination": "en/society/06-money-credit-and-debt.md",
+      "heading": "What does a delivery change?",
+      "blocks": [
+        "en/society/04-double-entry-bookkeeping.md:L42",
+        "en/society/04-double-entry-bookkeeping.md:L44",
+        "en/society/04-double-entry-bookkeeping.md:L46",
+        "en/society/04-double-entry-bookkeeping.md:L48"
+      ]
+    }
+  },
+  {
+    "source": "society/06",
+    "impact": "保留截图追溯并补同图不同源的反例。",
+    "zh": {
+      "destination": "zh/society/07-information-media-and-networks.md",
+      "heading": "三家都用了同一张图，能算几份证据？",
+      "blocks": [
+        "zh/society/06-information-literacy.md:L42",
+        "zh/society/06-information-literacy.md:L44",
+        "zh/society/06-information-literacy.md:L46",
+        "zh/society/06-information-literacy.md:L48"
+      ]
+    },
+    "en": {
+      "destination": "en/society/07-information-media-and-networks.md",
+      "heading": "Do three copies of a picture give three sources?",
+      "blocks": [
+        "en/society/06-information-literacy.md:L40",
+        "en/society/06-information-literacy.md:L42",
+        "en/society/06-information-literacy.md:L44",
+        "en/society/06-information-literacy.md:L46"
+      ]
+    }
+  },
+  {
+    "source": "society/07",
+    "impact": "恢复同分困境，区分看不见工作、交接失败和激励不足。先为同样交白卷构造两种不同原因，分开看未收到材料和不想做。",
+    "zh": {
+      "destination": "zh/society/05-institutions-and-cooperation.md",
+      "heading": "小组少交了一段，谁能查出原因？",
+      "blocks": [
+        "zh/society/07-institutions-and-cooperation.md:L42"
+      ]
+    },
+    "en": {
+      "destination": "en/society/05-institutions-and-cooperation.md",
+      "heading": "Why is a paragraph missing?",
+      "blocks": [
+        "en/society/07-institutions-and-cooperation.md:L40"
+      ]
+    }
+  },
+  {
+    "source": "math/01",
+    "impact": "保留频率实验和计算，区分给定的概率和观察到的比例。",
+    "zh": {
+      "destination": "zh/math/01-probability-intuition.md",
+      "heading": "概率说的是长期规律",
+      "blocks": [
+        "zh/math/01-probability-intuition.md:L91",
+        "zh/math/01-probability-intuition.md:L93",
+        "zh/math/01-probability-intuition.md:L95",
+        "zh/math/01-probability-intuition.md:L97",
+        "zh/math/01-probability-intuition.md:L99",
+        "zh/math/01-probability-intuition.md:L101"
+      ]
+    },
+    "en": {
+      "destination": "en/math/01-probability-intuition.md",
+      "heading": "Long-Run Frequency Is What Probability Predicts",
+      "blocks": [
+        "en/math/01-probability-intuition.md:L92",
+        "en/math/01-probability-intuition.md:L94",
+        "en/math/01-probability-intuition.md:L96",
+        "en/math/01-probability-intuition.md:L98",
+        "en/math/01-probability-intuition.md:L100",
+        "en/math/01-probability-intuition.md:L102"
+      ]
+    }
+  },
+  {
+    "source": "math/02",
+    "impact": "保留同均值分数组，逐人核对低于分数线的数量。",
+    "zh": {
+      "destination": "zh/math/02-statistics-judgment.md",
+      "heading": "同样的平均分，有多少人没过线？",
+      "blocks": [
+        "zh/math/02-statistics-judgment.md:L104",
+        "zh/math/02-statistics-judgment.md:L106",
+        "zh/math/02-statistics-judgment.md:L108",
+        "zh/math/02-statistics-judgment.md:L110",
+        "zh/math/02-statistics-judgment.md:L112",
+        "zh/math/02-statistics-judgment.md:L114"
+      ]
+    },
+    "en": {
+      "destination": "en/math/02-statistics-judgment.md",
+      "heading": "Same average, but how many fell below the cutoff?",
+      "blocks": [
+        "en/math/02-statistics-judgment.md:L104",
+        "en/math/02-statistics-judgment.md:L106",
+        "en/math/02-statistics-judgment.md:L108",
+        "en/math/02-statistics-judgment.md:L110",
+        "en/math/02-statistics-judgment.md:L112",
+        "en/math/02-statistics-judgment.md:L114"
+      ]
+    }
+  },
+  {
+    "source": "math/03",
+    "impact": "保留逐次乘同一倍数的计算，增长推断限于倍数不变的阶段。",
+    "zh": {
+      "destination": "zh/math/03-exponential-growth.md",
+      "heading": "指数增长每次乘同一个倍数",
+      "blocks": [
+        "zh/math/03-exponential-growth.md:L93",
+        "zh/math/03-exponential-growth.md:L95",
+        "zh/math/03-exponential-growth.md:L99",
+        "zh/math/03-exponential-growth.md:L101",
+        "zh/math/03-exponential-growth.md:L103"
+      ]
+    },
+    "en": {
+      "destination": "en/math/03-exponential-growth.md",
+      "heading": "Exponential Growth Multiplies by the Same Factor Each Period",
+      "blocks": [
+        "en/math/03-exponential-growth.md:L93",
+        "en/math/03-exponential-growth.md:L95",
+        "en/math/03-exponential-growth.md:L99",
+        "en/math/03-exponential-growth.md:L101",
+        "en/math/03-exponential-growth.md:L103"
+      ]
+    }
+  },
+  {
+    "source": "math/04",
+    "impact": "原稿先告诉读者要相加。保留 8 乘 4 的两种算法和一般式，先用 4 乘 4 让读者分辨两种都猜得中的规则，再选能区分它们的数。",
+    "zh": {
+      "destination": "zh/math/04-logarithms.md",
+      "heading": "倍数相乘，轮数怎么算？ {#三条法则把乘法变成加法}",
+      "blocks": [
+        "zh/math/04-logarithms.md:L112",
+        "zh/math/04-logarithms.md:L114",
+        "zh/math/04-logarithms.md:L116",
+        "zh/math/04-logarithms.md:L118",
+        "zh/math/04-logarithms.md:L120",
+        "zh/math/04-logarithms.md:L122",
+        "zh/math/04-logarithms.md:L124",
+        "zh/math/04-logarithms.md:L126",
+        "zh/math/04-logarithms.md:L128",
+        "zh/math/04-logarithms.md:L130"
+      ]
+    },
+    "en": {
+      "destination": "en/math/04-logarithms.md",
+      "heading": "When factors multiply, what happens to the round counts? {#three-rules-turn-multiplication-into-addition}",
+      "blocks": [
+        "en/math/04-logarithms.md:L113",
+        "en/math/04-logarithms.md:L115",
+        "en/math/04-logarithms.md:L117",
+        "en/math/04-logarithms.md:L119",
+        "en/math/04-logarithms.md:L121",
+        "en/math/04-logarithms.md:L123",
+        "en/math/04-logarithms.md:L125",
+        "en/math/04-logarithms.md:L127",
+        "en/math/04-logarithms.md:L129",
+        "en/math/04-logarithms.md:L131"
+      ]
+    }
+  },
+  {
+    "source": "math/05",
+    "impact": "保留相似比与面积比的推导。英文标题先前给出平方关系。改为先估纸边和纸面各要多少，再核算两次 24 的单位。",
+    "zh": {
+      "destination": "zh/math/05-similar-triangles.md",
+      "heading": "相似比同时决定对应线段、周长和面积的比例",
+      "blocks": [
+        "zh/math/05-similar-triangles.md:L121",
+        "zh/math/05-similar-triangles.md:L127",
+        "zh/math/05-similar-triangles.md:L129",
+        "zh/math/05-similar-triangles.md:L131",
+        "zh/math/05-similar-triangles.md:L133",
+        "zh/math/05-similar-triangles.md:L135"
+      ]
+    },
+    "en": {
+      "destination": "en/math/05-similar-triangles.md",
+      "heading": "How does scaling a triangle change its perimeter and area? {#a-similarity-ratio-scales-perimeter-by-k-and-area-by-k2}",
+      "blocks": [
+        "en/math/05-similar-triangles.md:L122",
+        "en/math/05-similar-triangles.md:L128",
+        "en/math/05-similar-triangles.md:L130",
+        "en/math/05-similar-triangles.md:L132",
+        "en/math/05-similar-triangles.md:L134",
+        "en/math/05-similar-triangles.md:L136"
+      ]
+    }
+  },
+  {
+    "source": "math/06",
+    "impact": "保留弦图的面积拆分，比较同一正方形两种算法。",
+    "zh": {
+      "destination": "zh/math/06-pythagorean-theorem.md",
+      "heading": "赵爽弦图用面积证明边长关系",
+      "blocks": [
+        "zh/math/06-pythagorean-theorem.md:L113",
+        "zh/math/06-pythagorean-theorem.md:L115",
+        "zh/math/06-pythagorean-theorem.md:L117",
+        "zh/math/06-pythagorean-theorem.md:L119",
+        "zh/math/06-pythagorean-theorem.md:L121",
+        "zh/math/06-pythagorean-theorem.md:L123"
+      ]
+    },
+    "en": {
+      "destination": "en/math/06-pythagorean-theorem.md",
+      "heading": "Zhao Shuang's String Diagram Proves the Area Rule by Rearrangement",
+      "blocks": [
+        "en/math/06-pythagorean-theorem.md:L114",
+        "en/math/06-pythagorean-theorem.md:L116",
+        "en/math/06-pythagorean-theorem.md:L118",
+        "en/math/06-pythagorean-theorem.md:L120",
+        "en/math/06-pythagorean-theorem.md:L122",
+        "en/math/06-pythagorean-theorem.md:L124"
+      ]
+    }
+  },
+  {
+    "source": "math/07",
+    "impact": "保留圆心角占一周的比例，区分弧长和扇形面积的单位。",
+    "zh": {
+      "destination": "zh/math/07-circles.md",
+      "heading": "圆心角决定弧长和扇形面积",
+      "blocks": [
+        "zh/math/07-circles.md:L122",
+        "zh/math/07-circles.md:L124",
+        "zh/math/07-circles.md:L126",
+        "zh/math/07-circles.md:L128",
+        "zh/math/07-circles.md:L130",
+        "zh/math/07-circles.md:L132",
+        "zh/math/07-circles.md:L134",
+        "zh/math/07-circles.md:L136"
+      ]
+    },
+    "en": {
+      "destination": "en/math/07-circles.md",
+      "heading": "Arc Length and Sector Area Are Proportional to the Central Angle",
+      "blocks": [
+        "en/math/07-circles.md:L123",
+        "en/math/07-circles.md:L125",
+        "en/math/07-circles.md:L127",
+        "en/math/07-circles.md:L129",
+        "en/math/07-circles.md:L131",
+        "en/math/07-circles.md:L133",
+        "en/math/07-circles.md:L135",
+        "en/math/07-circles.md:L137"
+      ]
+    }
+  },
+  {
+    "source": "math/08",
+    "impact": "保留杯子视图的约束和初稿，核对三张图能否指向同一物体。原稿末句作为校图题里的过强结论，另两图能帮助发现线型错误，读者未必看反。",
+    "zh": {
+      "destination": "zh/math/08-rotation-projection.md",
+      "heading": "三张图能拼回同一个杯子吗？",
+      "blocks": [
+        "zh/math/08-rotation-projection.md:L142",
+        "zh/math/08-rotation-projection.md:L144",
+        "zh/math/08-rotation-projection.md:L146",
+        "zh/math/08-rotation-projection.md:L148",
+        "zh/math/08-rotation-projection.md:L150",
+        "zh/math/08-rotation-projection.md:L152",
+        "zh/math/08-rotation-projection.md:L154",
+        "zh/math/08-rotation-projection.md:L156"
+      ]
+    },
+    "en": {
+      "destination": "en/math/08-rotation-projection.md",
+      "heading": "Could these views show the same mug?",
+      "blocks": [
+        "en/math/08-rotation-projection.md:L146",
+        "en/math/08-rotation-projection.md:L148",
+        "en/math/08-rotation-projection.md:L150",
+        "en/math/08-rotation-projection.md:L152",
+        "en/math/08-rotation-projection.md:L154",
+        "en/math/08-rotation-projection.md:L156",
+        "en/math/08-rotation-projection.md:L158",
+        "en/math/08-rotation-projection.md:L160"
+      ]
+    }
+  },
+  {
+    "source": "math/09",
+    "impact": "保留灯箱反例，检查对象是否属于原命题范围。",
+    "zh": {
+      "destination": "zh/math/09-logic-argumentation.md",
+      "heading": "反例必须落在原来的范围里",
+      "blocks": [
+        "zh/math/09-logic-argumentation.md:L89",
+        "zh/math/09-logic-argumentation.md:L91",
+        "zh/math/09-logic-argumentation.md:L93",
+        "zh/math/09-logic-argumentation.md:L95",
+        "zh/math/09-logic-argumentation.md:L97",
+        "zh/math/09-logic-argumentation.md:L99",
+        "zh/math/09-logic-argumentation.md:L101",
+        "zh/math/09-logic-argumentation.md:L103",
+        "zh/math/09-logic-argumentation.md:L105",
+        "zh/math/09-logic-argumentation.md:L107"
+      ]
+    },
+    "en": {
+      "destination": "en/math/09-logic-argumentation.md",
+      "heading": "A counterexample must belong to the set",
+      "blocks": [
+        "en/math/09-logic-argumentation.md:L92",
+        "en/math/09-logic-argumentation.md:L94",
+        "en/math/09-logic-argumentation.md:L97",
+        "en/math/09-logic-argumentation.md:L99",
+        "en/math/09-logic-argumentation.md:L101",
+        "en/math/09-logic-argumentation.md:L103",
+        "en/math/09-logic-argumentation.md:L105",
+        "en/math/09-logic-argumentation.md:L107",
+        "en/math/09-logic-argumentation.md:L109",
+        "en/math/09-logic-argumentation.md:L111"
+      ]
+    }
+  },
+  {
+    "source": "math/10",
+    "impact": "保留配方图、恒等式、求根公式与判别式。关于退化方程、求根条件与零积的三处修订及完整证明见 reading/math.md 的 OM10。 从图上找空角，再核实代数，避免让读者先会展开平方。",
+    "zh": {
+      "destination": "zh/math/10-quadratic-families.md",
+      "heading": "一元二次方程问的是多项式什么时候等于零",
+      "blocks": [
+        "zh/math/10-quadratic-families.md:L97",
+        "zh/math/10-quadratic-families.md:L105",
+        "zh/math/10-quadratic-families.md:L107",
+        "zh/math/10-quadratic-families.md:L109",
+        "zh/math/10-quadratic-families.md:L113",
+        "zh/math/10-quadratic-families.md:L115",
+        "zh/math/10-quadratic-families.md:L117",
+        "zh/math/10-quadratic-families.md:L119",
+        "zh/math/10-quadratic-families.md:L121",
+        "zh/math/10-quadratic-families.md:L123",
+        "zh/math/10-quadratic-families.md:L125"
+      ]
+    },
+    "en": {
+      "destination": "en/math/10-quadratic-families.md",
+      "heading": "Every Quadratic Equation Has the Same Skeleton",
+      "blocks": [
+        "en/math/10-quadratic-families.md:L97",
+        "en/math/10-quadratic-families.md:L106",
+        "en/math/10-quadratic-families.md:L108",
+        "en/math/10-quadratic-families.md:L110",
+        "en/math/10-quadratic-families.md:L114",
+        "en/math/10-quadratic-families.md:L116",
+        "en/math/10-quadratic-families.md:L118",
+        "en/math/10-quadratic-families.md:L120",
+        "en/math/10-quadratic-families.md:L122",
+        "en/math/10-quadratic-families.md:L124",
+        "en/math/10-quadratic-families.md:L126"
+      ]
+    }
+  },
+  {
+    "source": "math/11",
+    "impact": "保留原跑道、桌布和三倍速度。把“长每加一点，宽就得让出一点”换成实算，防止误读为减去相同长度。正量和固定距离写进结论。负系数、渐近线和对数比较见 OM11。",
+    "zh": {
+      "destination": "zh/math/11-functions-modeling.md",
+      "heading": "反比例函数保持什么不变",
+      "blocks": [
+        "zh/math/11-functions-modeling.md:L131",
+        "zh/math/11-functions-modeling.md:L133",
+        "zh/math/11-functions-modeling.md:L139"
+      ]
+    },
+    "en": {
+      "destination": "en/math/11-functions-modeling.md",
+      "heading": "Inverse Variation Keeps the Product Constant",
+      "blocks": [
+        "en/math/11-functions-modeling.md:L136",
+        "en/math/11-functions-modeling.md:L138",
+        "en/math/11-functions-modeling.md:L144"
+      ]
+    }
+  },
+  {
+    "source": "math/12",
+    "impact": "保留平方展开和非零间隔约分，双侧差距能任意缩小才取极限。",
+    "zh": {
+      "destination": "zh/math/12-calculus-rates.md",
+      "heading": "怎样从几次试算推到任意小的间隔？ {#为什么答案恰好是-6}",
+      "blocks": [
+        "zh/math/12-calculus-rates.md:L99",
+        "zh/math/12-calculus-rates.md:L101",
+        "zh/math/12-calculus-rates.md:L110",
+        "zh/math/12-calculus-rates.md:L112",
+        "zh/math/12-calculus-rates.md:L114",
+        "zh/math/12-calculus-rates.md:L116"
+      ]
+    },
+    "en": {
+      "destination": "en/math/12-calculus-rates.md",
+      "heading": "How can we check every shorter interval? {#why-exactly-6}",
+      "blocks": [
+        "en/math/12-calculus-rates.md:L100",
+        "en/math/12-calculus-rates.md:L102",
+        "en/math/12-calculus-rates.md:L111",
+        "en/math/12-calculus-rates.md:L113",
+        "en/math/12-calculus-rates.md:L115",
+        "en/math/12-calculus-rates.md:L117"
+      ]
+    }
+  },
+  {
+    "source": "math/13",
+    "impact": "保留窄条的误差核对。加工费按件加总，布料按连续速率累积。",
+    "zh": {
+      "destination": "zh/math/13-calculus-accumulation.md",
+      "heading": "一条窄条算出来的水量有多准？",
+      "blocks": [
+        "zh/math/13-calculus-accumulation.md:L110",
+        "zh/math/13-calculus-accumulation.md:L112",
+        "zh/math/13-calculus-accumulation.md:L114"
+      ]
+    },
+    "en": {
+      "destination": "en/math/13-calculus-accumulation.md",
+      "heading": "How accurate is one strip?",
+      "blocks": [
+        "en/math/13-calculus-accumulation.md:L110",
+        "en/math/13-calculus-accumulation.md:L112",
+        "en/math/13-calculus-accumulation.md:L114"
+      ]
+    }
+  },
+  {
+    "source": "math/14",
+    "impact": "保留自测的三项判断依据，不能拿熟题成绩推断陌生题表现。",
+    "zh": {
+      "destination": "zh/math/14-comprehensive-self-check.md",
+      "heading": "用三把尺子量出是否掌握",
+      "blocks": [
+        "zh/math/14-comprehensive-self-check.md:L123",
+        "zh/math/14-comprehensive-self-check.md:L125",
+        "zh/math/14-comprehensive-self-check.md:L129"
+      ]
+    },
+    "en": {
+      "destination": "en/math/14-comprehensive-self-check.md",
+      "heading": "Three criteria for mastery",
+      "blocks": [
+        "en/math/14-comprehensive-self-check.md:L123",
+        "en/math/14-comprehensive-self-check.md:L125",
+        "en/math/14-comprehensive-self-check.md:L129"
+      ]
+    }
+  },
+  {
+    "source": "common-sense/01",
+    "impact": "保留逐日回想，补充题目难度和可用时段，撤回一周必有提高的承诺。",
+    "zh": {
+      "destination": "zh/life/07-life-strategy-under-uncertainty.md",
+      "heading": "一周以后能排出固定的作息表吗？",
+      "blocks": [
+        "zh/common-sense/01-balanced-life.md:L122"
+      ],
+      "target": "zh/life/07-life-strategy-under-uncertainty.html#一周以后能排出固定的作息表吗"
+    },
+    "en": {
+      "destination": "en/life/07-life-strategy-under-uncertainty.md",
+      "heading": "Can one week settle your schedule?",
+      "blocks": [
+        "en/common-sense/01-balanced-life.md:L118"
+      ],
+      "target": "en/life/07-life-strategy-under-uncertainty.html#can-one-week-settle-your-schedule"
+    }
+  },
+  {
+    "source": "common-sense/02",
+    "impact": "保留收集、整理、表达三步，新增可追溯的引文和反例检查。",
+    "zh": {
+      "destination": "zh/craft/04-writing-and-communication.md",
+      "heading": "存下来的话，怎样变成自己的文章？",
+      "blocks": [
+        "zh/common-sense/02-second-brain.md:L117",
+        "zh/common-sense/02-second-brain.md:L119"
+      ],
+      "target": "zh/craft/04-writing-and-communication.html#存下来的话怎样变成自己的文章"
+    },
+    "en": {
+      "destination": "en/craft/04-writing-and-communication.md",
+      "heading": "How can a saved note become your own writing?",
+      "blocks": [
+        "en/common-sense/02-second-brain.md:L115",
+        "en/common-sense/02-second-brain.md:L117"
+      ],
+      "target": "en/craft/04-writing-and-communication.html#how-can-a-saved-note-become-your-own-writing"
+    }
+  },
+  {
+    "source": "common-sense/03",
+    "impact": "保留惯性定义，修正旧例中车已停而人匀速的武断表述，增加读者检验。",
+    "zh": {
+      "destination": "zh/craft/04-writing-and-communication.md",
+      "heading": "公交车刹车时，哪句话容易让人误会？",
+      "blocks": [
+        "zh/common-sense/03-writing-to-think.md:L102",
+        "zh/common-sense/03-writing-to-think.md:L104"
+      ],
+      "target": "zh/craft/04-writing-and-communication.html#公交车刹车时哪句话容易让人误会"
+    },
+    "en": {
+      "destination": "en/craft/04-writing-and-communication.md",
+      "heading": "What could a reader misunderstand about braking?",
+      "blocks": [
+        "en/common-sense/03-writing-to-think.md:L100",
+        "en/common-sense/03-writing-to-think.md:L102"
+      ],
+      "target": "en/craft/04-writing-and-communication.html#what-could-a-reader-misunderstand-about-braking"
+    }
+  },
+  {
+    "source": "common-sense/04",
+    "impact": "保留五分钟分工表，用代班复演取代节省数十小时的断言。",
+    "zh": {
+      "destination": "zh/craft/07-collaboration-and-coordination.md",
+      "heading": "交接条能经得住一次缺席吗？",
+      "blocks": [
+        "zh/common-sense/04-collaboration.md:L120"
+      ],
+      "target": "zh/craft/07-collaboration-and-coordination.html#交接条能经得住一次缺席吗"
+    },
+    "en": {
+      "destination": "en/craft/07-collaboration-and-coordination.md",
+      "heading": "Will the handoff survive an absence?",
+      "blocks": [
+        "en/common-sense/04-collaboration.md:L118"
+      ],
+      "target": "en/craft/07-collaboration-and-coordination.html#will-the-handoff-survive-an-absence"
+    }
+  },
+  {
+    "source": "common-sense/05",
+    "impact": "保留先听经过的选择，补充可以核对的具体事实与界限。",
+    "zh": {
+      "destination": "zh/life/08-choices-and-responsibility.md",
+      "heading": "一定要当场说出判断吗？",
+      "blocks": [
+        "zh/common-sense/05-authenticity.md:L114"
+      ],
+      "target": "zh/life/08-choices-and-responsibility.html#一定要当场说出判断吗"
+    },
+    "en": {
+      "destination": "en/life/08-choices-and-responsibility.md",
+      "heading": "Must you give a verdict on the spot?",
+      "blocks": [
+        "en/common-sense/05-authenticity.md:L112"
+      ],
+      "target": "en/life/08-choices-and-responsibility.html#must-you-give-a-verdict-on-the-spot"
+    }
+  },
+  {
+    "source": "common-sense/06",
+    "impact": "保留注意力审计，按目的变化拆分时长，撤去没有依据的百分之五十阈值。",
+    "zh": {
+      "destination": "zh/craft/frontier.md",
+      "heading": "打开一次手机，里面有几件事？",
+      "blocks": [
+        "zh/common-sense/06-tools-and-attention.md:L105"
+      ],
+      "target": "zh/craft/frontier.html#打开一次手机里面有几件事"
+    },
+    "en": {
+      "destination": "en/craft/frontier.md",
+      "heading": "How many tasks fit in one phone session?",
+      "blocks": [
+        "en/common-sense/06-tools-and-attention.md:L103"
+      ],
+      "target": "en/craft/frontier.html#how-many-tasks-fit-in-one-phone-session"
+    }
+  },
+  {
+    "source": "common-sense/07",
+    "impact": "保留分母、开始与完成的记录，补足两周机会不同的验算。",
+    "zh": {
+      "destination": "zh/life/02-motivation-goals-and-habits.md",
+      "heading": "开始得多，读完的也多吗？",
+      "blocks": [
+        "zh/common-sense/07-life-systems.md:L128",
+        "zh/common-sense/07-life-systems.md:L130"
+      ],
+      "target": "zh/life/02-motivation-goals-and-habits.html#开始得多读完的也多吗"
+    },
+    "en": {
+      "destination": "en/life/02-motivation-goals-and-habits.md",
+      "heading": "Do more starts mean more finishes?",
+      "blocks": [
+        "en/common-sense/07-life-systems.md:L128",
+        "en/common-sense/07-life-systems.md:L130"
+      ],
+      "target": "en/life/02-motivation-goals-and-habits.html#do-more-starts-mean-more-finishes"
+    }
+  },
+  {
+    "source": "common-sense/08",
+    "impact": "恢复理想与实际两张时间表，加入可改变性和他人意愿的反例。",
+    "zh": {
+      "destination": "zh/life/09-comprehensive-review.md",
+      "heading": "差得最远的一项最值得改吗？",
+      "blocks": [
+        "zh/common-sense/08-comprehensive-review.md:L149"
+      ],
+      "target": "zh/life/09-comprehensive-review.html#差得最远的一项最值得改吗"
+    },
+    "en": {
+      "destination": "en/life/09-comprehensive-review.md",
+      "heading": "Should you tackle the biggest gap first?",
+      "blocks": [
+        "en/common-sense/08-comprehensive-review.md:L147"
+      ],
+      "target": "en/life/09-comprehensive-review.html#should-you-tackle-the-biggest-gap-first"
+    }
+  },
+  {
+    "source": "common-sense/02",
+    "impact": "保留记得观点却找不到原文、找得到链接却想不起用途的对照。再用两张笔记实做互引。",
+    "zh": {
+      "destination": "zh/craft/04-writing-and-communication.md",
+      "heading": "同一条笔记，下周还能找到吗？",
+      "blocks": [
+        "zh/common-sense/02-second-brain.md:L49"
+      ],
+      "target": "zh/craft/04-writing-and-communication.html#同一条笔记下周还能找到吗"
+    },
+    "en": {
+      "destination": "en/craft/04-writing-and-communication.md",
+      "heading": "Can you find the note next week?",
+      "blocks": [
+        "en/common-sense/02-second-brain.md:L47"
+      ],
+      "target": "en/craft/04-writing-and-communication.html#can-you-find-the-note-next-week"
+    }
+  },
+  {
+    "source": "common-sense/05",
+    "impact": "保留画像的两个变动与去署名版本。正文分开核对情境原则和五项信息流。",
+    "zh": {
+      "destination": "zh/life/08-choices-and-responsibility.md",
+      "heading": "换一个收件人，就要重新核对约定",
+      "blocks": [
+        "zh/common-sense/05-authenticity.md:L84",
+        "zh/common-sense/05-authenticity.md:L86",
+        "zh/common-sense/05-authenticity.md:L90"
+      ],
+      "target": "zh/life/08-choices-and-responsibility.html#换一个收件人就要重新核对约定"
+    },
+    "en": {
+      "destination": "en/life/08-choices-and-responsibility.md",
+      "heading": "A new recipient calls for a fresh check",
+      "blocks": [
+        "en/common-sense/05-authenticity.md:L82",
+        "en/common-sense/05-authenticity.md:L84",
+        "en/common-sense/05-authenticity.md:L88"
+      ],
+      "target": "en/life/08-choices-and-responsibility.html#a-new-recipient-calls-for-a-fresh-check"
+    }
+  },
+  {
+    "source": "common-sense/05",
+    "impact": "保留保密时先写回复，再以知情情况和传播范围核对的完整发现过程。",
+    "zh": {
+      "destination": "zh/life/08-choices-and-responsibility.md",
+      "heading": "知道结果就能公开祝贺吗？",
+      "blocks": [
+        "zh/common-sense/05-authenticity.md:L70",
+        "zh/common-sense/05-authenticity.md:L72",
+        "zh/common-sense/05-authenticity.md:L74"
+      ],
+      "target": "zh/life/08-choices-and-responsibility.html#知道结果就能公开祝贺吗"
+    },
+    "en": {
+      "destination": "en/life/08-choices-and-responsibility.md",
+      "heading": "Can you announce a win?",
+      "blocks": [
+        "en/common-sense/05-authenticity.md:L68",
+        "en/common-sense/05-authenticity.md:L70",
+        "en/common-sense/05-authenticity.md:L72"
+      ],
+      "target": "en/life/08-choices-and-responsibility.html#can-you-announce-a-win"
+    }
+  },
+  {
+    "source": "common-sense/05",
+    "impact": "保留三种答法，另加问清同意及暂停传播。不能只凭发帖推断未获同意。",
+    "zh": {
+      "destination": "zh/life/08-choices-and-responsibility.md",
+      "heading": "朋友做错事，只有直说和沉默两种办法吗？",
+      "blocks": [
+        "zh/common-sense/05-authenticity.md:L110"
+      ],
+      "target": "zh/life/08-choices-and-responsibility.html#朋友做错事只有直说和沉默两种办法吗"
+    },
+    "en": {
+      "destination": "en/life/08-choices-and-responsibility.md",
+      "heading": "Must you speak up or stay silent?",
+      "blocks": [
+        "en/common-sense/05-authenticity.md:L108"
+      ],
+      "target": "en/life/08-choices-and-responsibility.html#must-you-speak-up-or-stay-silent"
+    }
+  },
+  {
+    "source": "common-sense/07",
+    "impact": "保留原来摊开与合上的对照，拆开书放在哪里与书有没有摊开这两项变化。",
+    "zh": {
+      "destination": "zh/life/02-motivation-goals-and-habits.md",
+      "heading": "书放在桌上就会读吗？",
+      "blocks": [
+        "zh/common-sense/07-life-systems.md:L94"
+      ],
+      "target": "zh/life/02-motivation-goals-and-habits.html#书放在桌上就会读吗"
+    },
+    "en": {
+      "destination": "en/life/02-motivation-goals-and-habits.md",
+      "heading": "Will a book on the desk get read?",
+      "blocks": [
+        "en/common-sense/07-life-systems.md:L94"
+      ],
+      "target": "en/life/02-motivation-goals-and-habits.html#will-a-book-on-the-desk-get-read"
+    }
+  },
+  {
+    "source": "common-sense/07",
+    "impact": "保留鞋放门口、走二十分钟和打勾。再检验勾对第二天出门是否有帮助。",
+    "zh": {
+      "destination": "zh/life/02-motivation-goals-and-habits.md",
+      "heading": "鞋放到门口就能走满二十分钟吗？",
+      "blocks": [
+        "zh/common-sense/07-life-systems.md:L114",
+        "zh/common-sense/07-life-systems.md:L116",
+        "zh/common-sense/07-life-systems.md:L120"
+      ],
+      "target": "zh/life/02-motivation-goals-and-habits.html#鞋放到门口就能走满二十分钟吗"
+    },
+    "en": {
+      "destination": "en/life/02-motivation-goals-and-habits.md",
+      "heading": "Do shoes by the door buy twenty minutes?",
+      "blocks": [
+        "en/common-sense/07-life-systems.md:L114",
+        "en/common-sense/07-life-systems.md:L116",
+        "en/common-sense/07-life-systems.md:L120"
+      ],
+      "target": "en/life/02-motivation-goals-and-habits.html#do-shoes-by-the-door-buy-twenty-minutes"
+    }
+  },
+  {
+    "source": "common-sense/07",
+    "impact": "消息声能跨房间传来。没收到回复也可能反复查看手机。与想练琴却忘记行动对读。",
+    "zh": {
+      "destination": "zh/life/02-motivation-goals-and-habits.md",
+      "heading": "把琴移到门口，为什么还没练？",
+      "blocks": [
+        "zh/common-sense/07-life-systems.md:L72",
+        "zh/common-sense/07-life-systems.md:L74",
+        "zh/common-sense/07-life-systems.md:L86"
+      ],
+      "target": "zh/life/02-motivation-goals-and-habits.html#把琴移到门口为什么还没练"
+    },
+    "en": {
+      "destination": "en/life/02-motivation-goals-and-habits.md",
+      "heading": "Why did the instrument stay silent by the door?",
+      "blocks": [
+        "en/common-sense/07-life-systems.md:L70",
+        "en/common-sense/07-life-systems.md:L72",
+        "en/common-sense/07-life-systems.md:L84"
+      ],
+      "target": "en/life/02-motivation-goals-and-habits.html#why-did-the-instrument-stay-silent-by-the-door"
+    }
+  },
+  {
+    "source": "life/08",
+    "impact": "原留周五赴约与周六交稿的推演。若排版首屏已经超时，须重估并问朋友意见。",
+    "zh": {
+      "destination": "zh/life/09-comprehensive-review.md",
+      "heading": "周五还能赴约吗？",
+      "blocks": [
+        "zh/life/08-comprehensive-review.md:L76",
+        "zh/life/08-comprehensive-review.md:L78",
+        "zh/life/08-comprehensive-review.md:L80"
+      ],
+      "target": "zh/life/09-comprehensive-review.html#周五还能赴约吗"
+    },
+    "en": {
+      "destination": "en/life/09-comprehensive-review.md",
+      "heading": "Can you keep Friday’s appointment?",
+      "blocks": [
+        "en/life/08-comprehensive-review.md:L74",
+        "en/life/08-comprehensive-review.md:L76",
+        "en/life/08-comprehensive-review.md:L78"
+      ],
+      "target": "en/life/09-comprehensive-review.html#can-you-keep-fridays-appointment"
+    }
+  },
+  {
+    "source": "life/07",
+    "impact": "保留小林两次预测及其反例。补回是否为下场比赛放弃见面、两小时取舍和交换优先次序。",
+    "zh": {
+      "destination": "zh/life/06-meaning-values-and-wellbeing.md",
+      "heading": "想象夺冠时，周一的日常容易消失",
+      "blocks": [
+        "zh/life/07-happiness-relationships-meaning.md:L85",
+        "zh/life/07-happiness-relationships-meaning.md:L87",
+        "zh/life/07-happiness-relationships-meaning.md:L89",
+        "zh/life/07-happiness-relationships-meaning.md:L91",
+        "zh/life/07-happiness-relationships-meaning.md:L93",
+        "zh/life/07-happiness-relationships-meaning.md:L95",
+        "zh/life/07-happiness-relationships-meaning.md:L97"
+      ],
+      "target": "zh/life/06-meaning-values-and-wellbeing.html#想象夺冠时周一的日常容易消失"
+    },
+    "en": {
+      "destination": "en/life/06-meaning-values-and-wellbeing.md",
+      "heading": "Imagining a win can crowd out Monday's routine",
+      "blocks": [
+        "en/life/07-happiness-relationships-meaning.md:L83",
+        "en/life/07-happiness-relationships-meaning.md:L85",
+        "en/life/07-happiness-relationships-meaning.md:L87",
+        "en/life/07-happiness-relationships-meaning.md:L89",
+        "en/life/07-happiness-relationships-meaning.md:L91",
+        "en/life/07-happiness-relationships-meaning.md:L93",
+        "en/life/07-happiness-relationships-meaning.md:L95"
+      ],
+      "target": "en/life/06-meaning-values-and-wellbeing.html#imagining-a-win-can-crowd-out-mondays-routine"
+    }
+  },
+  {
+    "source": "life/07",
+    "impact": "原留五百个好友与守约能否累积信任。补朋友人数也可能有用的反例与两项证据的方向限制。",
+    "zh": {
+      "destination": "zh/life/06-meaning-values-and-wellbeing.md",
+      "heading": "五百个好友，遇到难题找谁？",
+      "blocks": [
+        "zh/life/07-happiness-relationships-meaning.md:L77"
+      ],
+      "target": "zh/life/06-meaning-values-and-wellbeing.html#五百个好友遇到难题找谁"
+    },
+    "en": {
+      "destination": "en/life/06-meaning-values-and-wellbeing.md",
+      "heading": "Five hundred friends. Who could you ask?",
+      "blocks": [
+        "en/life/07-happiness-relationships-meaning.md:L75"
+      ],
+      "target": "en/life/06-meaning-values-and-wellbeing.html#five-hundred-friends-who-could-you-ask"
+    }
+  },
+  {
+    "source": "life/03",
+    "impact": "保留练习时三个感受标签和接头的完整推理。再查图纸和撤提示后的下一次独立操作。",
+    "zh": {
+      "destination": "zh/life/01-self-knowledge-and-calibration.md",
+      "heading": "提示要留到什么时候？",
+      "blocks": [
+        "zh/life/03-cognitive-breakthrough.md:L68",
+        "zh/life/03-cognitive-breakthrough.md:L70",
+        "zh/life/03-cognitive-breakthrough.md:L72",
+        "zh/life/03-cognitive-breakthrough.md:L74"
+      ],
+      "target": "zh/life/01-self-knowledge-and-calibration.html#提示要留到什么时候"
+    },
+    "en": {
+      "destination": "en/life/01-self-knowledge-and-calibration.md",
+      "heading": "When can you take the hint away?",
+      "blocks": [
+        "en/life/03-cognitive-breakthrough.md:L66",
+        "en/life/03-cognitive-breakthrough.md:L68",
+        "en/life/03-cognitive-breakthrough.md:L70",
+        "en/life/03-cognitive-breakthrough.md:L72"
+      ],
+      "target": "en/life/01-self-knowledge-and-calibration.html#when-can-you-take-the-hint-away"
+    }
+  },
+  {
+    "source": "life/03",
+    "impact": "保留权限已通后的第二条报错。空白文件能交没有排除格式问题，分开检查导出与平台要求。",
+    "zh": {
+      "destination": "zh/life/01-self-knowledge-and-calibration.md",
+      "heading": "她会交稿，为什么还没交？",
+      "blocks": [
+        "zh/life/03-cognitive-breakthrough.md:L86",
+        "zh/life/03-cognitive-breakthrough.md:L88"
+      ],
+      "target": "zh/life/01-self-knowledge-and-calibration.html#她会交稿为什么还没交"
+    },
+    "en": {
+      "destination": "en/life/01-self-knowledge-and-calibration.md",
+      "heading": "If she knows how, why is the draft missing?",
+      "blocks": [
+        "en/life/03-cognitive-breakthrough.md:L84",
+        "en/life/03-cognitive-breakthrough.md:L86"
+      ],
+      "target": "en/life/01-self-knowledge-and-calibration.html#if-she-knows-how-why-is-the-draft-missing"
+    }
+  },
+  {
+    "source": "life/03",
+    "impact": "三种检查尽量一次只动一个条件。补换序的第二段讲稿，检查熟练效应。",
+    "zh": {
+      "destination": "zh/life/01-self-knowledge-and-calibration.md",
+      "heading": "一次改两件事，能查出哪件有用吗？",
+      "blocks": [
+        "zh/life/03-cognitive-breakthrough.md:L98",
+        "zh/life/03-cognitive-breakthrough.md:L101",
+        "zh/life/03-cognitive-breakthrough.md:L104"
+      ],
+      "target": "zh/life/01-self-knowledge-and-calibration.html#一次改两件事能查出哪件有用吗"
+    },
+    "en": {
+      "destination": "en/life/01-self-knowledge-and-calibration.md",
+      "heading": "What did the change actually fix?",
+      "blocks": [
+        "en/life/03-cognitive-breakthrough.md:L96",
+        "en/life/03-cognitive-breakthrough.md:L99",
+        "en/life/03-cognitive-breakthrough.md:L102"
+      ],
+      "target": "en/life/01-self-knowledge-and-calibration.html#what-did-the-change-actually-fix"
+    }
+  },
+  {
+    "source": "life/03",
+    "impact": "先保留相互牵制的具体问题，再纠正没有发言机会就能驳倒担心的错误。",
+    "zh": {
+      "destination": "zh/life/01-self-knowledge-and-calibration.md",
+      "heading": "竞争性承诺能解释这次迟疑吗？",
+      "blocks": [
+        "zh/life/03-cognitive-breakthrough.md:L78"
+      ],
+      "target": "zh/life/01-self-knowledge-and-calibration.html#竞争性承诺能解释这次迟疑吗"
+    },
+    "en": {
+      "destination": "en/life/01-self-knowledge-and-calibration.md",
+      "heading": "Could competing commitments explain the hesitation?",
+      "blocks": [
+        "en/life/03-cognitive-breakthrough.md:L76"
+      ],
+      "target": "en/life/01-self-knowledge-and-calibration.html#could-competing-commitments-explain-the-hesitation"
+    }
+  },
+  {
+    "source": "life/02",
+    "impact": "保留原来的模式判断。先找平常场次、反例和同伴变化，再补两种未观察场合。",
+    "zh": {
+      "destination": "zh/life/03-emotions-stress-and-resilience.md",
+      "heading": "哪些时候同样的事会重演？",
+      "blocks": [
+        "zh/life/02-iceberg-model.md:L77"
+      ],
+      "target": "zh/life/03-emotions-stress-and-resilience.html#哪些时候同样的事会重演"
+    },
+    "en": {
+      "destination": "en/life/03-emotions-stress-and-resilience.md",
+      "heading": "When does the event recur?",
+      "blocks": [
+        "en/life/02-iceberg-model.md:L75"
+      ],
+      "target": "en/life/03-emotions-stress-and-resilience.html#when-does-the-event-recur"
+    }
+  },
+  {
+    "source": "life/02",
+    "impact": "找排班、交接等实际条件，晚班例保留查分母与公交时刻的原段，补清迟到的是培训。",
+    "zh": {
+      "destination": "zh/life/03-emotions-stress-and-resilience.md",
+      "heading": "一次拍桌子，能看出什么？",
+      "blocks": [
+        "zh/life/02-iceberg-model.md:L81",
+        "zh/life/02-iceberg-model.md:L89"
+      ],
+      "target": "zh/life/03-emotions-stress-and-resilience.html#一次拍桌子能看出什么"
+    },
+    "en": {
+      "destination": "en/life/03-emotions-stress-and-resilience.md",
+      "heading": "What can a slap on the table tell us?",
+      "blocks": [
+        "en/life/02-iceberg-model.md:L79",
+        "en/life/02-iceberg-model.md:L87"
+      ],
+      "target": "en/life/03-emotions-stress-and-resilience.html#what-can-a-slap-on-the-table-tell-us"
+    }
+  },
+  {
+    "source": "life/04",
+    "impact": "保留降十分、难度和漏读可并存的完整三段。补上要求两个理由却只写一个也可能想不到第二个。",
+    "zh": {
+      "destination": "zh/life/04-learning-from-experience.md",
+      "heading": "怎样看出这次复习改了什么？",
+      "blocks": [
+        "zh/life/04-after-action-review.md:L74",
+        "zh/life/04-after-action-review.md:L76",
+        "zh/life/04-after-action-review.md:L78"
+      ],
+      "target": "zh/life/04-learning-from-experience.html#怎样看出这次复习改了什么"
+    },
+    "en": {
+      "destination": "en/life/04-learning-from-experience.md",
+      "heading": "What changed in your revision?",
+      "blocks": [
+        "en/life/04-after-action-review.md:L72",
+        "en/life/04-after-action-review.md:L74",
+        "en/life/04-after-action-review.md:L76"
+      ],
+      "target": "en/life/04-learning-from-experience.html#what-changed-in-your-revision"
+    }
+  },
+  {
+    "source": "life/05",
+    "impact": "恢复决定权与影响力的旧段、时间压力与提纲质量的对照、调座和增加座位的权限边界。",
+    "zh": {
+      "destination": "zh/life/05-relationships-and-communication.md",
+      "heading": "领导力如何让同伴独立开工",
+      "blocks": [
+        "zh/life/05-leadership.md:L68",
+        "zh/life/05-leadership.md:L70",
+        "zh/life/05-leadership.md:L72",
+        "zh/life/05-leadership.md:L74",
+        "zh/life/05-leadership.md:L80"
+      ],
+      "target": "zh/life/05-relationships-and-communication.html#领导力如何让同伴独立开工"
+    },
+    "en": {
+      "destination": "en/life/05-relationships-and-communication.md",
+      "heading": "Can the team act without the leader?",
+      "blocks": [
+        "en/life/05-leadership.md:L66",
+        "en/life/05-leadership.md:L68",
+        "en/life/05-leadership.md:L70",
+        "en/life/05-leadership.md:L72",
+        "en/life/05-leadership.md:L78"
+      ],
+      "target": "en/life/05-relationships-and-communication.html#can-the-team-act-without-the-leader"
+    }
+  },
+  {
+    "source": "life/05",
+    "impact": "保留原反馈话术，明确先看钥匙何时交接，再查能否拿到。",
+    "zh": {
+      "destination": "zh/life/05-relationships-and-communication.md",
+      "heading": "好反馈说观察、影响和下一步",
+      "blocks": [
+        "zh/life/05-leadership.md:L84"
+      ],
+      "target": "zh/life/05-relationships-and-communication.html#好反馈说观察影响和下一步"
+    },
+    "en": {
+      "destination": "en/life/05-relationships-and-communication.md",
+      "heading": "Feedback: Helping Others Grow",
+      "blocks": [
+        "en/life/05-leadership.md:L82"
+      ],
+      "target": "en/life/05-relationships-and-communication.html#feedback-helping-others-grow"
+    }
+  },
+  {
+    "source": "life/01",
+    "impact": "原稿中读者被打断的经历、电话和同路反例恢复在球馆预订截止时间后，检验备选到底省去哪一步。试分开等候时间和办事时间，再查哪一步可以提前。",
+    "zh": {
+      "destination": "zh/life/07-life-strategy-under-uncertainty.md",
+      "heading": "改去球馆还来得及吗？",
+      "blocks": [
+        "zh/life/01-abz-planning.md:L76",
+        "zh/life/01-abz-planning.md:L78"
+      ],
+      "target": "zh/life/07-life-strategy-under-uncertainty.html#改去球馆还来得及吗"
+    },
+    "en": {
+      "destination": "en/life/07-life-strategy-under-uncertainty.md",
+      "heading": "Can the group still switch to the gym?",
+      "blocks": [
+        "en/life/01-abz-planning.md:L74",
+        "en/life/01-abz-planning.md:L76"
+      ],
+      "target": "en/life/07-life-strategy-under-uncertainty.html#can-the-group-still-switch-to-the-gym"
+    }
+  },
+  {
+    "source": "life/06",
+    "impact": "按场景相聚，数学变式紧接原来的画图自我解释，保留换炉子和谈话停顿以检验三种转用。",
+    "zh": {
+      "destination": "zh/philosophy/05-knowledge-and-expertise.md",
+      "heading": "写得进说明的部分够用吗？",
+      "blocks": [
+        "zh/life/06-knowledge-types-and-gaps.md:L99",
+        "zh/life/06-knowledge-types-and-gaps.md:L81",
+        "zh/life/06-knowledge-types-and-gaps.md:L102",
+        "zh/life/06-knowledge-types-and-gaps.md:L105"
+      ],
+      "target": "zh/philosophy/05-knowledge-and-expertise.html#写得进说明的部分够用吗"
+    },
+    "en": {
+      "destination": "en/philosophy/05-knowledge-and-expertise.md",
+      "heading": "Why is half a word missing?",
+      "blocks": [
+        "en/life/06-knowledge-types-and-gaps.md:L87"
+      ],
+      "target": "en/philosophy/05-knowledge-and-expertise.html#why-is-half-a-word-missing"
+    }
+  },
+  {
+    "source": "philosophy/01",
+    "impact": "保留广播并行的两条工期推导和英语复述。各题分别命名刚才发现的依赖与辨音条件。",
+    "zh": {
+      "destination": "zh/philosophy/01-problem-framing.md",
+      "heading": "哪些工作必须等上一步做完？",
+      "blocks": [
+        "zh/philosophy/01-thinking-frameworks.md:L71",
+        "zh/philosophy/01-thinking-frameworks.md:L77",
+        "zh/philosophy/01-thinking-frameworks.md:L75"
+      ],
+      "target": "zh/philosophy/01-problem-framing.html#哪些工作必须等上一步做完"
+    },
+    "en": {
+      "destination": "en/philosophy/01-problem-framing.md",
+      "heading": "Which tasks have to wait?",
+      "blocks": [
+        "en/philosophy/01-thinking-frameworks.md:L69",
+        "en/philosophy/01-thinking-frameworks.md:L76",
+        "en/philosophy/01-thinking-frameworks.md:L74"
+      ],
+      "target": "en/philosophy/01-problem-framing.html#which-tasks-have-to-wait"
+    }
+  },
+  {
+    "source": "philosophy/01",
+    "impact": "保留先不限时再限时，接原候选反向重试与括号展开诊断，合并两次几乎一样的起句。",
+    "zh": {
+      "destination": "zh/philosophy/01-problem-framing.md",
+      "heading": "限时才卡住吗？",
+      "blocks": [
+        "zh/philosophy/01-thinking-frameworks.md:L96"
+      ],
+      "target": "zh/philosophy/01-problem-framing.html#限时才卡住吗"
+    },
+    "en": {
+      "destination": "en/philosophy/01-problem-framing.md",
+      "heading": "Is the clock the obstacle?",
+      "blocks": [
+        "en/philosophy/01-thinking-frameworks.md:L95"
+      ],
+      "target": "en/philosophy/01-problem-framing.html#is-the-clock-the-obstacle"
+    }
+  },
+  {
+    "source": "philosophy/01",
+    "impact": "恢复第一例的收拾步骤，再以找钥匙和推车说明分类漏掉的时间与通行条件。",
+    "zh": {
+      "destination": "zh/philosophy/01-problem-framing.md",
+      "heading": "同样用了十分钟，卡住的地方一样吗？",
+      "blocks": [
+        "zh/philosophy/01-thinking-frameworks.md:L93"
+      ],
+      "target": "zh/philosophy/01-problem-framing.html#同样用了十分钟卡住的地方一样吗"
+    },
+    "en": {
+      "destination": "en/philosophy/01-problem-framing.md",
+      "heading": "Where did the ten minutes go?",
+      "blocks": [
+        "en/philosophy/01-thinking-frameworks.md:L92"
+      ],
+      "target": "en/philosophy/01-problem-framing.html#where-did-the-ten-minutes-go"
+    }
+  },
+  {
+    "source": "philosophy/07",
+    "impact": "保留校刊准时的归纳、手电筒的两种预测和接头反例，补出报纸四种状态，检验前提能否排除结论落空。",
+    "zh": {
+      "destination": "zh/philosophy/02-arguments-and-reasoning.md",
+      "heading": "前提都对，结论还能错吗？",
+      "blocks": [
+        "zh/philosophy/07-scientific-method-evidence.md:L78",
+        "zh/philosophy/07-scientific-method-evidence.md:L82",
+        "zh/philosophy/07-scientific-method-evidence.md:L84",
+        "zh/philosophy/07-scientific-method-evidence.md:L86"
+      ],
+      "target": "zh/philosophy/02-arguments-and-reasoning.html#前提都对结论还能错吗"
+    },
+    "en": {
+      "destination": "en/philosophy/02-arguments-and-reasoning.md",
+      "heading": "Could the conclusion be false if the premises are true?",
+      "blocks": [
+        "en/philosophy/07-scientific-method-evidence.md:L77",
+        "en/philosophy/07-scientific-method-evidence.md:L81",
+        "en/philosophy/07-scientific-method-evidence.md:L83",
+        "en/philosophy/07-scientific-method-evidence.md:L85"
+      ],
+      "target": "en/philosophy/02-arguments-and-reasoning.html#could-the-conclusion-be-false-if-the-premises-are-true"
+    }
+  },
+  {
+    "source": "philosophy/07",
+    "impact": "在两个推理都谈个案之后，恢复苏格拉底与一千只天鹅的原例，检查保留前提时谁的结论会变。",
+    "zh": {
+      "destination": "zh/philosophy/02-arguments-and-reasoning.md",
+      "heading": "前提都对，结论还能错吗？",
+      "blocks": [
+        "zh/philosophy/07-scientific-method-evidence.md:L104"
+      ],
+      "target": "zh/philosophy/02-arguments-and-reasoning.html#前提都对结论还能错吗"
+    },
+    "en": {
+      "destination": "en/philosophy/02-arguments-and-reasoning.md",
+      "heading": "Could the conclusion be false if the premises are true?",
+      "blocks": [
+        "en/philosophy/07-scientific-method-evidence.md:L103"
+      ],
+      "target": "en/philosophy/02-arguments-and-reasoning.html#could-the-conclusion-be-false-if-the-premises-are-true"
+    }
+  },
+  {
+    "source": "philosophy/03",
+    "impact": "保留两种职业和基础比率，再只改农民中符合描述的人数，迫使判断翻转。",
+    "zh": {
+      "destination": "zh/philosophy/04-cognitive-biases.md",
+      "heading": "一群人中谁更像，符合描述的人里谁更多？",
+      "blocks": [
+        "zh/philosophy/03-cognitive-biases.md:L78",
+        "zh/philosophy/03-cognitive-biases.md:L82"
+      ],
+      "target": "zh/philosophy/04-cognitive-biases.html#一群人中谁更像符合描述的人里谁更多"
+    },
+    "en": {
+      "destination": "en/philosophy/04-cognitive-biases.md",
+      "heading": "Which group has more people who fit the description?",
+      "blocks": [
+        "en/philosophy/03-cognitive-biases.md:L77",
+        "en/philosophy/03-cognitive-biases.md:L81"
+      ],
+      "target": "en/philosophy/04-cognitive-biases.html#which-group-has-more-people-who-fit-the-description"
+    }
+  },
+  {
+    "source": "philosophy/03",
+    "impact": "取回一次晚点复述三遍的原例，辨认记录次数、总体和错过比赛的代价。",
+    "zh": {
+      "destination": "zh/philosophy/04-cognitive-biases.md",
+      "heading": "最容易想起的那一趟",
+      "blocks": [
+        "zh/philosophy/03-cognitive-biases.md:L68",
+        "zh/philosophy/03-cognitive-biases.md:L70",
+        "zh/philosophy/03-cognitive-biases.md:L72",
+        "zh/philosophy/03-cognitive-biases.md:L74"
+      ],
+      "target": "zh/philosophy/04-cognitive-biases.html#最容易想起的那一趟"
+    },
+    "en": {
+      "destination": "en/philosophy/04-cognitive-biases.md",
+      "heading": "The ride that comes to mind first",
+      "blocks": [
+        "en/philosophy/03-cognitive-biases.md:L66",
+        "en/philosophy/03-cognitive-biases.md:L71",
+        "en/philosophy/03-cognitive-biases.md:L73"
+      ],
+      "target": "en/philosophy/04-cognitive-biases.html#the-ride-that-comes-to-mind-first"
+    }
+  },
+  {
+    "source": "philosophy/03",
+    "impact": "原稿遮住参照价和核对成交价两步分别回答愿意付和实际卖多少。",
+    "zh": {
+      "destination": "zh/philosophy/04-cognitive-biases.md",
+      "heading": "原价标签还透露了什么？",
+      "blocks": [
+        "zh/philosophy/03-cognitive-biases.md:L62"
+      ],
+      "target": "zh/philosophy/04-cognitive-biases.html#原价标签还透露了什么"
+    },
+    "en": {
+      "destination": "en/philosophy/04-cognitive-biases.md",
+      "heading": "What else could a price tag suggest?",
+      "blocks": [
+        "en/philosophy/03-cognitive-biases.md:L60"
+      ],
+      "target": "en/philosophy/04-cognitive-biases.html#what-else-could-a-price-tag-suggest"
+    }
+  },
+  {
+    "source": "philosophy/06",
+    "impact": "完整保留延时开放、维修刷卡、两种反驳与专款例，另把同一问题接到末班车和调整规则。",
+    "zh": {
+      "destination": "zh/philosophy/06-ethics-and-values.md",
+      "heading": "一个理由失效，原来的问题还在",
+      "blocks": [
+        "zh/philosophy/06-multi-perspective-thinking.md:L82",
+        "zh/philosophy/06-multi-perspective-thinking.md:L84",
+        "zh/philosophy/06-multi-perspective-thinking.md:L86",
+        "zh/philosophy/06-multi-perspective-thinking.md:L88"
+      ],
+      "target": "zh/philosophy/06-ethics-and-values.html#一个理由失效原来的问题还在"
+    },
+    "en": {
+      "destination": "en/philosophy/06-ethics-and-values.md",
+      "heading": "A claim can lose its support and still be true",
+      "blocks": [
+        "en/philosophy/06-multi-perspective-thinking.md:L84",
+        "en/philosophy/06-multi-perspective-thinking.md:L86",
+        "en/philosophy/06-multi-perspective-thinking.md:L88",
+        "en/philosophy/06-multi-perspective-thinking.md:L90"
+      ],
+      "target": "en/philosophy/06-ethics-and-values.html#a-claim-can-lose-its-support-and-still-be-true"
+    }
+  },
+  {
+    "source": "philosophy/05",
+    "impact": "原有社团选择例保留，前加回执能否排除缺页的核验。",
+    "zh": {
+      "destination": "zh/philosophy/08-stoicism-and-practical-wisdom.md",
+      "heading": "同一次拒绝，可以怎样理解？",
+      "blocks": [
+        "zh/philosophy/05-stoicism-control.md:L77"
+      ],
+      "target": "zh/philosophy/08-stoicism-and-practical-wisdom.html#同一次拒绝可以怎样理解"
+    },
+    "en": {
+      "destination": "en/philosophy/08-stoicism-and-practical-wisdom.md",
+      "heading": "What could the same rejection mean?",
+      "blocks": [
+        "en/philosophy/05-stoicism-control.md:L77"
+      ],
+      "target": "en/philosophy/08-stoicism-and-practical-wisdom.html#what-could-the-same-rejection-mean"
+    }
+  },
+  {
+    "source": "philosophy/05",
+    "impact": "原有被人打断的处理方法，补足检查意图和表明边界的区别。",
+    "zh": {
+      "destination": "zh/philosophy/08-stoicism-and-practical-wisdom.md",
+      "heading": "检查判断就要忍着不说吗？",
+      "blocks": [
+        "zh/philosophy/05-stoicism-control.md:L97"
+      ],
+      "target": "zh/philosophy/08-stoicism-and-practical-wisdom.html#检查判断就要忍着不说吗"
+    },
+    "en": {
+      "destination": "en/philosophy/08-stoicism-and-practical-wisdom.md",
+      "heading": "Must you stay silent while you check a judgment?",
+      "blocks": [
+        "en/philosophy/05-stoicism-control.md:L97"
+      ],
+      "target": "en/philosophy/08-stoicism-and-practical-wisdom.html#must-you-stay-silent-while-you-check-a-judgment"
+    }
+  },
+  {
+    "source": "philosophy/05",
+    "impact": "合上电脑画图的原练习，加上对照报名人数、到场人数及缺席解释的读图测试。",
+    "zh": {
+      "destination": "zh/philosophy/08-stoicism-and-practical-wisdom.md",
+      "heading": "换掉投影仪，哪些承诺还能兑现？",
+      "blocks": [
+        "zh/philosophy/05-stoicism-control.md:L91"
+      ],
+      "target": "zh/philosophy/08-stoicism-and-practical-wisdom.html#换掉投影仪哪些承诺还能兑现"
+    },
+    "en": {
+      "destination": "en/philosophy/08-stoicism-and-practical-wisdom.md",
+      "heading": "Which promises survive a broken projector?",
+      "blocks": [
+        "en/philosophy/05-stoicism-control.md:L91"
+      ],
+      "target": "en/philosophy/08-stoicism-and-practical-wisdom.html#which-promises-survive-a-broken-projector"
+    }
+  },
+  {
+    "source": "philosophy/08",
+    "impact": "保留原稿的阅览室反例。解释借书记录的盲区，并区别可能反例和实际到访。",
+    "zh": {
+      "destination": "zh/philosophy/09-comprehensive-review.md",
+      "heading": "延长开放时间值得吗？",
+      "blocks": [
+        "zh/philosophy/08-comprehensive-review.md:L75",
+        "zh/philosophy/08-comprehensive-review.md:L77",
+        "zh/philosophy/08-comprehensive-review.md:L79"
+      ],
+      "target": "zh/philosophy/09-comprehensive-review.html#延长开放时间值得吗"
+    },
+    "en": {
+      "destination": "en/philosophy/09-comprehensive-review.md",
+      "heading": "Should the library stay open later?",
+      "blocks": [
+        "en/philosophy/08-comprehensive-review.md:L71",
+        "en/philosophy/08-comprehensive-review.md:L73",
+        "en/philosophy/08-comprehensive-review.md:L75"
+      ],
+      "target": "en/philosophy/09-comprehensive-review.html#should-the-library-stay-open-later"
+    }
+  },
+  {
+    "source": "society/01",
+    "impact": "渡口只认票，金银也不能直接过河。用找零的反例检验计价、转让和再次使用。",
+    "zh": {
+      "destination": "zh/society/02-markets-and-prices.md",
+      "heading": "积分标了价，能拿来找零吗？",
+      "blocks": [
+        "zh/society/01-money-from-where.md:L91"
+      ],
+      "target": "zh/society/02-markets-and-prices.html#积分标了价能拿来找零吗"
+    },
+    "en": {
+      "destination": "en/society/02-markets-and-prices.md",
+      "heading": "Can a shop give change in points?",
+      "blocks": [
+        "en/society/01-money-from-where.md:L89"
+      ],
+      "target": "en/society/02-markets-and-prices.html#can-a-shop-give-change-in-points"
+    }
+  },
+  {
+    "source": "society/07",
+    "impact": "保留自愿出资的第一问与回看。明确临近截止时九十元和一百元两种起点，检验谁的钱会改变结果。",
+    "zh": {
+      "destination": "zh/society/03-market-failures.md",
+      "heading": "为什么人人都想要的灯可能装不成？",
+      "blocks": [
+        "zh/society/07-institutions-and-cooperation.md:L60",
+        "zh/society/07-institutions-and-cooperation.md:L64"
+      ],
+      "target": "zh/society/03-market-failures.html#为什么人人都想要的灯可能装不成"
+    },
+    "en": {
+      "destination": "en/society/03-market-failures.md",
+      "heading": "Why might a light everyone wants go unbuilt?",
+      "blocks": [
+        "en/society/07-institutions-and-cooperation.md:L58",
+        "en/society/07-institutions-and-cooperation.md:L62"
+      ],
+      "target": "en/society/03-market-failures.html#why-might-a-light-everyone-wants-go-unbuilt"
+    }
+  },
+  {
+    "source": "society/07",
+    "impact": "保留两个工具室同样扣分、实际查获代价不同的完整反例。",
+    "zh": {
+      "destination": "zh/society/05-institutions-and-cooperation.md",
+      "heading": "同样扣四分，代价一样吗？",
+      "blocks": [
+        "zh/society/07-institutions-and-cooperation.md:L72",
+        "zh/society/07-institutions-and-cooperation.md:L74"
+      ],
+      "target": "zh/society/05-institutions-and-cooperation.html#同样扣四分代价一样吗"
+    },
+    "en": {
+      "destination": "en/society/05-institutions-and-cooperation.md",
+      "heading": "Does the same penalty cost the same?",
+      "blocks": [
+        "en/society/07-institutions-and-cooperation.md:L70",
+        "en/society/07-institutions-and-cooperation.md:L72"
+      ],
+      "target": "en/society/05-institutions-and-cooperation.html#does-the-same-penalty-cost-the-same"
+    }
+  },
+  {
+    "source": "society/07",
+    "impact": "把策略互动接回交接失败，区分信息缺口和分数变化。",
+    "zh": {
+      "destination": "zh/society/05-institutions-and-cooperation.md",
+      "heading": "小组少交了一段，谁能查出原因？",
+      "blocks": [
+        "zh/society/07-institutions-and-cooperation.md:L100"
+      ],
+      "target": "zh/society/05-institutions-and-cooperation.html#小组少交了一段谁能查出原因"
+    },
+    "en": {
+      "destination": "en/society/05-institutions-and-cooperation.md",
+      "heading": "Why is a paragraph missing?",
+      "blocks": [
+        "en/society/07-institutions-and-cooperation.md:L98"
+      ],
+      "target": "en/society/05-institutions-and-cooperation.html#why-is-a-paragraph-missing"
+    }
+  },
+  {
+    "source": "society/07",
+    "impact": "接回旧题里的画笔和漏登反例，补借用次数这一个分母。",
+    "zh": {
+      "destination": "zh/society/05-institutions-and-cooperation.md",
+      "heading": "画笔明明还了，怎么还找不到？",
+      "blocks": [
+        "zh/society/07-institutions-and-cooperation.md:L131"
+      ],
+      "target": "zh/society/05-institutions-and-cooperation.html#画笔明明还了怎么还找不到"
+    },
+    "en": {
+      "destination": "en/society/05-institutions-and-cooperation.md",
+      "heading": "Why can’t anyone find the returned brushes?",
+      "blocks": [
+        "en/society/07-institutions-and-cooperation.md:L129"
+      ],
+      "target": "en/society/05-institutions-and-cooperation.html#why-cant-anyone-find-the-returned-brushes"
+    }
+  },
+  {
+    "source": "society/01",
+    "impact": "原三十人换物和熟人记账并存，加上无人要布的失败条件。",
+    "zh": {
+      "destination": "zh/society/06-money-credit-and-debt.md",
+      "heading": "共同接受的媒介能省下哪些麻烦？",
+      "blocks": [
+        "zh/society/01-money-from-where.md:L71",
+        "zh/society/01-money-from-where.md:L73",
+        "zh/society/01-money-from-where.md:L75",
+        "zh/society/01-money-from-where.md:L77"
+      ],
+      "target": "zh/society/06-money-credit-and-debt.html#共同接受的媒介能省下哪些麻烦"
+    },
+    "en": {
+      "destination": "en/society/06-money-credit-and-debt.md",
+      "heading": "What work can an accepted medium save?",
+      "blocks": [
+        "en/society/01-money-from-where.md:L69",
+        "en/society/01-money-from-where.md:L71",
+        "en/society/01-money-from-where.md:L73",
+        "en/society/01-money-from-where.md:L75"
+      ],
+      "target": "en/society/06-money-credit-and-debt.html#what-work-can-an-accepted-medium-save"
+    }
+  },
+  {
+    "source": "society/01",
+    "impact": "盐可食用和转手，存款另需银行履约。增列博物馆藏品。",
+    "zh": {
+      "destination": "zh/society/06-money-credit-and-debt.md",
+      "heading": "一张票能当多久的钱？",
+      "blocks": [
+        "zh/society/01-money-from-where.md:L85"
+      ],
+      "target": "zh/society/06-money-credit-and-debt.html#一张票能当多久的钱"
+    },
+    "en": {
+      "destination": "en/society/06-money-credit-and-debt.md",
+      "heading": "How long can a ticket serve as money?",
+      "blocks": [
+        "en/society/01-money-from-where.md:L83"
+      ],
+      "target": "en/society/06-money-credit-and-debt.html#how-long-can-a-ticket-serve-as-money"
+    }
+  },
+  {
+    "source": "society/04",
+    "impact": "保留权益定义、还原、第二算例、公式和反推，使用同一时点。",
+    "zh": {
+      "destination": "zh/society/06-money-credit-and-debt.md",
+      "heading": "扣掉欠款，书摊还剩多少？",
+      "blocks": [
+        "zh/society/04-double-entry-bookkeeping.md:L60",
+        "zh/society/04-double-entry-bookkeeping.md:L62",
+        "zh/society/04-double-entry-bookkeeping.md:L64",
+        "zh/society/04-double-entry-bookkeeping.md:L66",
+        "zh/society/04-double-entry-bookkeeping.md:L68",
+        "zh/society/04-double-entry-bookkeeping.md:L70",
+        "zh/society/04-double-entry-bookkeeping.md:L72"
+      ],
+      "target": "zh/society/06-money-credit-and-debt.html#扣掉欠款书摊还剩多少"
+    },
+    "en": {
+      "destination": "en/society/06-money-credit-and-debt.md",
+      "heading": "What remains after allowing for debts?",
+      "blocks": [
+        "en/society/04-double-entry-bookkeeping.md:L58",
+        "en/society/04-double-entry-bookkeeping.md:L60",
+        "en/society/04-double-entry-bookkeeping.md:L62",
+        "en/society/04-double-entry-bookkeeping.md:L64",
+        "en/society/04-double-entry-bookkeeping.md:L66",
+        "en/society/04-double-entry-bookkeeping.md:L68",
+        "en/society/04-double-entry-bookkeeping.md:L70",
+        "en/society/04-double-entry-bookkeeping.md:L72"
+      ],
+      "target": "en/society/06-money-credit-and-debt.html#what-remains-after-allowing-for-debts"
+    }
+  },
+  {
+    "source": "society/04",
+    "impact": "恢复漏记整笔也平衡的反例，账找单、单找账双向核对。",
+    "zh": {
+      "destination": "zh/society/06-money-credit-and-debt.md",
+      "heading": "借贷两边相等，账就一定对吗？",
+      "blocks": [
+        "zh/society/04-double-entry-bookkeeping.md:L93",
+        "zh/society/04-double-entry-bookkeeping.md:L103"
+      ],
+      "target": "zh/society/06-money-credit-and-debt.html#借贷两边相等账就一定对吗"
+    },
+    "en": {
+      "destination": "en/society/06-money-credit-and-debt.md",
+      "heading": "Can a balanced entry be wrong?",
+      "blocks": [
+        "en/society/04-double-entry-bookkeeping.md:L93",
+        "en/society/04-double-entry-bookkeeping.md:L103"
+      ],
+      "target": "en/society/06-money-credit-and-debt.html#can-a-balanced-entry-be-wrong"
+    }
+  },
+  {
+    "source": "society/04",
+    "impact": "保留等额偿付本金和当天消耗的配送费用，两笔分录对照。",
+    "zh": {
+      "destination": "zh/society/06-money-credit-and-debt.md",
+      "heading": "同样付二十元，权益为什么不同？",
+      "blocks": [
+        "zh/society/04-double-entry-bookkeeping.md:L97",
+        "zh/society/04-double-entry-bookkeeping.md:L99"
+      ],
+      "target": "zh/society/06-money-credit-and-debt.html#同样付二十元权益为什么不同"
+    },
+    "en": {
+      "destination": "en/society/06-money-credit-and-debt.md",
+      "heading": "Can two payments have different effects?",
+      "blocks": [
+        "en/society/04-double-entry-bookkeeping.md:L97",
+        "en/society/04-double-entry-bookkeeping.md:L99"
+      ],
+      "target": "en/society/06-money-credit-and-debt.html#can-two-payments-have-different-effects"
+    }
+  },
+  {
+    "source": "society/06",
+    "impact": "保留原稿全班五十人十人回信的标题改写，让读者先标分母，再查抽样后谁肯回信。",
+    "zh": {
+      "destination": "zh/philosophy/03-evidence-and-science.md",
+      "heading": "随机抽到了谁，最后又数了谁？",
+      "blocks": [
+        "zh/society/06-information-literacy.md:L62",
+        "zh/society/06-information-literacy.md:L64",
+        "zh/society/06-information-literacy.md:L66"
+      ],
+      "target": "zh/philosophy/03-evidence-and-science.html#随机抽到了谁最后又数了谁"
+    },
+    "en": {
+      "destination": "en/philosophy/03-evidence-and-science.md",
+      "heading": "Who was picked and who replied?",
+      "blocks": [
+        "en/society/06-information-literacy.md:L60",
+        "en/society/06-information-literacy.md:L62",
+        "en/society/06-information-literacy.md:L64"
+      ],
+      "target": "en/philosophy/03-evidence-and-science.html#who-was-picked-and-who-replied"
+    }
+  },
+  {
+    "source": "society/05",
+    "impact": "原题比较不在群的八人与无法确认四人。逐步区分补印成本、送达、理解和核对署名。",
+    "zh": {
+      "destination": "zh/society/07-information-media-and-networks.md",
+      "heading": "四十份通知送到了几份？",
+      "blocks": [
+        "zh/society/05-information-diffusion-history.md:L68",
+        "zh/society/05-information-diffusion-history.md:L70",
+        "zh/society/05-information-diffusion-history.md:L72"
+      ],
+      "target": "zh/society/07-information-media-and-networks.html#四十份通知送到了几份"
+    },
+    "en": {
+      "destination": "en/society/07-information-media-and-networks.md",
+      "heading": "How many of forty notices arrived?",
+      "blocks": [
+        "en/society/05-information-diffusion-history.md:L66",
+        "en/society/05-information-diffusion-history.md:L68",
+        "en/society/05-information-diffusion-history.md:L70"
+      ],
+      "target": "en/society/07-information-media-and-networks.html#how-many-of-forty-notices-arrived"
+    }
+  },
+  {
+    "source": "society/03",
+    "impact": "复用四段解释与负权益原问。用原价仍有货和低借款分别干预价格与负权益。",
+    "zh": {
+      "destination": "zh/society/08-financial-cycles.md",
+      "heading": "一轮信贷扩张可能怎样逆转？",
+      "blocks": [
+        "zh/society/03-financial-cycles.md:L66",
+        "zh/society/03-financial-cycles.md:L68",
+        "zh/society/03-financial-cycles.md:L70",
+        "zh/society/03-financial-cycles.md:L72"
+      ],
+      "target": "zh/society/08-financial-cycles.html#一轮信贷扩张可能怎样逆转"
+    },
+    "en": {
+      "destination": "en/society/08-financial-cycles.md",
+      "heading": "How might a credit expansion reverse?",
+      "blocks": [
+        "en/society/03-financial-cycles.md:L64",
+        "en/society/03-financial-cycles.md:L66",
+        "en/society/03-financial-cycles.md:L68",
+        "en/society/03-financial-cycles.md:L70"
+      ],
+      "target": "en/society/08-financial-cycles.html#how-might-a-credit-expansion-reverse"
+    }
+  },
+  {
+    "source": "society/02",
+    "impact": "保留千元单利数例、公式、中文符号释义与英文公式引句。区分年计利息和到期支付，再用复利反算。",
+    "zh": {
+      "destination": "zh/society/08-financial-cycles.md",
+      "heading": "第二年多还的钱从哪儿来？",
+      "blocks": [
+        "zh/society/02-debt-and-promises.md:L68",
+        "zh/society/02-debt-and-promises.md:L72",
+        "zh/society/02-debt-and-promises.md:L74"
+      ],
+      "target": "zh/society/08-financial-cycles.html#第二年多还的钱从哪儿来"
+    },
+    "en": {
+      "destination": "en/society/08-financial-cycles.md",
+      "heading": "What changes in the second year?",
+      "blocks": [
+        "en/society/02-debt-and-promises.md:L66",
+        "en/society/02-debt-and-promises.md:L70",
+        "en/society/02-debt-and-promises.md:L72"
+      ],
+      "target": "en/society/08-financial-cycles.html#what-changes-in-the-second-year"
+    }
+  },
+  {
+    "source": "society/02",
+    "impact": "还款链与储备反例移到三店现金表旁，重算减半后的缺口。",
+    "zh": {
+      "destination": "zh/society/08-financial-cycles.md",
+      "heading": "一次违约会影响谁？",
+      "blocks": [
+        "zh/society/02-debt-and-promises.md:L80",
+        "zh/society/02-debt-and-promises.md:L82"
+      ],
+      "target": "zh/society/08-financial-cycles.html#一次违约会影响谁"
+    },
+    "en": {
+      "destination": "en/society/08-financial-cycles.md",
+      "heading": "Who bears the cost of a default?",
+      "blocks": [
+        "en/society/02-debt-and-promises.md:L80",
+        "en/society/02-debt-and-promises.md:L82"
+      ],
+      "target": "en/society/08-financial-cycles.html#who-bears-the-cost-of-a-default"
+    }
+  },
+  {
+    "source": "society/08",
+    "impact": "义卖差额后再加入两个证人共读一张表的反例。先追原收据再比实际付款。",
+    "zh": {
+      "destination": "zh/society/09-comprehensive-review.md",
+      "heading": "账上的三十元去哪儿了？",
+      "blocks": [
+        "zh/society/08-comprehensive-review.md:L78",
+        "zh/society/08-comprehensive-review.md:L80",
+        "zh/society/08-comprehensive-review.md:L82"
+      ],
+      "target": "zh/society/09-comprehensive-review.html#账上的三十元去哪儿了"
+    },
+    "en": {
+      "destination": "en/society/09-comprehensive-review.md",
+      "heading": "Where did the missing thirty go?",
+      "blocks": [
+        "en/society/08-comprehensive-review.md:L76",
+        "en/society/08-comprehensive-review.md:L78",
+        "en/society/08-comprehensive-review.md:L80"
+      ],
+      "target": "en/society/09-comprehensive-review.html#where-did-the-missing-thirty-go"
+    }
+  },
+  {
+    "source": "society/08",
+    "impact": "保留从计账到传播的对照，用押金与截图定位遗漏条件。",
+    "zh": {
+      "destination": "zh/society/09-comprehensive-review.md",
+      "heading": "十枚押金能买新球吗？",
+      "blocks": [
+        "zh/society/08-comprehensive-review.md:L62"
+      ],
+      "target": "zh/society/09-comprehensive-review.html#十枚押金能买新球吗"
+    },
+    "en": {
+      "destination": "en/society/09-comprehensive-review.md",
+      "heading": "Can ten deposit tokens buy a ball?",
+      "blocks": [
+        "en/society/08-comprehensive-review.md:L60"
+      ],
+      "target": "en/society/09-comprehensive-review.html#can-ten-deposit-tokens-buy-a-ball"
+    }
+  },
+  {
+    "source": "nature/01",
+    "impact": "把固定开度与随温度开窗的两条路径接回空调题。另查热交换，避免把固定开度读成恒定热流。",
+    "zh": {
+      "destination": "zh/nature/01-systems-and-feedback.md",
+      "heading": "把窗户固定住，还有哪条路能绕回来？",
+      "blocks": [
+        "zh/nature/01-systems-beauty.md:L78",
+        "zh/nature/01-systems-beauty.md:L80",
+        "zh/nature/01-systems-beauty.md:L82"
+      ],
+      "target": "zh/nature/01-systems-and-feedback.html#把窗户固定住还有哪条路能绕回来"
+    },
+    "en": {
+      "destination": "en/nature/01-systems-and-feedback.md",
+      "heading": "With the window fixed, which path still loops back?",
+      "blocks": [
+        "en/nature/01-systems-beauty.md:L76",
+        "en/nature/01-systems-beauty.md:L78",
+        "en/nature/01-systems-beauty.md:L80"
+      ],
+      "target": "en/nature/01-systems-and-feedback.html#with-the-window-fixed-which-path-still-loops-back"
+    }
+  },
+  {
+    "source": "nature/03",
+    "impact": "恢复展台榜首再添三票原题和遮榜反例，接投票顺序。",
+    "zh": {
+      "destination": "zh/nature/02-complexity-and-emergence.md",
+      "heading": "榜上领先会带来更多票吗？",
+      "blocks": [
+        "zh/nature/03-ant-mill.md:L65",
+        "zh/nature/03-ant-mill.md:L67",
+        "zh/nature/03-ant-mill.md:L69"
+      ],
+      "target": "zh/nature/02-complexity-and-emergence.html#榜上领先会带来更多票吗"
+    },
+    "en": {
+      "destination": "en/nature/02-complexity-and-emergence.md",
+      "heading": "Can a lead attract more votes?",
+      "blocks": [
+        "en/nature/03-ant-mill.md:L62",
+        "en/nature/03-ant-mill.md:L64",
+        "en/nature/03-ant-mill.md:L66"
+      ],
+      "target": "en/nature/02-complexity-and-emergence.html#can-a-lead-attract-more-votes"
+    }
+  },
+  {
+    "source": "nature/03",
+    "impact": "保护可分开改变岔道和标记的原比较。",
+    "zh": {
+      "destination": "zh/nature/02-complexity-and-emergence.md",
+      "heading": "同一支队伍可能来自不同的规则",
+      "blocks": [
+        "zh/nature/03-ant-mill.md:L73",
+        "zh/nature/03-ant-mill.md:L75",
+        "zh/nature/03-ant-mill.md:L77"
+      ],
+      "target": "zh/nature/02-complexity-and-emergence.html#同一支队伍可能来自不同的规则"
+    },
+    "en": {
+      "destination": "en/nature/02-complexity-and-emergence.md",
+      "heading": "Different rules can produce the same line",
+      "blocks": [
+        "en/nature/03-ant-mill.md:L70",
+        "en/nature/03-ant-mill.md:L72",
+        "en/nature/03-ant-mill.md:L74"
+      ],
+      "target": "en/nature/02-complexity-and-emergence.html#different-rules-can-produce-the-same-line"
+    }
+  },
+  {
+    "source": "nature/02",
+    "impact": "保留三辆车逐轮的位置与起步次序，接第四辆车。",
+    "zh": {
+      "destination": "zh/nature/02-complexity-and-emergence.md",
+      "heading": "第四辆车何时起步？",
+      "blocks": [
+        "zh/nature/02-complexity.md:L65",
+        "zh/nature/02-complexity.md:L67",
+        "zh/nature/02-complexity.md:L69"
+      ],
+      "target": "zh/nature/02-complexity-and-emergence.html#第四辆车何时起步"
+    },
+    "en": {
+      "destination": "en/nature/02-complexity-and-emergence.md",
+      "heading": "When does the fourth car start?",
+      "blocks": [
+        "en/nature/02-complexity.md:L62",
+        "en/nature/02-complexity.md:L64",
+        "en/nature/02-complexity.md:L66"
+      ],
+      "target": "en/nature/02-complexity-and-emergence.html#when-does-the-fourth-car-start"
+    }
+  },
+  {
+    "source": "nature/02",
+    "impact": "把自组织如何形成与整体呈现什么分成两问。",
+    "zh": {
+      "destination": "zh/nature/02-complexity-and-emergence.md",
+      "heading": "车往前走，空位往哪儿走？",
+      "blocks": [
+        "zh/nature/02-complexity.md:L73"
+      ],
+      "target": "zh/nature/02-complexity-and-emergence.html#车往前走空位往哪儿走"
+    },
+    "en": {
+      "destination": "en/nature/02-complexity-and-emergence.md",
+      "heading": "Cars move forward. Which way does the gap move?",
+      "blocks": [
+        "en/nature/02-complexity.md:L70"
+      ],
+      "target": "en/nature/02-complexity-and-emergence.html#cars-move-forward-which-way-does-the-gap-move"
+    }
+  },
+  {
+    "source": "nature/02",
+    "impact": "将原来的三条模拟规则摆回复盘前。",
+    "zh": {
+      "destination": "zh/nature/02-complexity-and-emergence.md",
+      "heading": "没有领队能飞出队形吗？",
+      "blocks": [
+        "zh/nature/02-complexity.md:L49"
+      ],
+      "target": "zh/nature/02-complexity-and-emergence.html#没有领队能飞出队形吗"
+    },
+    "en": {
+      "destination": "en/nature/02-complexity-and-emergence.md",
+      "heading": "Can a flock form without a leader?",
+      "blocks": [
+        "en/nature/02-complexity.md:L46"
+      ],
+      "target": "en/nature/02-complexity-and-emergence.html#can-a-flock-form-without-a-leader"
+    }
+  },
+  {
+    "source": "nature/07",
+    "impact": "给两种亲子连线配一张表，先核总数，再看组成，保留原稿的概括和条件。",
+    "zh": {
+      "destination": "zh/nature/04-evolution-and-genetics.md",
+      "heading": "同样四十只后代，能说明同一件事吗？",
+      "blocks": [
+        "zh/nature/07-epidemics-evolution-biology.md:L81",
+        "zh/nature/07-epidemics-evolution-biology.md:L77"
+      ],
+      "target": "zh/nature/04-evolution-and-genetics.html#同样四十只后代能说明同一件事吗"
+    },
+    "en": {
+      "destination": "en/nature/04-evolution-and-genetics.md",
+      "heading": "Forty descendants in either case",
+      "blocks": [
+        "en/nature/07-epidemics-evolution-biology.md:L78",
+        "en/nature/07-epidemics-evolution-biology.md:L74"
+      ],
+      "target": "en/nature/04-evolution-and-genetics.html#forty-descendants-in-either-case"
+    }
+  },
+  {
+    "source": "nature/07",
+    "impact": "先分开差异的起源与比例的变化，保留耐药性和传播范围都不能确定演化终点的限制。",
+    "zh": {
+      "destination": "zh/nature/04-evolution-and-genetics.md",
+      "heading": "差异的来历和比例的改变，分别要查什么",
+      "blocks": [
+        "zh/nature/07-epidemics-evolution-biology.md:L79",
+        "zh/nature/07-epidemics-evolution-biology.md:L89"
+      ],
+      "target": "zh/nature/04-evolution-and-genetics.html#差异的来历和比例的改变分别要查什么"
+    },
+    "en": {
+      "destination": "en/nature/04-evolution-and-genetics.md",
+      "heading": "Why did a difference appear, and why did it spread?",
+      "blocks": [
+        "en/nature/07-epidemics-evolution-biology.md:L76",
+        "en/nature/07-epidemics-evolution-biology.md:L86"
+      ],
+      "target": "en/nature/04-evolution-and-genetics.html#why-did-a-difference-appear-and-why-did-it-spread"
+    }
+  },
+  {
+    "source": "nature/04",
+    "impact": "六人环和两个互不相通的三人圈按原稿并排，手推相同度分布却有不同可达范围。",
+    "zh": {
+      "destination": "zh/nature/06-networks-and-contagion.md",
+      "heading": "每个人都认识两个人，消息能传遍吗？",
+      "blocks": [
+        "zh/nature/04-network-science.md:L70",
+        "zh/nature/04-network-science.md:L72",
+        "zh/nature/04-network-science.md:L74"
+      ],
+      "target": "zh/nature/06-networks-and-contagion.html#每个人都认识两个人消息能传遍吗"
+    },
+    "en": {
+      "destination": "en/nature/06-networks-and-contagion.md",
+      "heading": "Can everyone be reached with two neighbours each?",
+      "blocks": [
+        "en/nature/04-network-science.md:L67",
+        "en/nature/04-network-science.md:L69",
+        "en/nature/04-network-science.md:L71"
+      ],
+      "target": "en/nature/06-networks-and-contagion.html#can-everyone-be-reached-with-two-neighbours-each"
+    }
+  },
+  {
+    "source": "nature/06",
+    "impact": "把重心和支点放回传播路线，区分重力的力臂、能够触及和能够撞倒。",
+    "zh": {
+      "destination": "zh/nature/06-networks-and-contagion.md",
+      "heading": "重心越过支点后，重力怎样推动骨牌？",
+      "blocks": [
+        "zh/nature/06-domino-effect-physics.md:L62",
+        "zh/nature/06-domino-effect-physics.md:L64",
+        "zh/nature/06-domino-effect-physics.md:L68",
+        "zh/nature/06-domino-effect-physics.md:L70"
+      ],
+      "target": "zh/nature/06-networks-and-contagion.html#重心越过支点后重力怎样推动骨牌"
+    },
+    "en": {
+      "destination": "en/nature/06-networks-and-contagion.md",
+      "heading": "How gravity turns a tile once its center of mass passes the pivot",
+      "blocks": [
+        "en/nature/06-domino-effect-physics.md:L59",
+        "en/nature/06-domino-effect-physics.md:L61",
+        "en/nature/06-domino-effect-physics.md:L65",
+        "en/nature/06-domino-effect-physics.md:L67"
+      ],
+      "target": "en/nature/06-networks-and-contagion.html#how-gravity-turns-a-tile-once-its-center-of-mass-passes-the-pivot"
+    }
+  },
+  {
+    "source": "nature/06",
+    "impact": "保留对临界点须指明条件与结果的限制。",
+    "zh": {
+      "destination": "zh/nature/06-networks-and-contagion.md",
+      "heading": "差一点，结果为什么会变？",
+      "blocks": [
+        "zh/nature/06-domino-effect-physics.md:L76"
+      ],
+      "target": "zh/nature/06-networks-and-contagion.html#差一点结果为什么会变"
+    },
+    "en": {
+      "destination": "en/nature/06-networks-and-contagion.md",
+      "heading": "When a small change matters",
+      "blocks": [
+        "en/nature/06-domino-effect-physics.md:L73"
+      ],
+      "target": "en/nature/06-networks-and-contagion.html#when-a-small-change-matters"
+    }
+  },
+  {
+    "source": "nature/04",
+    "impact": "接回原稿按角、边和内部数度分布的两段。再用度数和与行列独立查四十九条边。",
+    "zh": {
+      "destination": "zh/nature/09-comprehensive-review.md",
+      "heading": "从哪个座位开始传通知？",
+      "blocks": [
+        "zh/nature/04-network-science.md:L62",
+        "zh/nature/04-network-science.md:L64"
+      ],
+      "target": "zh/nature/09-comprehensive-review.html#从哪个座位开始传通知"
+    },
+    "en": {
+      "destination": "en/nature/09-comprehensive-review.md",
+      "heading": "Where should the notice start?",
+      "blocks": [
+        "en/nature/04-network-science.md:L59",
+        "en/nature/04-network-science.md:L61"
+      ],
+      "target": "en/nature/09-comprehensive-review.html#where-should-the-notice-start"
+    }
+  },
+  {
+    "source": "nature/08",
+    "impact": "保留原综合章浮球断开后三段，先补明出流与开关档，再返回进水可调的水槽。",
+    "zh": {
+      "destination": "zh/nature/01-systems-and-feedback.md",
+      "heading": "浮球脱开，水位往哪边走？",
+      "blocks": [
+        "zh/nature/08-comprehensive-review.md:L60",
+        "zh/nature/08-comprehensive-review.md:L62",
+        "zh/nature/08-comprehensive-review.md:L64"
+      ],
+      "target": "zh/nature/01-systems-and-feedback.html#浮球脱开水位往哪边走"
+    },
+    "en": {
+      "destination": "en/nature/01-systems-and-feedback.md",
+      "heading": "Which way will the level move?",
+      "blocks": [
+        "en/nature/08-comprehensive-review.md:L57",
+        "en/nature/08-comprehensive-review.md:L59",
+        "en/nature/08-comprehensive-review.md:L61"
+      ],
+      "target": "en/nature/01-systems-and-feedback.html#which-way-will-the-level-move"
+    }
+  },
+  {
+    "source": "nature/04",
+    "impact": "恢复同群消息重复与熟人评估两段原文。用社团招新串起弱联系和注意力，记录收到、阅读和参加。",
+    "zh": {
+      "destination": "zh/learning_path.md",
+      "heading": "找新线索，该问谁？",
+      "blocks": [
+        "zh/nature/04-network-science.md:L86",
+        "zh/nature/04-network-science.md:L88"
+      ],
+      "target": "zh/learning_path.html#找新线索该问谁"
+    },
+    "en": {
+      "destination": "en/learning_path.md",
+      "heading": "Whom would you ask for a lead?",
+      "blocks": [
+        "en/nature/04-network-science.md:L85",
+        "en/nature/04-network-science.md:L87"
+      ],
+      "target": "en/learning_path.html#whom-would-you-ask-for-a-lead"
+    }
+  }
+]

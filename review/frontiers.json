@@ -1,0 +1,50 @@
+{
+  "en/craft/frontier.md": {
+    "days": 90,
+    "sha256": "6b3ace02cdbd013ca2c188310511b98845a73d578b4d8b7fc1b7b2e38a90e19b"
+  },
+  "en/life/frontier.md": {
+    "days": 180,
+    "sha256": "5c74e1570edf7612a70a85f9738ae19ed39a10e0782da026f07bbfc4a9ca9f97"
+  },
+  "en/math/frontier.md": {
+    "days": 180,
+    "sha256": "0935388b98736a2d2ca82c9d05f3be0dada34a390446b7ce3358a8fd9ccdfad1"
+  },
+  "en/nature/frontier.md": {
+    "days": 180,
+    "sha256": "b553c1255b1de6c31f2e315ec84908526344ba4133bd0968b2654b1bd32a4b9e"
+  },
+  "en/philosophy/frontier.md": {
+    "days": 180,
+    "sha256": "61fa4dc6319d59ac56c54022c98a2643b2a05ad0817773e81e6b17fb33086ee0"
+  },
+  "en/society/frontier.md": {
+    "days": 180,
+    "sha256": "847ed044d793f8dab33fc4e8c6cd51ddec38d8775118eb844c642c4c4f30e7ed"
+  },
+  "zh/craft/frontier.md": {
+    "days": 90,
+    "sha256": "13b06027df5515332d6594902060a4f9bfd79a368e082ddd155ef4224cf38fca"
+  },
+  "zh/life/frontier.md": {
+    "days": 180,
+    "sha256": "aec3091306e9d735ec8a9a194d9c4463f8725eb49dd3c0e5a37cc96c098ff3f9"
+  },
+  "zh/math/frontier.md": {
+    "days": 180,
+    "sha256": "adc521fdae93be3d5006a0a9566d742be9249f8a2941dd6003cd137a2a95cd37"
+  },
+  "zh/nature/frontier.md": {
+    "days": 180,
+    "sha256": "ebc25cb5295250e31827d55909fa1e1f3241d1810cc0b013372d51fb9f934553"
+  },
+  "zh/philosophy/frontier.md": {
+    "days": 180,
+    "sha256": "3b48488b42548b265a13228b423bc204bf107439789fedc1b3b58dca2ec36ac5"
+  },
+  "zh/society/frontier.md": {
+    "days": 180,
+    "sha256": "64845cda09bed101e278e3bf0d29c0550b1b3f76279741a14c85ea6d7234abb9"
+  }
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} · Hello World</title>
+<link rel="stylesheet" href="{css}">
+<style>
+* {{box-sizing:border-box}}
+body {{margin:0 auto;max-width:44rem;padding:1.25rem;color:#202a29;background:#fbfaf5;
+      font:1.13rem/1.8 system-ui,sans-serif;overflow-wrap:anywhere}}
+h1,h2 {{font-family:Georgia,'Songti SC',serif;line-height:1.3;margin:.5em 0}}
+small {{color:#56635e}}
+a,summary {{color:#075e54;text-underline-offset:.2em}}
+a:focus-visible,summary:focus-visible {{outline:3px solid #ab5b06;outline-offset:2px}}
+nav {{display:grid;gap:.4rem;grid-template-columns:repeat(auto-fit,minmax(2.8rem,1fr));margin:1.5rem 0}}
+nav a {{display:grid;place-items:center;min-height:2.8rem;border:1px solid #b3c6bd;
+       border-radius:.35rem;background:white;text-decoration:none;font-variant-numeric:tabular-nums}}
+nav a:hover,nav a:focus-visible {{background:#075e54;color:white}}
+article {{border-top:2px solid #075e54;margin:2rem 0;padding:1rem 0;outline:none}}
+summary {{cursor:pointer;min-height:2.8rem;font-weight:600}}
+details {{padding:.75rem 0;border-bottom:1px solid #b3c6bd;margin-bottom:1rem}}
+.back {{display:block;padding:.6rem 0;margin-top:1rem}}
+.katex {{font-size:1.07em;white-space:normal}}
+@supports selector(:has(article:target)) {{
+  main:not(:has(article:target)) article, article:not(:target), body:has(article:target) nav {{display:none}}
+}}
+@media print {{
+  body {{padding:0;background:white;color:black;font-size:12pt}}
+  nav,small,.back {{display:none}}
+  body:not(:has(:target:is(article))) main article {{display:block}}
+  article {{break-inside:avoid;margin:1em 0;padding:.5em 0}}
+  h2 {{font-size:1.25em}}
+}}
+</style>
+</head>
+<body id="top">
+<header><small>{note}</small><h1>{title}</h1><p>{intro}</p></header>
+<nav aria-label="{label}">{links}</nav>
+<main>{items}</main>
+</body>
+</html>

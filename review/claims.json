@@ -1,0 +1,44 @@
+[
+  {
+    "id": "M13",
+    "anchors": ["32.24", "32.24"],
+    "source": "Apostol",
+    "check": "Right endpoints of 2 + 3t over four minutes. Sum the samples times 4/n for n = 4, 10, 100 and 1000.",
+    "boundary": "These estimates approach 32. A terminal amount also requires initial stock."
+  },
+  {
+    "id": "P02",
+    "anchors": ["小禾可以是教练，有徽章，自己并不在队员名单上", "coach who wears a badge without being a member"],
+    "source": "Aristotle",
+    "check": "A member and a nonmember coach each wear a badge. The universal premise holds and the converse fails.",
+    "boundary": "Even confirmed membership requires a voting rule."
+  },
+  {
+    "id": "N06",
+    "anchors": ["四次传递只增加三个不同听众", "Four transmissions reach three new listeners"],
+    "source": "Watts",
+    "check": "List edges AB, AC, BD, CD. Count distinct recipients B, C and D.",
+    "boundary": "This is a constructed graph. A contact need not imply adoption."
+  },
+  {
+    "id": "S08",
+    "anchors": ["损失了一半", "loses half"],
+    "source": "Brunnermeier",
+    "check": "Fixed debt of 80 on an asset bought for 100. At 90 equity falls from 20 to 10.",
+    "boundary": "No interest or fees. A balance sheet alone cannot establish the cause of a cycle."
+  },
+  {
+    "id": "L05",
+    "anchors": ["有人在意隐私", "value privacy"],
+    "source": "Psychology 2e",
+    "check": "Give two different reasons for declining help and ask the traveler which applies.",
+    "boundary": "Possible motives in a fictional case. The example does not diagnose intent."
+  },
+  {
+    "id": "C03",
+    "anchors": ["提取练习让你", "Retrieval practice exposes"],
+    "source": "Institute of Education Sciences",
+    "check": "Cover the three steps, reconstruct them in order, uncover and compare. Repeat later.",
+    "boundary": "Immediate recall is distinct from a correct return or delayed independent performance."
+  }
+]

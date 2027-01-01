@@ -1,3 +1,4 @@
+# Ignore mdBook builds at every depth, including old/*/book/.
 book/
 __pycache__/
 *.pyc
@@ -6,3 +7,19 @@ __pycache__/
 *.swp
 *.swo
 .gstack
+
+# Local tooling and credentials
+venv/
+*.egg-info/
+node_modules/
+dist/
+build/
+*.log
+.env*
+!.env.example
+Thumbs.db
+*.tmp
+.vscode/
+.idea/
+
+output

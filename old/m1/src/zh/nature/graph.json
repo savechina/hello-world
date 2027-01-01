@@ -1,0 +1,385 @@
+{
+  "path": "nature",
+  "lang": "zh",
+  "updated": "2026-12-26",
+  "nodes": [
+    {
+      "id": "feedback-loops",
+      "type": "concept",
+      "label": "反馈回路：正反馈与负反馈",
+      "chapter": "01-systems-beauty.md"
+    },
+    {
+      "id": "stocks-and-flows",
+      "type": "concept",
+      "label": "存量与流量",
+      "chapter": "01-systems-beauty.md"
+    },
+    {
+      "id": "identify-feedback-loop",
+      "type": "assessment_point",
+      "label": "识别反馈回路",
+      "chapter": "01-systems-beauty.md",
+      "criteria": "能在日常场景中识别正反馈和负反馈回路，并说明延迟如何导致振荡"
+    },
+    {
+      "id": "map-is-not-territory",
+      "type": "mental_model",
+      "label": "地图不是疆域",
+      "chapter": "01-systems-beauty.md",
+      "description": "所有模型都是对现实的简化，简化必然丢失信息"
+    },
+    {
+      "id": "compounding",
+      "type": "mental_model",
+      "label": "复利思维",
+      "chapter": "01-systems-beauty.md",
+      "description": "每一级的增长都基于上一级的累积"
+    },
+    {
+      "id": "emergence",
+      "type": "concept",
+      "label": "涌现：整体大于部分之和",
+      "chapter": "02-complexity.md"
+    },
+    {
+      "id": "self-organization",
+      "type": "concept",
+      "label": "自组织：没有指挥的秩序",
+      "chapter": "02-complexity.md"
+    },
+    {
+      "id": "explain-emergence",
+      "type": "assessment_point",
+      "label": "解释涌现现象",
+      "chapter": "02-complexity.md",
+      "criteria": "能用自己的话解释涌现，并给出非鸟群的例子"
+    },
+    {
+      "id": "scale-thinking",
+      "type": "mental_model",
+      "label": "尺度思维",
+      "chapter": "02-complexity.md",
+      "description": "不同尺度上适用不同的规则"
+    },
+    {
+      "id": "ant-mill",
+      "type": "concept",
+      "label": "蚂蚁旋涡：正反馈陷阱",
+      "chapter": "03-ant-mill.md"
+    },
+    {
+      "id": "positive-feedback-trap",
+      "type": "concept",
+      "label": "正反馈陷阱",
+      "chapter": "03-ant-mill.md"
+    },
+    {
+      "id": "identify-collective-trap",
+      "type": "assessment_point",
+      "label": "识别群体陷阱",
+      "chapter": "03-ant-mill.md",
+      "criteria": "用局部循迹规则解释环行，比较擦除信号和通道受限时的预测，再区分独立判断与跟随"
+    },
+    {
+      "id": "inversion",
+      "type": "mental_model",
+      "label": "逆向思维",
+      "chapter": "03-ant-mill.md",
+      "description": "从反面思考问题，避免失败比追求成功更重要"
+    },
+    {
+      "id": "network-structure",
+      "type": "concept",
+      "label": "网络结构：节点、边与度",
+      "chapter": "04-network-science.md"
+    },
+    {
+      "id": "centrality",
+      "type": "concept",
+      "label": "中心度与枢纽",
+      "chapter": "04-network-science.md"
+    },
+    {
+      "id": "weak-ties",
+      "type": "concept",
+      "label": "弱连接的力量",
+      "chapter": "04-network-science.md"
+    },
+    {
+      "id": "analyze-spread-pattern",
+      "type": "assessment_point",
+      "label": "分析传播模式",
+      "chapter": "04-network-science.md",
+      "criteria": "能分析网络结构如何决定传播的速度和范围"
+    },
+    {
+      "id": "probabilistic-thinking",
+      "type": "mental_model",
+      "label": "概率思维",
+      "chapter": "04-network-science.md",
+      "description": "把不确定性写成分布，而不是一个确定答案"
+    },
+    {
+      "id": "model-reality-gap",
+      "type": "concept",
+      "label": "模型与现实的差距",
+      "chapter": "05-map-is-not-territory.md"
+    },
+    {
+      "id": "abstraction",
+      "type": "concept",
+      "label": "抽象与简化",
+      "chapter": "05-map-is-not-territory.md"
+    },
+    {
+      "id": "evaluate-model-limits",
+      "type": "assessment_point",
+      "label": "评估模型边界",
+      "chapter": "05-map-is-not-territory.md",
+      "criteria": "说明同一模型能回答和不能回答的问题，用实测误差与用途要求判断是否够用"
+    },
+    {
+      "id": "first-principles",
+      "type": "mental_model",
+      "label": "第一性原理",
+      "chapter": "05-map-is-not-territory.md",
+      "description": "从最基本的假设出发推导，而不是类比"
+    },
+    {
+      "id": "domino-effect",
+      "type": "concept",
+      "label": "多米诺效应",
+      "chapter": "06-domino-effect-physics.md"
+    },
+    {
+      "id": "energy-transfer",
+      "type": "concept",
+      "label": "能量传递与力矩",
+      "chapter": "06-domino-effect-physics.md"
+    },
+    {
+      "id": "critical-point",
+      "type": "concept",
+      "label": "临界点",
+      "chapter": "06-domino-effect-physics.md"
+    },
+    {
+      "id": "explain-domino-physics",
+      "type": "assessment_point",
+      "label": "解释多米诺物理",
+      "chapter": "06-domino-effect-physics.md",
+      "criteria": "用势能和重力的力矩解释单块转动，并说明怎样另测整排传播速度"
+    },
+    {
+      "id": "epidemic-spread",
+      "type": "concept",
+      "label": "流行病传播",
+      "chapter": "07-epidemics-evolution-biology.md"
+    },
+    {
+      "id": "natural-selection",
+      "type": "concept",
+      "label": "自然选择",
+      "chapter": "07-epidemics-evolution-biology.md"
+    },
+    {
+      "id": "r0",
+      "type": "concept",
+      "label": "基本传染数 R0",
+      "chapter": "07-epidemics-evolution-biology.md"
+    },
+    {
+      "id": "explain-r0-and-selection",
+      "type": "assessment_point",
+      "label": "解释 R0 与自然选择",
+      "chapter": "07-epidemics-evolution-biology.md",
+      "criteria": "区分代数和天数，说明 R0、免疫临界值与有效再生数为 1 时的新增量，并用自然选择解释耐药性比例为何可能变化"
+    },
+    {
+      "id": "path-integration",
+      "type": "concept",
+      "label": "路径整合：循环因果",
+      "chapter": "08-comprehensive-review.md"
+    },
+    {
+      "id": "synthesize-nature",
+      "type": "assessment_point",
+      "label": "综合自然路径",
+      "chapter": "08-comprehensive-review.md",
+      "criteria": "能把八章概念连成一张图，用至少两个概念分析一个新问题"
+    }
+  ],
+  "edges": [
+    {
+      "source": "feedback-loops",
+      "target": "emergence",
+      "type": "prerequisite"
+    },
+    {
+      "source": "emergence",
+      "target": "ant-mill",
+      "type": "prerequisite"
+    },
+    {
+      "source": "ant-mill",
+      "target": "network-structure",
+      "type": "prerequisite"
+    },
+    {
+      "source": "network-structure",
+      "target": "model-reality-gap",
+      "type": "prerequisite"
+    },
+    {
+      "source": "model-reality-gap",
+      "target": "domino-effect",
+      "type": "prerequisite"
+    },
+    {
+      "source": "domino-effect",
+      "target": "epidemic-spread",
+      "type": "prerequisite"
+    },
+    {
+      "source": "epidemic-spread",
+      "target": "path-integration",
+      "type": "prerequisite"
+    },
+    {
+      "source": "stocks-and-flows",
+      "target": "feedback-loops",
+      "type": "related"
+    },
+    {
+      "source": "identify-feedback-loop",
+      "target": "feedback-loops",
+      "type": "related"
+    },
+    {
+      "source": "map-is-not-territory",
+      "target": "feedback-loops",
+      "type": "related"
+    },
+    {
+      "source": "compounding",
+      "target": "feedback-loops",
+      "type": "related"
+    },
+    {
+      "source": "self-organization",
+      "target": "emergence",
+      "type": "related"
+    },
+    {
+      "source": "explain-emergence",
+      "target": "emergence",
+      "type": "related"
+    },
+    {
+      "source": "scale-thinking",
+      "target": "emergence",
+      "type": "related"
+    },
+    {
+      "source": "positive-feedback-trap",
+      "target": "ant-mill",
+      "type": "related"
+    },
+    {
+      "source": "identify-collective-trap",
+      "target": "ant-mill",
+      "type": "related"
+    },
+    {
+      "source": "inversion",
+      "target": "ant-mill",
+      "type": "related"
+    },
+    {
+      "source": "centrality",
+      "target": "network-structure",
+      "type": "related"
+    },
+    {
+      "source": "weak-ties",
+      "target": "network-structure",
+      "type": "related"
+    },
+    {
+      "source": "analyze-spread-pattern",
+      "target": "network-structure",
+      "type": "related"
+    },
+    {
+      "source": "probabilistic-thinking",
+      "target": "network-structure",
+      "type": "related"
+    },
+    {
+      "source": "abstraction",
+      "target": "model-reality-gap",
+      "type": "related"
+    },
+    {
+      "source": "evaluate-model-limits",
+      "target": "model-reality-gap",
+      "type": "related"
+    },
+    {
+      "source": "first-principles",
+      "target": "model-reality-gap",
+      "type": "related"
+    },
+    {
+      "source": "energy-transfer",
+      "target": "domino-effect",
+      "type": "related"
+    },
+    {
+      "source": "critical-point",
+      "target": "domino-effect",
+      "type": "related"
+    },
+    {
+      "source": "explain-domino-physics",
+      "target": "domino-effect",
+      "type": "related"
+    },
+    {
+      "source": "natural-selection",
+      "target": "epidemic-spread",
+      "type": "related"
+    },
+    {
+      "source": "r0",
+      "target": "epidemic-spread",
+      "type": "related"
+    },
+    {
+      "source": "explain-r0-and-selection",
+      "target": "epidemic-spread",
+      "type": "related"
+    },
+    {
+      "source": "synthesize-nature",
+      "target": "path-integration",
+      "type": "related"
+    },
+    {
+      "source": "positive-feedback-trap",
+      "target": "feedback-loops",
+      "type": "related"
+    },
+    {
+      "source": "critical-point",
+      "target": "model-reality-gap",
+      "type": "related"
+    },
+    {
+      "source": "r0",
+      "target": "network-structure",
+      "type": "related"
+    }
+  ]
+}

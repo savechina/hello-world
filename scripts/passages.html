@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>原稿与候选稿逐段比读</title>
+<style>
+*{box-sizing:border-box}body{max-width:1250px;margin:2em auto;padding:0 4%;font:16px/1.65 system-ui;color:#1d3539;background:#f6f6f1}
+h1{font:600 1.75rem serif}nav,main{display:flex;gap:12px;flex-wrap:wrap}nav>*{padding:.45em;max-width:100%;font:inherit;border:1px solid #849e99;border-radius:5px;background:white}
+section{flex:1 1 400px;background:#fff;padding:1.2em;min-width:0;border-top:4px solid #bd7045}
+section+section{border-color:#20736a}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}small{display:block;overflow-wrap:anywhere;color:#446565}button{cursor:pointer}h2{font-size:1.1em;margin:0}
+aside{padding:1em 1.2em;background:#e4efea;border-left:4px solid #20736a;margin:1em 0}aside p{margin:.3em 0;overflow-wrap:anywhere}summary{cursor:pointer;padding:.45em 0}details pre{max-height:26em;overflow:auto;background:#fff;padding:1em}nav>*{min-width:0}</style>
+<h1>原稿与候选稿逐段比读</h1>
+<a href="comparison.html">从融合稿反查两份来稿</a>
+<p>本地编辑用，含答案。先读左边原文，再展开绿色区域里的候选稿段落，核对条件、推导和反例。内容拆到多章时请逐处比读。选“原稿问题与发现成对查”可对照两段各自的去向。输入候选稿编号可反查原稿。“核对原样保留的正文”按同语种、对应小节和具体位置核对。重复句也要逐处查。分隔线、展开和收起标记另列，展开标记可追到原解答。相同文字仍须检查前后条件。</p>
+<details><summary>右边的小节和绿色区域有什么区别？</summary>
+<p>默认在右边列出原段的具体去向。要查旧书签，请选“落点页有同文”或“落点页无同文”，右边先列原来的跳转位置，再列其他检索结果。检索只合并空白，保留符号、大小写和数字。句子检索只列出现在至多三节的长句（中文至少 18 字符，英文至少 50 字符）。绿色区域按两稿的论证对应关系展开，显示候选稿正文块号。逐字相同的段落也要核查上下文。</p></details>
+<nav><select id="page" aria-label="原稿页面"><option value="">全部页面</option></select>
+<select id="mode" aria-label="筛选"><option value="all">全部段落</option><option value="pairs">原稿问题与发现成对查</option><option value="located">有比读记录</option><option value="pending">未关联比读组</option><option value="direct">核对原样保留的正文</option><option value="without">缺逐段去向的正文</option><option value="kept">登记直接沿用</option><option value="rewritten">核对改写缘由</option><option value="changed">落点页无同文</option><option value="same">落点页有同文</option><option value="whole">其他位置或合并空白后找到整段</option><option value="fragment">仅找到部分句子</option><option value="unresolved">未找到整段或少见长句</option><option value="markup">分隔符与折叠标记</option><option value="repeated">同语种原稿重复三次以上</option></select>
+<input id="query" placeholder="搜索原文或编号" aria-label="搜索原文、标题或比读编号"><button id="prev">上一段</button><button id="next">下一段</button></nav>
+<p id="coverage"></p>
+<details id="counts"><summary>找不到原句的段落，后来怎么处理了？</summary>
+<p id="wording"></p><p id="unmatched"></p><p id="prompt-counts"></p>
+<p>选“未找到整段或少见长句”，右边直接读改写后的段落。试搜 C03.code。按候选稿编号检索时，先列直接对应的原段，再列同一组的上下文。原稿用编程区分两种本领。新版还能让你亲手写、查出漏报，再用新要求检验改法吗？也可以选“落点页无同文”，看看只沿旧书签会读到什么。</p>
+</details>
+<p id="status" aria-live="polite"></p><aside id="notes" hidden><strong>编辑比读</strong><p id="decision"></p><div id="references"></div></aside><main><section><h2>原稿</h2><small id="from"></small><pre id="old"></pre></section><section><h2>候选稿</h2><small id="to"></small><pre id="current"></pre></section></main>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+const el = id => document.getElementById(id);
+const [rows, sections, notes, destinations] = JSON.parse(el('data').textContent);
+const identifiers = new Map(Object.keys(notes).map(k => [k.toLowerCase(), k]));
+const byId = new Map(rows.map(r => [r.id, r]));
+const number = fn => rows.filter(fn).length.toLocaleString('en-US');
+el('coverage').textContent = '原稿共 '+number(()=>true)+' 块，包括原样保留的正文 '+number(r=>r.retained)+
+ ' 块、有改写说明的正文 '+number(r=>r.revision)+' 块和排版标记 '+number(r=>r.structure)+
+ ' 块。定位不代表内容全部正确或读者已经学会。';
+function pairedRow(question) {
+ const insight = byId.get(question.insight);
+ const parts = [question, insight];
+ const shared = field => [...new Set(parts.flatMap(row => row[field]))];
+ const reasons = parts.map((row,i) => (i ? '原发现' : '原问题') + '　' +
+   (row.revision?.reason || '原文在 '+row.exact[0]+'〔'+row.exact[1]+'〕'));
+ return {page:question.page, id:parts.map(r=>r.id).join(' · '), section:question.section,
+   original:parts.map(r=>r.original).join('\n\n'), links:shared('links'), reviews:shared('reviews'),
+   reasons, parts};
+}
+const pairs = rows.filter(r=>r.insight).map(pairedRow);
+const noBlock = rows.filter(r=>!r.identical_lines_on_page.length);
+const noPhrase = rows.filter(r=>r.match==='unresolved');
+const showCount = (list, fn) => list.filter(fn).length.toLocaleString('en-US');
+const countKind = kind => showCount(noBlock, r=>r.match===kind);
+el('wording').textContent = '全书合计。旧书签指向的页面能找到同块原文的有 '+number(r=>r.identical_lines_on_page.length)+
+ ' 块。余下 '+noBlock.length.toLocaleString('en-US')+' 块里，排版标记占 '+countKind('markup')+' 块，反复出现的文字占 '+
+ countKind('repeated')+' 块。检索正文时，'+countKind('section')+' 块嵌在登记小节里，'+countKind('whole')+
+ ' 块合并空白或换处查到全文，'+countKind('fragment')+' 块只找到少见长句，'+countKind('unresolved')+' 块连这样的长句也没找到。';
+el('unmatched').textContent = '选“未找到整段或少见长句”能查到中文 '+showCount(noPhrase,r=>r.page.startsWith('zh/'))+
+ ' 块、英文 '+showCount(noPhrase,r=>r.page.startsWith('en/'))+' 块。其中有改写缘由和具体去向的共 '+
+ showCount(noPhrase,r=>r.revision?.blocks.length)+' 块。核对时请逐个找出原来的条件、推理和练习。';
+const steps = pairs.flatMap(p=>p.parts);
+el('prompt-counts').textContent = '单看原稿中配对的问题与发现，共 '+pairs.length+' 组。'+
+ showCount(steps,r=>r.retained)+' 段原样保留，'+showCount(steps,r=>r.revision)+' 段有改写缘由，后者中 '+
+ showCount(steps,r=>r.revision && r.match==='unresolved')+' 段未找到整段或少见长句，'+
+ showCount(steps,r=>r.revision && r.match==='fragment')+' 段能找到部分句子。';
+function additionalText(row) {
+ return (row.also || []).map(({scope, now, why}) => {
+   const {page, blocks} = destinations[row.page.slice(0,2)+'/'+scope];
+   const lines = blocks.filter(([n]) => now.includes(n)).map(([n,t]) => '〔'+n+'〕 '+t);
+   return ['另读 '+scope+' · '+page, why, ...lines].join('\n\n');
+ });
+}
+function pairText(pair) {
+ const seen = new Set();
+ const out = [];
+ for (const [i, part] of pair.parts.entries()) {
+   const {scope, page, blocks} = part.revision || {
+     scope:part.exact[0], page:destinations[part.page.slice(0,2)+'/'+part.exact[0]].page,
+     blocks:[[part.exact[1],part.original]]
+   };
+   out.push((i ? '原发现' : '原问题')+' → '+scope+' · '+page);
+   const lines = [];
+   for (const [n, text] of blocks) {
+     const key = page+'#'+n;
+     if (!seen.has(key)) lines.push('〔'+n+'〕 '+text);
+     else lines.push('〔'+n+'〕 见上文');
+     seen.add(key);
+   }
+   out.push(lines.join('\n\n'), ...additionalText(part));
+ }
+ return out.join('\n\n');
+}
+for(const name of new Set(rows.map(r=>r.page))) el('page').add(new Option(name,name));
+let hits=[], pos=0;
+function readingNotes(row) {
+ const ids = row?.reviews || [];
+ el('notes').hidden = !ids.length;
+ const lines = ids.map(id => id + '　' + notes[id]);
+ if (row?.parts) lines.unshift(...row.reasons);
+ if (row?.retained) lines.unshift('原段落点　' + row.retained[0] + '　〔' + row.retained[1] + '〕');
+ if (row?.revision) lines.unshift('改写缘由　' + row.revision.reason);
+ el('decision').textContent = lines.join('\n');
+ const list = el('references');
+ list.replaceChildren();
+ if (!row) return;
+ const lang = row.page.slice(0, 2);
+ for (const code of row.links) {
+   const {page, blocks} = destinations[lang+'/'+code];
+   const detail = document.createElement('details');
+   const summary = document.createElement('summary');
+   const source = document.createElement('small');
+   const note = document.createElement('p');
+   const excerpt = document.createElement('pre');
+   summary.textContent = '候选稿 · '+code;
+   source.textContent = page;
+   note.textContent = notes[code];
+   excerpt.textContent = blocks.map(([n,text]) => '〔'+n+'〕 '+text).join('\n\n');
+   detail.append(summary, source, note, excerpt);
+   list.append(detail);
+ }
+}
+function destination(r) {
+ if (r.revision) return r.revision;
+ const [scope, pos] = r.retained;
+ const {page, blocks} = destinations[r.page.slice(0,2)+'/'+scope];
+ const index = blocks.findIndex(([i])=>i===pos);
+ return {scope, page, blocks:blocks.slice(Math.max(index-1,0),index+3)};
+}
+function passage(r) {
+ const d = destination(r);
+ const main = d.blocks.map(([n,t])=>
+   (r.retained?.[1]===n ? '对应原段 ' : '')+'〔'+n+'〕 '+t);
+ return [...main,...additionalText(r)].join('\n\n');
+}
+function show(){
+ readingNotes(hits[pos]);
+ const r=hits[pos];
+ el('prev').disabled=pos===0;
+ el('next').disabled=pos+1>=hits.length;
+ el('status').textContent=r ? (pos+1)+' / '+hits.length+'　'+(r.parts ? '原问题与发现' : r.structure ? '排版标记' : r.note || r.revision?.reason || (r.identical_lines_on_page.length ? '同文行号 '+r.identical_lines_on_page.join(', ') : '需要比读，落点页没有逐字相同的段落。')) : '没有符合条件的原文。';
+ el('from').textContent=r ? r.id+' · '+r.section : '';
+ el('old').textContent=r?.original || '';
+ if (r?.parts) {
+   el('to').textContent='分别核查问题和发现。另见上方各处的上下文。';
+   el('current').textContent=pairText(r);
+   return;
+ }
+ const targeted = ['all','direct','rewritten','located','markup','unresolved'].includes(el('mode').value);
+ if (r && targeted && (r.revision || r.retained)) {
+   const d = destination(r);
+   el('to').textContent=(r.revision?'改写后':'原段与上下文')+' · '+d.scope+' · '+d.page;
+   el('current').textContent=passage(r);
+   return;
+ }
+ if (r?.structure && targeted) {
+   el('to').textContent = r.structure==='divider' ? '原稿分隔线' : '与 '+r.partner+' 成对';
+   el('current').textContent = r.structure==='divider'
+    ? '仅用于分隔上下文。前后两段分别核对。'
+    : r.contents.map(id=>{
+       const child = byId.get(id), d = destination(child);
+       return id+' → '+d.scope+' · '+d.page+'\n'+passage(child);
+      }).join('\n\n');
+   return;
+ }
+ const labels={section:'登记小节有原文', whole:'检索到整段', fragment:'仅部分句子相同', unresolved:'未找到整段或少见长句', markup:'排版标记', repeated:'原稿重复文字'};
+ el('to').textContent=r ? labels[r.match]+' · '+r.target : '';
+ el('current').textContent=r ? [r.target,...r.alternatives].map((ref,i)=>{
+   const [file,anchor]=ref.split('#');
+   return (i?'另见 '+ref+'\n':'')+sections[file][anchor];
+ }).join('\n\n') : '';
+}
+function pointsTo(row, id) {
+ return (row.parts || [row]).some(r=>r.revision?.scope===id || r.retained?.[0]===id ||
+   r.also?.some(target=>target.scope===id));
+}
+function filter(){
+ const mode=el('mode').value, page=el('page').value, q=el('query').value.trim().toLowerCase();
+ const id=identifiers.get(q);
+ hits=(mode==='pairs' ? pairs : rows).filter(r=>{
+   if (page && r.page!==page) return false;
+   const tests = {all:true, pairs:!!r.parts, kept:r.note, rewritten:!!r.revision, same:r.identical_lines_on_page?.length,
+     direct:!!r.retained, without:!r.retained && !r.revision && !r.structure,
+     changed:!r.identical_lines_on_page?.length, located:r.reviews.length, pending:!r.reviews.length};
+   if (!(tests[mode] ?? (r.match===mode))) return false;
+   if (!q) return true;
+   if (id) return r.reviews.includes(id) || r.links.includes(id);
+   return [r.id, r.section, r.original, r.revision?.reason || '', ...(r.reasons || []),
+           ...(r.parts || [r]).flatMap(part => (part.also || []).map(a => a.why)),
+           ...r.reviews, ...r.links, ...r.reviews.map(id=>notes[id])]
+     .some(term=>term.toLowerCase().includes(q));
+ });
+ // Keep the context in reading order after all specific matches.
+ if (id) hits.sort((a,b)=>Number(pointsTo(b,id))-Number(pointsTo(a,id)));
+ pos=0;show();
+}
+for(const id of ['page','mode','query'])el(id).oninput=filter;
+el('next').onclick=()=>{pos++;show()};
+el('prev').onclick=()=>{pos--;show()};
+filter();
+</script></html>

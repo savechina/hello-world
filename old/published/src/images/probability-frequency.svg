@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">抛硬币：相对频率随次数增加收敛到 0.5</title>
+  <desc id="desc">示意图：随着抛硬币次数增加，正面出现的相对频率逐渐围绕 0.5 上下波动并收敛。</desc>
+  <rect width="720" height="420" fill="#ffffff"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2937">抛硬币：相对频率会收敛到 0.5</text>
+  <line x1="80" y1="350" x2="680" y2="350" stroke="#374151" stroke-width="2"/>
+  <line x1="80" y1="70" x2="80" y2="350" stroke="#374151" stroke-width="2"/>
+  <line x1="80" y1="210" x2="680" y2="210" stroke="#9ca3af" stroke-dasharray="6 5" stroke-width="1.5"/>
+  <text x="690" y="214" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#6b7280">0.5</text>
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#6b7280">
+    <text x="70" y="355" text-anchor="end">0</text>
+    <text x="70" y="215" text-anchor="end">0.5</text>
+    <text x="70" y="75" text-anchor="end">1.0</text>
+    <text x="80" y="372" text-anchor="middle">1</text>
+    <text x="230" y="372" text-anchor="middle">10</text>
+    <text x="380" y="372" text-anchor="middle">100</text>
+    <text x="530" y="372" text-anchor="middle">1000</text>
+    <text x="680" y="372" text-anchor="middle">10000</text>
+    <text x="380" y="398" text-anchor="middle">抛硬币次数</text>
+    <text x="30" y="210" text-anchor="middle" transform="rotate(-90 30 210)">相对频率</text>
+  </g>
+  <line x1="80" y1="160" x2="680" y2="160" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="80" y1="280" x2="680" y2="280" stroke="#e5e7eb" stroke-width="1"/>
+  <polyline points="80,340 150,120 230,290 310,145 390,255 470,170 550,225 630,195 680,208" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+  <polyline points="80,110 150,305 230,155 310,275 390,135 470,240 550,185 630,222 680,212" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round"/>
+  <polyline points="80,240 150,210 230,235 310,195 390,225 470,200 550,215 630,205 680,209" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="400" y="80" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#6b7280">三条示意序列：早期波动大，后期接近 0.5（非真实实验数据）</text>
+</svg>

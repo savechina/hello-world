@@ -1,0 +1,12 @@
+{
+  "lean": "4.24.0",
+  "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "theorems": 440,
+  "sha256": {
+    "Applied.lean": "aafe309adc14292890cf7c4dfb89cf10aedf6fec0d641be3d04b8cd1aad39d34",
+    "Reasoning.lean": "a3e7997844ada16f10caf2eacce6385fd16a77bb67dcdf2eeb3e8a16d39e066d",
+    "claims.md": "4914ced51ec844289a54d076957d1e8bf9d8e420231c2c2f40cdc7c17a4363c3",
+    "real/Calculus.lean": "bc1cd7e2b23b58fa9d8152f05a6578ed9bb6b9914a7642b76de7cadb1be61ad7",
+    "real/Mathematics.lean": "eb8d6eef41acbf2607d4cb9e51308f10ab637a7c94db145acac589564fd8dba8"
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "math/01-probability-intuition.md": {
+    "zh": "e4be479e1331ffcc0b4a508a4fcd8e129a7500cceb945d3f2dce83822a49c77d",
+    "en": "6431c4b936832e5f35531429795fed7de354dc12be3e3180cf47589f8bac9437"
+  },
+  "math/02-statistics-judgment.md": {
+    "zh": "792cb0f031217bbf068bf40cb224696a0bbb42a2a7b620c43449c2d1c0072040",
+    "en": "0287fa844516c3864c9fa96bb42157d34619b6e138e8f09795f74032ff404570"
+  },
+  "math/03-exponential-growth.md": {
+    "zh": "2e20c0d761dfeb099210ab9bbda4b3fe9ae5450cfd52985b6ad52d3cae698622",
+    "en": "bb35e9f778347856dd2948caafddc90d5f6bba46dc4b3b1dd1c9996bc9b1f6d7"
+  },
+  "math/04-logarithms.md": {
+    "zh": "567da21d6d0aa4fcf56feb29e37608ff5a08d92020189a3b16779d1300c96654",
+    "en": "703c022a920270f98e258334291580a72076750173514d82925d5c153d8409e0"
+  },
+  "math/05-similar-triangles.md": {
+    "zh": "ebce2b618fc08206d6f08840d064f54d491ca9bae594e2a8daf936ebd5ae89a7",
+    "en": "5bc88280d595010b91ba5f30fcb71485d1d49b2de324de49c02bab5e02171284"
+  },
+  "math/06-pythagorean-theorem.md": {
+    "zh": "ef2b9727a0afc2ba954d014417e987e1bce1680cbf5b171f6f5af7f333e204e8",
+    "en": "1e0909e3d0fccd4cc8cf2ee35f1f363a7b38fc0ed433319ccf536ea1220aa4c9"
+  },
+  "math/07-circles.md": {
+    "zh": "124d7ec6a1fa883ca20f589fe228500d317614cb57553af11d10fcc5138623fa",
+    "en": "47789e723109ccfa24205d2be121a9faecb2264c52a5819b23becdbb6ff63b82"
+  },
+  "math/08-rotation-projection.md": {
+    "zh": "252ff65d87b5eee848e35ec1ce5677d53524aed4253356bd39badcc1234339ce",
+    "en": "36267999db51ace2b3efc4539e14437b71bf18b0cc6e567082b48d1c54b5f921"
+  },
+  "math/09-logic-argumentation.md": {
+    "zh": "0c49351f8da7a9f406f6644406f8c652d989e2ffe28aef85c31ec088910c8f32",
+    "en": "9064c7a40484af5833f83b6a1c45d391893d1ac461236f3eeeaf3ea879a7aefe"
+  },
+  "math/10-quadratic-families.md": {
+    "zh": "0ce6886326dc8aed1ae0b4c24cb512ad77fad4e8807a0bcf0585af2e902e59ce",
+    "en": "5ddf6eddd28dfdd53c5dccccc569782d0f3bb4d3a1c2d9de508830b406fe27b4"
+  },
+  "math/11-functions-modeling.md": {
+    "zh": "dda502208182cb93783d06ddef5d0caf467dec55b72158daffbf4c64f7e81789",
+    "en": "8d4c4dbf20f5ee3319348eec58b87efb6b10d3f435a95f979b1a108bc44ff6f6"
+  },
+  "math/12-calculus-rates.md": {
+    "zh": "7873c20f033f428aa472e831278ebdbb5c8eed091cf0437f52dc98b9973daac2",
+    "en": "dd50e3705865a867c8e478376569dc1b17d48b7146b3593d7da54cacbb7a7a4f"
+  },
+  "math/13-calculus-accumulation.md": {
+    "zh": "d44f067867553a75a8ad54f68118e9dd22c833f8f131b1f6b8d4cc38cc2c1847",
+    "en": "9b6832b70afca40627823a921eef1ed7c466596532c02237eb42d18a770a073a"
+  },
+  "math/14-comprehensive-self-check.md": {
+    "zh": "fac447cbc1d236eb3e52b1e11848a14e4ca111646eaf03dc21a7c948aa548e33",
+    "en": "4c21739a31292ebd286c4df754d658f7a1a744c9bcf0c5ed64de33b9ebfcf814"
+  },
+  "philosophy/01-problem-framing.md": {
+    "zh": "7970b4b76f80069fb543e58bd605a4b5b3bcfe0a0365fdd7be5b780ff023f0f3",
+    "en": "b465cbc91899932fbe46e5a6eaa18dd3f20d37e008cff8b09ef3e7c4a9063771"
+  },
+  "philosophy/02-arguments-and-reasoning.md": {
+    "zh": "df09a7e50aa8ea3de4f42b5ed4c6772b3bb57b615206708102436aa89ac81eb6",
+    "en": "07a0d5c294178083f6bf7083260beb67319b631e8b643f43f9422ca0bc12d1bf"
+  },
+  "philosophy/03-evidence-and-science.md": {
+    "zh": "da2abb3ec271dcb94b2fee2ef98dbf465485284b6da92f134a2f3f0ba7d7fddf",
+    "en": "f69b2791df470b9d985a54c4423292b424bc49c4c2e938f9fbaf4031a8359564"
+  },
+  "philosophy/04-cognitive-biases.md": {
+    "zh": "557290f40672cf5ba3252a5babb3602a626d09c2cfcc6c66836c60034133ab70",
+    "en": "9b66ee08b14a0393ea168f55053bd5a93bdab2e6c646f4315e95cb83a46c286e"
+  },
+  "philosophy/05-knowledge-and-expertise.md": {
+    "zh": "703b2c8790d2e4f4ef95ce31b1b7e66db7d68a1b275457324af1259debae41cf",
+    "en": "365d5a6bb25d242f5f94a9330e58dedbb682a02c2cd8390bef3117fe6bb0ed37"
+  },
+  "philosophy/06-ethics-and-values.md": {
+    "zh": "6fe6603d543e4c7ca61c7d8654deec8d8acf9aacc1049f7517709893f7a99292",
+    "en": "1b09c7197d23d47ee527db4c3dffd2d69445bb63bf855b098053001717c8e897"
+  },
+  "philosophy/07-decisions-under-uncertainty.md": {
+    "zh": "a4f6a1135d764645864414de7fa70a5c7f17e14ec93d885c36e2e726b1151934",
+    "en": "62c8652722c4992f7e65a562d5aec5aff29459f58a6fb2e294df2f776cb32f3c"
+  },
+  "philosophy/08-stoicism-and-practical-wisdom.md": {
+    "zh": "8d5dd9c0003a994f2f4de9bb639726a20331bf4ed4b451214d72c6541500648e",
+    "en": "184f04622e3695c94537553d6bed5077e5cb8210f912a0f7a406c0deb5afbc15"
+  },
+  "philosophy/09-comprehensive-review.md": {
+    "zh": "26ab7b76b5d75a7deb9a52c7a1625374a3d133a9b6e188135bf61ffb4b1a4d0f",
+    "en": "fe9689b149da8e304c55de38015e70587781d6179902f224a391a859fc23040c"
+  },
+  "society/01-scarcity-and-choice.md": {
+    "zh": "58bb97500a26d9c1cf2e61d645c0dda5b05bacd9b3e50f8d6b250cc90a562f0d",
+    "en": "7d4710ffe93722b4a2ec7a31020896be2f84966dd317cbe9d08d5e2e00e7e1e1"
+  },
+  "society/02-markets-and-prices.md": {
+    "zh": "6ac6f7c2169ea3df15e2c429c58508edcb2184c839bdd23afd69d547994ba69f",
+    "en": "84919eefde675598bf53740c00ebc0980c124b1b2e1da9487d49538d7a1c89fa"
+  },
+  "society/03-market-failures.md": {
+    "zh": "bb01750d548fea5b40a3809693df6981430f55ed56f0610d5a5684eeb2845ce1",
+    "en": "2cbffda215551d67bd95d77cc845eb522d00c9b733ce71ddd5f36ed1d2c156d0"
+  },
+  "society/04-trade-and-growth.md": {
+    "zh": "c0549f2251d3be1fea45a4fefef57ae15993bd8e2a3c549c6fb5dfc546c23191",
+    "en": "65bd40873697d157c5a3dfb4e53ca6015a25c383a33bf3914771ee1f732b7404"
+  },
+  "society/05-institutions-and-cooperation.md": {
+    "zh": "04c8e97af2a8acff832d16fed4de0622bb21279154158da2e972ba3ee0ab7411",
+    "en": "8e607c570616d7a307eea75d070f9d24c99504083c92435386328e990317925e"
+  },
+  "society/06-money-credit-and-debt.md": {
+    "zh": "c4bd699dcd6079cfbee136de8be1409f5e4ff33959c5a0b79b471aed342fc907",
+    "en": "5b8799a15c7b5e89b78fca1829c405fc0159692236abde4d242b3e501b6256ce"
+  },
+  "society/07-information-media-and-networks.md": {
+    "zh": "26729bc411909a5d91e722cf5a165773f386a24f172b7869dc1a2821fdfa1157",
+    "en": "cb76917b8d5905095f9cb2b5d16f01783fedd642bc318b6503b34b28b6997dd0"
+  },
+  "society/08-financial-cycles.md": {
+    "zh": "a805463eaae4e00712f65eadcbad75083d4ee2fafe34e3f3ceec0b59f729c4d5",
+    "en": "45b48fe799fd1076213f56f26b7636ecea380fb44f32ef0fe88b0e9632d88bc3"
+  },
+  "society/09-comprehensive-review.md": {
+    "zh": "7ae5da0ee3d4b67db5537c0f284d2ceccd65201683dffd9694361f338addc26e",
+    "en": "0297048b11a4e60204f3617d77dabc27efb3eed9a99de3e2cdafd3c78720f8f4"
+  },
+  "life/01-self-knowledge-and-calibration.md": {
+    "zh": "62708da22a95613538b0503580540e2bbc4a06c6b3f2027493c4094b80a0ee10",
+    "en": "1710e1bb848c96cbfe23eecad28211724340745562a9f7dcf7e6d5979ad61070"
+  },
+  "life/02-motivation-goals-and-habits.md": {
+    "zh": "b737716e15e48931d6a5223127b9f6dc6424b2a54798c510c1faddc10a244bd6",
+    "en": "9e7d4328c7ab922b7ce652835f1a5faeed86f352318577e225e79ddaba0a3b39"
+  },
+  "life/03-emotions-stress-and-resilience.md": {
+    "zh": "0f199aaa9a4df089cd15e2808637333f7f3b56ef377756cad44a95cbd6bc724d",
+    "en": "b14925bb183ce74ed3def30126d161e747f6dc5247f18ad110c626a82ef10d07"
+  },
+  "life/04-learning-from-experience.md": {
+    "zh": "61446dc62bfb99beb4b144069a350386b64c47b5570ad7d61088abd7e89d6296",
+    "en": "3004af1de624d5c22a3fbc481cce5b8f9ad6394c348465e7231c57712bf9aa62"
+  },
+  "life/05-relationships-and-communication.md": {
+    "zh": "2c39010defb4f098fd74a9150310ffd3dd69afc7e27342f8def5595af32411d5",
+    "en": "458c39ad5d52462fc51c7fb19e15fbc7f993841f3e495f82ea547607d91fbf81"
+  },
+  "life/06-meaning-values-and-wellbeing.md": {
+    "zh": "715bbd13df9be8723bf4d2922dceb6f7b89388b7ed4fc244541bf8de9985e1ab",
+    "en": "ce9dd252625b5b524ea313ed4361713b5dbfdabe49795195078cb98aa9449a2e"
+  },
+  "life/07-life-strategy-under-uncertainty.md": {
+    "zh": "79654697ad8d8c6ab5511faae1c399cbb04be6167d508ce7b7c07d3af02ab0c2",
+    "en": "bd01f070a9da27b20a5e785609a2b83219b20e6311185aa6266c9965aeb6e712"
+  },
+  "life/08-choices-and-responsibility.md": {
+    "zh": "cc5a59bcc78f2d898d4d7061f68422617fcae3654cb4ffd64c445c277a8d314a",
+    "en": "e65349fa3592d2a3815779a5257a413d98544190d1a1463e7e7237e4124a20bb"
+  },
+  "life/09-comprehensive-review.md": {
+    "zh": "484e85d350da231bf9d93c077e41b08e43e36ed0be2d81561cfe7cdbcddee48d",
+    "en": "d1261850d9af1f69b20ec5ae99f4f4634b29b21ff8338854af04196848f1aba3"
+  },
+  "craft/01-choosing-problems.md": {
+    "zh": "d1b0ea0cb1e10d6c195ff6d5daaf231f5c8d8e57c3553c2bd9e76b4478ebc6eb",
+    "en": "7a3b404e220ffee4a7db5d8d8650c9ac4d35b81b96974acac76626af957f2c8f"
+  },
+  "craft/02-design-and-abstraction.md": {
+    "zh": "52691e64e844466f7deabd77b203714d7154e18b1efbd41b15a08cd7e7985b71",
+    "en": "a8bc8d330adfa265244f750195f471abd8ab77cb0e1db973dd480541aac7cda3"
+  },
+  "craft/03-learning-and-mastery.md": {
+    "zh": "252ec775bf6d6d6271eae8e24eb13520922ec92de1f93a2256bcc9df2c4b4477",
+    "en": "65646a391ce37fc67997882dac17d4ae85676d301b47902a7ac54f7b50de2aea"
+  },
+  "craft/04-writing-and-communication.md": {
+    "zh": "f9a690233f3f93b3747dadd8a64275881279a05dd4e6b3083a91e8060e0dfafa",
+    "en": "c0d646d3d3f822504e77ab5a5e9a61e39e4390a48b36e9606194bd32c843589d"
+  },
+  "craft/05-making-and-engineering.md": {
+    "zh": "2e935ddd98f46f7656a9a2731734fde9cb12545b9b563afdcc62e736e4fdfded",
+    "en": "e5e9c0813b105b210b06982708f58d4bf6ef94603ed4ca4f437d4a7f28f4109f"
+  },
+  "craft/06-quality-and-taste.md": {
+    "zh": "02059786da1e0fb190fa5e2a10c8c604807708061b1bc39de3431f389618536b",
+    "en": "280b632d583222026413db60a753ca32762fa963d5d0d1e574f0c800dd2ac056"
+  },
+  "craft/07-collaboration-and-coordination.md": {
+    "zh": "7c670d3ce582516f8c034bbbdf5ba0cc677eba2926297db2deefd304ee5f2892",
+    "en": "bdcb628ff1581928de35efe6bc58c78db8d3ce80f49b4aba220ce1ae79676ce4"
+  },
+  "craft/08-tools-and-ai.md": {
+    "zh": "8b0cefda026dbd7c700fd44ae0b6869bf90b1602389d07c35360eb1e078694d5",
+    "en": "772c6e0dc0c67a439230d81fb131cd671f80a35bda2a74c86009cd6327ee6e19"
+  },
+  "craft/09-deliver-and-review.md": {
+    "zh": "9ca39c3629b9f92055d587bdadb13e8b818966af04785e8a0373bd58f063978c",
+    "en": "78e8a11deaef60633f9eaf0625ed1149b96840dfefad3a9b1d11e51e9484d520"
+  },
+  "nature/01-systems-and-feedback.md": {
+    "zh": "43e78140e17c2e17736154ae1a9842195b01ec48e307e50c1c644b91817c946c",
+    "en": "b17b4d3150577399c74988a40a792d679063973a5b6fa91cf9f33a327f3b7ee5"
+  },
+  "nature/02-complexity-and-emergence.md": {
+    "zh": "3619926c882f393994410c0e1d84d52577a4ae5458193b3efdef29a0ac6c51e8",
+    "en": "4801f29e6652324a36a36313d370c9cebc6a210e252a7568e77fe5b0265cbbd4"
+  },
+  "nature/03-energy-matter-and-transformation.md": {
+    "zh": "dc0e6b3e284ed34fd8f4cc01de1ceccd2c97a292e2f7a4b4b1714bba004dee74",
+    "en": "380886a8818f38a643c6de98df3deb1844d169da5639eac5823f29d7ac13da35"
+  },
+  "nature/04-evolution-and-genetics.md": {
+    "zh": "bdc6525154903de12f4ffbdf8bf966e00bcd4365972fe8042c761339e91761e1",
+    "en": "9b8d8ad559adcbc3c3b699ccbc83afbac894cd14340dc1723d6bd1276f40c735"
+  },
+  "nature/05-ecology-and-earth-systems.md": {
+    "zh": "fe17d22867d6d93604c14771f1723f2cfc14cccc95232e8b111187af0b5b16dd",
+    "en": "0feb5ba3dbe4f72a867ba24d0f375b4ad7ae2a77af81c89f93be6babf4cbe1fe"
+  },
+  "nature/06-networks-and-contagion.md": {
+    "zh": "020c028f9c3cc0f5652114a4d55034a87fabc0c903bd0377cb0ca7373ee201bc",
+    "en": "00fb06d26466833065745e525f40041ca8ab9badc2d2519951f98ac169a23918"
+  },
+  "nature/07-models-and-uncertainty.md": {
+    "zh": "bb934982e399cc298ef67dae97da4225fca32af41c9df769c766cade88ea1f66",
+    "en": "829f15df892811fe3a50111414196b7b3e6af3745fd30f4ddb2f5e029350f60c"
+  },
+  "nature/08-tipping-points-and-stability.md": {
+    "zh": "7f290b7d777803f434df57f706326dc95c3542895b6a12950169e5c7132648b0",
+    "en": "9ce69a80ac2c0061254fd5ce0b2f99d71e9630f31714cfa7757116c840065bbb"
+  },
+  "nature/09-comprehensive-review.md": {
+    "zh": "8faa490fef20e13aaeb71155725e45bfd049257f090a47df38cf70a940d6ca81",
+    "en": "fcb1a3247549571c320242abbea647652b11b986685b84b58b16d7b56f02abd3"
+  }
+}
