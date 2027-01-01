@@ -186,7 +186,7 @@ Problem framing determines whether the clock measures waiting or the entire visi
 
 ## Knowledge check
 
-**Try a new case** How could you test whether the new map is easier to use than the old one? Answer unaided, mark the least certain step, and write the standard “easier to use” relies on.
+**Try a new case** How could you test whether the new map is easier to use than the old one? Try it on your own first, write the standard “easier to use” relies on, and mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

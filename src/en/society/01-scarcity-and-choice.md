@@ -200,7 +200,7 @@ The cost of the same rehearsal can change when the court closes or a journey tak
 
 ## Knowledge check
 
-**Try a new case** A free ticket expires tonight. Is the show free? Answer unaided, mark the least certain step, and write what you would otherwise do tonight.
+**Try a new case** A free ticket expires tonight. Is the show free? Work out your own answer first, write what you would otherwise do tonight, and mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

@@ -50,7 +50,7 @@ Track ten borrowed tokens to the due date. Then use a bookstall invoice to find 
 
 ## Prerequisites and estimated reading time
 
-Society 6. Estimated reading time: 12 minutes. Review [Trade-offs](01-scarcity-and-choice.md).
+Society 6. Estimated reading time: 12 minutes. Review [Opportunity cost](01-scarcity-and-choice.md).
 
 ## Opening
 
@@ -80,7 +80,7 @@ Start again without repayments. Suppose tokens are divisible. Divide one week’
 
 Imagine you are at a school shop wanting to buy a bottle of water priced at 3 yuan. You dig through your pockets and only find a 50-yuan note. The shopkeeper says they have no change. What do you do?
 
-> **Stop and Think** Now remove cash and phone. You have a book to trade. How might you get water? What must you ask the seller?
+> **Stop and Think**: Now remove cash and phone. You have a book to trade. How might you get water? What must you ask the seller?
 
 A classmate offers a lunch ticket for the book. Trace the trades if the seller takes books, takes only tickets or accepts neither.
 
@@ -261,7 +261,7 @@ Credit and time value depend on dates. A week’s delay can cost you a half-pric
 
 ## Knowledge check
 
-**Try a new case** A loan has ten tokens due, with no interest. Both parties agree to an extra week. Is the debt gone? Answer unaided, mark the least certain step, and write which entry changes and which does not.
+**Try a new case** A loan has ten tokens due, with no interest. Both parties agree to an extra week. Is the debt gone? Answer first, write which entry changes and which does not, and mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

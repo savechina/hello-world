@@ -192,7 +192,7 @@ Energy conservation requires counting heat entering even a sealed bottle. Replac
 
 ## Knowledge check
 
-**Try a new case** An open cup loses water. Where would you look? Answer unaided, mark the least certain step, and draw the cup’s boundary and list where water goes.
+**Try a new case** An open cup loses water. Where would you look? Draw the cup's boundary and list possible routes, then mark how sure you are.
 
 <details><summary>Check and retry</summary>
 

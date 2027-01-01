@@ -86,10 +86,25 @@ class Applications(unittest.TestCase):
 
     def test_prompt_needs_an_uncertainty_judgment_before_the_key(self):
         from check_reconstruction import check_confidence
-        for lang, cue in [('zh','圈出最拿不准的一步。'),('en','Mark the least certain step.')]:
-            check_confidence(cue, lang)
+        for lang, cues in {
+            'zh': ('圈出最拿不准的一步。', '标出把握程度。', '写下理由，标出把握程度。', '写下理由和把握程度。',
+                   '先在每题旁标“有把握”或“还拿不准”，核对时圈出第一处不同的地方。'),
+            'en': ('Mark the least certain step.', 'Rate your confidence.',
+                   'Write a plan and mark your confidence.', 'State your confidence.',
+                   'Mark each answer “confident” or “unsure.” When you check, circle the first difference.'),
+        }.items():
+            for cue in cues:
+                check_confidence(cue, lang)
             with self.assertRaises(ValueError):
                 check_confidence('Choose one.', lang)
+        for lang, bad in (
+            ('zh', ('标"有把握"。', '再逐个标“有把握”。', '每个答案都标有把握。')),
+            ('en', ('Mark each answer "confident".', 'Mark each answer “confident”.',
+                    'Mark every answer confident.')),
+        ):
+            for cue in bad:
+                with self.subTest(lang=lang, cue=cue), self.assertRaises(ValueError):
+                    check_confidence(cue, lang)
 
     def test_chapter_specific_action_stays_out_of_the_graph_criterion(self):
         # A recognized closing instruction sentence may add an action after the
@@ -130,3 +145,59 @@ class Applications(unittest.TestCase):
                         lang, 'craft/08-x.md')
             with self.assertRaises(ValueError):
                 application_criterion(f'**{label}**　{hints[0]}\n\n{tail}', lang, 'craft/08-x.md')
+
+    def test_natural_cue_at_end_stays_out_of_the_graph_criterion(self):
+        from check_reconstruction import application_criterion
+        for lang, label, key, case, action, answer, expected in (
+            ('zh', '换个条件', '核对与重试', '海报加印前要看哪条记录？',
+             '遮住解答，先写出要查的到访与到达记录，再标出最有把握的一步。',
+             '看尝试人数和到达人数。',
+             '海报加印前要看哪条记录？ 看尝试人数和到达人数。'),
+            ('en', 'Try a new case', 'Check and retry',
+             'Which record comes before reprinting a poster?',
+             'Cover the answer, write which records show attempts and arrivals, then mark the step you feel least sure about.',
+             'Attempts and arrivals.',
+             'Which record comes before reprinting a poster? Attempts and arrivals.'),
+        ):
+            tail = f'<details><summary>{key}</summary>{answer}</details>'
+            retry = '再试一次' if lang == 'zh' else 'Try again'
+            text = f'**{label}**　{case}{action}\n\n{tail}\n\n**{retry}**　x'
+            self.assertEqual(application_criterion(text, lang, 'craft/08-x.md'), expected)
+
+    def test_premise_before_confidence_cue_is_not_stripped_from_p02(self):
+        from check_reconstruction import application_criterion, first_attempt
+        for lang, phrase in (
+            ('zh', '标签脱落了，圈出最拿不准的一步。'),
+            ('en', 'The label fell off, so mark the least certain step.'),
+        ):
+            path, = (ROOT/'src'/lang/'philosophy').glob('02-*md')
+            text = path.read_text()
+            question, _ = first_attempt(text, lang, 'philosophy/'+path.name)
+            original = application_criterion(text, lang, 'philosophy/'+path.name)
+            separator = ' ' if lang == 'en' else ''
+            mutated = text.replace(question, question.rstrip() + separator + phrase)
+            self.assertNotEqual(mutated, text)
+            with self.subTest(lang=lang), self.assertRaises(ValueError):
+                application_criterion(mutated, lang, 'philosophy/'+path.name)
+            self.assertNotIn('标签脱落了' if lang == 'zh' else 'The label fell off', original)
+
+    def test_added_premise_inside_p02_final_sentence_is_not_stripped(self):
+        import re
+        from check_reconstruction import application_criterion, first_attempt
+        for lang, phrase, extra_sentence in (
+            ('zh', '，假设标签已经脱落', '标签已经脱落。'),
+            ('en', ', assuming the label fell off', 'The label fell off.'),
+        ):
+            path, = (ROOT/'src'/lang/'philosophy').glob('02-*md')
+            text = path.read_text()
+            question, _ = first_attempt(text, lang, 'philosophy/'+path.name)
+            final = re.findall(r'[^。！？.!?\n]+[。！？.!?]', question)[-1].strip()
+            self.assertEqual(text.count(final), 1)
+            original = application_criterion(text, lang, 'philosophy/'+path.name)
+            self.assertNotIn(phrase.strip('，, '), original)
+            mutated = text.replace(final, final[:-1] + phrase + final[-1])
+            with self.subTest(lang=lang), self.assertRaises(ValueError):
+                application_criterion(mutated, lang, 'philosophy/'+path.name)
+            extra = text.replace(final, final + extra_sentence)
+            with self.subTest(lang=lang, extra=True), self.assertRaises(ValueError):
+                application_criterion(extra, lang, 'philosophy/'+path.name)

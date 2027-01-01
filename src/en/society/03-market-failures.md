@@ -191,7 +191,7 @@ Externalities include the cost of a second recording borne by the group next doo
 
 ## Knowledge check
 
-**Try a new case** Rehearsal disrupts recording, nobody volunteers to fund shared lights and shared paper runs out. Would one rule solve all three? Answer unaided, mark the least certain step, and write each case’s missing agreement.
+**Try a new case** Rehearsal disrupts recording, nobody volunteers to fund shared lights and shared paper runs out. Would one rule solve all three? Write each case’s missing agreement, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

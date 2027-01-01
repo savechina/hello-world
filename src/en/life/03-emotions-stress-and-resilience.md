@@ -194,7 +194,7 @@ Emotion regulation can start with another interpretation before the reply arrive
 
 ## Knowledge check
 
-**Try a new case** Before a show your heart races. Your notebook says, “I’m sure to fail tonight.” Put the two statements side by side. What would you keep or change? How would you test it? Answer unaided, mark the least certain step, and set the day you reread them.
+**Try a new case** Before a show your heart races. Your notebook says, “I’m sure to fail tonight.” Put the two statements side by side. What would you keep or change? How would you test it? State failure and the review date, then mark how sure you are.
 
 <details><summary>Check and retry</summary>
 

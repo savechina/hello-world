@@ -196,7 +196,7 @@ Work on your own first. Choose the answer you trust most. Change one condition a
 
 ## Knowledge check
 
-**Try a new case** You think you rarely forget to check a plant in your care. How could you check this impression on your own and decide whether to change next week’s routine? Answer unaided, mark the least certain step, and set the week’s dates.
+**Try a new case** You think you rarely forget to check a plant in your care. How could you check this impression on your own and decide whether to change next week’s routine? Set the week’s dates and predict missed checks, then rate your confidence.
 
 <details><summary>Check and retry</summary>
 

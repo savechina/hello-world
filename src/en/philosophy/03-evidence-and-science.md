@@ -218,7 +218,7 @@ A prior gap complicates causal inference. If both accounts predict a gain, what 
 
 ## Knowledge check
 
-**Try a new case** People who take notes remember more in a survey. Should the school require everyone to take notes? Answer unaided, mark the least certain step, and write the missing premise between them.
+**Try a new case** People who take notes remember more in a survey. Should the school require everyone to take notes? Answer first, write the missing premise, and mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

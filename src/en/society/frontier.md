@@ -132,11 +132,11 @@ Trace [the school paper and radio reports](07-information-media-and-networks.md#
 
 ### If a city grows richer, do incomes become more equal?
 
-Two households earn 2 and 8 thousand dollars per month. The next year their average monthly income rises from 5 to 6 thousand. Did their incomes get closer? Write two possible pairs before checking.
+Two households earn 2 and 8 thousand yuan per month. The next year their average monthly income rises from 5 to 6 thousand. Did their incomes get closer? Write two possible pairs before checking.
 
 <details><summary>Check the two income records</summary>
 
-Work in thousands of dollars. The original gap is 8 − 2 = 6. With incomes of 4 and 8, the mean is (4 + 8) ÷ 2 = 6 and the gap is 8 − 4 = 4. With 2 and 10, the mean is still (2 + 10) ÷ 2 = 6 but the gap is 10 − 2 = 8.
+Work in thousands of yuan. The original gap is 8 − 2 = 6. With incomes of 4 and 8, the mean is (4 + 8) ÷ 2 = 6 and the gap is 8 − 4 = 4. With 2 and 10, the mean is still (2 + 10) ÷ 2 = 6 but the gap is 10 − 2 = 8.
 
 </details>
 

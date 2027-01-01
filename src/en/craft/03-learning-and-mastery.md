@@ -208,7 +208,7 @@ Retrieval practice exposes a missing step. If recall is perfect but the code is 
 
 ## Knowledge check
 
-**Try a new case** How can you tell if you remember only the answer to a sum? Answer unaided, mark the least certain step, and mark your first step with the example covered.
+**Try a new case** How can you tell if you remember only the answer to a sum? Cover the example, write your first step before looking, and mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

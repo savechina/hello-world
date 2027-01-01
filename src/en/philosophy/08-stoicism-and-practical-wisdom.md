@@ -181,7 +181,7 @@ The dichotomy of control separates sending an invitation from deciding whether s
 
 ## Knowledge check
 
-**Try a new case** A teammate has not replied. What next? Answer unaided, mark the least certain step, and write which part is yours and which waits.
+**Try a new case** A teammate has not replied. What next? Plan it out yourself first, write which part is yours and which part waits, and mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

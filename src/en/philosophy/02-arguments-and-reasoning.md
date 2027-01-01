@@ -192,7 +192,7 @@ Ask a partner to read only the new notice and invent an outcome it allows that w
 
 ## Knowledge check
 
-**Try a new case** Every product meeting the standard has a label. A sample certainly has no label. Can you rule out its meeting the standard? Could a counterexample exist with both premises fixed? Answer unaided, mark the least certain step, and write the premise needed.
+**Try a new case** Every product meeting the standard has a label. A sample certainly has no label. Can you rule out its meeting the standard? Could a counterexample exist with both premises fixed? Work it out, write the premise, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

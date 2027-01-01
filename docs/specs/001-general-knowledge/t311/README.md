@@ -11,7 +11,7 @@
 | 条件 | 首日可看材料 |
 |---|---|
 | solo | 空白草稿纸 |
-| domain | 草稿纸与[思想第七章](../../../../src/zh/philosophy/07-scientific-method-evidence.md)的“核心概念”节 |
+| domain | 草稿纸与[思想第三章](../../../../src/zh/philosophy/03-evidence-and-science.md)的“核心概念”节 |
 | kernel | 同一套领域材料，另附[世界的运行逻辑](../../../../src/zh/world_logic.md)的“最小内核”与“一页纸内核检查表”两节 |
 
 只取指定正文，禁用跳转。首日各组均先有 8 分钟准备，再用 8 分钟独立首答，4 分钟续答。第 7 天全部撤去材料，换题，同样用 8 分钟首答、4 分钟续答。两次都不提供提示、讨论、搜索、AI 或正误反馈。固定时间下比较整套材料的使用效果，额外篇幅和案例也可能影响结果。无法单独识别某一条不变量的作用。
@@ -88,3 +88,9 @@ python3 scripts/kernel_study.py /path/to/roster.csv /path/to/scores.csv --sessio
 ### 迁移与修正分开看
 
 T313 补充描述统计。每场 transfer 为同一份首答同时完成 frame、alternatives、predict 的人数（L4）。update 是续答能用新记录校正判断的人数（L5）。revision_without_transfer 单列首答尚不完整但续答有效者。complete 仍要求四项齐全，主比较不变。paired_transfer_both 和 paired_complete_both 分别计同一人两场都达到对应条件的人数，分母均为 paired。不得用续答补足首答。另见[微积分独立重建](../pilot/reconstruction/README.md)。
+
+### 预试前核对
+
+按[材料版本核对](../study-preflight.md)保存当前研究的材料清单。旧方案引用的思想第七章已迁移，本轮两个有材料的组共用第三章“核心概念”。旧版记录不得直接并入新版。
+
+核对第七天时，实际复测日须同时距计划首日和实际首测日七天。若首日缺席，后来单独到场的答卷记 deviation，不能说明撤去材料后的迁移。若首日到场但原答遗失，仍有实际日期，可以单列符合条件的复测，不能计入配对。正式汇总附场次表，省略场次表仅供试算。

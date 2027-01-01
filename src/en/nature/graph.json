@@ -192,7 +192,7 @@
       "label": "Check 9 · feedback loops",
       "chapter": "09-comprehensive-review.md",
       "criteria": "Design a repeatable observation. Match observation times or convert to a common unit. Write a conclusion and the new record that would overturn it.",
-      "worked_case": "Plan a check for fewer bird calls. Find earlier records for the same place and hour. Use the same rule for counting calls. Listen for ten minutes on several days. Log calls, noise, weather and missed visits separately. Without comparable records, start a baseline. If shorter visits explain the drop, the gap should shrink per ten minutes. If it persists, compare quiet and noisy periods. Birds may call at different rates, so calls alone cannot count them."
+      "worked_case": "Plan a bird-call check. Say where, when and how long you would listen and how to record; then name an observation that would make you doubt the decline. Find earlier records for the same place and time and agree what counts as one call. Keep one rule and listen for ten minutes on several days, logging calls, background noise, weather and missed visits. If no comparable old record exists, treat this round as a starting baseline. A disconfirming observation: after equalising time, calls per minute stay flat or rise, or the drop comes only from shorter/noisier checks. Birds may call at different rates, so calls alone cannot count them; call rate is not bird abundance."
     }
   ],
   "edges": [

@@ -215,7 +215,7 @@ In network diffusion, count each listener once across paths. Compare [carbon tra
 
 ## Knowledge check
 
-**Try a new case** Two rows of ten dominoes each take four seconds from the first tilt to the last. Thickness and clear gap are 2 and 18 cm in one row, 1 and 9 cm in the other. Same front speed? Answer unaided, mark the least certain step, and write which distance over which time.
+**Try a new case** Two rows of ten dominoes each take four seconds from the first tilt to the last. Thickness and clear gap are 2 and 18 cm in one row, 1 and 9 cm in the other. Same front speed? Calculate both speeds, write the distance and time used, and rate your confidence.
 
 <details><summary>Check and retry</summary>
 

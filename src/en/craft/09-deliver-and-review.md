@@ -35,9 +35,9 @@ sources:
 
 Another group takes over the book desk. You can leave one card and cannot explain it in person.
 
-First try a job away from the book desk. The school radio station airs a twelve-minute interview tomorrow. The folder has two recordings, “Final” and “Final revised.” Only the editor can approve broadcast. Leave a card for a new operator who has never heard it.
+First try a job away from the book desk. The radio station airs a twelve-minute interview tomorrow; the folder has “Final” and “Final revised” recordings. Only the editor can approve broadcast. Leave a card for an operator who never heard it.
 
-You are tired, with three five-minute gaps; the morning operator has fifteen uninterrupted minutes. Someone must listen to the whole recording in one sitting before broadcast. Draft your card and circle the step most likely to fail before opening the example.
+You are tired, with three five-minute gaps; the morning operator has fifteen uninterrupted minutes. Someone must listen to the whole recording before broadcast. Draft your card and circle the likeliest failure first.
 
 <details><summary>Check the radio handoff card</summary>
 
@@ -55,7 +55,7 @@ Put the filenames on two slips marked A17 and A71. Try your card with A17 approv
 
 ## What You Will Learn
 
-Leave a card for the next shift. Record the first point where they need help, revise the card and test again.
+Leave a card for the next shift; note the first point needing help, revise and test again.
 
 ## Prerequisites and estimated reading time
 
@@ -63,7 +63,7 @@ Craft 9. Estimated reading time: 12 minutes. Review [Retrieval](03-learning-and-
 
 ## Opening
 
-A new volunteer takes over. Bin one takes donations, bin two returns. The desk register stays for the next shift. Returns only, one row per book with the back cover code and date. A visitor brings one of each kind. Leave the volunteer one card. No demonstration.
+A new volunteer: bin one donations, bin two returns. The register stays for returns, one row per book with back-cover code and date. A visitor brings one of each. Leave one card; no demonstration.
 
 > **Stop and Think**: Write a first draft. What must the next person do for you to hand over the desk?
 
@@ -89,11 +89,11 @@ Run a [small trial](https://www.designcouncil.org.uk/resources/the-double-diamon
 
 “Editing completes delivery.”
 
-The same reader may remember the clip. Try someone who has never seen the old card or note it.
+The same reader may remember the clip; try someone who never saw the old card.
 
 ## Examples for comparison
 
-Compare opportunities and starts in the [Life review](../life/09-comprehensive-review.md). In the [Society review](../society/09-comprehensive-review.md), who might a booking rule exclude?
+Separate chances from starts in the [Life review](../life/09-comprehensive-review.md); ask whom booking excludes in the [Society review](../society/09-comprehensive-review.md).
 
 ### Can you start from your list tomorrow?
 
@@ -126,17 +126,17 @@ Copy this table and use one row per trial. Mark untested steps as “untested.�
 | First |  |  |  |  |  |
 | Second |  |  |  |  |  |
 
-You feel sleepy and worry you copied A17 as A71. Close the log, circle the least trusted part, reopen and check each character. If correct, record “sleepy, ID correct.” If wrong, correct it and check similar rows. One trial cannot separate sleepiness from layout.
+Sleepy and worried you wrote A17 as A71, close the log, mark the least trusted digit and check each; if wrong, fix it and check similar rows. One trial cannot separate sleepiness from layout.
 
-Tomorrow, take out the radio card. If an AI labels both recordings “approved,” what independent record do you need? Decide first, then try unfamiliar IDs with a friend. Without the editor’s approval record, hold the broadcast. Who can approve [public congratulations](../life/08-choices-and-responsibility.md#can-you-announce-a-win)?
+Next day, if an AI labels both recordings “approved,” what independent record do you need? Decide first, try unfamiliar IDs with a friend, and hold broadcast without the editor’s approval record. Who approves [public congratulations](../life/08-choices-and-responsibility.md#can-you-announce-a-win)?
 
 ### Leave one page for your next shift
 
-Return to the day Jo received her notice. At closing, open the returns bin and check donations. Match each book to the log; if her book is among donations, follow club rules to correct the record and withdraw the notice. If a code has no matching book, mark it unresolved. A new arrow cannot settle yesterday’s loan.
+At closing, check donations against the log. If Jo’s book is among them, correct the record and withdraw the notice; unresolved codes stay open. A new arrow cannot settle yesterday’s loan.
 
-For a week divide a page into “Planned” and “Actual.” One evening you set aside twenty minutes to edit the card; finding the old drawing took twelve, so you finished one line. Give the drawing a searchable title and note where to resume.
+Split a week’s page into “Planned” and “Actual.” One edit spent twelve of twenty minutes finding an old drawing, leaving one line done. Give it a searchable title and resume point.
 
-Record sleepiness, chances, starts and finished steps for a week, then change one cue, such as leaving the draft by the tray you clear after dinner. Starting rose from two to four in five chances, yet finished steps stayed at two. Check what waits for materials. For acting without a reminder, see [Motivation, Goals and Habits](../life/02-motivation-goals-and-habits.md).
+Log sleepiness, chances, starts and finishes for a week, then change one cue (e.g. draft by the supper tray). Starts rose from two to four in five chances; finishes stayed two. Check material waits; see [Motivation](../life/02-motivation-goals-and-habits.md).
 
 ## A Word from the Author
 
@@ -144,11 +144,11 @@ Give the next group a failure record so they know what to retest after a move.
 
 ## Practical Takeaways
 
-Keep both cards and logs; link edits to observations. [Swap the books’ roles](../learning_path.md#desk-swap). Revisit [your route and promise](../learning_path.md#craft-desk). Everyone used the right bin, yet a false notice went out. Where would you check?
+Keep cards and logs; link edits to observations. [Swap books’ roles](../learning_path.md#desk-swap); revisit [your route and promise](../learning_path.md#craft-desk). Everyone used the right bin, yet a false notice went out.
 
 ## Summary & Next Steps
 
-[Means-ends analysis](../mental_models.md#means-ends-analysis-means-ends-analysis) starts with the goal. Can a newcomer handle a return unaided? A card might help. <span id="own-test">Revisit your prediction.</span> What would make you [revise your work](../learning_path.md#your-craft)?
+[Means-ends analysis](../mental_models.md#means-ends-analysis-means-ends-analysis): can a newcomer return a book unaided? <span id="own-test">Revisit your prediction.</span> What makes you [revise](../learning_path.md#your-craft)?
 
 **Recall**  If the new team phones for help midway, what goes in the trial log?
 
@@ -164,14 +164,18 @@ Keep both cards and logs; link edits to observations. [Swap the books’ roles](
 
 ### Cross-path option: shared equipment service {#equipment-service}
 
-Instead of the returns desk, try a shared equipment service: lend a projector or recorder to groups when you are away.
+The storage cupboard holds two projectors. Each projector can go to only one group per time slot. Why did someone leave empty-handed? Check the booking log.
 
-1. **Estimate capacity and test demand.** Note what a group may want per evening and what you can lend; check original records. Test one demand assumption with a paper run or trial, and state a failure condition, such as pausing confirmations if one item is promised twice that evening.
-2. **Trace feedback and set an allocation rule.** Draw “lent-returned-lent” and “no-show-idle-queue” loops. Allocate conflicts by first request or rotation; put the rule on one card.
-3. **Assign responsibility and hand off a prototype.** Say who keeps the equipment, who approves a change or cancel, and whom to contact if something breaks. Write your prediction first, then ask AI; check its claims against original booking logs and room records before accepting, revising or rejecting. Give a borrowing card and information sheet to an unread person; have them borrow once alone, note pauses, revise, and retry next day.
-4. **Separate paper rehearsal from observed use.** Paper rehearsal shows whether rules conflict. Whether others can borrow, or you make fewer trips, needs a recorded real trial. Mark untested steps “untested”.
+**Plan first.** Set a start and end time. How many groups might apply? How will you check? If demand exceeds supply, who gets priority? Sketch the loan process, marking where to catch a double booking and when to revise your rule.
 
-Keep prediction, records, failure condition, revision reasons and retest date on the project sheet. Without real lending, label the paper rehearsal.
+<details><summary>Check your plan on paper</summary>
+
+Suppose three groups apply for Thursday, 6–9 pm. Confirm the first two and waitlist the third. Overlapping bookings on one projector? Stop and check. A no-show leaves one idle. Nobody calls the waitlist. Try a confirmation deadline next week, then contact the waiting group. With three requests again, suppose idle units drop to zero and groups going without fall from two to one. Keep the rule and check again a week later. Paper exercises cannot establish actual demand.
+</details>
+
+**Retry.** These five groups need the same three hours (Thursday, 6–9 pm). They applied in order A, B, C, D, E. Only A and B can reschedule. Who waits? What if B can no longer reschedule?<details><summary>Check your allocation</summary>Application order gives A and B priority both times, leaving at least three without one. Fixed dates first, then application order, gives C and D priority, then B and C.</details> For two weeks log each request, confirmation, wait, refusal, wasted trip and return time. Do fewer double bookings mean fewer wasted trips?
+
+**Handover.** Name the custodian, approver for changes or cancellations and damage contact. Schedule independently before checking AI suggestions against requests and room records. Ask one newcomer who has not read the chapter to borrow and return using only your card and log. Revise where they hesitate. The next day, ask a different newcomer who has not read the chapter to try the revision. Mark untried steps “untested”. Separate simulations from observations.
 
 ## Comprehensive review
 
@@ -201,7 +205,7 @@ Work alone. Each case has its own rules. Change a condition in the answer you tr
 
 ## Knowledge check
 
-**Try a new case** Design a trial for an unattended umbrella return. Answer unaided, mark the least certain step, and write which two things to record, then how to retry with a new person.
+**Try a new case** Design a trial for an unattended umbrella return. Plan it on your own: write the two things to record first in the trial and how to retry with a new person, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

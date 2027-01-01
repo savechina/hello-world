@@ -16,11 +16,65 @@ def require(ok, message):
         raise ValueError(message)
 
 
+CONFIDENCE_PATTERN = {
+    'zh': re.compile(
+        r'圈出最拿不准(?:的一步)?|标出(?:最有把握(?:的一步|的判断)?|把握程度)|写下?(?:理由和)?把握程度'
+        r'|标[“”"]?有把握[“”"]?或[“”"]?还拿不准'),
+    'en': re.compile(
+        r'mark (?:the (?:step you feel least sure(?: about)?|least certain step|judgment you (?:are|feel) most confident about)|how sure you are|your confidence)'
+        r'|rate your confidence|state your confidence|give a reason and your confidence'
+        r'|mark (?:each|every) answer [“”"]?confident[“”"]? or [“”"]?unsure', re.I),
+}
+FORCED_CONFIDENCE_PATTERN = {
+    'zh': re.compile(
+        r'(?:逐个|每(?:题|个|道|项)|各|全)都?标[“”"]?有把握[“”"]?(?![^。；;\n]*或[“”"]?还拿不准)'
+        r'|标(?:出)?[“”"]?有把握[“”"]?(?![^。；;\n]*或[“”"]?还拿不准)'),
+    'en': re.compile(
+        r'mark\s+(?:each|every|all)\s+(?:answer|answers|question|questions|judgment|judgments|decision|decisions)[^.!?]*\bconfident\b'
+        r'(?![^.!?]*\bor\s+[“”"]?unsure)'
+        r'|mark\s+[“”"]?confident[“”"]?(?![^.!?]*\bor\s+[“”"]?unsure)', re.I),
+}
+ACTION_AFTER_CUE = {
+    'zh': re.compile(r'^[，,；;、\s]*(?:并|再|又|然后)?\s*(?:写出|写下|标出|画出|先定下|把|写明|标清|列出|各画|找|比较|说明|改)'),
+    'en': re.compile(r'^[\s,;]*(?:and\s+|then\s+)?(?:write|draw|mark|set|list|compare|check|explain)\b', re.I),
+}
+CLOSING_PUNCTUATION = {'zh': '。！？；', 'en': '.!?;'}
+CLAUSE_START = {
+    'zh': re.compile(
+        r'^(?:先|自己|独自|独立|请|别|不要|核对前|作答前|再|然后|并|又|也|写下?|写出|画|列出|标出|标清|定下|合上|遮住|'
+        r'读|想|写|给|拿|把|用|找|比较|说明|改|设计|估算|推测|计算|作答|判断|追查|拟|选|检查|核对|看|听|列|定|举|解释|重述|分|照|查|设|做|让|记)'),
+    'en': re.compile(
+        r'^(?:Before|After|Close|Cover|Write|Design|Estimate|Calculate|Work|Answer|Judge|Try|Plan|List|Set|State|Draft|Give|'
+        r'Decide|Add|Read|Ask|Choose|Pick|Draw|Label|Use|Check|Compare|Explain|Restate|Make|Put|Find|Identify|Name|Record|Review|Test|'
+        r'Show|Tell|Say|Outline|Sketch|Leave|Take|Select|Consider|First|Start)\b', re.I),
+}
+CONNECTOR_ONLY = {
+    'zh': re.compile(r'^(?:再|并|又|然后|最后|先)?$'),
+    'en': re.compile(r'^(?:and|then|also|finally|first)?$', re.I),
+}
+
+
+def _valid_instruction_prefix(text, lang):
+    segments = [re.sub(r'\s+', ' ', s).strip() for s in re.split(r'[，,；;]', text) if s.strip()]
+    for segment in segments:
+        if CONNECTOR_ONLY[lang].fullmatch(segment):
+            continue
+        if lang == 'zh':
+            core = re.sub(r'^(?:再|并|又|然后|最后|先)\s*', '', segment).strip()
+        else:
+            core = re.sub(r'^(?:and|then|also|finally|first)\b\s*', '', segment, flags=re.I).strip()
+        if not core or CONNECTOR_ONLY[lang].fullmatch(core):
+            continue
+        # The first clause must begin with an instruction, not a premise or
+        # declarative setup. Later comma-separated parts can continue its object.
+        return bool(CLAUSE_START[lang].match(core))
+    return True
+
+
 def check_confidence(prompt, lang):
-    pattern = (r'圈出最拿不准|标出(?:最有把握|把握程度)|标[“"]有把握'
-               if lang == 'zh' else
-               r'mark (?:the (?:step you feel least sure|least certain step)|how sure you are|each answer .confident)|rate your confidence')
-    require(re.search(pattern, prompt, re.I), 'request a confidence judgment before the first key')
+    require(CONFIDENCE_PATTERN[lang].search(prompt), 'request a confidence judgment before the first key')
+    require(not FORCED_CONFIDENCE_PATTERN[lang].search(prompt),
+            'allow uncertainty instead of requiring confidence on every answer')
 
 
 def rendered_retry(html, lang):
@@ -39,7 +93,8 @@ def rendered_retry(html, lang):
     require(end and re.sub(r'<[^>]*>', '', prompt).strip(), 'empty second question')
     match = re.match(r'\s*<details><summary>' + key +
                      r'</summary>\s*((?:<p>(?:(?!</?p\b).)+?</p>\s*)+)</details>', rest, re.S)
-    require(match, 'expected one closed second solution')
+    if not match:
+        raise ValueError('expected one closed second solution')
     for paragraph in re.findall(r'<p>(.*?)</p>', match[1], re.S):
         require(re.sub(r'<[^>]*>', '', paragraph).strip(), 'empty second solution paragraph')
     return '<p>'+prompt.strip()+'</p>', match[1].strip()
@@ -64,8 +119,8 @@ def first_attempt(text, lang, slug, html=False):
     key = ('参考要点' if zh else 'Reference points') if slug.startswith('math/') else (
         '核对与重试' if zh else 'Check and retry')
     match = re.fullmatch(r'(.+?)<details>\s*<summary>'+key+r'</summary>(.+?)</details>', block, re.S)
-    require(match and block.count('<details') == block.count('</details>') == 1,
-            'expected one folded first solution')
+    if not match or block.count('<details') != block.count('</details>') or block.count('<details') != 1:
+        raise ValueError('expected one folded first solution')
     q,a = (s.strip() for s in match.groups())
     for part in (q,a):
         require(re.sub('<[^>]*>', '', part).strip(), 'empty first prompt or solution')
@@ -74,26 +129,49 @@ def first_attempt(text, lang, slug, html=False):
 
 
 
-FINAL_INSTRUCTION = {
-    'zh': re.compile(r'\s*先独立作答，圈出最拿不准的一步'
-                     r'(?:，并?(?:写出|写下|标出|画出|先定下|把)[^。！？\n]*)?。$'),
-    'en': re.compile(r'\s*Answer unaided, mark the least certain step'
-                     r'(?:, and (?:write|draw|mark|set) [^.!?\n]*)?\.$'),
+SENTENCE_END = {'zh': r'[。！？]', 'en': r'[.!?]'}
+ADDED_PREMISE = {
+    'zh': re.compile(r'(?:^|[，,])\s*(?:假设|假定|假如|如果|要是|其实|已经|原来|明明)'),
+    'en': re.compile(
+        r'(?:^|,)\s*(?:assuming|assume|suppose|supposing|given that|if|actually|already|in fact)\b',
+        re.I),
 }
-CONFIDENCE_CUE = {'zh': '先独立作答', 'en': 'Answer unaided'}
+
+
+def permitted_instruction(text, lang):
+    stripped = text.rstrip()
+    match = re.search(r'([^。！？.!?\n]+' + SENTENCE_END[lang] + r')$', stripped)
+    if not match:
+        if CONFIDENCE_PATTERN[lang].search(stripped):
+            raise ValueError('unrecognized trailing instruction after the confidence cue')
+        return None
+    sentence = match.group(1).strip()
+    cue = CONFIDENCE_PATTERN[lang].search(sentence)
+    if not cue:
+        if CONFIDENCE_PATTERN[lang].search(stripped):
+            raise ValueError('unrecognized trailing instruction after the confidence cue')
+        return None
+    before = sentence[:cue.start()].strip()
+    if before and not _valid_instruction_prefix(before, lang):
+        raise ValueError('unrecognized premise or clause before the confidence cue')
+    after = sentence[cue.end():].strip()
+    if after:
+        after_body = after.rstrip(CLOSING_PUNCTUATION[lang] + '”"').lstrip('，,；; ').strip()
+        if after_body:
+            if (not ACTION_AFTER_CUE[lang].search(after) or
+                    not _valid_instruction_prefix(after_body, lang)):
+                raise ValueError('unrecognized trailing instruction after the confidence cue')
+    require(not ADDED_PREMISE[lang].search(sentence),
+            'trailing instruction adds a premise or condition')
+    return sentence
 
 
 def application_criterion(text, lang, slug):
     """Non-math assessment nodes mirror the case and its worked answer."""
     question, answer = first_attempt(text, lang, slug)
-    # Only a recognized single closing instruction sentence is removed. A
-    # premise or question added after the cue stays visible (and fails the
-    # graph comparison) instead of disappearing silently.
-    hint = FINAL_INSTRUCTION[lang].search(question)
-    if hint:
-        prompt = question[:hint.start()].strip()
-    elif CONFIDENCE_CUE[lang] in question:
-        raise ValueError('unrecognized trailing instruction after the confidence cue')
+    instruction = permitted_instruction(question, lang)
+    if instruction:
+        prompt = question[:-len(instruction)].strip()
     else:
         prompt = question.strip()
     require(prompt, 'missing application case')
@@ -110,7 +188,8 @@ def retry(text, lang):
             "second attempt must follow a closed first solution")
     result = re.match(r"[^\S\n]*(.+?)\n\n<details><summary>" + key +
                       r"</summary>\n\n([^<]+?)\n\n</details>", rest)
-    require(result, "expected a prompt followed by a separate closed solution")
+    if not result:
+        raise ValueError("expected a prompt followed by a separate closed solution")
     question, answer = (s.strip() for s in result.groups())
     require(question and answer and answer not in earlier + question and question not in earlier,
             "empty, repeated or exposed retry")
@@ -235,6 +314,7 @@ def check_cases():
     edges = ["AB", "BC", "CA", "DE", "EF", "FD", "AD"]
     for start, expected in (("A", 2), ("B", 3)):
         reached = {start}
+        step = 0
         for step in range(1, 7):
             reached |= {node for edge in edges if reached.intersection(edge) for node in edge}
             if len(reached) == 6:

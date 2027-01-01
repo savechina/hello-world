@@ -214,7 +214,7 @@ Swapping backgrounds helps trace a difference. Check meter error separately. Tes
 
 ## Knowledge check
 
-**Try a new case** A ten-minute walk takes fifteen. Suggest two explanations. Which extra record could distinguish them? Answer unaided, mark the least certain step, and write which extra record each explanation needs.
+**Try a new case** A ten-minute walk takes fifteen. Suggest two explanations. Which extra record could distinguish them? Work out two explanations and their waiting times, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

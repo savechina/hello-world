@@ -205,19 +205,19 @@ Automation bias can lead us to trust a neat summary and skip the original rows. 
 
 ## Knowledge check
 
-**Try a new case** A tool reports four orders delivered. The table shows only four payment times and no order IDs. What can you accept? Answer unaided, mark the least certain step, and write which record could prove delivery.
+**Try a new case** A tool reports four orders delivered. The table has four payment times and no order IDs. What can you accept? What record would establish delivery? Write judgment and what to check, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 
-Only four payment times are certain. Recall A, A, B. Fill all four rows with one order ID. Could one order paid in four instalments still await dispatch? Now enter four different IDs, all delivered. Hide the IDs. Can you tell the tables apart? Check IDs, payment status and receipts. A second tool repeating the table adds no delivery evidence.
+Only four payment times are certain. Fill four rows with one ID: could one order paid four times await dispatch? With four delivered IDs, hide them and compare tables. Check IDs, payment status and receipts; repeating adds no delivery evidence.
 
 </details>
 
-**Try again** The tool adds a delivery date to each row. All four match the payment dates. How could you use one independently documented order to test whether the tool copies payment dates?
+**Try again** The tool adds a delivery date to each row. All four match the payment dates. An independent signed receipt shows one order paid Monday and signed for Wednesday; delivery means the signed-for date. Given only the order ID and payment record, will the tool write Monday? How does the receipt test it?
 
 <details><summary>Check the second attempt</summary>
 
-Pick an order paid Monday and signed for Wednesday. Use the signature date for delivery. Withhold the receipt. Give only the ID and payment record. Monday is wrong. A blank refutes “always copies.” Check the four original rows separately.
+The signed receipt shows Wednesday, so Wednesday is the delivery date. Given only the ID and payment record, a Monday output contradicts the receipt; a blank does not match “always copies.” Check the four original rows separately.
 
 Try a paid order cancelled before dispatch. Reporting delivery gets the status wrong. A single match cannot prove copying. A tool that always says Monday would also match once.
 

@@ -257,7 +257,7 @@ Both lose ten. [Change the denominator](../philosophy/04-cognitive-biases.md#wha
 
 ## Knowledge check
 
-**Try a new case** Equipment bought for 100 fetches only 65 in a rushed sale. If sellers have time again, must the price recover to 100? Answer unaided, mark the least certain step, and write another condition holding it down.
+**Try a new case** Equipment bought for 100 fetches only 65 in a rushed sale. If sellers have time again, must the price recover to 100? Answer it, write another condition holding it down, and mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

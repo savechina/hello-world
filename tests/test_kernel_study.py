@@ -47,6 +47,17 @@ class KernelStudy(unittest.TestCase):
             sessions += f"synthetic,{key},now,{order[0]},2024-02-27,2024-02-27,ok\n"
             end = "NA,absent" if block == "2" else "2024-03-05,ok"
             sessions += f"synthetic,{key},later,{order[1]},2024-02-27,{end}\n"
+        # The delayed sitting matches the plan but is six days after attendance.
+        shifted = sessions.replace("2024-02-27,2024-02-27,ok",
+                                   "2024-02-27,2024-02-28,off_day")
+        remaining = [line for line in self.scores.splitlines() if ",now," not in line]
+        with self.assertRaisesRegex(ValueError, "actual first sitting"):
+            summarize(self.roster, "\n".join(remaining), shifted)
+        absent = "\n".join(
+            line.rsplit(",", 2)[0] + ",NA,absent" if ",now," in line else line
+            for line in sessions.splitlines())
+        with self.assertRaisesRegex(ValueError, "actual first sitting"):
+            summarize(self.roster, "\n".join(remaining), absent)
         out = summarize(self.roster, self.scores, sessions)
         self.assertEqual(out["sessions"]["kind"], "synthetic")
         self.assertEqual(out["later"]["kernel"]["reasons"], {"absent": 1})

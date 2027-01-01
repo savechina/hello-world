@@ -208,21 +208,21 @@ Work on your own first. Choose the answer you trust most. Change one condition a
 
 ## Knowledge check
 
-**Try a new case** Plan a check for fewer bird calls. Answer unaided, mark the least certain step, and write each count’s duration, the common time unit, and the record that would overturn it.
+**Try a new case** Plan a bird-call check. Say where, when and how long you would listen and how to record; then name an observation that would make you doubt the decline. Mark how sure you are.
 
 <details><summary>Check and retry</summary>
 
-Find earlier records for the same place and hour. Use the same rule for counting calls. Listen for ten minutes on several days. Log calls, noise, weather and missed visits separately. Without comparable records, start a baseline.
+Find earlier records for the same place and time and agree what counts as one call. Keep one rule and listen for ten minutes on several days, logging calls, background noise, weather and missed visits. If no comparable old record exists, treat this round as a starting baseline.
 
-If shorter visits explain the drop, the gap should shrink per ten minutes. If it persists, compare quiet and noisy periods. Birds may call at different rates, so calls alone cannot count them.
+A disconfirming observation: after equalising time, calls per minute stay flat or rise, or the drop comes only from shorter/noisier checks. Birds may call at different rates, so calls alone cannot count them; call rate is not bird abundance.
 
 </details>
 
-**Try again** Last week you heard six bird calls in ten minutes. This week you heard four in five minutes. Write a report others can check without overstating what changed.
+**Try again** Last week: six calls in ten minutes. This week: four in five. Write a checkable report without overstating what changed.
 
 <details><summary>Check the second attempt</summary>
 
-Counts fell from six to four. Calls per minute rose from six over ten, or 0.6, to four over five, or 0.8. Listening times differed. One bird can call repeatedly, so these records cannot establish a change in bird numbers.
+6/10 = 0.6 calls/min; 4/5 = 0.8 calls/min: count fell but rate rose from unequal times. One bird can call repeatedly; call rate is not bird abundance, so records cannot show changed bird numbers.
 
 </details>
 

@@ -199,7 +199,7 @@ A nearby guitar may prompt practice. To understand autonomy, ask why you want to
 
 ## Knowledge check
 
-**Try a new case** How could you test a reminder to sort photos? Answer unaided, mark the least certain step, and set the check date.
+**Try a new case** How could you test a reminder to sort photos? Set completion and check date, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

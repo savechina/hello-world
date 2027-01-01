@@ -207,7 +207,7 @@ If you drew only the final pattern, sketch an intermediate step. Mark the first 
 
 ## Knowledge check
 
-**Try a new case** Fewer algae are visible at the surface. Have nutrients left the pond? Answer unaided, mark the least certain step, and draw the pond boundary and mark where nutrients go.
+**Try a new case** Fewer algae are visible at the surface. Have nutrients left the pond? Judge whether nutrients left, draw the pond boundary and nutrient routes, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

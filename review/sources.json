@@ -930,8 +930,8 @@
     "trace": [
       {
         "role": "application",
-        "zh": "若只是观察时间缩短，按每十分钟换算后差距应当缩小。若相同时长下仍有差距，再比较安静和嘈杂时段。",
-        "en": "If shorter visits explain the drop, the gap should shrink per ten minutes."
+        "zh": "能改判的观察：等时长后鸟鸣速率未降或上升",
+        "en": "A disconfirming observation: after equalising time, calls per minute stay flat or rise"
       },
       {
         "role": "limit",

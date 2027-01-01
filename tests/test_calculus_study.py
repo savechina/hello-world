@@ -39,6 +39,17 @@ synthetic,b,now,Y,accumulation,2024-01-01,2024-01-01,lost
 synthetic,b,later,X,rate,2024-01-01,2024-01-08,ok
 synthetic,b,later,X,accumulation,2024-01-01,2024-01-08,ok
 """
+        # The delayed sitting matches the plan but is six days after attendance.
+        shifted = sessions.replace("2024-01-01,2024-01-01,ok",
+                                   "2024-01-01,2024-01-02,off_day").replace("01-01,lost", "01-02,lost")
+        remaining = [line for line in self.scores.splitlines() if ",now," not in line]
+        with self.assertRaisesRegex(ValueError, "actual first sitting"):
+            summarize(self.roster, "\n".join(remaining), shifted)
+        absent = "\n".join(
+            line.rsplit(",", 2)[0] + ",NA,absent" if ",now," in line else line
+            for line in sessions.splitlines())
+        with self.assertRaisesRegex(ValueError, "actual first sitting"):
+            summarize(self.roster, "\n".join(remaining), absent)
         out = summarize(self.roster, self.scores, sessions)
         self.assertEqual(out["accumulation"]["XY"]["later"]["reasons"], {"help": 1})
         self.assertEqual(out["accumulation"]["overall"]["now"]["reasons"], {"lost": 1})

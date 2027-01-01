@@ -194,7 +194,7 @@ Eudaimonic wellbeing concerns living well over time. An activity you value may s
 
 ## Knowledge check
 
-**Try a new case** Two events fill the same Saturday afternoon. Would you enter a contest for a certificate or help someone organise materials anonymously? Pick one and name a condition that could change your mind. Answer unaided, mark the least certain step, and set the day you revisit it.
+**Try a new case** Two events fill the same Saturday afternoon. Would you enter a contest for a certificate or help someone organise materials anonymously? Pick one and name a condition that could change your mind. Set the date to revisit this choice, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

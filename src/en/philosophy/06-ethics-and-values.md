@@ -178,7 +178,7 @@ One view of value pluralism holds that several goods matter in their own right a
 
 ## Knowledge check
 
-**Try a new case** Someone wants to read a private letter to the whole class. The class plans to vote. Who should make this decision? State the principle behind your answer. Answer unaided, mark the least certain step, and write whom you would ask before sharing.
+**Try a new case** Someone wants to read a private letter to the whole class. The class plans to vote. Who should make this decision? Answer for yourself first, write whom to ask and whose consent is missing before sharing, and mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

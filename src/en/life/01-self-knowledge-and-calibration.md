@@ -199,7 +199,7 @@ To check your estimate, put it back in the context of the turns you had. Next, t
 
 ## Knowledge check
 
-**Try a new case** You expect to hand in work on time. A friend says you often get the timing wrong. What would you record to find out whether both statements can hold? Answer unaided, mark the least certain step, and set record and check dates.
+**Try a new case** You expect to hand in work on time. A friend says you often get the timing wrong. What would you record to find out whether both statements can hold? List records and check date, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

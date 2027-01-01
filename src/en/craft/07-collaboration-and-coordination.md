@@ -205,7 +205,7 @@ Team coordination includes checking the join between jobs. The printed number mu
 
 ## Knowledge check
 
-**Try a new case** Two writers split a play and one renames the hero. How would you check the result? Answer unaided, mark the least certain step, and write three places to check and who confirms the name.
+**Try a new case** Two writers split a play and one renames the hero. How would you check the result? Write what to read at the join and who confirms intent first, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

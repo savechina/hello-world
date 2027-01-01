@@ -296,7 +296,7 @@ Do not look anything up. Finish the following from memory.
 
 **Try a new case** A cart moves east at 3 m/s for 4 seconds and west at 2 m/s for 3 seconds. Where does it finish and how much does the distance counter add?
 
-A tank starts with 7 liters. Net inflow rises linearly from 2 to 6 liters per minute in 4 minutes. How much is in the tank at the end? What if only the endpoint rates are known? Work alone, mark the step you feel least sure about, and write which rate you multiplied by the time.
+With 7 liters initially, net inflow rises from 2 to 6 L/min over 4 minutes. Which rate multiplies time, and why? How much ends in the tank? What if only endpoint rates are known? Give your rate and reason, then mark the least certain step.
 
 <details><summary>Reference points</summary>
 
@@ -306,7 +306,7 @@ A tank starts with 7 liters. Net inflow rises linearly from 2 to 6 liters per mi
 
 **Check and retry** It goes 12 m east and 6 m west. It ends 6 m east of its start after traveling 18 m. If you got 18 twice, revisit signed change. Turn the second leg east and both quantities have magnitude 18 m.
 
-The base flow adds 2×4 = 8 liters. The triangular excess adds 4×4÷2 = 8 liters, so the final amount is 7+8+8 = 23 liters. If the rate stays at 2 for two minutes and then rises linearly to 6, the triangle halves and the tank ends with 19 liters.
+A linear rise from 2 to 6 L/min averages (2+6)÷2 = 4 L/min: 4×4 = 16 liters added, plus 7 gives 23 liters; endpoint-only multiplication fails. If the rate holds at 2 for two minutes then rises 2→6 over two, that part also averages 4 L/min: total inflow 2×2 + 4×2 = 12 liters, four-minute average 12÷4 = 3 L/min, final amount 7+12 = 19 liters.
 
 </details>
 

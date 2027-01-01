@@ -202,11 +202,11 @@ A trial can preserve real options if you can act on news in time. Next, what hap
 
 ## Knowledge check
 
-**Try a new case** A club wants a year’s commitment. How could you try the role first? Answer unaided, mark the least certain step, and set trial end and deciding record.
+**Try a new case** A club wants a year’s commitment. How try it? Set an end date and one logged burden changing your commitment, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 
-Agree the trial’s end, arrange a trial shift and log preparation, travel and duty time. Check you can still decline afterward. Without a trial, review past schedules and exit duties; list what remains uncertain.
+Agree a three-week trial ending Friday of week three; log preparation, travel, duty time. Write one burden that changes your commitment, e.g. two weeks over six hours plus lost study, leading to leave or renegotiate.
 
 </details>
 

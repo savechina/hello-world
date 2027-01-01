@@ -350,7 +350,7 @@ Close the book. Try to answer the questions below. Do not chase a perfect answer
 4. An arc has chord length 24 cm and sagitta 4 cm. What is the radius of the circle? Draw a figure and label the three sides.
 5. What is the inscribed angle subtended by a diameter? Why? What relationship do opposite angles of an inscribed quadrilateral have?
 
-**Try a new case** A straight bar has both ends on a circular window rim of radius 5 dm. Its nearest point is 3 dm from the center. Find its length. Work alone, mark the step you feel least sure about, and draw the perpendicular from the center.
+**Try a new case** A straight bar has both ends on a circular window rim of radius 5 dm. Its nearest point is 3 dm from the center. Find its length. Draw and label a diagram with center, radius, given distance and segment; write reasoning and mark the least certain step.
 
 <details>
 <summary>Reference points</summary>
@@ -361,7 +361,7 @@ Close the book. Try to answer the questions below. Do not chase a perfect answer
 4. Drop a perpendicular from the center to the chord. The legs are 12 and $r-4$, and the hypotenuse is $r$. Expand $r^2=12^2+(r-4)^2$ to get $r^2=144+r^2-8r+16$. Subtract $r^2$ and add $8r$ on both sides. Then $8r=160$, so the radius is 20 cm.
 5. A diameter splits the circle into two semicircles. An inscribed angle measures half its intercepted arc, so it measures 180° ÷ 2 = 90°. Opposite angles of a cyclic quadrilateral intercept arcs that make one full circle. Their sum is 360° ÷ 2 = 180°.
 
-**Check and retry** The perpendicular bisects the chord. The square of the half-length is 5² − 3² = 25 − 9 = 16. Take the positive square root to get 4 dm. Double to get 8 dm. If you stopped at 4, check symmetry. Try a distance of 4 dm. Now 5² − 4² = 9. Half the bar measures 3 dm and the whole bar measures 6 dm.
+**Check and retry** A perpendicular from the center to the bar bisects the chord. Half-chord, 3 dm distance and 5 dm radius give 5² − 3² = 16, so half-chord = 4 dm. That 4 dm is only half of 8 dm; the other side is equal, so 4×2 = 8 dm. Check the segment bisected if you answered 4.
 
 </details>
 

@@ -1,25 +1,25 @@
 # Data Model — Hello World General Knowledge Book
 
-**Feature**: `001-general-knowledge` | **Date**: 2026-12-20 (baseline) / 2026-12-22 (Decision 22 plan) / 2026-12-25 (T213 sync) | **Spec**: [spec.md](./spec.md)
+**Feature**: `001-general-knowledge` | **Date**: 2026-12-20 (baseline) / 2026-12-22 (Decision 22 plan) / 2026-12-25 (T213 sync) / 2027-01-01 (T943 sync) | **Spec**: [spec.md](./spec.md)
 
-**Freshness**: `synced-to-spec: 2026-12-30` (matches spec.md `Updated` date; stamp format codified in §5)
+**Freshness**: `synced-to-spec: 2027-01-01` (matches spec.md `Updated` date; stamp format codified in §5)
 
 This is a content/static-site project (no database). The data model covers the file layout, YAML frontmatter, per-path knowledge graphs, frontier metadata, supporting pages, and editorial module evaluation that must stay machine-readable (FR-014, FR-027, SC-010, SC-022).
 
-**Historical release (2026-12-20)**: all six paths ship in both `zh` and `en` — 108 chapters (math 14 per language; five non-math paths 8 per language), 12 per-path `graph.json` files, 12 `frontier.md` pages, seven supporting pages per language, and 10 static SVG charts. The earlier Chinese-only math slice (D5/D8/D9/D10) was the first vertical slice; the full-book model below is now implemented and validated by `scripts/validate_book.py` and **81 Python fixture tests now** (44 at the 2026-12-20 baseline: 41 full-book + 3 language-navigation built-HTML fixtures; 12 Node navigation tests separately).
+**Frozen M1 pilot baseline (108-chapter edition)**: `old/m1/` preserves the registered 54 pairs (108 chapters: math 14 per language; philosophy, society, life, common-sense and nature 8 per language), 12 `graph.json` files, 12 `frontier.md` pages, nine supporting pages per language and 10 static SVG charts. The pilot keeps the `common-sense` path ID in place of `craft`, along with its historical file order, instruments and scores. It is the SC-030 baseline and is not edited with the active manuscript.
 
-**Planned non-math reorganization (Decision 22, 2026-12-22; not yet implemented)**: target **118 chapters** — math 14 per language; each non-math path 9 per language (8 content modules + 1 order-9 comprehensive review), 45 non-math + 14 math = 59 per language. The order-5 content chapter also carries the `## 阶段复习` / `## Stage review` section. The seven canonical values remain; **no new chapter frontmatter fields** are added. Model vocabulary expands through per-path `graph.json` `mental_model` nodes and `mental_models.md`; the module value/model matrix is editorial in `research.md` Decision 22.
+**Active 118-chapter manuscript (59 pairs per language)**: the root `src/` tree implements math 14 per language and nine chapters in each of the five other paths (eight content modules plus one order-9 comprehensive review), for 118 chapters across both languages (59 pairs). The active path ID is `craft`; `common-sense` remains only in the frozen M1 pilot. The active reading order is Math → Philosophy → Nature → Society → Life → Craft, with direct entry to every path. Nine supporting pages exist per language, including `world_logic.md` and `independent_capability.md`. The 2026-12-22 non-math reorganization described as planned in earlier revisions is implemented here; no new chapter frontmatter fields are added, and model vocabulary expands through per-path `graph.json` `mental_model` nodes and `mental_models.md`.
 
 **Edition identity (2026-12-30).** The public archive records a Git revision, a map of source inputs, a map of site files and the published heading IDs. The M1 archive records its registered manuscript revision and build inputs. The [publication record](quickstart.md#edition-decision) distinguishes the M1 manuscript, candidate manuscript and complete candidate site. A theme change may affect only the last of these. A matching identity says nothing about independent evidence.
 
 **Current shared guides**: Both editions include nine supporting pages per language, including `world_logic.md` and `independent_capability.md`.
 
-**Target reading map**: FR-005 pairs Math/Philosophy, Nature/Society and Life/Craft. A pair is a navigation aid with no prerequisite edge.
+**Reading map**: FR-005 pairs Math/Philosophy, Nature/Society and Life/Craft. A pair is a navigation aid with no prerequisite edge; the active linear route is Math → Philosophy → Nature → Society → Life → Craft.
 
 
 ## Main workspace · 2026-12-30
 
-The 59-pair edition has moved to the main `src/` tree. Use `old/m1/` for the registered 54 pairs and `old/published/` for the earlier public site. Preserve the M1 instruments and scores. The workspace move changes no learner outcome or release decision. Earlier references to a separate candidate describe the migration workspace before 2026-12-30.
+The 59-pair edition has moved to the main `src/` tree. Use `old/m1/` for the frozen registered 54-pair pilot and `old/published/` for the earlier public site. Preserve the M1 instruments and scores. The workspace move and active six-path route change no learner outcome or release decision. Earlier references to a separate candidate describe the migration workspace before 2026-12-30.
 
 
 ## 1. File and Directory Model
@@ -29,16 +29,16 @@ The 59-pair edition has moved to the main `src/` tree. Use `old/m1/` for the reg
 | Concept | Values / Path | Notes |
 |---|---|---|
 | Language (`lang`) | `zh`, `en` (extensible) | First two; add without redesign (FR-011) |
-| Knowledge path (`path`) | `math`, `philosophy`, `nature`, `society`, `life`, plus one edition-specific ID | Pilot 实践 / Practice uses `common-sense`. Target 创造 / Craft uses `craft`. |
+| Knowledge path (`path`) | `math`, `philosophy`, `nature`, `society`, `life`, `craft` in the active 118-chapter manuscript; the frozen M1 pilot uses `common-sense` in place of `craft` | Never mix pilot and active IDs within one edition (FR-005/FR-038) |
 | Chapter file | `src/<lang>/<path>/<NN>-<slug>.md` | `NN` two-digit order; `slug` kebab-case ASCII |
 | Path knowledge graph | `src/<lang>/<path>/graph.json` | FR-027; canonical JSON (spec allows `.yml`) |
-| Frontier page | `src/<lang>/<path>/frontier.md` | FR-028; path companion (not counted in the 8–14-piece budget) |
-| Supporting pages | `src/<lang>/{about-hello,introduction,learning_path,faq,glossary,mental_models,values}.md` baseline; Decision 23 target adds `world_logic.md`, `independent_capability.md` (9 total) | Per-language; `mental_models`/`values` for FR-025/FR-030; `world_logic`/`independent_capability` for FR-032/FR-033 |
+| Frontier page | `src/<lang>/<path>/frontier.md` | FR-028; path companion (not counted in the chapter budget) |
+| Supporting pages | `src/<lang>/{about-hello,introduction,learning_path,faq,glossary,mental_models,values,world_logic,independent_capability}.md` (9 per language in both the active manuscript and frozen M1) | Per-language; `mental_models`/`values` for FR-025/FR-030; `world_logic`/`independent_capability` for FR-032/FR-033 |
 | Images | `src/images/<slug>.svg` / `.png` | Referenced relatively from chapters |
 | TOC | `src/SUMMARY.md` | Per-language sections; ordered links |
 | Self-hosted runtime assets | `assets/css/...`, `assets/js/...`, `src/assets/js/mermaid.min.js`, `theme/pagetoc.*`, `theme/head.hbs` | reader theme, page TOC, SEO head, lazy Mermaid init/runtime, lang-switch; KaTeX CSS in `assets/css/`, KaTeX fonts in `src/assets/css/fonts/`; Mermaid runtime copied from `src/assets/js/` |
 
-### Directory tree (target)
+### Directory tree (active manuscript)
 
 ```text
 src/
@@ -52,20 +52,22 @@ src/
 │   ├── glossary.md
 │   ├── mental_models.md
 │   ├── values.md
-│   ├── world_logic.md                 # Decision 23 target
-│   ├── independent_capability.md      # Decision 23 target
+│   ├── world_logic.md
+│   ├── independent_capability.md
 │   ├── math/
 │   │   ├── graph.json
 │   │   ├── frontier.md
 │   │   └── 01-<slug>.md ... 14-<slug>.md      # 13 content + 1 comprehensive self-check (14-chapter scope clarified 2026-12-20: 相似 05, 勾股 06, 圆 07, 旋转与投影 08, 二次 10; 反比例织入 11; 锐角三角函数织入 06)
-│   ├── philosophy/{graph.json, frontier.md, 01-<slug>.md ... 09-<slug>.md}   # baseline 8; Decision 22 target 9
+│   ├── philosophy/{graph.json, frontier.md, 01-<slug>.md ... 09-<slug>.md}   # 8 content + order-9 review
 │   ├── society/{graph.json, frontier.md, 01-<slug>.md ... 09-<slug>.md}
 │   ├── life/{graph.json, frontier.md, 01-<slug>.md ... 09-<slug>.md}
-│   ├── craft/{graph.json, frontier.md, 01-<slug>.md ... 09-<slug>.md}  # replaces pilot common-sense/
+│   ├── craft/{graph.json, frontier.md, 01-<slug>.md ... 09-<slug>.md}  # active path; frozen M1 uses common-sense/
 │   └── nature/{graph.json, frontier.md, 01-<slug>.md ... 09-<slug>.md}
 ├── zh/                                            # mirror of en layout
 └── images/
 ```
+
+The frozen M1 archive mirrors this layout under `old/m1/src/{zh,en}/` with eight chapters in each non-math path (`common-sense` replaces `craft`) and the historical instruments; its directory tree is not a template for active edits.
 
 ## 2. Entities
 
@@ -73,18 +75,18 @@ src/
 
 | Field | Type | Required | Rules |
 |---|---|---|---|
-| `id` | string | yes | One of the six active IDs in §1. Never mix pilot and target IDs. |
+| `id` | string | yes | One of the six active IDs in §1. Active manuscript uses `craft`; frozen M1 pilot uses `common-sense`. Never mix pilot and active IDs. |
 | `title` | string | yes | Display name (e.g., 数学 / Mathematics) |
-| `chapters` | ordered list | yes | 8–14 knowledge pieces (FR-005; math path 14 per FR-015; Decision 22 target non-math 9 = 8 content + 1 review); includes path-end comprehensive review if separate chapter |
+| `chapters` | ordered list | yes | Active manuscript: math 14, each other path 9 (8 content + order-9 review), 59 per language; frozen M1 exception: math 14, each other path 8, 54 per language / 108 total. Includes the path-end comprehensive review where separate (FR-005, FR-015, FR-031). |
 | `difficulty_range` | enum set | derived | Min/max difficulty of chapters |
 | `has_timeline` | boolean | derived | ≥1 historical timeline per path (SC-003) |
 | `has_mid_review` | boolean | derived | Mid-path stage review at end of `order: 5` chapter (FR-023) |
-| `has_path_end_review` | boolean | derived | Comprehensive review/self-check at path end (FR-023); Decision 22 target non-math order 9 |
+| `has_path_end_review` | boolean | derived | Comprehensive review/self-check at path end (FR-023): active non-math order 9, math order 14; frozen M1 non-math exception order 8 |
 | `graph_file` | path | yes | `src/<lang>/<path>/graph.json` (FR-027) |
 | `frontier_page` | path | yes | `src/<lang>/<path>/frontier.md` (FR-028) |
 | `mastery_loop` | structure | yes | Assessment points + criteria + remediation routing + progress checklist (FR-029) |
 
-**Identity**: `(lang, path_id)` unique. **Relationships**: 1 path → 8–14 chapters + 1 graph + 1 frontier page; chapters may cross-reference chapters in other paths (FR-008).
+**Identity**: `(lang, path_id)` unique within an edition. **Relationships**: 1 path → active 14 math or 9 non-math chapters (frozen M1 exception: 8 non-math) + 1 graph + 1 frontier page; chapters may cross-reference chapters in other paths (FR-008).
 
 ### Chapter (KnowledgePiece)
 
@@ -94,7 +96,7 @@ src/
 | `path` | enum | yes | Matches directory |
 | `lang` | enum | yes | Matches directory |
 | `difficulty` | enum | yes | `foundational` / `intermediate` / `advanced` (FR-013) |
-| `order` | integer 1–99 | yes | Matches `NN` filename prefix; unique within `(lang, path)` |
+| `order` | integer 1–99 | yes | Matches `NN` filename prefix; unique within `(lang, path)`. Active manuscript: math 1–14, non-math 1–9 (order 9 = comprehensive review); frozen M1 pilot exception: non-math 1–8. |
 | `misconceptions` | string[] | yes | At least 1 (FR-007) |
 | `sources` | string[] | yes | At least 1 credible source; every substantive claim traceable (FR-004) |
 | `prerequisites` | string[] | yes | Relative links to prior chapters; empty `[]` for a path's first chapter (FR-022) |
@@ -111,7 +113,7 @@ src/
 | `knowledge_check` | in body | yes | Static non-graded retrieval prompt with optional `<details>` reference (FR-020) |
 
 **Identity**: `(lang, path, order)` unique. **Ordering**: ascending `order` within a path. **Size**: readable within its SC-008 reading-time tier (non-math ≤ 12 minutes; math ≤ 20 minutes after the 2026-12-26 one-time re-baseline), validated from actual body length at the language reading-speed constants (`ReadingTimeConstants` below); `estimated_read_minutes` must match the text and index and is not sufficient evidence for the SC-008 tier promise.
-**Review rule**: the chapter with `order: 5` (closest midpoint) includes a `## 阶段复习` section with collapsible core points and comprehensive self-check (FR-023). The final chapter is a path-end comprehensive review/self-check (math path: `order: 14`; Decision 22 target for non-math: `order: 9`; counts within the 8–14-piece budget). The order-5 chapter may be a content chapter carrying the stage-review section; in Decision 22 it is the last content module of the first half, covering chapters 1–5 in the stage review.
+**Review rule**: the chapter with `order: 5` (closest midpoint) includes a `## 阶段复习` section with collapsible core points and comprehensive self-check (FR-023). In the active manuscript the final chapter is a path-end comprehensive review/self-check (math `order: 14`; every non-math path `order: 9`, covering chapters 1–8), matching `validate_book.py` (`final_order = 14 if math else 9`) and covering 59 chapters per language. The frozen M1 pilot exception keeps non-math final reviews at `order: 8` (54 per language) and must not be mixed with the active order. The order-5 chapter may be a content chapter carrying the stage-review section; it is the last content module of the first half, covering chapters 1–5 in the stage review.
 
 ### ReadingTimeConstants (SC-008; measured reading time)
 
@@ -138,7 +140,8 @@ src/
 | `type` | enum | yes | `concept` \| `mental_model` \| `assessment_point` |
 | `label` | string | yes | Human-readable name |
 | `chapter` | string | yes | File name (e.g., `01-probability-intuition.md`) |
-| `criteria` | string | required and nonblank for `assessment_point` | For `assessment_point`: mastery criterion (explain/re-derive/example) |
+| `criteria` | string | required and nonblank for `assessment_point` | For `assessment_point`: mastery criterion (explain/re-derive/example), distinct from the worked comparison; `scripts/check_reconstruction.py` requires nonblank `criteria` and `criteria != worked_case`, and `scripts/test_discovery_integrity.py` rejects blank criteria. |
+| `worked_case` | string | optional | Application case plus worked answer for non-math `assessment_point` nodes. `scripts/check_reconstruction.py` compares it to the first-attempt case and hidden key after stripping one permitted closing instruction; `scripts/test_reader.cjs` excludes it from the printed map. Keep `criteria` as the separate mastery criterion. |
 | `description` | string | optional | Plain-language note |
 
 ### GraphEdge
@@ -411,22 +414,22 @@ These are review records in research.md and quickstart.md. No new frontmatter, g
 
 | Record | Key and relationships | Required evidence and constraints |
 |---|---|---|
-| Edition | revision, language, pilot or target | 54 = 48 content + 6 reviews or 59 = 53 + 6. Each chapter has exactly one counterpart by edition, path and order. |
+| Edition | `revision`, `language`, `stage` (pilot or target), `chapters` | Frozen pilot (`old/m1/`): 54 per language = 48 content + 6 reviews, non-math order 8, `common-sense`. Active target manuscript (`src/`): 59 per language = 53 content + 6 reviews, non-math order 9, `craft`. Each chapter has exactly one counterpart by edition, path and order; never mix editions. |
 | ModuleValueClaim extension | edition, chapter, model, primary teaching location | Seven integers 0–3 in Decision 22a order. Sum plus C2 and C3. Include distinguishing case, rival prediction, source, failure condition and five test results. One owner per mechanism per language. |
 | Review | edition, path, final chapter | Referenced models, unfamiliar task, expected reasoning, remediation and project. No new primary model or value score. |
 | Evidence check | FR-039 row, language, passage, claim | Source, population, design, measured outcome, competing interpretation, limits, contrary findings, new question, answer and graph criterion. Link the paired record across languages. |
-| Project trial | path, question, output, observation, revision | Life records a prediction, observation and changed choice. Craft records v1, criterion, trial type (user or independent), observation, justified v2 and retest. Keep personal notes with the reader. |
+| Project trial | `path`, `question`, `output`, `observation`, `revision`, `criterion`, `trial_type`, `retest` | Life records a prediction, observation and changed choice. Craft records v1, criterion, `trial_type` (`user` or `independent`), observation, justified v2 and retest. A paper-only rehearsal stays labelled paper rehearsal and is not counted as an observed user or independent trial; keep personal notes with the reader. |
 | Legacy route | language, old URL, optional fragment | One primary current destination and zero or more secondary links. No loops, chains, cross-language jumps or duplicate owners. |
 
 ### Editorial field names
 
 Use these names to refer to the records above. They describe editorial observations and do not change published schemas.
 
-- Edition — `revision`, `language`, `stage` (pilot or target), `chapters`.
+- Edition — `revision`, `language`, `stage` (pilot or target), `chapters`. Pilot is the frozen M1 108-chapter archive (54 chapters/language); target is the active 118-chapter manuscript (59 chapters/language).
 - ModuleValueClaim — `edition`, `owner`, `scores`, `rival_case`, `source`, `checks`, `verdict`, in addition to §2.
 - Review — `edition`, `path`, `chapter`, `models`, `transfer_task`, `reasoning`, `remediation`, `project`.
 - EvidenceCheck — `row`, `language`, `passage`, `claim`, `source`, `population`, `design`, `outcome`, `alternative`, `limits`, `contrary_findings`, `question`, `answer`, `criterion`, `counterpart`.
-- ProjectTrial — `path`, `question`, `output`, `observation`, `revision`, `criterion`, `trial_type`, `retest`. Apply the path-specific requirements above.
+- ProjectTrial — `path`, `question`, `output`, `observation`, `revision`, `criterion`, `trial_type`, `retest`. `trial_type` is `user` or `independent`; a paper rehearsal remains a separate labelled rehearsal rather than an observed trial. Apply the path-specific requirements above.
 - LegacyRoute — `language`, `old_url`, optional `fragment`, `destination`, `secondary_links`.
 
 **Transitions.** A model candidate moves from proposed to compared to accepted only after evidence and tests pass. A failure returns it to revision or records retirement and a successor. A frozen pilot remains pending with incomplete observations. Failure returns to remediation. Only a recorded SC-030 pass permits replacing the baseline. A target candidate reaches release after bilingual audit, route checks and validation. Preserve the previous edition for rollback.
@@ -437,7 +440,7 @@ These records live in [review](../../../review/). No reader profile or new chapt
 
 | Record | Identity and meaning | Check |
 |---|---|---|
-| Source edition | Registered `old/m1/` tree, `early.json` snapshot or current candidate, page, language | Reject a missing page, changed archive or single-language omission. Keep the working copy of the earlier candidate distinct from the first migration estimate. |
+| Source edition | Frozen registered `old/m1/` 108-chapter/54-pair tree, `early.json` snapshot, or active root `src/` 118-chapter/59-pair manuscript, page, language | Reject a missing page, changed archive or single-language omission. Keep the frozen M1 pilot distinct from the active manuscript and from the earlier migration estimate; never treat a pilot gap (non-math order 8) as an active-manuscript gap (non-math order 9). |
 | Argument | Bilingual group ID, original start lines or edition-specific block ranges, conditions, decision, boundary, successors or earlier locations | Check the ranges against each language. Many-to-many links permit moves, splits and merges. Absence of a source is explicit. |
 | Wording search | An original block, literal match on the routed page, search class and optional alternatives | Recompute with each comparison. Keep the editorial destination, reason and extra locations available even when a sentence search returns no hit. The counts overlap with the editorial classifications. |
 | Excerpt | Edition, language, page, block, character span, text and links to groups and evidence | Reassemble exactly, preserving diagrams, calculations and table rows. Independent judgment stays open. A single span may contain several propositions. |

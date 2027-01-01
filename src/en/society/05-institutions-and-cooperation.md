@@ -125,7 +125,7 @@ Back at the handbook, requiring a check record before submission changes the opt
 
 In a group project, some people work and some slack off. In the end, the project is finished, and everyone gets the same grade.
 
-> **Stop and Think** How much would you do next time? A teammate submits nothing. What would you check before changing the assignments? Imagine two explanations.
+> **Stop and Think**: How much would you do next time? A teammate submits nothing. What would you check before changing the assignments? Imagine two explanations.
 
 One person sees no reward for doing more. If everyone waits, there may be no draft at all. Another is still waiting for data. Both submit blank pages. When did each receive the table? Which explanation could that record rule out?
 
@@ -251,7 +251,7 @@ Trace one delivery slip to its payment. Now trace each forwarded notice back to 
 
 ## Knowledge check
 
-**Try a new case** More short proposals came in after a reward for submission counts began. Is that progress? Answer unaided, mark the least certain step, and write what else to check and one rule change.
+**Try a new case** More short proposals came in after a reward for submission counts began. Is that progress? Decide on your own, write what else to check and which rule to change, and mark how sure you are.
 
 <details><summary>Check and retry</summary>
 

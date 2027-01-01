@@ -935,8 +935,8 @@ class RestoredPractice(unittest.TestCase):
                             # unchanged tank question. Keep counting it as unchanged.
                             row = revisions[marker]
                             self.assertEqual((chapter, row['round'], row['scope']), (13, 'review', 'M13.R1'))
-                            instruction = ('先独立作答，圈出最拿不准的一步，写出你乘时长用的是哪个速率。' if lang == 'zh' else
-                                           ' Work alone, mark the step you feel least sure about, and write which rate you multiplied by the time.')
+                            instruction = ('先自己写明乘时长用的是哪个速率，再圈出最拿不准的一步。' if lang == 'zh' else
+                                           ' Work it out, write the rate multiplied by time, then mark the least certain step.')
                             self.assertIn(paragraph + instruction, task)
                         same += 1
                     else:
@@ -946,7 +946,7 @@ class RestoredPractice(unittest.TestCase):
             self.assertEqual(changes, [(1,1), (2,1), (3,1), (5,1), (8,5),
                                        (9,4), (10,5), (11,5), (12,3), (13,2)])
             self.assertEqual((total, cases, same, revised),
-                             (55, 13, 34, 41) if lang == 'zh' else (55, 13, 35, 40))
+                             (55, 13, 31, 44) if lang == 'zh' else (55, 13, 32, 43))
 
     def test_each_old_nonmath_check_has_one_card_and_a_closed_key(self):
         import json

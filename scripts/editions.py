@@ -318,9 +318,25 @@ def prepare(record, m1, manuscript, readback):
     rehearse(record, destination)
 
 
+def preview(destination, record):
+    """Export a separately authorized reading copy after a verified rehearsal."""
+    if record["T258"] != "HOLD":
+        raise ValueError("use prepare for a formal release")
+    files = public_files(ROOT / "book")
+    check_pages(ROOT, files)
+    with tempfile.TemporaryDirectory() as tmp:
+        copy = Path(tmp) / "book"
+        shutil.copytree(ROOT / "book", copy)
+        digest = pages.mark_preview(copy, files)
+    preview_record = dict(record, **{"Candidate manuscript": pages.manuscript_digest(ROOT),
+                                     "Candidate site": site_digest(files), "Reading preview": digest})
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    prepare_sources(destination, preview_record)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=["verify", "rehearse", "publication", "prepare"])
+    parser.add_argument("action", choices=["verify", "rehearse", "publication", "prepare", "preview"])
     parser.add_argument("--readback", type=Path, metavar="LOCAL_DIRECTORY",
                         help="compare a local copy of the hosted files to the public snapshot")
     parser.add_argument("--m1", nargs=2, metavar=("REGISTRATION", "OBSERVATIONS"), type=Path,
@@ -349,6 +365,12 @@ def main():
         if args.readback:
             files = json.loads((release / "inventory.json").read_text())["site"]
             print(f"public readback: {check_readback(args.readback, files)} files match")
+        if args.action == "preview":
+            if not args.readback or args.m1:
+                raise ValueError("preview requires current public readback and no study data")
+            rehearse(decision())
+            preview(ROOT / "dist/pages/reading-preview", decision())
+            return
         if args.action == "prepare":
             prepare(decision(), version, target["revision"], args.readback)
             return

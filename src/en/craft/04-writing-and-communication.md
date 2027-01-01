@@ -206,11 +206,11 @@ Audience design means giving a newcomer a landmark for “nearby.”
 
 ## Knowledge check
 
-**Try a new case** A notice says only “Give it to him when finished.” What do you need to clarify before rewriting it? Answer unaided, mark the least certain step, and write how a new reader retells it and your two checks.
+**Try a new case** A notice says only “Give it to him when finished.” What needs clarifying before rewriting? Before an actual trial, write what a new reader should retell and how to judge it clear, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 
-Circle the missing information. Who hands over what, to whom and by when? If the notice omits it, ask the sender. Have a new reader retell your revision; check recipient and deadline.
+State what is handed over, to whom, by when; ask sender if omitted. Before a new reader, set these three criteria; the retelling passes only if they say all three in their own words.
 
 </details>
 

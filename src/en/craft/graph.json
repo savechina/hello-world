@@ -23,7 +23,7 @@
       "label": "Check 1 · means ends analysis",
       "chapter": "01-choosing-problems.md",
       "criteria": "Follow a first attempt. Locate the first wrong turn and choose an edit using a record that distinguishes two possible causes.",
-      "worked_case": "A poster draws twenty visitors but only two find the room. Print more? Hold off for now. More posters might draw a crowd. How many actually tried to find the room? Go back to the first column of your sheet. If all twenty tried, two arrivals give one in ten. If only two tried and both arrived, the route may be fine. Find out who tried, then locate the first wrong turn. If visitors stall at the stairs, add a direction sign and let new visitors try unaided from the same entrance. Compare arrivals per attempt before deciding what to change."
+      "worked_case": "A poster draws twenty visitors but only two find the room. Would you print more? Hold off for now. More posters might draw a crowd. How many actually tried to find the room? Go back to the first column of your sheet. If all twenty tried, two arrivals give one in ten. If only two tried and both arrived, the route may be fine. Find out who tried, then locate the first wrong turn. If visitors stall at the stairs, add a direction sign and let new visitors try unaided from the same entrance. Compare arrivals per attempt before deciding what to change."
     },
     {
       "id": "functional-decomposition",
@@ -89,7 +89,7 @@
       "label": "Check 4 · audience design",
       "chapter": "04-writing-and-communication.md",
       "criteria": "Rewrite an ambiguous notice so someone else can act on it. Ask two people to retell it separately and locate any remaining disagreement.",
-      "worked_case": "A notice says only “Give it to him when finished.” What do you need to clarify before rewriting it? Circle the missing information. Who hands over what, to whom and by when? If the notice omits it, ask the sender. Have a new reader retell your revision; check recipient and deadline."
+      "worked_case": "A notice says only “Give it to him when finished.” What needs clarifying before rewriting? State what is handed over, to whom, by when; ask sender if omitted. Before a new reader, set these three criteria; the retelling passes only if they say all three in their own words."
     },
     {
       "id": "prototype-testing",
@@ -184,7 +184,7 @@
       "label": "Check 8 · function allocation",
       "chapter": "08-tools-and-ai.md",
       "criteria": "Allocate work on two requests and protect the right booking when a cancellation repeats. Read the record independently. Check the tool's claims one by one and use a separate record to test a detail the tool added.",
-      "worked_case": "A tool reports four orders delivered. The table shows only four payment times and no order IDs. What can you accept? Only four payment times are certain. Recall A, A, B. Fill all four rows with one order ID. Could one order paid in four instalments still await dispatch? Now enter four different IDs, all delivered. Hide the IDs. Can you tell the tables apart? Check IDs, payment status and receipts. A second tool repeating the table adds no delivery evidence."
+      "worked_case": "A tool reports four orders delivered. The table has four payment times and no order IDs. What can you accept? What record would establish delivery? Only four payment times are certain. Fill four rows with one ID: could one order paid four times await dispatch? With four delivered IDs, hide them and compare tables. Check IDs, payment status and receipts; repeating adds no delivery evidence."
     },
     {
       "id": "craft-case-9",

@@ -162,7 +162,7 @@ A ball in a bowl illustrates stability. To locate tipping points, ask when an ex
 
 ## Knowledge check
 
-**Try a new case** Does a sudden rise in water level prove that a pond has entered another stable state? Answer unaided, mark the least certain step, and write two histories and sketch the water level.
+**Try a new case** Does a sudden rise in water level prove that a pond has entered another stable state? Write two histories and water-level sketches, then mark how sure you are.
 
 <details><summary>Check and retry</summary>
 

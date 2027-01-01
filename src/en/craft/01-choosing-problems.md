@@ -153,7 +153,7 @@ Even if the line disappears, Jo could get another reminder. The next shift needs
 
 ## Knowledge check
 
-**Try a new case** A poster draws twenty visitors but only two find the room. Print more? Answer unaided, mark the least certain step, and write how many visitors actually tried to enter, then compare 2/20 with 2/2.
+**Try a new case** A poster draws twenty visitors but only two find the room. Would you print more? Before the check gives the number who tried, write your decision and what evidence would change it, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

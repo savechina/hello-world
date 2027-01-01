@@ -148,7 +148,7 @@ An extra reader can share the light while occupying the last seat. Funding elect
 
 ## [33](../src/en/craft/08-tools-and-ai.md)
 
-Pick an order paid Monday and signed for Wednesday. Use the signature date for delivery. Withhold the receipt. Give only the ID and payment record. Monday is wrong. A blank refutes “always copies.” Check the four original rows separately.
+The signed receipt shows Wednesday, so Wednesday is the delivery date. Given only the ID and payment record, a Monday output contradicts the receipt; a blank does not match “always copies.” Check the four original rows separately.
 
 Try a paid order cancelled before dispatch. Reporting delivery gets the status wrong. A single match cannot prove copying. A tool that always says Monday would also match once.
 
@@ -238,7 +238,7 @@ At three seconds the reading is $10+3×9=37$ liters. Expand $(3+h)^2$ to get $9+
 
 ## [52](../src/en/nature/09-comprehensive-review.md)
 
-Counts fell from six to four. Calls per minute rose from six over ten, or 0.6, to four over five, or 0.8. Listening times differed. One bird can call repeatedly, so these records cannot establish a change in bird numbers.
+6/10 = 0.6 calls/min; 4/5 = 0.8 calls/min: count fell but rate rose from unequal times. One bird can call repeatedly; call rate is not bird abundance, so records cannot show changed bird numbers.
 
 ## [53](../src/en/philosophy/04-cognitive-biases.md)
 

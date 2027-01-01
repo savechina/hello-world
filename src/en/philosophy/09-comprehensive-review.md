@@ -206,7 +206,7 @@ Work on your own first. Choose the answer you trust most. Change one condition a
 
 ## Knowledge check
 
-**Try a new case** All prize winners rise early. Someone proposes an earlier school start. What would you check? Answer unaided, mark the least certain step, and write its premise, then a counterexample.
+**Try a new case** All prize winners rise early. Someone proposes an earlier school start. What would you check? Try it first, write the premise and one counterexample, and mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

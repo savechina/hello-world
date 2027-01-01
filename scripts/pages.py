@@ -145,6 +145,32 @@ def report(record, files, *, originals=None):
     print("publish=true" if allowed and (local or push) else "publish=false")
 
 
+def mark_preview(site, files):
+    """Label the reader copy only, including direct chapter links and print."""
+    zh = "公开试读 · 知识来源和双语内容仍在复核，学习效果尚待验证。"
+    en = "Reading preview · Sources and translations are under review. Learning outcomes have yet to be tested."
+    for name in files:
+        if not name.endswith(".html") or name == "toc.html":
+            continue
+        path = site / name
+        html = path.read_text(encoding="utf-8")
+        if "<main>" not in html:  # Legacy redirects carry no reading content.
+            if 'http-equiv="refresh"' in html:
+                continue
+            raise ValueError(f"missing reader area in {name}")
+        notice = zh if name.startswith("zh/") else en if name.startswith("en/") else zh + "<br>" + en
+        banner = f'<aside class="reading-preview"><p>{notice}</p></aside>'
+        if banner not in html:
+            path.write_text(html.replace("<main>", "<main>" + banner, 1), encoding="utf-8")
+    return site_digest(public_files(site))
+
+
+def preview_output(record, digest, event, ref):
+    if record["T258"] != "HOLD" or record.get("Reading preview") != digest:
+        raise ValueError("reading preview does not match the authorized site")
+    return event == "push" and ref == "refs/heads/main"
+
+
 def check_prepared(folder, *, inspect=False):
     if (folder / "candidate").exists() or (folder / "scripts/editions.py").exists():
         raise ValueError("publish only from a promoted root, never the editorial workspace")
@@ -171,6 +197,14 @@ def check_prepared(folder, *, inspect=False):
         raise ValueError("Candidate manuscript differs from the prepared record")
     files = public_files(folder / "book")
     check_pages(folder, files)
+    if "Reading preview" in record:
+        site = folder / "book"
+        if site_digest(files) != record["Candidate site"]:
+            raise ValueError("unexpected preview build")
+        allowed = preview_output(record, mark_preview(site, files),
+                                 os.getenv("GITHUB_EVENT_NAME"), os.getenv("GITHUB_REF"))
+        print("publish=true" if allowed else "publish=false")
+        return
     # M1 stays in the private archive. Here we can verify the full new book.
     report(record, files)
 

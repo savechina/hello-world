@@ -118,7 +118,7 @@ Equity is what remains after subtracting liabilities from assets. That gives us 
 
 In one week before deposits and one after, the court took twenty bookings each week. Misses fell from six to two. Ten people booked once in each week. Among them there were two misses per week. The other bookings came from different people.
 
-> **Stop and Think** An AI summary says “Deposits made everyone more reliable.” Remove the ten repeat customers. How many misses remain each week? Could someone among the ten have arrived the first week and missed the second? Try a counterexample. Whose experience might be missing entirely?
+> **Stop and Think**: An AI summary says “Deposits made everyone more reliable.” Remove the ten repeat customers. How many misses remain each week? Could someone among the ten have arrived the first week and missed the second? Try a counterexample. Whose experience might be missing entirely?
 
 <details><summary>Check two weeks of bookings</summary>
 
@@ -230,7 +230,7 @@ Work on your own first. Choose the answer you trust most. Change one condition a
 
 ## Knowledge check
 
-**Try a new case** People queue for a court while some bookings go unused. Design a one-week trial. How would you decide whether to keep the rule? Answer unaided, mark the least certain step, and write which numbers to record before and after the trial.
+**Try a new case** People queue for a court while some bookings go unused. Design a one-week trial. How would you decide whether to keep the rule? Draft your own rule first, write which numbers to record before and after the trial, and rate your confidence.
 
 <details><summary>Check and retry</summary>
 

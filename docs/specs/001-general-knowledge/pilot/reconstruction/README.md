@@ -55,3 +55,7 @@ python3 scripts/calculus_study.py /path/to/roster.csv /path/to/scores.csv --sess
 ```
 
 sessions 的 scheduled 和 excluded 均以题次计。每个概念的总体和 XY、YX 分组各自列出每场的 reasons。缺测不进入配对分母。原两文件命令仍可单独算分，无法核对实际间隔。场次表不得与 --m1 合用。
+
+### T314 预试前核对
+
+按[材料版本核对](../../study-preflight.md)单独保存微积分材料清单。正式汇总附场次表，按[实际首测日期](../../t311/README.md#预试前核对)核对间隔。首日整场缺席时，后来单独到场的两题均记 deviation。首日只遗失一题时，该题不计入配对，另一题仍按实际记录核对。

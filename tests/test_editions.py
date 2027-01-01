@@ -367,3 +367,15 @@ class Editions(unittest.TestCase):
         self.assertEqual(version, editions.site_digest(dict(reversed(first.items()))))
         self.assertNotEqual(version, editions.site_digest({**first, "index.html": "change"}))
         self.assertNotEqual(version, editions.site_digest({"index.html": "main", "en/moved.html": "text"}))
+
+class ReadingPreviewTests(unittest.TestCase):
+    def test_preview_is_scoped_to_one_main_push_build(self):
+        record = {"T258": "HOLD", "Reading preview": "marked"}
+        for event, ref, expected in (("push","refs/heads/main",True), ("push","refs/heads/dev",False),
+                                     ("workflow_dispatch","refs/heads/main",False),
+                                     ("pull_request","refs/heads/main",False)):
+            self.assertEqual(pages.preview_output(record, "marked", event, ref), expected)
+        for change in ({"Reading preview": "other"}, {"T258": "APPROVED"}):
+            with self.assertRaises(ValueError):
+                pages.preview_output({**record, **change}, "marked", "push", "refs/heads/main")
+        self.assertFalse(pages.approved(record, "marked"))

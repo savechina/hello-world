@@ -221,7 +221,7 @@ You arranged the cards in a ring. Each car watches one space. Nobody placed the 
 
 ## Knowledge check
 
-**Try a new case** Everyone uses one door. Is the other locked? Answer unaided, mark the least certain step, and draw both doors and mark the flow you counted.
+**Try a new case** Everyone uses one door. Is the other locked? Judge the door first, draw both doors and the flow counted, and mark how sure you are.
 
 <details><summary>Check and retry</summary>
 

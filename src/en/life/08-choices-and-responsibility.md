@@ -194,7 +194,7 @@ Before changing a shift, check who can decide and who may need new plans. A visi
 
 ## Knowledge check
 
-**Try a new case** You withdraw a promise to lend a camera. What now? Answer unaided, mark the least certain step, and write the message, receipt check, alternative and review date.
+**Try a new case** You withdraw a promise to lend a camera. What now? Draft the borrower message, receipt check, alternative and review date, then mark how sure you are.
 
 <details><summary>Check and retry</summary>
 

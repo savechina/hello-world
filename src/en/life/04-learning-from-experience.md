@@ -196,7 +196,7 @@ Experiential learning puts vivid memories back in context. Test an explanation t
 
 ## Knowledge check
 
-**Try a new case** You used a checklist yesterday and forgot nothing. Would you use it again today? Answer unaided, mark the least certain step, and set the next check date.
+**Try a new case** You used a checklist yesterday and forgot nothing. Would you use it again today? Set check date and list decision, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

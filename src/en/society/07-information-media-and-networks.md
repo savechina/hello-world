@@ -241,7 +241,7 @@ Tracing information diffusion can reveal a single observation behind three messa
 
 ## Knowledge check
 
-**Try a new case** The number of times a message was shared doubled. Did the number of readers double too? Answer unaided, mark the least certain step, and write one way shares double while readers do not.
+**Try a new case** The number of times a message was shared doubled. Did the number of readers double too? Before you check, write one way shares double while readers do not, and mark how sure you are.
 
 <details><summary>Check and retry</summary>
 

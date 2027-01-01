@@ -53,15 +53,24 @@ def reconcile_sessions(data, expected, scored, *, by_concept=False):
             raise ValueError(f"inconsistent session dates on row {line}")
         if (day is None) != (status == "absent"):
             raise ValueError(f"only absence uses NA on row {line}")
-        on_time = day is not None and (day - first).days == (0 if phase == "now" else 7)
-        if (status == "ok" and not on_time) or (status == "off_day" and on_time):
-            raise ValueError(f"status disagrees with session interval on row {line}")
         if (unit in scored) != (status == "ok"):
             raise ValueError(f"score and session eligibility disagree on row {line}")
         if status != "ok":
             excluded[unit] = status
     if seen != expected.keys():
         raise ValueError("missing session records for assigned units")
+    # Check after reading both phases, regardless of CSV row order.
+    for unit in sorted(seen):
+        key, phase = unit[:2]
+        day = sittings[key, phase]
+        first = sittings[key, "now"]
+        on_time = day == starts[key] if phase == "now" else (
+            day is not None and (day - starts[key]).days == 7
+            and first is not None and (day - first).days == 7
+        )
+        status = excluded.get(unit, "ok")
+        if (status == "ok" and not on_time) or (status == "off_day" and on_time):
+            raise ValueError("status disagrees with schedule or actual first sitting")
     return {"kind": kinds.pop(), "scheduled": len(seen), "excluded": len(excluded)}, excluded
 
 

@@ -133,3 +133,33 @@ for (const lang of ['zh', 'en']) {
   }
 }
 console.log('2 TOCs,', boundaries.length * 2, 'boundary links and direct entries checked');
+
+// A closed disclosure still shows its summary. Keep decisions out of the first view.
+for (const lang of ['zh', 'en']) {
+  const zh = lang === 'zh';
+  const firstView = (page, id) => {
+    const html = read(`book/${lang}/${page}.html`);
+    const section = html.split(`<h3 id="${id}">`)[1]?.split(/<h[23]\b/)[0];
+    assert.ok(section, lang + '/' + id);
+    const panels = [...section.matchAll(/<details><summary>(.*?)<\/summary>(.*?)<\/details>/gs)];
+    assert.equal(panels.length, 2, lang + '/' + id);
+    const visible = section.replace(/<details><summary>(.*?)<\/summary>.*?<\/details>/gs, '$1');
+    assert.doesNotMatch(visible, /<details\b/);
+    return [visible, panels[0][2], panels[1][2]];
+  };
+  const [desk, call, key] = firstView('learning_path', 'studio-handoff');
+  assert.match(desk, zh ? /署名“周”/ : /signed “Zhou”/);
+  assert.doesNotMatch(desk, /已释放|已记下释放|回电确认|after the release|already been released|You call extension/i);
+  assert.match(call, zh ? /你按登记本拨打短号 4127/ : /You call extension 4127 from the booking log/);
+  assert.match(call, zh ? /保管员还没答复/ : /manager has not replied/);
+  assert.match(key, zh ? /已核验，待批准/ : /verified, awaiting approval/);
+  assert.match(key, zh ? /B-07 已释放/ : /B-07 released/);
+  const [task, example, allocation] = firstView('craft/09-deliver-and-review', 'equipment-service');
+  assert.doesNotMatch(task, /三组|按先后|three groups|first two|at least three/i);
+  assert.match(task, zh ? /五组争两台/ : /five groups/);
+  assert.match(example, zh ? /三组申请/ : /three groups apply/);
+  assert.match(task, zh ? /只有 A、B 能改期/ : /Only A and B can reschedule/);
+  assert.doesNotMatch(task, /借给 C、D|C and D priority/);
+  assert.match(allocation, zh ? /借给 C、D/ : /C and D priority/);
+  assert.match(allocation, zh ? /至少三组借不到/ : /at least three without/);
+}

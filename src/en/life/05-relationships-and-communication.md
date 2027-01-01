@@ -242,7 +242,7 @@ Turn “They must want…” into a question they can answer. Suppose they disag
 
 ## Knowledge check
 
-**Try a new case** An old friend rarely writes after moving. How could you stay in touch? Answer unaided, mark the least certain step, and set the day you review the record.
+**Try a new case** An old friend rarely writes after moving. How could you stay in touch? Plan how to stay in touch and set a review date, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

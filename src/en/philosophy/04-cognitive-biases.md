@@ -185,7 +185,7 @@ A log of wins alone hides the [comparisons](03-evidence-and-science.md) you need
 
 ## Knowledge check
 
-**Try a new case** A poster shows five glowing reviews. Can you infer the share of satisfied customers? Answer unaided, mark the least certain step, and write two possible selection histories and a distinguishing record.
+**Try a new case** A poster shows five glowing reviews. Can you infer the share of satisfied customers? Try it first, write two selection histories behind the poster and a record that distinguishes them, and mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

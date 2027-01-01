@@ -213,7 +213,7 @@ If you guaranteed arrival, draw two blocked routes. Then plan a talk that can go
 
 ## Knowledge check
 
-**Try a new case** Three experts cite one faulty table. The forecast gave each of fifteen buses an 80 percent chance of arriving on time; the table lists twelve as punctual. Which step can you check? Which independent record would you seek, and how would you verify its origin? Answer unaided, mark the least certain step, and write the record and its origin check.
+**Try a new case** Three experts cite one faulty table. The forecast gave each of fifteen buses an 80 percent chance of arriving on time; the table lists twelve as punctual. Which step can you check? Which independent record would you seek, and how would you verify its origin? Answer first, write the record to seek and how to check its origin, and mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

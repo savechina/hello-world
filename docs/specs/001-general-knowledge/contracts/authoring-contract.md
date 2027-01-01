@@ -8,6 +8,8 @@ Machine-checkable interface contract for authors and future tooling. Normative k
 
 **Linear reading and practice · 2027-01-01.** Use Math → Philosophy → Nature → Society → Life → Craft for linear navigation. Keep direct entry to every path. Let readers attempt each case before seeing hints or verdicts. Check every requested action against its evidence and feedback in both languages. Preserve both Craft project options under FR-033.
 
+For every prose review apply the [SC-019 bilingual voice check](../spec.md#recurring-bilingual-voice-review) and [style handbook §4](../../../style-guide.md). Include the visible question and its feedback in the same review record.
+
 **Changelog**
 - **v2.11**: Added edition boundaries, six-path audit and outcome checks in §11.
 - **v2.10 (2026-12-26)**: Phase 32 remediation — completed the §2.10 / §2.8 required-H3 enumeration with the third `world_logic.md` H3 `### 一页纸内核检查表` / `### One-Page Kernel Checklist` between the kernel H3 and the derivation H3 (FR-032(g), matching validator `WORLD_LOGIC_H3`), and spelled out the §8.5 fundamentals-test disposition labels (`fundamental` / `vocabulary/reference` / `sources/backlog` / `exclude`) recorded in Decision 33 (T274/T276). No new validator gate or budget change.

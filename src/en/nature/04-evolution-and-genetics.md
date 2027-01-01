@@ -170,7 +170,7 @@ A shift in color alone cannot establish natural selection. Check inheritance and
 
 ## Knowledge check
 
-**Try a new case** By day the few dark beetles here all hide under stones and some pale beetles are on leaves. What dark fraction will a count on leaves alone give? Can you report it for both sites combined? Answer unaided, mark the least certain step, and write which range of beetles you counted.
+**Try a new case** By day the few dark beetles here all hide under stones and some pale beetles are on leaves. What dark fraction will a count on leaves alone give? Can you report it for both sites combined? Estimate the dark fraction on your own and write which range of beetles you counted, then mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

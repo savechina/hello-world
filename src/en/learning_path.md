@@ -727,7 +727,7 @@ Pick one set. Close the chapter and write your answers before trying the new cas
 2. What is the first-principles approach? Give an example from your life.
 3. What does "the map is not the territory" remind us of?
 
-**Try a new case** A class magazine goes to print Friday. Articles and cover art are missing. How would you split the work to expose likely delays? Work alone, mark the step you feel least sure about, and write which premise, if false, would delay printing.
+**Try a new case** A class magazine goes to print Friday. Articles and cover art are missing. How would you split the work to expose likely delays? Close the book, write how you would split the work and which false premise would delay printing, then mark the step you feel least sure about.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -793,7 +793,7 @@ Read again · [Cognitive Biases](philosophy/04-cognitive-biases.md)
 2. How would you choose a goal, get feedback and adjust difficulty for a move you often miss?
 3. Why is "understanding the principle means you can naturally do it" a misconception?
 
-**Try a new case** You can recite every gear change but shift late on climbs. How would you use ten minutes to locate the problem? Work alone, mark the step you feel least sure about, and write one record each explanation needs.
+**Try a new case** You can recite every gear change but shift late on climbs. How would you use ten minutes to locate the problem? Cover the answer, write your ten-minute test and one record for each explanation, then rate your confidence.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -886,7 +886,7 @@ Read again · [Ethics and Values](philosophy/06-ethics-and-values.md)
 2. What is the difference between deductive and inductive reasoning? Give an example of each.
 3. Why is "science is absolute truth" a misconception?
 
-**Try a new case** Ten volunteers say a speed-reading class made them faster. The school declares success. What else would you check? Work alone, mark the step you feel least sure about, and write the premise behind the conclusion, then a counterexample.
+**Try a new case** Ten volunteers say a speed-reading class made them faster. The school declares success. What else would you check? Close the answer, write the premise behind the conclusion, give a counterexample, then mark how sure you are.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -1077,7 +1077,7 @@ Pick one set. Close the chapter and write your answers before trying the new cas
 3. Give an example from your life of "the more you adjust, the worse it gets," and analyze it with feedback loops.
 4. A tank starts with 10 litres. It gains 2 litres and loses 1.5 litres per minute at constant rates without overflowing. How much is in it after 10 and 20 minutes? Restart with outflow of 0.75 litres per minute.
 
-**Try a new case** It is cooler outside. A classroom thermometer lags five minutes. A pupil opens another window every minute while it reads hot. Why might the room get too cold? Work alone, mark the step you feel least sure about, and draw the classroom boundary and mark the heat flowing out and the thermometer’s delay.
+**Try a new case** It is cooler outside. A classroom thermometer lags five minutes. A pupil opens another window every minute while it reads hot. Why might the room get too cold? Cover the solution, draw the classroom boundary, the heat flow and the thermometer’s delay, then mark the least certain step.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -1194,7 +1194,7 @@ Read again · [Complexity and Emergence](nature/02-complexity-and-emergence.md)
 2. When might a weak tie bring new information? Give a counterexample.
 3. Give an example of a "hub node" you have encountered in life. What role did it play in spread?
 
-**Try a new case** Everyone in each class knows everyone else there. Only one friendship links the classes. Where would you add a friendship to protect message delivery? Work alone, mark the step you feel least sure about, and draw the two clusters and mark the edge you add.
+**Try a new case** Everyone in each class knows everyone else there. Only one friendship links the classes. Where would you add a friendship to protect message delivery? Close the answer, draw the two clusters and the edge you add, then mark the step you feel least sure about.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -1264,7 +1264,7 @@ Read again · [Gravity and torque](nature/06-networks-and-contagion.md#how-gravi
 2. Assume random mixing, complete protection and unchanged contact patterns. With a basic reproduction number of 4, what immune fraction gives one new case per case on average? Do expected new counts fall at that point?
 3. A population already varies in heritable resistance. How could natural selection change the proportion with resistance in the next generation?
 
-**Try a new case** In a simple model there are eight new cases per generation. Each case leads to one more on average. Has transmission stopped? Work alone, mark the step you feel least sure about, and draw this generation’s boundary and mark each case’s flow into the next.
+**Try a new case** In a simple model there are eight new cases per generation. Each case leads to one more on average. Has transmission stopped? Without opening the key, write what the average alone cannot tell you and which record you still need, then draw one flow that fits the average and mark how sure you are.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -1272,7 +1272,7 @@ Read again · [Gravity and torque](nature/06-networks-and-contagion.md#how-gravi
 2. Four times the susceptible share must equal one, so that share is one quarter. The immune fraction is 1 − 1/4 = 75%. Expected new counts stay level. In this model, for an initial multiplier above one, the threshold is one minus its reciprocal. Below one, the expected count already declines, so a negative fraction would make no sense. This model result is not a vaccination target.
 3. Individuals can differ in resistance. If the difference is heritable and affects reproductive success in that environment, the proportion with resistance can change.
 
-**Check and retry** On your sketch, circle this generation and draw an arrow from each case to the new cases it leads to in the next. The record says eight new cases per generation. Two generations add sixteen to the running total. It is the new count per generation that stays level. A model average of one alone would not guarantee eight each time. Start with eight and try a multiplier of 0.5. The next generation has 8 × 0.5 = 4 expected new cases.
+**Check and retry** From the average of one alone you cannot know how many new cases each case leads to, nor conclude that transmission has stopped. At least two histories fit: every case leads to one new case; or eight cases lead to 2, 0, 1, 1, 1, 1, 1, 1 new cases (one leads to two, one to zero and six to one). The total is still eight and the average still one; the second history is uneven and still fits. The record says eight new cases per generation, so two generations add sixteen to the running total; the new count per generation stays level, not the cumulative count. Start with eight and try a multiplier of 0.5. The next generation has 8 × 0.5 = 4 expected new cases. Try again with a different distribution: if one of eight cases leads to three, two lead to zero and the other five lead to one each, is the average still one? Does that show transmission has stopped? The total is still eight and the average still one; a different distribution still does not show transmission stopped. Check each generation’s total and per-case counts rather than assuming uniformity.
 
 Read again · [Networks and Contagion](nature/06-networks-and-contagion.md)
 
@@ -1558,7 +1558,7 @@ Pick one set. Close the chapter and write your answers before trying the new cas
 3. What is wrong with "money is naturally gold and silver"?
 4. Why might people accept salt or deposits as money? Does this establish a single origin of money?
 
-**Try a new case** A market trades rice for tea bricks. A ferry accepts redeemable tickets. Why accept either? Can these facts tell us which practice came first? Work alone, mark the step you feel least sure about, and write another condition that would explain both exchanges.
+**Try a new case** A market trades rice for tea bricks. A ferry accepts redeemable tickets. Why accept either? Can these facts tell us which practice came first? Cover the answer, write another condition that would explain both exchanges, then rate your confidence.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -1678,7 +1678,7 @@ Read again · [Financial Cycles](society/08-financial-cycles.md)
 4. Give an example of how double-entry bookkeeping records a transaction.
 5. Starting from numbers, re-walk the borrowing example: start with 100 yuan of assets and 30 yuan of liabilities, then borrow 50 yuan. Show each move and check both sides of the equation.
 
-**Try a new case** A shop has only 90 in cash and owes suppliers 40. It repays 30. Does the new cash balance show that the owner lost 30? Work alone, mark the step you feel least sure about, and write one asset or liability that changed when the debt was repaid.
+**Try a new case** A shop has only 90 in cash and owes suppliers 40. It repays 30. Does the new cash balance show that the owner lost 30? Close the answer, write one asset or liability that changed after the repayment, then mark the least certain step.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -1751,7 +1751,7 @@ Read again · [Information, Media, and Networks](society/07-information-media-an
 3. What is wrong with "morality alone can solve all cooperation problems"?
 4. Give an example of how institutional design affects cooperation.
 
-**Try a new case** Everyone promises to return brushes. The club often cannot locate them. What rule would you test? Work alone, mark the step you feel least sure about, and write another feasible rule and the record it would need.
+**Try a new case** Everyone promises to return brushes. The club often cannot locate them. What rule would you test? Cover the solution, write another feasible rule and the record it would need, then mark the step you feel least sure about.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -1977,7 +1977,7 @@ Pick one set. Close the chapter and write your answers before trying the new cas
 2. Why is "Plan A is enough" a risky assumption?
 3. Give an example from your own life and write out its A, B, and Z plans.
 
-**Try a new case** A poster is due tomorrow. Your usual printer may close. Hand drawing is allowed. What will you prepare tonight and when will you switch? Work alone, mark the step you feel least sure about, and set the hour tonight when you decide to switch.
+**Try a new case** A poster is due tomorrow. Your usual printer may close. Hand drawing is allowed. What will you prepare tonight and when will you switch? Close the answer, list what you will prepare tonight and one fact you would check, then mark the step you feel least sure about.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -2065,7 +2065,7 @@ Read again · [Self-Knowledge and Calibration](life/01-self-knowledge-and-calibr
 2. Why should step two be "list only facts, no interpretation"?
 3. Give an example from your own life and write out the four review steps.
 
-**Try a new case** A ten-minute talk took fourteen minutes. The leader blames poor preparation. Plan the next round. Work alone, mark the step you feel least sure about, and set the rehearsal date and the moment you will check the time.
+**Try a new case** A ten-minute talk took fourteen minutes. The leader blames poor preparation. Plan the next round. Cover the solution, write the next plan with the rehearsal date and the time check, then rate your confidence.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -2271,26 +2271,27 @@ For a product of your own, write down one discovery next week that would make yo
 
 Swap the projector for a recording studio. Only Saturday afternoon is left, and both the band and the radio club want it. Your shift is ending. Leave three things for the next operator: one instruction card, one reply to each group, and the last line of the log. They have not read this chapter and have only these three things.
 
-At handover your records show: Saturday afternoon is now held by the radio club, request B-07, with the holder Lin’s signature on file at booking. The band’s old request A-03 has been transferred to the radio club and marked “transferred” beside the ticket.
+At handover, the last log line reads: Saturday afternoon is held by the radio club, request B-07, contact Lin, callback extension 4127, verification code R4-18 left at booking. The band’s old request A-03 transferred its slot to B-07 and is marked “transferred” beside the ticket: the slot moves, never the old request number. Only the studio manager may approve a cancellation.
 
-Once written, have them handle four messages alone. For each, record whose booking was kept, who approved it and what the next person checks against:
+Handle the four messages in order. Start each time with the log as you left it. Record your decision, who can approve it and the evidence you used. To repeat the whole exercise, restore the starting state on paper (B-07 active, slot not released).
 
 1. The band’s cancellation from last week arrives again: request A-03, cancel Saturday afternoon.
 2. A summary reads “Saturday afternoon, cancel.” It has no request number.
-3. The radio club cancels: request B-07, signature “Lin”.
-4. Someone cancels on the radio club’s behalf: request B-07, signature “Zhou”.
+3. A message signed “Lin” asks you to cancel B-07 for Saturday afternoon. What will you do now? Write down why and what you would do next before opening the record below.
+   <details><summary>After writing your decision, read the next record</summary>You call extension 4127 from the booking log. The person who answers gives the code R4-18 and confirms the request to cancel B-07. The manager has not replied. What do you log now? What changes if written approval arrives before message four?</details>
+4. A later message signed “Zhou” asks you to cancel B-07 on the radio club’s behalf. Look at your last entry. Does the booking need another change?
 
 <details><summary>Check the four log cards</summary>
 
-Do not release on the first. The request number A-03 on the message is the band’s old one. The ticket now carries the radio club’s B-07. The numbers differ, so mark the old one “already handled” and leave the ticket. The keeper approves a release; the next person matches the message number against the ticket. Treating this as a cancellation would let the band’s old message take the radio club’s ticket.
+Do not release on the first. Check the log first: B-07 is still active. Request A-03 is the band’s old number, and the slot has transferred to B-07. A cancellation against the old number cannot touch B-07. Mark A-03 “old number, transferred; already handled” and leave the ticket. The studio manager approves a release; the next person matches the message number against the ticket. Treating this as a cancellation would let the band’s old message cancel the radio club’s ticket, and reviving the old number would make two active requests for one slot.
 
-Hold the second. Without a request number you cannot tell which group or slot. Reply and ask for the request number, holder and slot, then check the log. The ticket stays until they arrive.
+Hold the second. The log still shows B-07 active. Without a request number you cannot tell which group or slot. Reply and ask for the request number, holder and slot, then check the log. The ticket stays until they arrive.
 
-Release on the third. Request B-07 matches the ticket, and the signature “Lin” matches the holder’s signature on file. Only after that comparison do you know the holder is the person cancelling. Add a log line with the time, approver and reason. The slot is free again, and only that line tells the next person it may be lent.
+Keep the booking at first. Anyone could copy the name and request number. Call extension 4127 from the log. Under the studio’s rule, the matching code R4-18 and the explicit request on that call verify the holder’s wishes. Once the manager approves, record the time, approver, callback result and “B-07 released”. If nobody answers or the code differs, keep the booking and mark it for follow-up.
 
-Hold the fourth. The request number matches, but the signature “Zhou” differs from the “Lin” on file. The message only claims to cancel for the radio club; a signature written on a message is not verified authorization. Contact the holder Lin to confirm; do not release on a claim alone.
+Check the log first on the fourth. Without approval, log “verified, awaiting approval” after a successful call and keep the booking. Zhou cannot supply the missing approval. If the manager approved and you logged the release, B-07 has already been released, so there is no active booking. Do not approve another cancellation or give the slot to “Zhou”; record “duplicate message, no active booking” (and note the signed name differs from the holder if tracking), leaving the log at “released”. A message that arrives after release cannot bring back the old state.
 
-The instruction card comes down to one sentence: release only when the number matches and the signature matches the record on file; pause and check when either is missing or differs. A card that says “cancel on any cancellation” would take the radio club’s ticket on the first message and could let an unauthorised person cancel on the fourth. A card that says “never release” would make the radio club wait for nothing on the third.
+On the card, ask the next operator to check that the request is active, call the number on file and verify both the code and the holder’s wishes. Release the slot only once, with the manager’s approval. If verification failed in step three, B-07 would still be active at step four. Zhou’s signature alone would not justify cancelling it.
 
 </details>
 
@@ -2608,17 +2609,15 @@ Which file did you open first? Which would you hand over? Give the editor your r
 
 Pick one set. Close the chapter and write your answers before trying the new case. Open the key last. If your judgment changed, underline the condition that changed it.
 
-**One more for chapter 8’s division of labour.** Only the sixth set returns to chapter 8, and it practises attention. This extra problem revisits allocating work between people and tools.
-
 **Try it unaided: notices for two same-named shows.** A drama club sends rehearsal notices for two same-named shows, each with a signed room slip. Only Saturday moved from Hall A to Hall B; Friday stays in Hall A. Two people already hold Saturday’s old notice, which names Hall A. A tool drafts “Both rehearsals move to Hall B.” You take over the shift. What do you leave the next operator so nothing goes out wrong? Each version may go out only after the lead approves it. Write your handoff card and sending rule first, before opening the hint or key below.
 
 <details><summary>Stuck? Open this hint</summary>
 
-Check the two protections in the [studio handoff](#studio-handoff) earlier on this page: compare against the original record, then confirm who may approve; pause if either is missing.
+Check the two protections in the [studio handoff](#studio-handoff) earlier on this page: compare against the original record, then confirm who may approve; pause if either is missing. You can also revisit the [chapter 8 handoff practice](craft/08-tools-and-ai.md#service-team).
 
 </details>
 
-<details><summary>Check: only Saturday changes, both earlier recipients are reached, approval is verified</summary>
+<details><summary>Check your handoff card and sending rule</summary>
 
 Change only Saturday. First check both signed room slips: Friday stays in its hall and only Saturday moves from Hall A to Hall B. The tool’s “both move” version cannot go out.
 
@@ -2648,7 +2647,7 @@ Compare this with the six-minute example among chapter 8’s misconceptions, the
 2. Why is "doing a little of everything equally" not the same as balance?
 3. If you could give a friend only one piece of advice about "balanced living," what would it be?
 
-**Try a new case** Two half-hour checks missed one typo in the morning and six at night. When would you schedule tomorrow’s check? Work alone, mark the step you feel least sure about, and write which record you would request, then compare 1/1 with 6/12.
+**Try a new case** Two half-hour checks missed one typo in the morning and six at night. When would you schedule tomorrow’s check? Before deciding, which record would you ask for? Close the answer, write how you would schedule tomorrow’s check and the record you would inspect first, then mark the step you feel least sure about.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -2656,7 +2655,7 @@ Compare this with the six-minute example among chapter 8’s misconceptions, the
 2. Check what is due this week and what can wait. Equal time might leave the urgent job unfinished.
 3. Try moving a demanding task to a time when you usually feel alert. Note breaks and compare similar tasks.
 
-**Check and retry** Morning is a provisional choice. First ask how many errors each draft contained. Missing 1 of 1 in the morning and 6 of 12 at night would give a higher miss rate in the morning. Alternate fresh drafts of similar length, difficulty, error count and type between the two times. Compare miss rates and mistaken edits.
+**Check and retry** Do not treat 1 and 6 as the total errors. To judge the miss rate you also need how many errors each draft contained. If the morning missed 1 of 1 and evening missed 6 of 12, the miss rates are 1/1 = 100% and 6/12 = 50%. With those invented totals, the morning rate would be higher, but two checks cannot show that morning is a worse time; text length, difficulty and error type all matter. Alternate fresh drafts of similar length, difficulty, error count and type between the two times, and record miss rates and mistaken edits.
 
 One page remains. File your week's log in your [second brain](craft/04-writing-and-communication.md#how-can-a-saved-note-become-your-own-writing) under a name you could find next week. You have half an hour and promised a friend you would rehearse together. Try a [Stoic question](philosophy/08-stoicism-and-practical-wisdom.md#whose-reply-is-missing). What can you do now and what depends on a reply? Consider [two things you value](life/06-meaning-values-and-wellbeing.md#how-can-a-choice-protect-two-priorities). What would you give up for another half hour of proofreading?
 
@@ -2716,7 +2715,7 @@ Read again · [Writing and Communication](craft/04-writing-and-communication.md)
 2. What is the key to division of labor? Why is "splitting tasks" not enough — why do you also need to "define interfaces"?
 3. If you were to design a "division of labor memo" for a group project, what would it include?
 
-**Try a new case** An editor receives a recording but cannot open it. What should change at the next handoff? Work alone, mark the step you feel least sure about, and write who tests the file on which device before the handoff counts as complete.
+**Try a new case** An editor receives a recording but cannot open it. What should change at the next handoff? Cover the solution, write who tests that the file opens on which device, then mark the least certain step.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -2784,7 +2783,7 @@ Read again · [What Can AI Do for a Product Team?](craft/08-tools-and-ai.md)
 2. When might changing a cue help? When might it do little?
 3. If you were to design a "read 15 minutes every day" habit system, how would you design the cue, routine, and reward?
 
-**Try a new case** A handwriting reminder arrives while you are on the bus. Redesign the routine and test it. Work alone, mark the step you feel least sure about, and write the three counts to keep in both weeks and how to compare them.
+**Try a new case** A handwriting reminder arrives while you are on the bus. Redesign the routine and test it. Close the answer, write the three counts to keep in both weeks and how to compare them, then mark how sure you are.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 

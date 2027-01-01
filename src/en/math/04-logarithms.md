@@ -292,7 +292,7 @@ Close the book. Try to answer the questions below. Do not chase a perfect answer
 4. Sketch a rough graph each for exponential growth and logarithmic growth. Mark the difference.
 5. Give a real-life example of a logarithmic scale. What does it compress?
 
-**Try a new case** Each copy of a photo has half the area of the previous one. Starting at 96 square centimeters, how many copies does it take to reach at most 10 square centimeters? Work alone, mark the step you feel least sure about, and list the area after each halving.
+**Try a new case** Each copy of a photo has half the area of the previous one. Starting at 96 square centimeters, how many copies does it take to reach at most 10 square centimeters? Work it out yourself and list the area after each halving, then mark how sure you are.
 
 <details>
 <summary>Reference points</summary>

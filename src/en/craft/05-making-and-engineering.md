@@ -200,7 +200,7 @@ Compare copying errors on similar half-hour tasks after rehearsal and after rest
 
 ## Knowledge check
 
-**Try a new case** Should a paper bridge start with a painted deck? Answer unaided, mark the least certain step, and write three conditions to agree on before it holds.
+**Try a new case** Should a paper bridge start with a painted deck? Write three agreements a partner needs to rebuild the bridge, and mark the least certain step.
 
 <details><summary>Check and retry</summary>
 

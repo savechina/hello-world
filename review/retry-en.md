@@ -66,7 +66,7 @@ Write your judgment and reasons. If evidence is missing, describe two situations
 
 32. Readers share the light but only one seat remains. Which rule is missing?
 
-33. The tool adds a delivery date to each row. All four match the payment dates. How could you use one independently documented order to test whether the tool copies payment dates?
+33. The tool adds a delivery date to each row. All four match the payment dates. An independent signed receipt shows one order paid Monday and signed for Wednesday; delivery means the signed-for date. Given only the order ID and payment record, will the tool write Monday? How does the receipt test it?
 
 34. Radius 5, chord 6. Find the center’s distance from the chord. For an arc of length 6 on that circle, is its chord nearer the center or farther away?
 
@@ -104,7 +104,7 @@ Write your judgment and reasons. If evidence is missing, describe two situations
 
 51. Water volume is $V(t)=10+3t^2$ liters after $t$ seconds. Starting from a difference of two readings, find the instantaneous rate at two seconds. What if the initial ten liters were absent, with the same inflow and no water leaving in either case? Now repeat at three seconds. Give the simplified quotient and units.
 
-52. Last week you heard six bird calls in ten minutes. This week you heard four in five minutes. Write a report others can check without overstating what changed.
+52. Last week: six calls in ten minutes. This week: four in five. Write a checkable report without overstating what changed.
 
 53. One reply per person. Of a hundred people, five mark “satisfied,” fifteen mark “neutral” and eighty stay silent. Suppose everyone chooses one option and the original answers stand. What range could the share marking “satisfied” cover?
 
