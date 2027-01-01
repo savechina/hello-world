@@ -26,7 +26,7 @@ Write your judgment and reasons. If evidence is missing, describe two situations
 
 12. Nobody misplaces an umbrella while you stand nearby. How could a successor test the sign on its own?
 
-13. Change the rule to “Only products meeting the standard have labels.” Does the lack of a label rule out meeting the standard?
+13. Change the rule to “Only products meeting the standard have labels.” Does a missing label rule out meeting the standard? Give a counterexample under the reversed rule.
 
 14. The water levels in two ponds jump. One recovers in a day and the other is still above its old level a week later. Does the latter have two stable states?
 
@@ -62,7 +62,7 @@ Write your judgment and reasons. If evidence is missing, describe two situations
 
 30. A box holds at most six. Red and blue pieces must stay separate. What is the minimum number of boxes for seven red and five blue?
 
-31. On a six-space ring, cars one to five start in matching spaces, facing higher numbers. Six is empty. Give cars four, five, three, two and one a turn each. Advance one space if free at that instant. Which space ends empty? Can you distinguish this from simultaneous moves based on the starting positions?
+31. On a six-space ring, cars one to five start in matching spaces, facing higher numbers. Six is empty. Give cars four, five, three, two and one a turn each. Advance one space if free at that instant. Which space ends empty? Can you distinguish this from simultaneous moves using the starting positions?
 
 32. Readers share the light but only one seat remains. Which rule is missing?
 

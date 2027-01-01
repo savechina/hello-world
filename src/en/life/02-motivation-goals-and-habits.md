@@ -57,7 +57,7 @@ In 2000 Ryan and Deci described three needs in self-determination theory. Autono
 
 In a twelve-week study reported in 2010, Lally and colleagues asked 96 volunteers to choose an activity to repeat in a consistent setting, such as drinking water after breakfast. Eighty-two supplied enough data for analysis. Participants rated how little thought the action took. This ease of starting without thinking is called automaticity.
 
-Does the study promise a habit in 66 days? The researchers could fit a curve to 62 people’s records. Only 39 curves matched the observations well. For each of those 39 people, the team estimated the time to reach 95% of that person’s predicted level of automaticity at the plateau.
+Does the study promise a habit in 66 days? The researchers could fit a curve to 62 people’s records. Only 39 curves matched the observations well. For each of those 39 people, the team estimated the time to reach 95% of that person’s predicted automaticity at the plateau.
 
 The middle estimate was 66 days, with a range of 18 to 254 days. The study lasted 84 days, so longer times were projections.
 
@@ -199,11 +199,11 @@ A nearby guitar may prompt practice. To understand autonomy, ask why you want to
 
 ## Knowledge check
 
-**Try a new case** How could you test a reminder to sort photos? Answer unaided and mark the least certain step.
+**Try a new case** How could you test a reminder to sort photos? Answer unaided, mark the least certain step, and set the check date.
 
 <details><summary>Check and retry</summary>
 
-Set aside ten similar photos per session. Keep the time allowance fixed. Define completion first. Vary reminders across comparable days and count starts and finishes separately. If you only counted alerts, revisit Xia’s week.
+Use ten similar photos per session. Keep the time allowance fixed. Define completion first. Set the check date, vary reminders on comparable days, and count starts and finishes. Counting only alerts? Revisit Xia’s week.
 
 </details>
 

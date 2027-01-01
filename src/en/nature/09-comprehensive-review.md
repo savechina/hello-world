@@ -68,7 +68,7 @@ See how the UK scheme’s 2015 report describes fixed routes. Same route, same d
 
 Drop the assumption of no repeats. One butterfly circling three times can yield three sightings. Without individual identification, report sightings per hour. How many groups used [nine court slots](../society/09-comprehensive-review.md#who-still-waits-outside)?
 
-Two teams have five observers each. Within each team everyone can call everyone else. A messenger knows one observer in each team and is their only link. Remove this person with the fewest contacts. Can a record still reach the other team? No.
+Two teams have five observers each. Within each team everyone can call everyone else. A messenger knows one observer in each team, their only link. Remove this person with the fewest contacts. Can a record still reach the other team? No.
 
 You remember “Fewer flowers mean fewer butterflies.” A teammate photographs many butterflies resting on a wall during the same period. Would another walk beside the flowers alone test your explanation? Add the wall to the route.
 
@@ -78,13 +78,13 @@ Who goes uncounted in [the champion’s story](../philosophy/09-comprehensive-re
 
 ### How can two walks be compared?
 
-Twelve sightings in forty minutes become six in twenty minutes on the second walk. Divide the first walk into two twenty-minute units. It also averages six per unit. The apparent halving disappears at equal effort.
+Twelve sightings in forty minutes become six in twenty on the second. Divide the first walk into two twenty-minute units. It also averages six per unit. The apparent halving disappears at equal effort.
 
 The UK Butterfly Monitoring Scheme’s timed count guidance asks observers to record weather and specifies conditions such as sunshine and wind. Even two forty-minute walks can differ in viewing conditions.
 
 Suppose two observers walk the same stretch at the same time and report different counts. Keep their records separate, then compare times and locations. Did one count a butterfly again when it flew back? Can comparing notes reveal a butterfly both missed?
 
-Retain periods with zero sightings. Mark a missed walk as unobserved. Suppose two ten-minute walks yield six sightings and zero, and you miss a third walk. The average is three sightings per walk. Counting the missed walk as zero would give two.
+Retain periods with zero sightings. Mark a missed walk as unobserved. Suppose two ten-minute walks yield six sightings and zero, and you miss a third. The average is three sightings per walk. Counting the missed walk as zero would give two.
 
 ### Both weeks took forty minutes. What changed in the garden?
 
@@ -98,7 +98,7 @@ Last week gave 3 × 6 + 2 = 20 sightings. This week gave 6 + 3 × 2 = 12. The dr
 
 Per ten minutes the east path still yielded six sightings and the west two. More time on the west path accounts for the whole drop. If the school uses sighting counts to allocate next week’s walks, those decisions shape the next counts. That creates feedback.
 
-Walk each path twice, matching time of day, weather and observers as closely as possible. Unchanged rates predict 2 × 6 + 2 × 2 = 16 sightings. If repeated checks show falling rates on both paths, route allocation alone cannot explain the change. Even a total of sixteen could hide a fall in the east offset by a rise in the west.
+Walk each path twice, matching time of day, weather and observers as closely as possible. Unchanged rates predict 2 × 6 + 2 × 2 = 16 sightings. If repeated checks show falling rates on both paths, route allocation alone cannot explain it. Even a total of sixteen could hide an eastern fall offset by a western rise.
 
 </details>
 
@@ -208,13 +208,13 @@ Work on your own first. Choose the answer you trust most. Change one condition a
 
 ## Knowledge check
 
-**Try a new case** Plan a check for fewer bird calls. Answer unaided and mark the least certain step.
+**Try a new case** Plan a check for fewer bird calls. Answer unaided, mark the least certain step, and write each count’s duration, the common time unit, and the record that would overturn it.
 
 <details><summary>Check and retry</summary>
 
 Find earlier records for the same place and hour. Use the same rule for counting calls. Listen for ten minutes on several days. Log calls, noise, weather and missed visits separately. Without comparable records, start a baseline.
 
-If shorter visits explain the drop, the gap should shrink when counts are compared per ten minutes. If it persists, compare quiet and noisy periods. Birds may also call at different rates, so the calls alone cannot tell us how many birds are present.
+If shorter visits explain the drop, the gap should shrink per ten minutes. If it persists, compare quiet and noisy periods. Birds may call at different rates, so calls alone cannot count them.
 
 </details>
 

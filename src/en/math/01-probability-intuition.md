@@ -298,7 +298,7 @@ Close the book. Before reading on, answer these two questions in your own words.
 1. A box holds one winning ticket and nine blanks. Draw with equal chances, replace the ticket and mix thoroughly each time. After three blanks, what chance do you have on draw four? Use another everyday example to explain to a friend why several misses need not improve your chances.
 2. Find a saying like "been unlucky for so long, a change of luck must be coming" and point out which long-run pattern it misapplies to the short run.
 
-**Try a new case** A bag holds four white tickets and two black ones. You draw a white ticket at random and leave it out. Is the chance of drawing black next still one in three? Explain. Work alone and mark the step you feel least sure about.
+**Try a new case** A bag holds four white tickets and two black ones. You draw a white ticket at random and leave it out. Is the chance of drawing black next still one in three? Explain. Work alone, mark the step you feel least sure about, and write which moment each denominator counts.
 
 <details><summary>Reference points</summary>
 

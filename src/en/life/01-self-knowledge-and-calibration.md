@@ -199,13 +199,13 @@ To check your estimate, put it back in the context of the turns you had. Next, t
 
 ## Knowledge check
 
-**Try a new case** You expect to hand in work on time. A friend says you often get the timing wrong. What would you record to find out whether both statements can hold? Answer unaided and mark the least certain step.
+**Try a new case** You expect to hand in work on time. A friend says you often get the timing wrong. What would you record to find out whether both statements can hold? Answer unaided, mark the least certain step, and set record and check dates.
 
 <details><summary>Check and retry</summary>
 
 Before starting, record when you expect to submit, your chance of being on time and the deadline. Log interruptions and actual submission. Say you predicted 5:10, the deadline was 5:30 and you submitted at 5:20. You were ten minutes later than predicted and still ten minutes early.
 
-One example shows both can happen together. To check “often,” agree on how far off counts as a miss, then compare several similar tasks. Keep your original numbers when you make a new estimate.
+One example shows both can hold. To check “often,” agree how far off counts as a miss, set the check date, then compare several similar tasks. Keep your original numbers when you make a new estimate.
 
 </details>
 

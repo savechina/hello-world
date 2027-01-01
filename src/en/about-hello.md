@@ -77,7 +77,7 @@ These invented lists cannot tell us how many books the author finished. I’d wr
 
 </details>
 
-Start with Math, Philosophy, Society, Life, Craft or Nature. Where a blog post might leave a question open, the book adds a case you can work through and [checkpoints](learning_path.md) to help locate a missing step.
+Start with Math, Philosophy, Nature, Society, Life or Craft. Where a blog post might leave a question open, the book adds a case you can work through and [checkpoints](learning_path.md) to help locate a missing step.
 
 In a talk collected in [Poor Charlie’s Almanack](https://stripe.press/poor-charlies-almanack/talk-two), Munger recommends drawing on models from several fields. Back at the library, comparing the rates of wrong turns is a question for statistics.
 
@@ -97,10 +97,10 @@ You can read each path separately or follow a question back to a story that prom
 
 - [Math](math/01-probability-intuition.md) takes you from drawing lots to rates and accumulation in fourteen chapters. How could you use two sets of observations to test your intuition?
 - [Philosophy](philosophy/01-problem-framing.md) starts by framing the question. Check the argument, evidence and possible biases. Which record would change your mind?
+- [Nature](nature/01-systems-and-feedback.md) studies change through feedback, complexity and networks. If two people receive the same message, do you have two independent pieces of evidence?
 - [Society](society/01-scarcity-and-choice.md) moves from scarce time to exchange, credit and the spread of information. A bookseller takes a delivery on credit. Why does [the ledger](society/06-money-credit-and-debt.md#what-does-a-delivery-change) show two changes?
 - [Life](life/01-self-knowledge-and-calibration.md) explores self-knowledge, emotions, relationships, choices and responsibility. Try the limits of the [iceberg metaphor](life/03-emotions-stress-and-resilience.md#what-can-a-slap-on-the-table-tell-us), [leadership](life/05-relationships-and-communication.md#can-the-team-act-without-the-leader), [reviewing an experience](life/04-learning-from-experience.md), [managing energy](life/07-life-strategy-under-uncertainty.md#energy-management-after-rehearsal) or [ABZ planning](life/07-life-strategy-under-uncertainty.md).
 - [Craft](craft/01-choosing-problems.md) takes a need through trials to handoff. Try [writing a return note](craft/04-writing-and-communication.md) and [matching the cards to the bins with a partner](craft/07-collaboration-and-coordination.md). Use notes as a [second brain](craft/04-writing-and-communication.md#how-can-a-saved-note-become-your-own-writing) to keep your sources. Then ask [whether you can use what you find](craft/03-learning-and-mastery.md#can-you-use-what-you-can-find). When practice crowds out rest, return to Life to [budget the time](life/07-life-strategy-under-uncertainty.md#count-the-break-in-the-same-time-budget).
-- [Nature](nature/01-systems-and-feedback.md) studies change through feedback, complexity and networks. If two people receive the same message, do you have two independent pieces of evidence?
 
 ## How to Read
 

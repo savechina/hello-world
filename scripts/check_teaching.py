@@ -189,6 +189,8 @@ def project_issues(lang, domain, text, brief):
     if not 0 <= i < j < k:
         return ['put the path project after the summary and before comprehensive review']
     body = text[headings[j].end():headings[j+1].start()].strip()
+    # A project may add a cross-path option below its five-field table.
+    body = re.split(r'\n### ', body, maxsplit=1)[0].strip()
     rows = body.splitlines()
     labels = (['在哪儿用','项目目标','交付物','成功标准','反馈来源'] if zh else
               ['Where it fits','Goal','Deliverable','Success criteria','Feedback source'])
@@ -226,7 +228,7 @@ def audit(today):
     for lang in FIELDS:
         base = ROOT/'src'/lang
         briefs = project_briefs((base/'independent_capability.md').read_text())
-        domains = ('math','philosophy','society','life','craft','nature')
+        domains = ('math','philosophy','nature','society','life','craft')
         if len(briefs) != len(domains):
             errors.append(lang+' needs six project briefs')
         for domain, brief in zip(domains, briefs):

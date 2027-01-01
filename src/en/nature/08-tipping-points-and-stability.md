@@ -46,21 +46,21 @@ Nature 8. Estimated reading time: 12 minutes. Review [Systems](01-systems-and-fe
 
 Bend a sheet of stiff paper into a shallow dip and mark its lowest point. Release a small ball a little to one side and record its first direction. Turn the sheet over. The low point becomes a crest. Release the ball slightly to its left without a push.
 
-Imagine balancing the ball exactly at the top. If it stays still, have you shown that it is stable? Sketch what would happen after a small shift to either side, then try the comparison with a bowl.
+Imagine balancing the ball exactly at the top. If it stays still, have you shown it is stable? Sketch what would happen after a small shift to either side, then try the comparison with a bowl.
 
 > **Stop and Think**  Record zero speed at the top and at the bottom. Does that settle the question? Move each ball a little to the left. Which way does each start to move when released?
 
-**What did you just discover?** Left of the bottom, the ball rolls right. Left of the crest, it rolls farther left. Part of gravity pulls the ball downhill. At rest each ball had zero speed. A small change, or disturbance, shows whether the distance from the original resting point first shrinks or grows.
+**What did you just discover?** Left of the bottom, the ball rolls right. Left of the crest, it rolls farther left. Part of gravity pulls the ball downhill. At rest each ball had zero speed. A small change, or disturbance, shows whether the distance from the resting point first shrinks or grows.
 
 ## Historical Context
 
-In 2001 Scheffer and colleagues examined abrupt changes in ecosystems. Imagine a clear, shallow lake full of underwater plants. Later the water turns cloudy and many of the plants disappear. If the nutrients entering the lake return to their old level, will the water clear? A ball and two dips suggest two predictions.
+In 2001 Scheffer and colleagues examined abrupt changes in ecosystems. Imagine a clear, shallow lake full of plants. Later the water turns cloudy and many plants disappear. If the nutrients entering the lake return to their old level, will it clear? A ball and two dips suggest two predictions.
 
 ## Core Concepts
 
 > **Stop and Think**  Make two dips with a ridge between them. Push the ball over from the left and let go. Sketch one path that returns left and another that stays right. What would each take?
 
-**What did you just discover?** The ball can come back left if it still has enough speed on its return climb. If friction on the right leaves too little energy for the climb, it can no longer reach the crest. Letting go removes the push. It leaves the ball in a new place, still moving.
+**What did you just discover?** The ball can come back left if it still has enough speed on its return climb. If friction on the right leaves too little energy for the climb, it cannot reach the crest. Letting go removes the push and leaves the ball in a new place, still moving.
 
 **A hypothesis to test**  Perhaps we stopped watching too early. [Abbott and colleagues (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8653802/) warn that slow change can look like stability. On another sheet a long, gentle slope leads back left. A second after release the ball is still on the right. What could several marks along its path tell you that a single label, “right”, would miss?
 
@@ -162,7 +162,7 @@ A ball in a bowl illustrates stability. To locate tipping points, ask when an ex
 
 ## Knowledge check
 
-**Try a new case** Does a sudden rise in water level prove that a pond has entered another stable state? Answer unaided and mark the least certain step.
+**Try a new case** Does a sudden rise in water level prove that a pond has entered another stable state? Answer unaided, mark the least certain step, and write two histories and sketch the water level.
 
 <details><summary>Check and retry</summary>
 

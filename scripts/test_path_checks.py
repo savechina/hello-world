@@ -828,7 +828,7 @@ class PathChecks(unittest.TestCase):
             briefs = project_briefs(page(lang,'independent_capability'))
             self.assertEqual(len(briefs),6)
             answers = []
-            for brief in briefs:
+            for index, brief in enumerate(briefs):
                 question, key, tail = solutions(brief)
                 if not answers:
                     _, delayed, tail = solutions(tail)
@@ -837,18 +837,18 @@ class PathChecks(unittest.TestCase):
                     self.assertRegex(delayed, r'8 ?[＋+] ?h')
                     self.assertIn('5.9', key)
                     self.assertRegex(key, r'绝对值|absolute value')
-                self.assertEqual(len(re.findall(r'(?m)^\*\*',question)),9)
+                self.assertEqual(len(re.findall(r'(?m)^\*\*',question)), 10 if index == 5 else 9)
                 self.assertNotIn('<details>',tail)
                 answers.append(key.replace(' ','').translate(str.maketrans('÷−＝','/-=')))
             h = Fraction(1,10)
             speed = ((3+h)**2 - 3**2)/h
             self.assertIn(str(float(speed)), answers[0])
             self.assertIn('冠军' if lang=='zh' else 'champion',answers[1])
-            self.assertIn('15-5=10', answers[2])
-            self.assertIn('40',answers[3])
-            self.assertIn('赠书' if lang=='zh' else 'donation',answers[4])
+            self.assertIn('15-5=10', answers[3])
+            self.assertIn('40',answers[4])
+            self.assertIn('赠书' if lang=='zh' else 'donation',answers[5])
             for observations, duration in [(12,20), (6,20), (6,10)]:
-                self.assertIn(f'{observations}/{duration}={observations/duration}',answers[5])
+                self.assertIn(f'{observations}/{duration}={observations/duration}',answers[2])
 
     def test_calculus_and_intervals(self):
         for lang in LANGS:
@@ -935,8 +935,8 @@ class RestoredPractice(unittest.TestCase):
                             # unchanged tank question. Keep counting it as unchanged.
                             row = revisions[marker]
                             self.assertEqual((chapter, row['round'], row['scope']), (13, 'review', 'M13.R1'))
-                            instruction = ('先独立作答，圈出最拿不准的一步。' if lang == 'zh' else
-                                           ' Work alone and mark the step you feel least sure about.')
+                            instruction = ('先独立作答，圈出最拿不准的一步，写出你乘时长用的是哪个速率。' if lang == 'zh' else
+                                           ' Work alone, mark the step you feel least sure about, and write which rate you multiplied by the time.')
                             self.assertIn(paragraph + instruction, task)
                         same += 1
                     else:
@@ -945,7 +945,8 @@ class RestoredPractice(unittest.TestCase):
                         revised += 1
             self.assertEqual(changes, [(1,1), (2,1), (3,1), (5,1), (8,5),
                                        (9,4), (10,5), (11,5), (12,3), (13,2)])
-            self.assertEqual((total, cases, same, revised), (55, 13, 37, 38))
+            self.assertEqual((total, cases, same, revised),
+                             (55, 13, 34, 41) if lang == 'zh' else (55, 13, 35, 40))
 
     def test_each_old_nonmath_check_has_one_card_and_a_closed_key(self):
         import json
@@ -1038,7 +1039,9 @@ class RestoredPractice(unittest.TestCase):
                                          ('learning_path.'+card, str(slot), 'practice'), marker)
                         self.assertTrue(row['reason'].strip(), marker)
                         revised += 1
-            self.assertEqual((same, elsewhere, revised), (67, 1, 92))
+            # Fourteen changed-case prompts per language replaced the shared
+            # closing sentence with a discipline-specific action (2026-12-31).
+            self.assertEqual((same, elsewhere, revised), (51, 1, 108))
             self.assertEqual(unchanged_questions, 91 if lang == 'zh' else 90)
 
     def test_transfer_questions_precede_separate_answers(self):

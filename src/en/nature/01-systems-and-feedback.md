@@ -215,7 +215,7 @@ Trace the changing stock and draw the arrows affecting its flows. Follow them ba
 
 ## Knowledge check
 
-**Try a new case** Five books return and six leave daily. No other books move. Would more borrowing slots refill the shelf? Design a rule that responds to the number left. Answer unaided and mark the least certain step.
+**Try a new case** Five books return and six leave daily. No other books move. Would more borrowing slots refill the shelf? Design a rule that responds to the number left. Answer unaided, mark the least certain step, and draw the shelf stock and its two daily flows.
 
 <details><summary>Check and retry</summary>
 

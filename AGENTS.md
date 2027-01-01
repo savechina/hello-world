@@ -1,6 +1,6 @@
 # hello-world Development Guidelines
 
-**synced-to-spec: 2026-12-30**
+**synced-to-spec: 2027-01-01**
 
 Last synchronized with the feature specification on 2026-12-30, Phases 191–199, FR-037(d).
 
@@ -75,7 +75,7 @@ python3 scripts/sync_reading_times.py  # after chapter edits
 mdbook build
 python3 scripts/fix_book_urls.py
 python3 scripts/validate_book.py
-python3 scripts/harness.py             # local evidence checks, 511 tests, build and routes
+python3 scripts/harness.py             # local evidence checks, 516 tests, build and routes
 python3 -m unittest discover -s tests  # archive, pilot and project tests
 node --test tests/test_language_nav.mjs
 node scripts/test_reader.cjs           # browser checks with Playwright and Chromium
@@ -92,6 +92,7 @@ python3 -m http.server 3000 --bind 127.0.0.1 --directory book
 Markdown (CommonMark + mdBook extensions), YAML frontmatter, JSON knowledge graphs, TOML config, Python 3.11+ validation tooling. The style canon is FR-037: normative source is this repo's spec (FR-016/FR-024/SC-019 + reference models), delivered to contributors through `docs/style-guide.md` (derived handbook; where it and the spec disagree, the spec wins). Operational detail — chapter templates, frontmatter fields, natural plain-language prose/voice rules, reconstruction markers, graph/frontier requirements, supporting-page contract — is in `docs/specs/001-general-knowledge/contracts/authoring-contract.md`. The old Chinese ≤20-character sentence cap is retired; write connected explanatory paragraphs, avoid staccato fragments, performative intimacy, and empty slogans. Reader-facing pages must not include curriculum/textbook/alignment references.
 
 ## Recent Changes
+- Phase 203 route/review verification (2027-01-01): T923–T938 completed the spec's Math → Philosophy → Nature → Society → Life → Craft route, bilingual transitions and shared-equipment Craft option, route/navigation tests, rendered T914–T917 checks, tracked-file exposure handling, refreshed editorial ledgers and verification records. Final checks: `check_reading --complete --refresh-queues` 33,320 blocks segmented / 69 original + 74 candidate pairs / 16,085 candidate blocks / 6,329 original blocks; `check_evidence` 726 records; validator `OK — 0 errors, 0 warnings (advisory)` after URL normalization of 151 HTML files; `harness.py` 516 Python tests passed; `tests` suite 157 Python tests passed; Node 17 language-nav tests and route check (1,380 redirects, 256 links, 2,850 search results, 2 TOCs, 10 boundary links) passed; 59 pair/12 graph/12 frontier/9 support-page inventory preserved with no graph IDs or anchors lost. `editions.py rehearse` matched the 375-file site; `editions.py publication` returned `publish=false` under T258 HOLD / SC-030 PENDING; recorded candidate manuscript/site identifiers are stale and must not be treated as approval. T253/T254/T258/T311/T314/T346/T350/T354/T358/T371 remain open.
 - 2026-12-26 review: synchronized the design and six-path contracts, corrected bilingual examples across nine chapter pairs, and separated SC-008 estimates from SC-030 observations. At that revision the suites included 91 Python and 12 Node tests.
 - Phase 32 Phase-26 review remediation (2026-12-26): T275 reconciled stale counters/labels (81 Python + 12 Node at Phase 32; historical baselines labeled); T276 added the third required `world_logic.md` H3 to contract v2.10; T277 fixed attribution/off-by-one/source defects (Reynolds/Potts/Bialek, van Leeuwen/Sun scaling, FCIC 2011, math/03 idealization); T278 removed unsupported evidence boilerplate and Taleb-on-Graunt overclaim; T279 fixed model-tag/boundary integrity (life/02, society/03, common-sense/07); T280 added 初三 term glosses and walkthroughs; T281 completed decision/reconstruction loops; T282 cleaned duplicate prompts, units, overloaded paragraphs, and projection wording.
 - Phase 31 Hamming methodology intake (2026-12-26): T270 named representation shifts in math/04, math/08, nature/04, nature/05 + one linked kernel-check item (34 total; 7 misjudgments); T271 added prepared-mind/failure narratives in six chapter pairs + world_logic threads; T272 added three retrieval hooks to all six stage self-tests and learning_path checkpoints; T273 extended independent_capability with worth-solving, model/simulation validity + internal redundancy, and measurement caution; T274 reviewed Decision 33 dispositions and added the label rules to contract §8.5/style-guide §7.2.
@@ -107,6 +108,7 @@ Markdown (CommonMark + mdBook extensions), YAML frontmatter, JSON knowledge grap
 - Earlier: Chinese math vertical slice expanded to 14 chapters, 10 SVGs, 41 nodes / 49 edges, 32 tests; spec-kit migrated to `.agents/skills`; `TODOS.md` retired and migrated into `tasks.md` Phases 13–17.
 
 <!-- MANUAL ADDITIONS START -->
+The 2027-01-01 spec sets the target linear route to Math → Philosophy → Nature → Society → Life → Craft. T934–T938 cover implementation and verification. Keep every path independently accessible.
 
 **Edition scope (T490, Phase 199).** Use the root `src/` for all book edits. The registered edition is frozen under `old/m1/`. Use the pinned inventory for [comparisons](review/math-context.md). No trial instruments or private reviewer judgments may enter the website or public Git history.
 <!-- MANUAL ADDITIONS END -->

@@ -2,9 +2,11 @@
 
 **Feature**: `001-general-knowledge` | **Date**: 2026-12-20 (baseline) / 2026-12-22 (Decision 22 plan) / 2026-12-25 (T215/T218 sync) / 2026-12-26 (Phase 25 run; Session 2026-12-26 sync)
 
-`synced-to-spec: 2026-12-30` — downstream of `docs/specs/001-general-knowledge/spec.md` (sole authority; where this document and the spec disagree, the spec wins and the disagreement is a bug).
+`synced-to-spec: 2027-01-01` — downstream of `docs/specs/001-general-knowledge/spec.md` (sole authority; where this document and the spec disagree, the spec wins and the disagreement is a bug).
 
 The [last verified public edition](../../../old/README.md) has 14 Chinese math chapters. Section 8 covers the registered 108-chapter bilingual pilot. Sections 10–12 cover the [118-chapter candidate](../../../REVIEW.md) with 创造 / Craft. Both bilingual books have six graphs, six frontiers and nine supporting pages per language. See the [edition decision](#edition-decision) before considering a switch. In earlier implementation notes, “shipped” refers to completion of a local development phase and provides no evidence of public deployment.
+
+**Route check (T938, 2027-01-01).** Walked Math → Philosophy → Nature → Society → Life → Craft in both languages against the pre-change inventory. Direct entry, switching, hidden solutions and both Craft project options were checked; the final record is below under Phase 203.
 
 ## Main workspace · 2026-12-30
 
@@ -937,6 +939,10 @@ Use [the local comparison](../../../review/domains.md) for editorial work only. 
 
 **Specific exposure check, 2026-12-30.** The candidate already gives a paper-bridge comparison in Craft 05 and worked examples involving changed denominators and incentives. These can rehearse steps from T311. The new speed case was revised because its first calculation matched a held-out operation despite a different story. The revised [three readings](../../../src/zh/learning_path.md#math-trial), the two-photo example and all disclosed solutions remain practice. Before testing, check both the surface story and the operation, data, intervention and decision. For any overlap, record the affected result separately under the protocol. Reading a variant can measure use of a learned method without establishing discovery on a genuinely unfamiliar task.
 
+**Tracked study files and exposure handling · T928 (2027-01-01).** Review of the tracked repository found 13 pilot files under [pilot](pilot/) (`M1.sha256`, `card.html`, `checks.md`, `host.html`, `observer.html`, `probes.html`, `questions.html`, `reconstruction/README.md`, `reconstruction/X.md`, `reconstruction/Y.md`, `rehearsal.md`, `simulation.md`, `transfer.html`), 8 T311 files under [t311](t311/) (`A.md`, `A2.md`, `B.md`, `B2.md`, `C.md`, `C2.md`, `README.md`, `review.md`), and the tracked scoring/answer files [`review/answers-zh.md`](../../../review/answers-zh.md), [`review/answers-en.md`](../../../review/answers-en.md), [`review/retry-zh.md`](../../../review/retry-zh.md), [`review/retry-en.md`](../../../review/retry-en.md), [`review/checks.md`](../../../review/checks.md) and [`review/sources.json`](../../../review/sources.json). No PDF is tracked (`git ls-files '*.pdf'` is empty). Local generated PDFs under `dist/` and `output/` are ignored by Git and remain separate local files; they must not be distributed with the site. The built browser output contains no pilot, T311, review, docs, archive or PDF path (the current `book/` has 375 files), and `scripts/pages.py public_files` rejects hidden or unexpected material. `scripts/editions.py prepare_sources` copies only reader `src/`, assets/theme and selected reader reference files; `references/sources.json` contains only `id`, `source`, `anchors`, `limits`, `url` and `reader`, not scoring notes or review ledgers. Treat every tracked study or scoring file as already exposed to anyone with repository access: do not claim those files, items, sections or PDFs are unseen. Do not recruit, distribute, change instruments or rewrite Git history.
+
+Eligibility checks before any authorized T253, T311 or T314 work must ask and record whether the person has previously seen the relevant edition, website, chapters, exercises, answer keys, pilot forms, T311/T314 protocols, tracked files, generated PDFs, prior feedback or earlier participation, with date, version, language and material. Exposed participants are excluded from primary unseen analyses or reported separately under the protocol; they cannot be reassigned to another study as unseen. For T253 use the frozen M1 Chinese mathematics materials and obtain paired immediate/day-seven observations only under authorization; for T311 check prior exposure to the candidate Philosophy 03/kernel text and its worked examples; for T314 check prior exposure to candidate Math 11–13 and its exercises, then report by concept, order and sitting. What can still count as unseen is a genuinely new task, operation, data set, intervention or decision absent from every tracked or previously exposed file and prior edition, confirmed by independent review; changing only surface story or wording does not make a task unseen. All public exercises and disclosed examples remain practice and cannot establish unaided transfer. No recruitment, distribution, instrument change or release approval results from this review; T258 remains HOLD and SC-030 PENDING.
+
 <a id="edition-decision"></a>
 
 ### Edition decision
@@ -1013,3 +1019,48 @@ The [six domain comparisons](../../../review/domains.md) cover 53 teaching choic
 ## Phase 50 · Local candidate verification
 
 Run `python3 scripts/harness.py` from the repository root after stopping this repository's preview watchers. For a separate browser pass with local Playwright and Chromium, run `node scripts/test_reader.cjs`. See [the review workflow](../../../review/workflow.md) for corrections, deliberate re-baselining and pending evidence. These commands operate on the main book. The original reader instruments stay frozen.
+
+
+## Phase 203 · Route and review verification (2027-01-01)
+
+This record covers T921, T927, T928, T938 and the T922 local checks on the root `src/` tree. It does not close T253, T254, T258, T311, T314, T346, T350, T354, T358 or T371.
+
+### T921 · Verification record
+
+- `python3 scripts/check_reading.py --complete --refresh-queues`: **33,320 blocks segmented**; 183 original bibliography pairs and 726 bilingual evidence positions; 118 language-specific editorial exercise reviews; Original **69/69 pairs, 6,329/6,329 blocks**; Candidate **74/74 pairs, 16,085/16,085 blocks**; 688 original scopes and 1,583 links to bilingual candidate scopes. Early comparison: **exact 3,281 / edited 4,468 / labels 3,157** (zh 1,674/2,197/1,588; en 1,607/2,271/1,569). Review snapshot `review/edition.json` refreshed for the 102 changed chapter-file hashes; `review/reading/README.md` totals match the recount.
+- `python3 scripts/check_evidence.py`: 70 exact matches per language; 726 external reference records; 59 application pairs and 59 linked retry pairs; 183 original bibliography pairs; independent audit remains OPEN.
+- `mdbook build` exit 0; `python3 scripts/fix_book_urls.py` normalized canonical/Open Graph URLs in **151 HTML files** (82 legacy pages, 1,380 mapped headings, 0 visible topic fallbacks); `python3 scripts/validate_book.py --verbose` → **`OK — 0 errors, 0 warnings (advisory)`** for 118 chapters, 12 graphs, 12 frontiers, nine support pages per language, SUMMARY and built HTML. Prose metrics: zh 14,218 sentences, mean 21.1 chars, ≤12 20.5%, >60 0.3%; en FK 59/59 pass (mean 5.1). Build notices were the upstream mdBook preprocessor version warnings and the large-search-index notice only.
+- `python3 scripts/harness.py`: all steps passed, including check_teaching, check_evidence, check_notices, check_reading refresh-queues, check_proofs (440 named theorems, no Lean invocation), check_preservation (108 original comparisons, 118 opening setups, 63 bilingual reasoning samples; semantic audit OPEN), scripts Python suite **516 tests OK**, build → URL fix → validator, check_candidate (527 source links per language), retained (56 retained pages/844 heading IDs; 20 published pages/294 IDs), review_passages (232 original prompt/insight pairs, 259 unchanged parts, 4,330 registered revisions, 479 structural blocks, 752 protected blocks), check_reconstruction (59 bilingual first/second attempts, 45 graph pairs), practice (59 paired cases/retries), check_review (59 pairs, 53 editorial comparisons, 6 transfer reviews), node route check, and Node language-navigation tests.
+- Node checks: `node scripts/test_routes.mjs` → **1,380 legacy section redirects, 256 offline links, 2,850 search results on 149 pages, 2 TOCs, 10 boundary links/direct entries passed**; `node --test tests/test_language_nav.mjs` → **17 pass / 0 fail**. `python3 -m unittest discover -s tests` → **157 tests OK**. `git diff --check` clean.
+- Earlier verification records remain historical. The mermaid/KaTeX version notices and search-index size notice are upstream/local environment notices, not validator errors. The site digest for the verified 375-file build is `1daf2347a0c7819625611c8ea7d7e54cdf9d6fe498d500fa30f289736547cb78`; manuscript revision is `c70edad81527c31d9599c129d143db15799069c757ef04a90d9a1983ea78a238`.
+
+### T927 · Rendered reading with answers closed
+
+Read the built zh/en HTML pages with all folds closed and verified the following:
+
+- **T914 Society 1:** both languages name the cloth/wine reversal: Portuguese cloth workers switching to wine give up the cloth they could weave, and keeping them weaving gives up the wine. No open fold; no discrepancy.
+- **T915 Craft 8:** both checkpoint links (`learning_path.html#studio-handoff` and `learning_path.html#second-site`) resolve from the rendered Craft 8 page to existing anchors in both languages; the studio handoff has four messages and its verdict fold is closed; no discrepancy.
+- **T916 Math 13:** the 12-liter check fold (`核对前两分钟` / `Check the first two minutes`) is closed and appears **before** the theorem paragraph in both languages; no discrepancy.
+- **T917 Math 12 / Society 8:** M12 asks for the billed hours at 59→60 and 60→61 minutes in both languages; billing each hour started adds **0** extra hour at 59→60 and **1** extra hour at 60→61, with the hourly rate needed for money and the smooth-curve method not applying at the hour mark. S08 now distinguishes a second 2-point receipt from merely moving the date in both languages ("B needs another 2; a later date leaves B 2 short"); no remaining discrepancy in these rendered checks.
+- Remaining discrepancies for T921: none in T914–T917 rendered checks. Constructing an unseen reader study remains outside this check (T253/T254/T258/T311/T314 and independent reviews remain pending).
+
+### T928 · Visibility and exposure handling
+
+The tracked-file review and eligibility handling are recorded above in **Tracked study files and exposure handling · T928**. Tracked pilot/T311/scoring files are treated as already exposed; ignored PDFs are separate local artifacts; no pilot, review, protocol or scoring material is copied into the public site inputs; T253/T311/T314 eligibility checks require prior-access screening and separate reporting. No recruitment, distribution, instrument change, history rewrite or release approval was performed.
+
+### T938 · Route inventory and final project walk
+
+- Compared the working tree with the pre-change inventory (HEAD): **0 source files added or removed** under `src/`; **59 chapter pairs per language** (14 math + 9 each other path), **12 graphs** (6 per language), **12 frontiers** (6 per language) and **nine support pages per language** remain. No explicit anchor from HEAD was removed; 4 new explicit anchors are expected (`path-transitions`, `studio-handoff`, `equipment-service` in the relevant languages). Graph node/edge ID sets are unchanged for all 12 graphs (9 graph files differ only in reviewed data fields such as `worked_case`).
+- Both render TOCs preserve **Math → Philosophy → Nature → Society → Life → Craft**; direct entry, all five path boundaries' previous/next links, language switching, and legacy routes passed the node and validator checks above.
+- Walked the final Craft project in rendered zh/en with hints closed: the return-desk project is retained and the cross-path **shared equipment service** option asks for capacity/demand testing against original records, feedback/allocation rules, responsibility and prototype handoff, prediction before AI advice, a failure condition, revision and a later retry, and separates paper rehearsal from observed use; all folds remain closed on first view.
+- Unresolved reader evidence remains separate: SC-030 has no paired observations; T311 and T314 have no authorized data; T258 stays HOLD; T253/T254, T346/T350/T354/T358 and T371 remain open.
+
+### T922 · Local edition checks and stale identifiers
+
+`python3 scripts/editions.py verify` passed the published snapshot, pilot archive and main tree (59 pairs); `rehearse` independently rebuilt the published (111 inputs/14 chapters), pilot (237 inputs/54 pairs) and main books, matched the current 375-file site (`1daf2347a0c7819625611c8ea7d7e54cdf9d6fe498d500fa30f289736547cb78`) byte for byte, verified retained headings and off-line public inputs, and exercised delivery/rollback on loopback (134 → 375 → 134 files). `editions.py publication` returned **`publish=false`** because the recorded decision remains T258 HOLD / SC-030 PENDING. Current identifiers compared with the release record:
+
+- M1 manuscript `5d69619b1782a9e47fae2f01a9f39bffc0c53b1b456b689f8f6e620d886b0bfc` matches the record.
+- Candidate manuscript `c70edad81527c31d9599c129d143db15799069c757ef04a90d9a1983ea78a238` differs from the recorded stale value `57a58fb1f642cc8c0bb75f2628f14e584e68fcd75d40988992945ea6c40e5b14`.
+- Candidate site `1daf2347a0c7819625611c8ea7d7e54cdf9d6fe498d500fa30f289736547cb78` differs from the recorded stale value `d9baac242ccb2a1fcbf307fb7b77c1a59c555efac531b0ccb097cf05bc0d59bb`.
+
+These stale candidate identifiers are separate from missing evidence: no approval or publication follows from a successful local build. T253/T254, T311/T314, T346/T350/T354/T358 and T371 remain unresolved, and T258 stays HOLD.

@@ -90,3 +90,43 @@ class Applications(unittest.TestCase):
             check_confidence(cue, lang)
             with self.assertRaises(ValueError):
                 check_confidence('Choose one.', lang)
+
+    def test_chapter_specific_action_stays_out_of_the_graph_criterion(self):
+        # A recognized closing instruction sentence may add an action after the
+        # confidence cue. Only the case and its key reach the graph criterion.
+        from check_reconstruction import application_criterion
+        for lang, label, key, case, hints, expected in (
+            ('zh', '换个条件', '核对与重试', '海报加印前要看哪条记录？',
+             ('先独立作答，圈出最拿不准的一步。',
+              '先独立作答，圈出最拿不准的一步，写出哪份记录能证明到达率。',
+              '先独立作答，圈出最拿不准的一步，并写出哪份记录能证明到达率。'),
+             '海报加印前要看哪条记录？ 看尝试人数和到达人数。'),
+            ('en', 'Try a new case', 'Check and retry',
+             'Which record comes before reprinting a poster?',
+             ('Answer unaided, mark the least certain step.',
+              'Answer unaided, mark the least certain step, and write which record proves the arrival rate.'),
+             'Which record comes before reprinting a poster? Attempts and arrivals.')):
+            answer = ('看尝试人数和到达人数。' if lang == 'zh' else 'Attempts and arrivals.')
+            tail = f'<details><summary>{key}</summary>{answer}</details>'
+            retry = '再试一次' if lang == 'zh' else 'Try again'
+            for hint in hints:
+                text = f'**{label}**　{case}{hint}\n\n{tail}\n\n**{retry}**　x'
+                self.assertEqual(application_criterion(text, lang, 'craft/08-x.md'), expected)
+            # A premise or question added after the cue must not vanish from
+            # the comparison: an unrecognized tail raises instead of stripping.
+            bad_tails = (
+                ('先独立作答，圈出最拿不准的一步，写出理由。海报其实已经加印了。',
+                 '先独立作答，圈出最拿不准的一步，写出理由。海报真的该加印吗？',
+                 '先独立作答，圈出最拿不准的一步，海报其实已经加印了。')
+                if lang == 'zh' else
+                ('Answer unaided, mark the least certain step, and write a reason. The poster was already reprinted.',
+                 'Answer unaided, mark the least certain step, and write a reason. Should the poster be reprinted?',
+                 'Answer unaided, mark the least certain step, the poster was already reprinted.')
+            )
+            for bad in bad_tails:
+                with self.subTest(lang=lang, bad=bad), self.assertRaises(ValueError):
+                    application_criterion(
+                        f'**{label}**　{case}{bad}\n\n{tail}\n\n**{retry}**　x',
+                        lang, 'craft/08-x.md')
+            with self.assertRaises(ValueError):
+                application_criterion(f'**{label}**　{hints[0]}\n\n{tail}', lang, 'craft/08-x.md')

@@ -49,11 +49,11 @@ You favor the left counter and a friend favors the right. Whenever you eat toget
 
 ## Historical Context
 
-One source on confirmation bias is Nickerson’s 1998 review. It examines how we seek and interpret evidence in favor of existing beliefs. When the noodles at a favorite shop taste good, you credit the cook. When they come out soggy you blame the rush. Would you explain the same two bowls the same way at a shop you dislike? Try the question with a person’s work too.
+One source on confirmation bias is Nickerson’s 1998 review. It examines how we seek and interpret evidence in favor of existing beliefs. When the noodles at a favorite shop taste good, you credit the cook. When they come out soggy you blame the rush. Would you explain the same two bowls the same way at a shop you dislike? Try it with a person’s work too.
 
 Agree beforehand which days to count and how to handle ties. Missing entries will be easier to spot. An estimate can also shift before anyone has seen the records.
 
-Tversky and Kahneman (1974) described a spinning wheel experiment to test the hypothesis that a starting number can influence an estimate. People saw a number and judged whether the percentage of UN members that were African countries was higher or lower. Then they estimated that percentage. Groups starting at 10 and 65 gave median estimates of 25% and 45%, respectively. Sort the estimates and take the middle one, or average the middle two if the count is even. The gap of 20 percentage points compares groups. It tells us little about how much any one person shifted (see “Insufficient adjustment”).
+Tversky and Kahneman (1974) used a spinning wheel to test the hypothesis that a starting number influences an estimate. People judged whether the African share of UN members was above or below a shown number, then estimated it. Groups starting at 10 and 65 gave median estimates of 25% and 45%. That 20-point gap compares groups. It says little about any individual’s shift (see “Insufficient adjustment”).
 
 Would the shift show up with new people and new questions? In 2014 Klein and colleagues reported a study across many sites. All four estimation tasks showed anchoring. On each task the group given a higher starting number tended to estimate higher. One question asked for the height of Everest. The team repeated a different set of tasks. This cannot establish a fixed 20-point gap on the wheel question.
 
@@ -185,11 +185,11 @@ A log of wins alone hides the [comparisons](03-evidence-and-science.md) you need
 
 ## Knowledge check
 
-**Try a new case** A poster shows five glowing reviews. Can you infer the share of satisfied customers? Answer unaided and mark the least certain step.
+**Try a new case** A poster shows five glowing reviews. Can you infer the share of satisfied customers? Answer unaided, mark the least certain step, and write two possible selection histories and a distinguishing record.
 
 <details><summary>Check and retry</summary>
 
-The five may be all the responses, so 5 ÷ 5 = 100% are positive. Or they could be the only positive ones among a hundred, giving 5 ÷ 100 = 5%. Check the period, repeat reviewers and nonrespondents. Did the question even measure satisfaction?
+The poster alone does not show the satisfaction share or how the five were selected. Two histories fit: every reply from one period (5 ÷ 5 = 100%), or a hundred replies with only these five positive ones posted (5 ÷ 100 = 5%). Seek the total replies, omitted negatives, repeat reviewers and what was asked to distinguish them. Without a record of the selection, mark the history unknown.
 
 </details>
 

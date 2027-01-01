@@ -44,7 +44,7 @@ Philosophy 5. Estimated reading time: 12 minutes. [Evidence](03-evidence-and-sci
 
 ## Opening
 
-At lunch the wall clock shows twelve. You tell a friend it is noon. The teacher checks a watch and agrees. A minute later the clock hands have not moved. The clock stopped at midnight.
+At lunch the wall clock shows twelve. You tell a friend it is noon; the teacher checks a watch and agrees. A minute later the hands have not moved; the clock stopped at midnight.
 
 > **Stop and Think** Go back to the instant after you spoke, before the teacher checked. You believed what you said. It was true. What reason did you have to believe it? Did you know the time?
 
@@ -54,11 +54,11 @@ Suppose the clock has always been accurate as far as you know. Walk in a minute 
 
 ## Historical Context
 
-Russell discussed the stopped clock in 1923. On one account, you know something if you believe it, it is true and you have good reason to believe it. Does past accuracy give good reason to rely on this broken clock? Even if it does, what about luck? Philosophers disagree over the conditions for knowledge.
+Russell discussed the stopped clock in 1923. On one account, you know something if you believe it, it is true and have good reason to believe it. Does past accuracy justify relying on this broken clock? What about luck? Philosophers disagree over the conditions for knowledge.
 
-A forecaster gives an 80 percent chance of rain at school tomorrow morning. If it stays dry, have you found a fault like the broken clock? The forecast left a 20 percent chance of a dry morning.
+A forecaster gives an 80 percent chance of rain at school tomorrow. If it stays dry, have you found a fault like the broken clock? The forecast left a 20 percent chance of a dry morning.
 
-Define what counts. In our example both forecaster and observer use at least one millimetre on the school rain gauge from 6 a.m. to noon. Assume rain is the only possible precipitation.
+Define what counts. In our example both forecaster and observer use at least one millimetre on the school gauge from 6 a.m. to noon. Assume rain is the only precipitation.
 
 ## Core Concepts
 
@@ -66,9 +66,9 @@ Define what counts. In our example both forecaster and observer use at least one
 
 **What did you just discover?** Four wet mornings in ten give 4 ÷ 10 = 40%. Subtracting percentages gives a gap in percentage points. Here 80% − 40% = 40 percentage points. The forecast ran high in this batch. To check **epistemic calibration**, compare how confident you were with how often the predicted event happened at that confidence level. A fresh sample could differ.
 
-**A hypothesis to test** If forecasts often run high, the next batch at 80 percent for the same place, season and lead time might again fall short. How would you revise this guess if several batches landed near or above 80 percent?
+**A hypothesis to test** If forecasts often run high, the next batch at 80 percent for the same place, season and lead time might fall short. How would you revise this guess if several batches landed near or above 80 percent?
 
-The source for this check is the US National Weather Service’s guide to forecast reliability. Our rain threshold and records are invented for practice.
+The source is the US National Weather Service’s guide to forecast reliability. Our rain threshold and records are invented for practice.
 
 We can also learn from what others tell us. Philosophers call this **testimony**. Does skill in forecasting qualify the speaker to inspect a bridge?
 
@@ -88,11 +88,11 @@ Use [Models and Uncertainty](../nature/07-models-and-uncertainty.md) to check wh
 
 ### When can two forecasts both make sense?
 
-The US National Weather Service defines precipitation probability for a place and time period. A forecast for school tomorrow morning differs from one for the mountain at any time tomorrow. Mark both on a map and calendar. Rain on the mountain cannot fill in a school observation.
+The US National Weather Service defines precipitation probability for a place and period. A school-morning forecast differs from one for the mountain all day. Mark both on a map and calendar. Mountain rain cannot fill in a school observation.
 
 For ten school mornings, a day ahead, A always gives 80 percent, B gives 40. Four wet mornings match B. A is forty percentage points high. Eight give 8 ÷ 10 = 80%, matching A. B is forty points low. Choose dates before seeing results.
 
-Check who knows what. A station technician can explain instrument faults, a forecaster can explain the probability, and school staff can inspect the field. A decision about sports day may require all three kinds of testimony. What changes if all three reported seeing the same puddle?
+Check who knows what. A technician can explain instrument faults, a forecaster the probability, and school staff the field. Sports day may need all three testimonies. What changes if all three reported the same puddle?
 
 ### Can either forecast help you pick a day?
 
@@ -124,7 +124,7 @@ Ask for an explanation, then a knot without a demonstration. Finally switch the 
 
 Here transfer means using the method under new conditions. One success could be luck. Try fresh string. If the knot slips, ask Lin to point to the next loop before switching back to the usual hand. Choosing the right loop but failing to tighten the knot calls for different practice from picking the wrong loop. Now ask Lin to [announce a room change](../craft/04-writing-and-communication.md#after-three-drafts-can-you-write-the-next-notice). How would you test explaining the method, writing the notice and handling a different change?
 
-Bloom and colleagues separated comprehension from application in their 1956 classification. Polanyi asked a different question in 1966. You recognize a familiar face. Can you name every clue so a stranger can pick it out? You may recognize the face even if your explanation falls short. How can you tell difficulty explaining from difficulty doing?
+Bloom and colleagues separated comprehension from application in 1956; Polanyi asked a different question in 1966. You recognize a familiar face but may not name clues a stranger could use. How do you tell difficulty explaining from difficulty doing?
 
 ### Why is half a word missing?
 
@@ -143,15 +143,13 @@ Predict which step you can complete alone, then find the first pause. [Monitorin
 ### How far can written instructions take you?
 
 **Example 1: Math problem.**
-Close the book and try a new problem. If you recall the formula but miss a condition, compare two similar problems and circle the difference that rules out the formula in one of them.
-
-Explain the solution in your own words, then try a different problem on your own. If you solve it but struggle to explain it, draw the key step. Is the difficulty in the reasoning or in putting it into words?
+Close the book and try a new problem. If you recall the formula but miss a condition, compare two similar problems and circle the difference. Explain the solution in your own words, then try a different problem. If you solve it but cannot explain it, draw the key step: is the difficulty reasoning or wording?
 
 **Example 2: Learning to cook.**
-A recipe says to stir-fry for three minutes on high heat. On a different stove, compare the color and sound with the demonstration to decide whether to stop sooner.
+A recipe says three minutes on high heat. On another stove, compare colour and sound with the demonstration to decide when to stop.
 
 **Example 3: Learning to communicate.**
-You can write down “listen first.” When to respond depends on the conversation. If someone pauses, ask whether they want to add anything and check your reading of the pause.
+You can write “listen first”; when to respond depends on the conversation. If someone pauses, ask whether they want to add anything.
 
 ## A Word from the Author
 
@@ -215,11 +213,11 @@ If you guaranteed arrival, draw two blocked routes. Then plan a talk that can go
 
 ## Knowledge check
 
-**Try a new case** Three experts cite one faulty table. Each of fifteen buses had an 80 percent chance of arriving on time according to the forecast. The table lists twelve as punctual. Which step can you check? How many independent sources of arrival data are there? Answer unaided and mark the least certain step.
+**Try a new case** Three experts cite one faulty table. The forecast gave each of fifteen buses an 80 percent chance of arriving on time; the table lists twelve as punctual. Which step can you check? Which independent record would you seek, and how would you verify its origin? Answer unaided, mark the least certain step, and write the record and its origin check.
 
 <details><summary>Check and retry</summary>
 
-Using the table, 12 ÷ 15 = 80%. That group matches on paper. There is only one source. Correct arithmetic cannot rule out omissions. Look for independent arrival records.
+Using the table, 12 ÷ 15 = 80%, matching the forecast. That checks only paper arithmetic; the twelve on-time arrivals lack an independent arrival record. One shared table is not three sources. If rows may be missing, seek a same-day station arrival register, driver handover sheet or passenger log. Check that it covers these fifteen buses at the same station and date, who wrote it and when, and whether it matches the timetable. Whether such a record exists, and how these buses were selected, is unknown from the table; mark it unknown if none is found.
 
 </details>
 

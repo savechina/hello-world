@@ -23,7 +23,7 @@
       "label": "Check 1 · metacognitive calibration",
       "chapter": "01-self-knowledge-and-calibration.md",
       "criteria": "Record predictions before checking each outcome. Try a different way to measure error and decide how much slack to allow next time.",
-      "worked_case": "You expect to hand in work on time. A friend says you often get the timing wrong. What would you record to find out whether both statements can hold? Before starting, record when you expect to submit, your chance of being on time and the deadline. Log interruptions and actual submission. Say you predicted 5:10, the deadline was 5:30 and you submitted at 5:20. You were ten minutes later than predicted and still ten minutes early. One example shows both can happen together. To check “often,” agree on how far off counts as a miss, then compare several similar tasks. Keep your original numbers when you make a new estimate."
+      "worked_case": "You expect to hand in work on time. A friend says you often get the timing wrong. What would you record to find out whether both statements can hold? Before starting, record when you expect to submit, your chance of being on time and the deadline. Log interruptions and actual submission. Say you predicted 5:10, the deadline was 5:30 and you submitted at 5:20. You were ten minutes later than predicted and still ten minutes early. One example shows both can hold. To check “often,” agree how far off counts as a miss, set the check date, then compare several similar tasks. Keep your original numbers when you make a new estimate."
     },
     {
       "id": "self-determination",
@@ -45,7 +45,7 @@
       "label": "Check 2 · self determination",
       "chapter": "02-motivation-goals-and-habits.md",
       "criteria": "Turn a goal into a visible first action. Compare days with and without a prompt and check what else differs between them.",
-      "worked_case": "How could you test a reminder to sort photos? Set aside ten similar photos per session. Keep the time allowance fixed. Define completion first. Vary reminders across comparable days and count starts and finishes separately. If you only counted alerts, revisit Xia’s week."
+      "worked_case": "How could you test a reminder to sort photos? Use ten similar photos per session. Keep the time allowance fixed. Define completion first. Set the check date, vary reminders on comparable days, and count starts and finishes. Counting only alerts? Revisit Xia’s week."
     },
     {
       "id": "emotion-regulation",
@@ -89,7 +89,7 @@
       "label": "Check 4 · experiential learning",
       "chapter": "04-learning-from-experience.md",
       "criteria": "Use an experience to propose an explanation you can test next time. Change the denominator or a condition before deciding what to keep.",
-      "worked_case": "You used a checklist yesterday and forgot nothing. Would you use it again today? If it costs little time, you could keep it for now. Yesterday’s items might have been unusually easy to remember. On comparable days with similar loads, track time and omissions with and without a list. In a trial, pack from memory, then note what the list adds. Check the actual contents before leaving either way. If the same item keeps getting missed, revise the list or move that item."
+      "worked_case": "You used a checklist yesterday and forgot nothing. Would you use it again today? If it costs little, keep it for now. Yesterday’s items may have been unusually easy. Set the next check date. On comparable days with similar loads, track time and omissions with and without a list. In a trial, pack from memory, then note what the list adds. Check the actual contents before leaving either way. If the same item keeps getting missed, revise the list or move that item."
     },
     {
       "id": "social-connection",
@@ -111,7 +111,7 @@
       "label": "Check 5 · social connection",
       "chapter": "05-relationships-and-communication.md",
       "criteria": "Give two accounts of the same response. Offer an invitation the other person can decline and adapt the next contact to their reply.",
-      "worked_case": "An old friend rarely writes after moving. How could you stay in touch? Ask whether occasional messages or a short scheduled call would suit your friend. Try it if both of you want to, then compare how the timing felt. Respect a preference for less contact. Silence gives neither a reason nor permission."
+      "worked_case": "An old friend rarely writes after moving. How could you stay in touch? Ask whether occasional messages or a short call would suit your friend. If both want to, try it, set a review date, then compare how the timing felt. Respect less contact. Silence gives neither a reason nor permission."
     },
     {
       "id": "eudaimonic-wellbeing",
@@ -133,7 +133,7 @@
       "label": "Check 6 · eudaimonic wellbeing",
       "chapter": "06-meaning-values-and-wellbeing.md",
       "criteria": "Record how the experience felt and what still mattered later. Use two records to explain a choice and what you would still ask the person involved.",
-      "worked_case": "Two events occupy the same Saturday afternoon in full. Would you enter a contest for a certificate or help someone organise materials anonymously? Pick one and name a condition that could change your mind. I would keep a promise to help. If someone else can help and the prize gives access to training I need, I might ask to reschedule. To check the need for training, [try without hints](../craft/03-learning-and-mastery.md#where-did-you-stall-without-prompts). You could also start with the contest and say when you would withdraw. If you wrote “worth more”, would losing recognition or training change your choice?"
+      "worked_case": "Two events fill the same Saturday afternoon. Would you enter a contest for a certificate or help someone organise materials anonymously? Pick one and name a condition that could change your mind. I would keep a promise to help. If someone else can help and the prize gives access to training I need, I might ask to reschedule. To check the need for training, [try without hints](../craft/03-learning-and-mastery.md#where-did-you-stall-without-prompts). You could start with the contest, say when you would withdraw, and set a review date. If you wrote “worth more”, would losing recognition or training change it?"
     },
     {
       "id": "real-options",
@@ -155,7 +155,7 @@
       "label": "Check 7 · real options",
       "chapter": "07-life-strategy-under-uncertainty.md",
       "criteria": "Mark the trial, results and exit deadline on a timeline. Move the deadline and check which news can still affect your choice.",
-      "worked_case": "A club wants a year’s commitment. How could you try the role first? Arrange a trial shift and log preparation, travel and duty time. Check that you can still decline afterward. If there is no trial, review past schedules and exit duties and list what remains uncertain."
+      "worked_case": "A club wants a year’s commitment. How could you try the role first? Agree the trial’s end, arrange a trial shift and log preparation, travel and duty time. Check you can still decline afterward. Without a trial, review past schedules and exit duties; list what remains uncertain."
     },
     {
       "id": "stakeholder-analysis",
@@ -177,7 +177,7 @@
       "label": "Check 8 · stakeholder analysis",
       "chapter": "08-choices-and-responsibility.md",
       "criteria": "Name who needs to know what when a promise changes. Arrange a handoff you can check and a remedy if delivery fails.",
-      "worked_case": "You withdraw a promise to lend a camera. What now? Contact the borrower, confirm they heard and ask what plans depend on the camera. If you only said “Someone will take it over”, revisit the volunteer who agreed to open the door. What did the substitute accept? Get permission to lend someone else’s camera. Agree on a solution, time, place and costs with the borrower."
+      "worked_case": "You withdraw a promise to lend a camera. What now? Write promptly: what changed, which plans depend on it, and your alternative (another time, device or lender). Ask the borrower to confirm receipt and the next step. Check what any substitute accepted, and get permission before lending someone else’s camera. Agree a solution, time, place and cost; set a review date and contact them again if nothing has arrived."
     },
     {
       "id": "life-case-9",
@@ -192,7 +192,7 @@
       "label": "Check 9 · metacognitive calibration",
       "chapter": "09-comprehensive-review.md",
       "criteria": "Turn an impression into a record you can check. Give two explanations for a blank, revise the recording method and set a review date.",
-      "worked_case": "You think you rarely forget to check a plant in your care. How could you check this impression on your own and decide whether to change next week’s routine? For instance, plan one check a day. Predict how many you will miss out of seven. Log inspection, action and reason separately. An inspection can end with no watering. If you miss checks at a busy hour, move the reminder and compare missed checks over another week. If you counted watering alone, revisit attendance and practice time."
+      "worked_case": "You think you rarely forget to check a plant in your care. How could you check this impression on your own and decide whether to change next week’s routine? For instance, set the week’s dates, plan one check a day and predict how many of seven you will miss. Log inspection, action and reason separately. An inspection can end with no watering. If misses cluster at a busy hour, move the reminder and compare another week. If you counted watering alone, revisit attendance and practice time."
     }
   ],
   "edges": [

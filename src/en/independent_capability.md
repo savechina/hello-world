@@ -2,7 +2,7 @@
 
 The paper goes to print tomorrow. Your school has 300 students. Both audiences consisted entirely of students from this school. There were 180 at the first talk and 170 at the second. Each person was counted once per talk. Draft a headline. Give a number you can defend, your reason and a record you would like to see.
 
-Read any path on its own. The four levels are **Know the world**, **Make sense of the world**, **Understand the world** and **Independent judgment and action**. Practice the last here. AI can draft. You decide what to print, revise or check.
+Read any path alone. The four levels are **Know the world**, **Make sense of the world**, **Understand the world** and **Independent judgment and action**. Practice it here. AI can draft; you decide what to print or check.
 
 ## Independent Capability Map
 
@@ -51,7 +51,7 @@ I wrote “3 students, 5 visits across three talks.” Counting by talk gives 2 
 
 Try a small step only if it is cheap, safe to undo and gives feedback. For lasting decisions, check comparable cases, [frontier pages](world_logic.md#six-paths-as-lenses) and expert views. Get an independent check. Set conditions and exit limits before a one-time commitment. Others’ success cannot guarantee yours.
 
-Reviewing your mistake fits Self-inward. Handing a draft to a reader fits Work-outward. Counting household supplies can put the same idea to use in Life-settle. The scenarios can overlap. In a chapter, pause, name what you discovered and describe how you reasoned. Try the closing task alone, then bring the seven steps together in a project.
+Reviewing a mistake fits Self-inward. Handing a draft to a reader fits Work-outward; counting household supplies applies the idea to Life-settle. Pause, name what you discovered and how you reasoned, then try the closing task alone and link the seven steps in one project.
 
 ## Verifying AI Outputs
 
@@ -301,6 +301,34 @@ The champion might already have read quickly. Even if training speeds up reading
 
 </details>
 
+#### Path Practice Project Brief: Nature
+
+[Review the path project](nature/09-comprehensive-review.md#path-practice-project)
+
+**Goal** Garden butterfly sightings fell from 12 to 6. How did duration and sightings per minute each change? You can also study water level, shadows or a network.
+
+**Deliverable** Draw the predictions of two explanations. Hand over the diagram, two records, your comparison and a next test.
+
+**Time and materials** Allow one to two hours. Keep route, counting rule and duration fixed. Note time and weather. Separately, use two hypothetical pairs to test the effect of duration. Both pairs give 12 sightings then 6. One pair lasts 20 minutes each, the other 20 then 10 minutes.
+
+**Success criteria** Compare sightings per minute. Say which observations fit, conflict or fail to distinguish. Which differences could you miss? One butterfly could appear twice.
+
+**Feedback and solo check** Invite an independent count. Alone, compute the paper rates, then check per ten minutes. Repeat at a similar time on another day. Record unresolved differences.
+
+**Reflect** Would equal counts imply equal population sizes?
+
+**Where it fits** Work-outward. Leave a method someone else can repeat.
+
+**AI use** Observe first. Check for confusion between sightings and individuals.
+
+**Safety and privacy** Observe from a safe spot without chasing or catching anything.
+
+<details><summary>Check rates per minute</summary>
+
+The first pair drops from 12 ÷ 20 = 0.6 to 6 ÷ 20 = 0.3 per minute. The second ends at 6 ÷ 10 = 0.6, unchanged over half the time. One extra sighting changes the rate by 0.1 per minute over ten minutes and by 1 ÷ 20 = 0.05 over twenty. Neither step rules out chance variation or counts distinct butterflies.
+
+</details>
+
 #### Path Practice Project Brief: Society
 
 [Review the path project](society/09-comprehensive-review.md#path-practice-project)
@@ -379,43 +407,18 @@ You met on four of five planned days. Your friend waited 40 minutes in all. If 1
 
 **Safety and privacy** Seek consent. Record actions only. Keep real borrowing records out.
 
+**Cross-path option** Try the [shared equipment service](craft/09-deliver-and-review.md#equipment-service): estimate capacity, test demand, trace feedback, assign allocation and responsibility, then hand off a prototype.
+
 <details><summary>Check one handoff</summary>
 
 One donation, one return, both in the right boxes. Two new lines in the log. Was the donation recorded or the return entered twice? The fixes differ. Recheck codes, dates and log location.
 
 </details>
 
-#### Path Practice Project Brief: Nature
-
-[Review the path project](nature/09-comprehensive-review.md#path-practice-project)
-
-**Goal** Garden butterfly sightings fell from 12 to 6. How did duration and sightings per minute each change? You can also study water level, shadows or a network.
-
-**Deliverable** Draw the predictions of two explanations. Hand over the diagram, two records, your comparison and a next test.
-
-**Time and materials** Allow one to two hours. Keep route, counting rule and duration fixed. Note time and weather. Separately, use two hypothetical pairs to test the effect of duration. Both pairs give 12 sightings then 6. One pair lasts 20 minutes each, the other 20 then 10 minutes.
-
-**Success criteria** Compare sightings per minute. Say which observations fit, conflict or fail to distinguish. Which differences could you miss? One butterfly could appear twice.
-
-**Feedback and solo check** Invite an independent count. Alone, compute the paper rates, then check per ten minutes. Repeat at a similar time on another day. Record unresolved differences.
-
-**Reflect** Would equal counts imply equal population sizes?
-
-**Where it fits** Work-outward. Leave a method someone else can repeat.
-
-**AI use** Observe first. Check for confusion between sightings and individuals.
-
-**Safety and privacy** Observe from a safe spot without chasing or catching anything.
-
-<details><summary>Check rates per minute</summary>
-
-The first pair drops from 12 ÷ 20 = 0.6 to 6 ÷ 20 = 0.3 per minute. The second ends at 6 ÷ 10 = 0.6, unchanged over half the time. One extra sighting changes the rate by 0.1 per minute over ten minutes and by 1 ÷ 20 = 0.05 over twenty. Neither step rules out chance variation or counts distinct butterflies.
-
-</details>
 
 ## Limits and Safety
 
-Given your time, tools and expertise, what can you check? A worked example may be clear while the hypotheses of a research proof remain obscure. Checking one instruction leaves most of a commercial processor unexamined. Take the open questions to someone qualified.
+Given your time, tools and expertise, what can you check? A worked example may be clear while a proof's hypotheses remain obscure. Checking one instruction leaves most of a processor unexamined. Take open questions to someone qualified.
 
 Seek appropriate professional help for high-stakes medical, mental health, legal, relationship, financial or safety decisions. Self-experiment cannot replace it.
 

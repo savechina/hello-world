@@ -192,19 +192,19 @@ Ask a partner to read only the new notice and invent an outcome it allows that w
 
 ## Knowledge check
 
-**Try a new case** Every product meeting the standard has a label. A sample certainly has no label. Can you rule out its meeting the standard? Answer unaided and mark the least certain step.
+**Try a new case** Every product meeting the standard has a label. A sample certainly has no label. Can you rule out its meeting the standard? Could a counterexample exist with both premises fixed? Answer unaided, mark the least certain step, and write the premise needed.
 
 <details><summary>Check and retry</summary>
 
-Suppose it meets the standard. The rule requires a label now, contradicting the observation. So if the rule holds and the label really is absent, the sample cannot meet the standard. Going from “meets the standard implies a label” to “no label implies it falls short” gives the contrapositive. A rule about labeling at the factory would leave room for a label to fall off later.
+Suppose it meets the standard. The rule requires a label now, contradicting the observation. With both fixed, the sample cannot meet the standard and no counterexample exists. “Meets the standard implies a label” gives the contrapositive “no label implies falling short.” A factory-labeling rule would let a label fall off later.
 
 </details>
 
-**Try again** Change the rule to “Only products meeting the standard have labels.” Does the lack of a label rule out meeting the standard?
+**Try again** Change the rule to “Only products meeting the standard have labels.” Does a missing label rule out meeting the standard? Give a counterexample under the reversed rule.
 
 <details><summary>Check the second attempt</summary>
 
-Draw two products that meet the standard. A has a label and B awaits one. Every labeled product meets the standard. B does too. The pair obeys the new rule and defeats the earlier inference.
+Two products meet the standard: A is labeled, B is not. B satisfies “only products meeting the standard have labels” and still has no label. So B is a counterexample to “no label rules out meeting the standard,” and a missing label cannot rule it out.
 
 </details>
 

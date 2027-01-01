@@ -1,7 +1,8 @@
 // Exercise the actual built redirect scripts offline, including encoded Chinese IDs.
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {existsSync, readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
+import path from 'node:path';
 
 const base = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, base), 'utf8');
@@ -98,3 +99,37 @@ for (const lang of ['zh', 'en']) {
   assert.ok(ids.has(lang + '/learning_path.html'));
 }
 console.log(urls.length, 'search results checked on', ids.size, 'pages');
+
+// T937: both TOCs, direct entry and previous/next across every path boundary.
+const summary = read('src/SUMMARY.md');
+const targets = [...summary.matchAll(/\]\(([^)\n]+\.md)\)/g)]
+  .map(m => m[1].replace(/^README\.md$/, 'index.html').replace(/\.md$/, '.html'));
+for (const target of targets) {
+  const file = new URL('book/' + target, base);
+  assert.ok(existsSync(file), 'missing direct entry ' + target);
+}
+const toc = read('book/toc.html');
+const tocLinks = [...toc.matchAll(/href="([^"]+\.html)(?:#[^"]*)?"/g)].map(m => m[1])
+  .filter(link => !/^https?:/.test(link));
+assert.deepEqual(tocLinks, targets, 'built TOC order for both languages');
+const boundaries = [
+  ['math/frontier', 'philosophy/01-problem-framing'],
+  ['philosophy/frontier', 'nature/01-systems-and-feedback'],
+  ['nature/frontier', 'society/01-scarcity-and-choice'],
+  ['society/frontier', 'life/01-self-knowledge-and-calibration'],
+  ['life/frontier', 'craft/01-choosing-problems'],
+];
+function navTarget(page, html, rel) {
+  const match = html.match(new RegExp(`<a[^>]*rel="${rel}[^"]*"[^>]*href="([^"]+)"`));
+  assert.ok(match, page + ' missing ' + rel);
+  return path.posix.normalize(path.posix.join(path.posix.dirname(page), match[1]));
+}
+for (const lang of ['zh', 'en']) {
+  for (const [before, after] of boundaries) {
+    const from = `${lang}/${before}.html`;
+    const to = `${lang}/${after}.html`;
+    assert.equal(navTarget(from, read('book/' + from), 'next'), to, 'next across ' + from);
+    assert.equal(navTarget(to, read('book/' + to), 'prev'), from, 'prev across ' + to);
+  }
+}
+console.log('2 TOCs,', boundaries.length * 2, 'boundary links and direct entries checked');

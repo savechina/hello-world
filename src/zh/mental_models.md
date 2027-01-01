@@ -139,10 +139,10 @@
 
 - **数学**。用[日均数](math/02-statistics-judgment.md)查工作量。若还剩五天，每天十页够吗？碰上两天没空会怎样？
 - **思想**。怎样才算读完？先[界定问题](philosophy/01-problem-framing.md)，再从反面想想自己是不是[只记了顺利的几次](philosophy/04-cognitive-biases.md)。
+- **自然**。若走错会触发修图，修图又改变下一次走法，就能画出[反馈回路](nature/01-systems-and-feedback.md)。再看[网络](nature/06-networks-and-contagion.md)，图被转发五十次，有多少不同的人收到？
 - **社会**。对照[信息传播](society/07-information-media-and-networks.md)，追查三条引文是否抄自同一份记录。若有人把阅读进度比作[信贷扩张](society/08-financial-cycles.md)，请他指出类似本金、利息和还款的量分别是什么。
 - **人生**。用 [ABZ 计划](life/07-life-strategy-under-uncertainty.md)留一个交不出图时的退路。比较[多花一小时](life/06-meaning-values-and-wellbeing.md)的得失。试着给[每天动笔](life/02-motivation-goals-and-habits.md)找一个提醒。[复盘](life/04-learning-from-experience.md)时检查上次练习究竟改变了下一次的什么。
 - **创造**。[存下的笔记好找](craft/03-learning-and-mastery.md)，就能画对路吗？先做[纸样](craft/05-making-and-engineering.md)，让新读者试着走。若走错，记录第一个岔口。
-- **自然**。若走错会触发修图，修图又改变下一次走法，就能画出[反馈回路](nature/01-systems-and-feedback.md)。再看[网络](nature/06-networks-and-contagion.md)，图被转发五十次，有多少不同的人收到？
 
 </details>
 
@@ -181,10 +181,10 @@
 | 我想查什么 | 可以从哪儿开始 |
 |---|---|
 | 思想 · 理由够不够？ | [问题界定](#problem-framing-问题界定)、[论证结构](#argument-anatomy-论证结构)、[因果推断](#causal-inference-因果推断)、[启发式与偏差](#heuristics-and-biases-启发式与偏差)、[证据与信心校准](#epistemic-calibration-证据与信心校准)、[价值多元](#value-pluralism-价值多元)、[期望与风险](#expected-value-and-risk-期望与风险)、[控制二分](#dichotomy-of-control-控制二分) |
+| 自然 · 什么过程留下了这些记录？ | [反馈回路](#feedback-loops-反馈回路)、[涌现](#emergence-涌现)、[能量守恒](#energy-conservation-能量守恒)、[自然选择](#natural-selection-自然选择)、[地球系统循环](#earth-system-cycles-地球系统循环)、[网络扩散](#network-diffusion-网络扩散)、[测量误差](#measurement-error-测量误差)、[临界点](#tipping-points-临界点) |
 | 社会 · 谁受规则影响？ | [机会成本](#opportunity-cost-机会成本)、[供求关系](#supply-and-demand-供求关系)、[外部性](#externalities-外部性)、[比较优势](#comparative-advantage-比较优势)、[集体行动](#collective-action-集体行动)、[激励](#incentives-激励)、[信用与时间价值](#credit-and-time-value-信用与时间价值)、[信息传播](#information-diffusion-信息传播)、[金融周期](#financial-cycles-金融周期) |
 | 人生 · 我能怎样选择？ | [自我校准](#metacognitive-calibration-自我校准)、[自主与动机](#self-determination-自主与动机)、[情绪调节](#emotion-regulation-情绪调节)、[经验学习](#experiential-learning-经验学习)、[社会联结](#social-connection-社会联结)、[意义与幸福](#eudaimonic-wellbeing-意义与幸福)、[保留选择](#real-options-保留选择)、[利益相关者](#stakeholder-analysis-利益相关者) |
 | 创造 · 别人用得上吗？ | [目标与手段](#means-ends-analysis-目标与手段)、[功能分解](#functional-decomposition-功能分解)、[提取练习](#retrieval-practice-提取练习)、[读者视角](#audience-design-读者视角)、[原型测试](#prototype-testing-原型测试)、[多标准选择](#multi-criteria-decision-多标准选择)、[团队协调](#team-coordination-团队协调)、[人机分工](#function-allocation-人机分工)、[自动化偏差](#automation-bias-自动化偏差) |
-| 自然 · 什么过程留下了这些记录？ | [反馈回路](#feedback-loops-反馈回路)、[涌现](#emergence-涌现)、[能量守恒](#energy-conservation-能量守恒)、[自然选择](#natural-selection-自然选择)、[地球系统循环](#earth-system-cycles-地球系统循环)、[网络扩散](#network-diffusion-网络扩散)、[测量误差](#measurement-error-测量误差)、[临界点](#tipping-points-临界点) |
 
 ### 问题界定 {#problem-framing-问题界定}
 
@@ -263,6 +263,90 @@
 <details><summary>分开能做的和还要查的</summary>
 
 你可以决定是否改期、挪近座位并检查音响。若答应 8:55 前发通知，就查发送记录。发出也不能保证大家都收到，更不能断定没来的人不想听。把行动、渠道和对方的决定分开核对。 回到[斯多葛与实践智慧](philosophy/08-stoicism-and-practical-wisdom.md)。
+
+</details>
+
+### 反馈回路 {#feedback-loops-反馈回路}
+
+水槽原有五升水，没漏也没满，每分钟进三升、出两升。到七升时浮球会让进水降到每分钟两升。若阀门晚一分钟才调低，两分钟末和三分钟末各有多少水？
+
+<details><summary>把读数和开关时间排在一起</summary>
+
+每分钟净增一升，依次有 6、7、8 升。若没有延迟，第三分钟就能保持 7 升。水量改变浮球位置，浮球调进水，进水再改水量，这才绕成反馈回路。查读数和动作的时间，不能只凭越线认定阀门坏了。 回到[系统与反馈：看见回路、存量与延迟](nature/01-systems-and-feedback.md)。
+
+</details>
+
+### 涌现 {#emergence-涌现}
+
+六张牌依次编号一至六，每张的箭头指向下一张，六指回一。从一出发走十步，会离开圈吗？停在哪张？
+
+<details><summary>追一遍局部规则</summary>
+
+每一步都指向圈内。走六步回到一，再走四步停在五。每张只规定下一步，合起来却有重复绕行的模式。要解释这个整体模式，得说明箭头如何连接。若把六接到圈外，原来的循环就会断。 回到[复杂性与涌现](nature/02-complexity-and-emergence.md)。
+
+</details>
+
+### 能量守恒 {#energy-conservation-能量守恒}
+
+密封冰水瓶里少了十克冰、多了十克液态水，温度仍在熔点附近。两次都把外壁擦干。整瓶会轻十克吗？没升温能说明没吸热吗？
+
+<details><summary>分别记质量和能量</summary>
+
+普通秤上，冰少的十克和水多的十克相抵。密封能防水漏出，瓶壁仍可传热。[熔化时能量可以用来改变物质的状态](https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes)。要核对能量守恒，得把瓶内能量的变化和穿过边界的能量都列出来。称重不能代替量热。 回到[物质、能量与转化](nature/03-energy-matter-and-transformation.md)。
+
+</details>
+
+### 自然选择 {#natural-selection-自然选择}
+
+上一代甲虫深色、浅色各十只，下一代分别三十只和十只。深色比例怎么变？你还要查什么，才有理由说深色在这里更利于繁殖？
+
+<details><summary>分开比例、遗传与繁殖结果</summary>
+
+由 10/20＝1/2 变成 30/40＝3/4。先查颜色差异能否遗传，再比较相近条件下两类甲虫平均每只留下多少后代。也可能有深色甲虫迁入。
+
+同一个基因的不同版本叫等位基因。哪些个体恰好留下更多后代，也能让这些版本在种群里的比例随机改变，这叫[遗传漂变](https://openstax.org/books/biology-2e/pages/19-1-population-evolution)。单看颜色计数无法把它排除。若两年都只查树干上看得见的甲虫，还要问是不是漏看了更多浅色的。漏看会改动记录，未必改变种群。 回到[演化与遗传：变异、选择与信息](nature/04-evolution-and-genetics.md)。
+
+</details>
+
+### 地球系统循环 {#earth-system-cycles-地球系统循环}
+
+秋天落了一地的叶子，春天只剩薄薄一层。只称剩下的叶子，能判断整片林地少了多少碳吗？画三条原来的碳可能走的路。
+
+<details><summary>沿着碳的去向画图</summary>
+
+有的留在土里，有的进入分解者体内，有的[经呼吸以二氧化碳回到空气](https://openstax.org/books/microbiology/pages/8-7-biogeochemical-cycles)，还可能被植物吸收。把林地内各处的转移同穿过边界的进出分开，才好算净变化。湿叶多出的重量也不能全算作新增的碳。 回到[生态与地球系统](nature/05-ecology-and-earth-systems.md)。
+
+</details>
+
+### 网络扩散 {#network-diffusion-网络扩散}
+
+起初只有甲知道消息。第一轮甲分别告诉乙和丙，第二轮乙和丙都只告诉丁。两轮共传了几次？有几个不同的新听众？
+
+<details><summary>数传递，再数人</summary>
+
+每轮各传两次，共四次。新听众是乙、丙、丁三人。若第二轮丙改为告诉戊，传递总数不变，新听众却有四人。只看传递次数，会漏掉联系是否重合。 回到[网络与传播：连接、扩散与阈值](nature/06-networks-and-contagion.md)。
+
+</details>
+
+### 测量误差 {#measurement-error-测量误差}
+
+两张灰纸放在不同底色上，左边的显得浅。只把两张灰纸交换位置，底色不动，仍然是左边显得浅。若要分清纸张、照明和背景的影响，下一步怎么摆？
+
+<details><summary>一次只换一个条件</summary>
+
+比纸张时，把两张轮流放在同一位置、同一底色上，用相同照明、角度和仪器测反射光。比背景时固定纸、位置和照明，只换底色。比照明时只换光源。每次都画两栏，一栏记仪器读数，一栏让观察者记下纸看起来有多浅。
+
+眼里的感光细胞[把光刺激转成神经信号](https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception)。[周围背景也会影响纸看起来有多浅](https://pubmed.ncbi.nlm.nih.gov/23664881/)。先说明要比读数还是感受。换个人按相反的次序看，若他两次都觉得一样，也记下来。 回到[模型与不确定性：地图不是疆域](nature/07-models-and-uncertainty.md)。
+
+</details>
+
+### 临界点 {#tipping-points-临界点}
+
+有两只碗，内外都圆滑，连底部也是弧面。一颗球静止在碗底，另一颗在倒扣的碗顶保持平衡。各向左挪一点，从静止松手。假设都能自由滚动，哪颗最初会向右？仅凭两张静止照片能判定稳定吗？
+
+<details><summary>先看受扰动后的方向</summary>
+
+碗内偏左的小球向右滚，碗顶偏左的继续向左。[沿坡的重力分量指向低处](https://openstax.org/books/university-physics-volume-1/pages/15-2-energy-in-simple-harmonic-motion)。要看靠近还是远离原位，得试小扰动。碗内若有阻力又不会卡住，球能逐渐停回底部。若另有一道脊，还得查怎样才会越过它。 回到[临界点与稳定性：系统何时会翻转](nature/08-tipping-points-and-stability.md)。
 
 </details>
 
@@ -523,90 +607,6 @@
 <details><summary>核对一行代表什么</summary>
 
 假如 AI 总结“今天有三个人还了书”，先别发稿。能肯定的是三行、两个不同书号。一个人可以一次还几本。若按书名编号，两册还可能共用一个号。因为信任自动生成的摘要就跳过核对，可能是[自动化偏差的一种表现](https://doi.org/10.1006/ijhc.1999.0252)。要报人数，先查日期和能去重的汇总记录，不要猜人名。 回到[做产品时，哪些事交给 AI？](craft/08-tools-and-ai.md#chart-check)。
-
-</details>
-
-### 反馈回路 {#feedback-loops-反馈回路}
-
-水槽原有五升水，没漏也没满，每分钟进三升、出两升。到七升时浮球会让进水降到每分钟两升。若阀门晚一分钟才调低，两分钟末和三分钟末各有多少水？
-
-<details><summary>把读数和开关时间排在一起</summary>
-
-每分钟净增一升，依次有 6、7、8 升。若没有延迟，第三分钟就能保持 7 升。水量改变浮球位置，浮球调进水，进水再改水量，这才绕成反馈回路。查读数和动作的时间，不能只凭越线认定阀门坏了。 回到[系统与反馈：看见回路、存量与延迟](nature/01-systems-and-feedback.md)。
-
-</details>
-
-### 涌现 {#emergence-涌现}
-
-六张牌依次编号一至六，每张的箭头指向下一张，六指回一。从一出发走十步，会离开圈吗？停在哪张？
-
-<details><summary>追一遍局部规则</summary>
-
-每一步都指向圈内。走六步回到一，再走四步停在五。每张只规定下一步，合起来却有重复绕行的模式。要解释这个整体模式，得说明箭头如何连接。若把六接到圈外，原来的循环就会断。 回到[复杂性与涌现](nature/02-complexity-and-emergence.md)。
-
-</details>
-
-### 能量守恒 {#energy-conservation-能量守恒}
-
-密封冰水瓶里少了十克冰、多了十克液态水，温度仍在熔点附近。两次都把外壁擦干。整瓶会轻十克吗？没升温能说明没吸热吗？
-
-<details><summary>分别记质量和能量</summary>
-
-普通秤上，冰少的十克和水多的十克相抵。密封能防水漏出，瓶壁仍可传热。[熔化时能量可以用来改变物质的状态](https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes)。要核对能量守恒，得把瓶内能量的变化和穿过边界的能量都列出来。称重不能代替量热。 回到[物质、能量与转化](nature/03-energy-matter-and-transformation.md)。
-
-</details>
-
-### 自然选择 {#natural-selection-自然选择}
-
-上一代甲虫深色、浅色各十只，下一代分别三十只和十只。深色比例怎么变？你还要查什么，才有理由说深色在这里更利于繁殖？
-
-<details><summary>分开比例、遗传与繁殖结果</summary>
-
-由 10/20＝1/2 变成 30/40＝3/4。先查颜色差异能否遗传，再比较相近条件下两类甲虫平均每只留下多少后代。也可能有深色甲虫迁入。
-
-同一个基因的不同版本叫等位基因。哪些个体恰好留下更多后代，也能让这些版本在种群里的比例随机改变，这叫[遗传漂变](https://openstax.org/books/biology-2e/pages/19-1-population-evolution)。单看颜色计数无法把它排除。若两年都只查树干上看得见的甲虫，还要问是不是漏看了更多浅色的。漏看会改动记录，未必改变种群。 回到[演化与遗传：变异、选择与信息](nature/04-evolution-and-genetics.md)。
-
-</details>
-
-### 地球系统循环 {#earth-system-cycles-地球系统循环}
-
-秋天落了一地的叶子，春天只剩薄薄一层。只称剩下的叶子，能判断整片林地少了多少碳吗？画三条原来的碳可能走的路。
-
-<details><summary>沿着碳的去向画图</summary>
-
-有的留在土里，有的进入分解者体内，有的[经呼吸以二氧化碳回到空气](https://openstax.org/books/microbiology/pages/8-7-biogeochemical-cycles)，还可能被植物吸收。把林地内各处的转移同穿过边界的进出分开，才好算净变化。湿叶多出的重量也不能全算作新增的碳。 回到[生态与地球系统](nature/05-ecology-and-earth-systems.md)。
-
-</details>
-
-### 网络扩散 {#network-diffusion-网络扩散}
-
-起初只有甲知道消息。第一轮甲分别告诉乙和丙，第二轮乙和丙都只告诉丁。两轮共传了几次？有几个不同的新听众？
-
-<details><summary>数传递，再数人</summary>
-
-每轮各传两次，共四次。新听众是乙、丙、丁三人。若第二轮丙改为告诉戊，传递总数不变，新听众却有四人。只看传递次数，会漏掉联系是否重合。 回到[网络与传播：连接、扩散与阈值](nature/06-networks-and-contagion.md)。
-
-</details>
-
-### 测量误差 {#measurement-error-测量误差}
-
-两张灰纸放在不同底色上，左边的显得浅。只把两张灰纸交换位置，底色不动，仍然是左边显得浅。若要分清纸张、照明和背景的影响，下一步怎么摆？
-
-<details><summary>一次只换一个条件</summary>
-
-比纸张时，把两张轮流放在同一位置、同一底色上，用相同照明、角度和仪器测反射光。比背景时固定纸、位置和照明，只换底色。比照明时只换光源。每次都画两栏，一栏记仪器读数，一栏让观察者记下纸看起来有多浅。
-
-眼里的感光细胞[把光刺激转成神经信号](https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception)。[周围背景也会影响纸看起来有多浅](https://pubmed.ncbi.nlm.nih.gov/23664881/)。先说明要比读数还是感受。换个人按相反的次序看，若他两次都觉得一样，也记下来。 回到[模型与不确定性：地图不是疆域](nature/07-models-and-uncertainty.md)。
-
-</details>
-
-### 临界点 {#tipping-points-临界点}
-
-有两只碗，内外都圆滑，连底部也是弧面。一颗球静止在碗底，另一颗在倒扣的碗顶保持平衡。各向左挪一点，从静止松手。假设都能自由滚动，哪颗最初会向右？仅凭两张静止照片能判定稳定吗？
-
-<details><summary>先看受扰动后的方向</summary>
-
-碗内偏左的小球向右滚，碗顶偏左的继续向左。[沿坡的重力分量指向低处](https://openstax.org/books/university-physics-volume-1/pages/15-2-energy-in-simple-harmonic-motion)。要看靠近还是远离原位，得试小扰动。碗内若有阻力又不会卡住，球能逐渐停回底部。若另有一道脊，还得查怎样才会越过它。 回到[临界点与稳定性：系统何时会翻转](nature/08-tipping-points-and-stability.md)。
 
 </details>
 

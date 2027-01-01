@@ -45,9 +45,9 @@ Society 3. Estimated reading time: 12 minutes. [Markets and Prices](02-markets-a
 
 ## Opening
 
-A drummer and the school radio presenter book rooms separately. They turn out to be next door at the same time on Thursday. Both rooms are free. The drummer finishes on time. On playback, the beat drowns out the last news item. Once the corridor is quiet, the presenter spends twenty minutes recording it again.
+A drummer and the school radio presenter book rooms separately. They turn out to be next door at the same time on Thursday. Both are free. The drummer finishes on time. On playback, the beat drowns out the last news item. Once the corridor is quiet, the presenter spends twenty minutes rerecording it.
 
-They need the rooms again. Assume the same schedule means another retake. Starting ten minutes later allows the news to finish but costs the drummer ten minutes of waiting. Both can complete their work either way. First count only the extra minutes each person spends.
+They need the rooms again. Assume the same schedule means another retake. Starting ten minutes later lets the news finish but costs the drummer ten minutes of waiting. Both can complete their work either way. First count only the extra minutes each person spends.
 
 > **Stop and Think**: Which slot saves the drummer time? If you schedule both rooms, how much extra time does each plan cost in total?
 
@@ -191,7 +191,7 @@ Externalities include the cost of a second recording borne by the group next doo
 
 ## Knowledge check
 
-**Try a new case** Rehearsal disrupts recording, nobody volunteers to fund shared lights and shared paper runs out. Would one rule solve all three? Answer unaided and mark the least certain step.
+**Try a new case** Rehearsal disrupts recording, nobody volunteers to fund shared lights and shared paper runs out. Would one rule solve all three? Answer unaided, mark the least certain step, and write each case’s missing agreement.
 
 <details><summary>Check and retry</summary>
 

@@ -69,17 +69,17 @@ Brunnermeier and Pedersen (2009) linked the two. When buyers can’t borrow, sel
 
 ## Core Concepts
 
-> **Stop and Think**: At ninety, give B two payment schedules. One requires selling today. The other allows a delay.
+> **Stop and Think**: At ninety, give B two payment schedules. One requires selling today, the other a delay.
 
 **What did you just discover?** With eighty due, no cash and no credit, B needs a buyer paying at least eighty today. With five due and five available, B can wait. If many must sell to few buyers, lower prices can force further sales.
 
 ### How might a credit expansion reverse?
 
-Kindleberger compared financial crises to study how credit expansion, speculation and panic can interact. Try that approach on a hypothetical case. Players buy gear for a tournament. Some borrow to bid, hoping to resell for more.
+Kindleberger compared financial crises to study how credit expansion, speculation and panic interact. Try it on a hypothetical case. Players buy gear for a tournament. Some borrow to bid, hoping to resell higher.
 
 Consider one possible four-stage crisis. During expansion, borrowing may push up prices and rising prices may attract more borrowing, feeding a bubble. A crash may trigger defaults and lenders may then contract credit. Check borrowing, prices and defaults at each step. Expansion need not pass through all four stages.
 
-[Reverse it](../mental_models.md#inversion-inversion). If identical gear is always available at the original price, would bids still rise?
+[Reverse it](../mental_models.md#inversion-inversion). If identical gear is always available at the original price, would bids rise?
 
 In 2004 Bernanke described the Great Moderation. US output growth and inflation had varied less over roughly two decades. Could stability rule out a future crisis?
 
@@ -101,7 +101,7 @@ Classmates can borrow points to buy stationery. The weekly allowance is being cu
 
 > **Stop and Think**: Suppose next week each student gets 2 points. A owes 5 and holds 4. B owes 5 and holds 1. With no other transactions before payment, can both repay?
 
-A has 4 + 2 = 6 and keeps 1. B has 1 + 2 = 3 and lacks 2. An extension through another payment of 2 would change the outcome.
+A has 4 + 2 = 6 and keeps 1. B has 1 + 2 = 3 and lacks 2. B needs another 2; a later date leaves B 2 short.
 
 **What did you just discover?** A has points left. A free extension until the next allowance gives B exactly enough. What if [waiting costs extra](06-money-credit-and-debt.md)?
 
@@ -251,13 +251,13 @@ Only one sells Friday. Two miss payment. Staggering allows one sale per day. All
 
 ## Summary & Next Steps
 
-Both lose ten. [Change the denominator](../philosophy/04-cognitive-biases.md#what-if-the-number-of-delays-doubles). Debt magnifies the percentage loss on equity. For cycles, trace prices, borrowing and forced sales together.
+Both lose ten. [Change the denominator](../philosophy/04-cognitive-biases.md#what-if-the-number-of-delays-doubles). Debt magnifies the percentage loss on equity. For cycles, trace prices, borrowing and forced sales.
 
 **Recall**  If the gear falls to eighty points, how much equity does the borrower retain?
 
 ## Knowledge check
 
-**Try a new case** Equipment bought for 100 fetches only 65 in a rushed sale. If sellers have time again, must the price recover to 100? Answer unaided and mark the least certain step.
+**Try a new case** Equipment bought for 100 fetches only 65 in a rushed sale. If sellers have time again, must the price recover to 100? Answer unaided, mark the least certain step, and write another condition holding it down.
 
 <details><summary>Check and retry</summary>
 

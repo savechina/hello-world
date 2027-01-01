@@ -74,12 +74,28 @@ def first_attempt(text, lang, slug, html=False):
 
 
 
+FINAL_INSTRUCTION = {
+    'zh': re.compile(r'\s*先独立作答，圈出最拿不准的一步'
+                     r'(?:，并?(?:写出|写下|标出|画出|先定下|把)[^。！？\n]*)?。$'),
+    'en': re.compile(r'\s*Answer unaided, mark the least certain step'
+                     r'(?:, and (?:write|draw|mark|set) [^.!?\n]*)?\.$'),
+}
+CONFIDENCE_CUE = {'zh': '先独立作答', 'en': 'Answer unaided'}
+
+
 def application_criterion(text, lang, slug):
     """Non-math assessment nodes mirror the case and its worked answer."""
     question, answer = first_attempt(text, lang, slug)
-    suffix = ('先独立作答，圈出最拿不准的一步。' if lang == 'zh' else
-              'Answer unaided and mark the least certain step.')
-    prompt = question.removesuffix(suffix).strip()
+    # Only a recognized single closing instruction sentence is removed. A
+    # premise or question added after the cue stays visible (and fails the
+    # graph comparison) instead of disappearing silently.
+    hint = FINAL_INSTRUCTION[lang].search(question)
+    if hint:
+        prompt = question[:hint.start()].strip()
+    elif CONFIDENCE_CUE[lang] in question:
+        raise ValueError('unrecognized trailing instruction after the confidence cue')
+    else:
+        prompt = question.strip()
     require(prompt, 'missing application case')
     return ' '.join((prompt+' '+answer).split())
 

@@ -151,7 +151,7 @@ Functional decomposition lets the directions change while the log stays in place
 
 ## Knowledge check
 
-**Try a new case** A meal moves to a different counter. How would you update tickets and signs to prevent mix-ups? Answer unaided and mark the least certain step.
+**Try a new case** A meal moves to a different counter. How would you update tickets and signs to prevent mix-ups? Answer unaided, mark the least certain step, and write where an old ticket still in someone’s pocket sends a newcomer, then how to test the route with it.
 
 <details><summary>Check and retry</summary>
 

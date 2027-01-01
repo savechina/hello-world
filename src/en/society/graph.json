@@ -118,7 +118,7 @@
       "label": "Check 5 · collective action",
       "chapter": "05-institutions-and-cooperation.md",
       "criteria": "Predict who might do what under a new reward rule. Compare two measures of the outcome and identify the record you still need.",
-      "worked_case": "More short proposals came in after a reward for submission counts began. Is that progress? Lin submits one idea three times for 1 point each. How many points if the editor merges the entries? Changing the report leaves her 3. Award 1 point per distinct idea per person and she gets 1. Xiaohe independently suggests the same thing and earns 1 too. Check duplicate and acceptance rates in the original entries, problems solved and other rule changes."
+      "worked_case": "More short proposals came in after a reward for submission counts began. Is that progress? Lin submits one idea three times for 1 point each. How many points if the editor merges the entries? Changing the report leaves her 3. Award 1 point per distinct idea per person and she gets 1. Xiaohe independently suggests it and earns 1 too. Check duplicate and acceptance rates, problems solved and other rule changes."
     },
     {
       "id": "credit-and-time-value",
@@ -140,7 +140,7 @@
       "label": "Check 6 · credit and time value",
       "chapter": "06-money-credit-and-debt.md",
       "criteria": "Record a loan from both sides. Reconcile amounts, dates and what changed hands. Explain which entries move when one term changes.",
-      "worked_case": "A different loan has ten tokens due, with no interest. Both parties agree to an extra week. Is the debt gone? Only the date changes. The borrower still owes ten and the lender still has a claim for ten. Payment or forgiveness would reduce it."
+      "worked_case": "A loan has ten tokens due, with no interest. Both parties agree to an extra week. Is the debt gone? Only the date changes. The borrower still owes ten and the lender still has a claim for ten. Payment or forgiveness would reduce it."
     },
     {
       "id": "information-diffusion",

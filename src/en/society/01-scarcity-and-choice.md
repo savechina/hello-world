@@ -5,7 +5,7 @@ lang: en
 difficulty: foundational
 order: 1
 prerequisites: []
-estimated_read_minutes: 11
+estimated_read_minutes: 12
 concepts:
 - society-case-1
 assessment_points:
@@ -39,7 +39,7 @@ Compare two whole plans. Then move twenty minutes from one activity to another. 
 
 ## Prerequisites and estimated reading time
 
-Society 1. Estimated reading time: 11 minutes. Start here.
+Society 1. Estimated reading time: 12 minutes. Start here.
 
 ## Opening
 
@@ -55,7 +55,7 @@ You want to do more than the time allows. That is scarcity. The best feasible al
 
 David Ricardo’s *Principles* first appeared in 1817. He proposed a puzzle. Suppose Portugal needs fewer workers than England to make a given amount of cloth and also fewer to make a given amount of wine. Why import cloth from England?
 
-Imagine shifting Portugal’s cloth workers to wine. Could that extra wine buy more cloth than they made? The forgone alternative at lunch was a game. Here the cost of making cloth includes the wine those workers could have made. Try working out terms for the exchange in [Trade and Growth](04-trade-and-growth.md).
+Suppose Portugal’s cloth workers switch to wine. They give up the cloth they would have woven. Could that wine buy back more cloth? Turn it around: if the same workers keep weaving, they never make that wine. At lunch you gave up half an hour of ball; here you give up the other output of the same hands. Before you price a choice, write down which choice you mean. Try working out terms for the exchange in [Trade and Growth](04-trade-and-growth.md).
 
 ```mermaid
 timeline
@@ -200,7 +200,7 @@ The cost of the same rehearsal can change when the court closes or a journey tak
 
 ## Knowledge check
 
-**Try a new case** A free ticket expires tonight. Is the show free? Answer unaided and mark the least certain step.
+**Try a new case** A free ticket expires tonight. Is the show free? Answer unaided, mark the least certain step, and write what you would otherwise do tonight.
 
 <details><summary>Check and retry</summary>
 

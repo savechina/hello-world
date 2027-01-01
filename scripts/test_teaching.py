@@ -70,16 +70,16 @@ class TeachingTests(unittest.TestCase):
             table = '路径实践项目' if lang == 'zh' else 'Path Practice Project'
             review = '综合复习' if lang == 'zh' else 'Comprehensive review'
             case = '向外创造' if lang == 'zh' else 'Work-outward'
-            self.assertFalse(project_issues(lang, 'craft', page, briefs[4]))
+            self.assertFalse(project_issues(lang, 'craft', page, briefs[5]))
             self.assertTrue(project_issues(lang, 'craft', page, briefs[0]))
             start = page.index('## '+table+'\n')
             end = page.index('## '+review+'\n')
             for changed in [page.replace('| '+label+' |', '| '+table+' |'),
                             page.replace(case, 'other'),
                             page[:start]+page[end:]+page[start:end],
-                            page[:end]+'| extra | row |\n'+page[end:]]:
+                            page.replace('| '+label+' |', '| extra | row |\n| '+label+' |', 1)]:
                 self.assertNotEqual(page, changed)
-                self.assertTrue(project_issues(lang, 'craft', changed, briefs[4]))
+                self.assertTrue(project_issues(lang, 'craft', changed, briefs[5]))
 
     def test_lost_claim_anchor_and_missing_boundary(self):
         import json

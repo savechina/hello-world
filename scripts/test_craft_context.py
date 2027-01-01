@@ -118,13 +118,13 @@ class CraftContext(unittest.TestCase):
             self.assertIn('核完才让读者投书' if zh else 'before they drop the book', chapter(3))
             self.assertIn('先登记书号，再投入二号箱' if zh else 'Log the code first, then use bin 2', chapter(5))
             draft = chapter(9).split('第二版写“' if zh else 'Version two reads “', 1)[1].split('”', 1)[0]
-            drop = draft.index('把借来的书放进二号箱' if zh else 'putting the loan in bin two')
+            drop = draft.index('借来的书进二号箱' if zh else 'Put the loan in bin two')
             for field in (('封底书号', '日期', '夹回原位') if zh else
-                          ('back cover code', 'the date', 'clip the sheet back')):
+                          ('back-cover code', 'the date', 'clip the sheet back')):
                 self.assertLess(draft.index(field), drop)
-            self.assertIn('赠书放进一号箱' if zh else 'the donation in bin one', draft)
-            checks = (('先问来人', '只抄这本', '值班员对照封底', '先别投', '填日期') if zh else
-                      ('Ask which book', 'visitor copy only', 'Check against', 'stop', 'enter the date'))
+            self.assertIn('赠书进一号箱' if zh else 'the donation in bin one', draft)
+            checks = (('先问来人', '只抄借书', '值班员对照封底', '对不上先别投', '填日期') if zh else
+                      ('Ask which book', 'Copy only', 'Check it against', 'stop', 'enter the date'))
             positions = [draft.index(action) for action in checks] + [drop]
             self.assertEqual(positions, sorted(positions))
 
@@ -281,9 +281,9 @@ class CraftContext(unittest.TestCase):
             for value in ('73', '69', '1.82', '3.00'):
                 self.assertIn(value, paragraph)
             self.assertLess(paragraph.index('73'), paragraph.index('69'))
-            self.assertIn('四人' if lang == 'zh' else 'four who', paragraph)
+            self.assertIn('四人' if lang == 'zh' else 'Four guessed', paragraph)
             self.assertIn('一到七分' if lang == 'zh' else 'one to seven', paragraph)
-            self.assertIn('不能当成走神次数' if lang == 'zh' else 'cannot read a count', paragraph)
+            self.assertIn('评分不是走神次数' if lang == 'zh' else 'Ratings are not lapse counts', paragraph)
 
     def test_context_sources_and_limits(self):
         ids = {'C01.diamond', 'C02.beck', 'C02.people', 'C04.inertia', 'C04.tablet',

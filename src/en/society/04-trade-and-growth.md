@@ -187,7 +187,7 @@ Comparative advantage depends on how many boxes each person gives up per card. I
 
 ## Knowledge check
 
-**Try a new case** A makes four cards or four boxes an hour. B makes two cards or one box an hour. Each makes one item at a time at a steady rate. Switching products takes no time. Each originally spent one hour on each product. Now B makes cards for two hours and A spends half an hour on handoff. Can they keep the card total and make more boxes? Answer unaided and mark the least certain step.
+**Try a new case** A makes four cards or four boxes an hour. B makes two cards or one box an hour. Each makes one item at a time at a steady rate. Switching products takes no time. Each originally spent one hour on each product. Now B makes cards for two hours and A spends half an hour on handoff. Can they keep the card total and make more boxes? Answer unaided, mark the least certain step, and write the card and box totals both ways.
 
 <details><summary>Check and retry</summary>
 

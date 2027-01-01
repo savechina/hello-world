@@ -38,7 +38,7 @@ sources:
 
 ## Who This Is For
 
-A flock turns like a fold running through cloth. Rewind the film. Which bird turned first? Does the same bird move first on the next turn?
+A flock turns like a fold running through cloth. Rewind the film. Which bird turned first? Does the same bird move first next turn?
 
 ## What You Will Learn
 
@@ -92,9 +92,9 @@ Give each virtual bird the same rules. Align with neighbors, move toward them an
 
 Simulated birds steered toward their neighbors’ average position and separated when close. These tendencies conflict. [Remove separation](../learning_path.md#flock-gap), keeping the same start. What happens to the smallest gap? Finding the cues real birds use requires observation.
 
-How close is a neighbor? Within two meters a bird may find fewer neighbors as the flock spreads. Following the nearest six gives the same count in a large flock. Ballerini and colleagues (2008) mapped starlings in three dimensions. The latter rule fit better, with an estimated [six or seven neighbors on average](https://pubmed.ncbi.nlm.nih.gov/18227508/). Can that average tell you whom one bird will follow?
+How close is a neighbor? Within two meters a bird may find fewer neighbors as the flock spreads. Following the nearest six gives the same count in a large flock. Ballerini and colleagues (2008) mapped starlings in 3D. The latter fit better, with an estimated [six or seven neighbors on average](https://pubmed.ncbi.nlm.nih.gov/18227508/). Can that average tell you whom one bird will follow?
 
-If simulated birds can turn together without a leader, must real birds fly without one? A 2012 study of homing pigeons found both mutual influence and a pattern of some birds leading more often. Both can happen in one flock. We need fresh observations before extending that finding to another species.
+If simulated birds can turn together without a leader, must real birds fly without one? A 2012 study of homing pigeons found both mutual influence and a pattern of some birds leading more often. Both can happen in one flock. We need fresh observations before extending that to another species.
 
 ## Core Concepts
 
@@ -145,7 +145,7 @@ Walls prevent exits. Remove the wall alone and the ring’s lead grows. Nobody l
 
 These [predictions](../philosophy/03-evidence-and-science.md#when-a-prediction-fails-what-went-wrong) fit paper walkers. Which cues can this species sense? How long do they last? One photograph cannot tell us.
 
-An ant reaches food along a marked trail. A scent could guide a turn. Could it also help the ant learn the route? If you could watch one more trip, what would you change? Which other ants would you need for comparison?
+An ant reaches food along a marked trail. A scent could guide a turn. Could it also help it learn the route? If you could watch one more trip, what would you change? Which other ants would you need for comparison?
 
 <details><summary>Check choices after scent removal</summary>
 
@@ -195,7 +195,7 @@ A unanimous record fits both genuine agreement and this copying rule. Next time 
 
 ### When does the fourth car start?
 
-On a straight road each car moves one square right if that square was empty at the start of the round. All move together. If any car stays put both rounds, keep drawing until it starts.
+On a straight road each car moves one square right if that square was empty when the round began. All move together. If any car stays put both rounds, keep drawing until it starts.
 
 > **Stop and Think**: A, B and C occupy squares 1, 2 and 3 with open road ahead. They face right. Draw the next two rounds. Who starts first and last?
 
@@ -221,7 +221,7 @@ You arranged the cards in a ring. Each car watches one space. Nobody placed the 
 
 ## Knowledge check
 
-**Try a new case** Everyone uses one door. Is the other locked? Answer unaided and mark the least certain step.
+**Try a new case** Everyone uses one door. Is the other locked? Answer unaided, mark the least certain step, and draw both doors and mark the flow you counted.
 
 <details><summary>Check and retry</summary>
 
@@ -231,7 +231,7 @@ If choices shift with the arrow, investigate the sign. If people still choose th
 
 </details>
 
-**Try again** On a six-space ring, cars one to five start in matching spaces, facing higher numbers. Six is empty. Give cars four, five, three, two and one a turn each. Advance one space if free at that instant. Which space ends empty? Can you distinguish this from simultaneous moves based on the starting positions?
+**Try again** On a six-space ring, cars one to five start in matching spaces, facing higher numbers. Six is empty. Give cars four, five, three, two and one a turn each. Advance one space if free at that instant. Which space ends empty? Can you distinguish this from simultaneous moves using the starting positions?
 
 <details><summary>Check the second attempt</summary>
 

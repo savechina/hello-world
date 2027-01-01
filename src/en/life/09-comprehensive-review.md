@@ -52,17 +52,17 @@ You plan to get up half an hour early to practise speaking with a friend. Last w
 
 In his autobiography Benjamin Franklin describes a chart with seven columns for the days and thirteen rows for virtues. Each evening he marked faults with black dots. He also drew up a daily timetable. Which virtue gave him the most trouble?
 
-He named order, giving tasks their time and belongings their place. As a master printer he often had to receive visitors when it suited them. A timetable could not arrange their arrivals. This is his own account. We still need to ask our partners what works for them. If you remember only the best or worst day, where do ordinary days go? Draw five boxes in advance.
+He named order, giving tasks their time and belongings their place. As a master printer he often received visitors when it suited them. A timetable could not arrange their arrivals. This is his own account. We still need to ask partners what works for them. If you remember only the best or worst day, where do ordinary days go? Draw five boxes in advance.
 
 ## Core Concepts
 
 > **Stop and Think**: Four visits, forty minutes of waiting in all. Compare both with your estimates. Write two possible logs with the longest wait on different days. What would settle it?
 
-**What did you just discover?** Suppose you missed Friday. Waits in minutes could be 5, 5, 5, 5, 20 or 20, 5, 5, 5, 5. The longest wait might be the day you missed. Ask your friend to record all five waits. Ask how long they would wait. Together consider lunch, fewer meetings or voice notes. Predict again.
+**What did you just discover?** Suppose you missed Friday. Waits in minutes could be 5, 5, 5, 5, 20 or 20, 5, 5, 5, 5. The longest wait might be the day you missed. Ask your friend to record all five waits and how long they would wait. Together consider lunch, fewer meetings or voice notes. Predict again.
 
-**A hypothesis to test** You blame traffic. At lunchtime you are both at school, yet the wait is still ten minutes. One source of evidence is your two timetables. Do classes finish at the same time? Compare actual waits with your prediction.
+**A hypothesis to test** You blame traffic. At lunchtime you are both at school, yet the wait is ten minutes. One source is your two timetables. Do classes finish at the same time? Compare actual waits with your prediction.
 
-Meadows asks who can see what information and which rules govern a system. Sharing a log makes the wait visible. Agreeing to practise alone after five minutes changes the rule. You still have to decide together whether five minutes suits you.
+Meadows asks who can see what information and which rules govern a system. Sharing a log makes the wait visible. Agreeing to practise alone after five minutes changes the rule. You still have to decide together whether five minutes suits.
 
 ## Common Misconceptions
 
@@ -196,11 +196,11 @@ Work on your own first. Choose the answer you trust most. Change one condition a
 
 ## Knowledge check
 
-**Try a new case** You think you rarely forget to check a plant in your care. How could you check this impression on your own and decide whether to change next week’s routine? Answer unaided and mark the least certain step.
+**Try a new case** You think you rarely forget to check a plant in your care. How could you check this impression on your own and decide whether to change next week’s routine? Answer unaided, mark the least certain step, and set the week’s dates.
 
 <details><summary>Check and retry</summary>
 
-For instance, plan one check a day. Predict how many you will miss out of seven. Log inspection, action and reason separately. An inspection can end with no watering. If you miss checks at a busy hour, move the reminder and compare missed checks over another week. If you counted watering alone, revisit attendance and practice time.
+For instance, set the week’s dates, plan one check a day and predict how many of seven you will miss. Log inspection, action and reason separately. An inspection can end with no watering. If misses cluster at a busy hour, move the reminder and compare another week. If you counted watering alone, revisit attendance and practice time.
 
 </details>
 

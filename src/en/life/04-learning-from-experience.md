@@ -87,11 +87,11 @@ If the basket couldn’t win the game, should you skip shooting practice? The sc
 
 **Misconception: After-action review is only writing a self-criticism.**
 
-If the replay shows it, replace “It was all my fault” with “I didn’t turn my head left before the last pass.” Find a successful pass where you also didn’t turn. Where were your teammates? That difference suggests something to practice. The severity of your self-criticism tells you little about the next drill.
+If the replay shows it, replace “It was all my fault” with “I didn’t turn my head left before the last pass.” Find a successful pass where you also didn’t turn. Where were your teammates? That difference suggests what to practice. The severity of self-criticism tells you little about the next drill.
 
 ## Examples for comparison
 
-Take the question to [Evidence and Science](../philosophy/03-evidence-and-science.md). What would refute “if I don’t turn left, I lose the pass”? In [Making and Engineering](../craft/05-making-and-engineering.md), design a drill that changes only the receiver’s position.
+Take it to [Evidence and Science](../philosophy/03-evidence-and-science.md). What would refute “if I don’t turn left, I lose the pass”? In [Making and Engineering](../craft/05-making-and-engineering.md), design a drill that changes only the receiver’s position.
 
 ### Can better practice scores take you further from the goal?
 
@@ -196,11 +196,11 @@ Experiential learning puts vivid memories back in context. Test an explanation t
 
 ## Knowledge check
 
-**Try a new case** You used a checklist yesterday and forgot nothing. Would you use it again today? Answer unaided and mark the least certain step.
+**Try a new case** You used a checklist yesterday and forgot nothing. Would you use it again today? Answer unaided, mark the least certain step, and set the next check date.
 
 <details><summary>Check and retry</summary>
 
-If it costs little time, you could keep it for now. Yesterday’s items might have been unusually easy to remember. On comparable days with similar loads, track time and omissions with and without a list. In a trial, pack from memory, then note what the list adds. Check the actual contents before leaving either way. If the same item keeps getting missed, revise the list or move that item.
+If it costs little, keep it for now. Yesterday’s items may have been unusually easy. Set the next check date. On comparable days with similar loads, track time and omissions with and without a list. In a trial, pack from memory, then note what the list adds. Check the actual contents before leaving either way. If the same item keeps getting missed, revise the list or move that item.
 
 </details>
 

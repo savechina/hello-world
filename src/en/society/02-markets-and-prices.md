@@ -183,7 +183,7 @@ Draw twelve circles and tick six. That leaves 10 + 2 − 6 = 6 people empty-hand
 
 ## Knowledge check
 
-**Try a new case** Umbrella sales and prices rise in rain. Did higher prices cause more sales? Answer unaided and mark the least certain step.
+**Try a new case** Umbrella sales and prices rise in rain. Did higher prices cause more sales? Answer unaided, mark the least certain step, and write another explanation for both rising.
 
 <details><summary>Check and retry</summary>
 

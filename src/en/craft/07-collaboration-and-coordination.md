@@ -76,7 +76,7 @@ Smith proposed three reasons for higher output. Workers gain skill, spend less t
 
 Give the painter the old slip and the printer the new one. Ask each to write the number to print. Check both against the bin and the approved change. Where could you intercept an old slip next time?
 
-At the meeting three people agree to draw a chart. Afterwards each waits for someone else to choose the scale. Moving to another app leaves that choice open. Let one person choose the scale and draw the first axis. Count how many replies the others need before they can start.
+At the meeting three people agree to draw a chart. Afterwards each waits for someone else to choose the scale. Moving to another app leaves that choice open. Let one person choose the scale and draw the first axis. Count how many replies the others need before starting.
 
 ## Examples for comparison
 
@@ -88,11 +88,11 @@ One person takes six minutes to draw the bin number and eight to lay out the car
 
 <details><summary>Check the finish time</summary>
 
-The drawing is ready at minute six. The card needs two more. With the check, 8 + 4 = 12 minutes, two minutes sooner. With seven minutes for checking, 8 + 7 = 15 minutes, one minute later. Counting each person’s active minutes, a joint four-minute check brings the labour to 6 + 8 + 2 × 4 = 22 person-minutes. For equal quality, deadlines and labour costs may favour different plans.
+The drawing is ready at minute six. The card needs two more. With the check, 8 + 4 = 12 minutes, two minutes sooner. With seven minutes for checking, 8 + 7 = 15 minutes, one minute later. Counting active minutes, a joint four-minute check brings the labour to 6 + 8 + 2 × 4 = 22 person-minutes. For equal quality, deadlines and labour costs may favour different plans.
 
 </details>
 
-If layout needs the finished drawing, add the six and eight minutes. Draw a dot for each step and an arrow for each result the next step needs directly. Four steps in a line give three arrows. Now approve the number, draw and lay out separately, then check together. Two arrows leave approval and two enter the check. Draw all four. Circle the ones where work changes hands.
+If layout needs the finished drawing, add the six and eight minutes. Draw a dot for each step and an arrow for each result the next step needs. Four steps in a line give three arrows. Now approve the number, draw and lay out separately, then check together. Two arrows leave approval and two enter the check. Draw all four. Circle the ones where work changes hands.
 
 Draw a bar for each task from start to finish. Clark described Gantt charts in 1922. Bar length alone cannot tell us which task can slip a minute. Follow the arrows. Who waits for whom?
 
@@ -205,11 +205,11 @@ Team coordination includes checking the join between jobs. The printed number mu
 
 ## Knowledge check
 
-**Try a new case** Two writers split a play and one renames the hero. How would you check the result? Answer unaided and mark the least certain step.
+**Try a new case** Two writers split a play and one renames the hero. How would you check the result? Answer unaided, mark the least certain step, and write three places to check and who confirms the name.
 
 <details><summary>Check and retry</summary>
 
-Check a name list against the cast, dialogue and stage directions. Read across the scene break and have the next writer identify each speaker. Replacing every old name might erase a deliberate alias. Revisit the three “final” pictures. Who can confirm intent?
+Check the cast list, dialogue and stage directions. Read across the scene break and have the next writer identify each speaker. Replacing every old name could erase a deliberate alias. Revisit the three “final” pictures. Who confirms intent?
 
 </details>
 

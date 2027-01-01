@@ -89,7 +89,7 @@
       "label": "Check 4 · audience design",
       "chapter": "04-writing-and-communication.md",
       "criteria": "Rewrite an ambiguous notice so someone else can act on it. Ask two people to retell it separately and locate any remaining disagreement.",
-      "worked_case": "A notice says only “Give it to him when finished.” What do you need to clarify before rewriting it? Circle the missing information. Who hands over what, to whom and by when? If the notice omits it, ask the sender. Give your revision to a new reader and check whether the recipient and deadline survive the retelling."
+      "worked_case": "A notice says only “Give it to him when finished.” What do you need to clarify before rewriting it? Circle the missing information. Who hands over what, to whom and by when? If the notice omits it, ask the sender. Have a new reader retell your revision; check recipient and deadline."
     },
     {
       "id": "prototype-testing",
@@ -111,7 +111,7 @@
       "label": "Check 5 · prototype testing",
       "chapter": "05-making-and-engineering.md",
       "criteria": "Build the smallest sample that could reveal a consequential fault. Keep the first version and test record, then vary one condition in a comparison.",
-      "worked_case": "Should a paper bridge start with a painted deck? What are you testing? People choosing a pattern need to see it. To test load capacity, first agree on the span, load and duration. For example, span twenty centimetres and hold three identical coins at the centre for ten seconds without collapsing. Have a partner rebuild it from your notes. Painting before a load test can be like printing two hundred cards before lifting the lid. You may still have no answer to your main question. If paint softens the paper, retest with painted paper."
+      "worked_case": "Should a paper bridge start with a painted deck? What are you testing? People choosing a pattern need to see it. To test load capacity, agree on span, load and duration. For example, span twenty centimetres and hold three identical coins at the centre for ten seconds without collapsing. Have a partner rebuild it from your notes. Painting before a load test can be like printing two hundred cards before lifting the lid. You may still have no answer to your main question. If paint softens the paper, retest with painted paper."
     },
     {
       "id": "multi-criteria-decision",
@@ -155,7 +155,7 @@
       "label": "Check 7 · team coordination",
       "chapter": "07-collaboration-and-coordination.md",
       "criteria": "Hand off a piece of work someone else can check unaided. Trace one change through every affected step and locate the first mismatch.",
-      "worked_case": "Two writers split a play and one renames the hero. How would you check the result? Check a name list against the cast, dialogue and stage directions. Read across the scene break and have the next writer identify each speaker. Replacing every old name might erase a deliberate alias. Revisit the three “final” pictures. Who can confirm intent?"
+      "worked_case": "Two writers split a play and one renames the hero. How would you check the result? Check the cast list, dialogue and stage directions. Read across the scene break and have the next writer identify each speaker. Replacing every old name could erase a deliberate alias. Revisit the three “final” pictures. Who confirms intent?"
     },
     {
       "id": "function-allocation",
@@ -199,7 +199,7 @@
       "label": "Check 9 · means ends analysis",
       "chapter": "09-deliver-and-review.md",
       "criteria": "Deliver a working version with conditions of use and signs of failure. Test it with the maker absent. Turn another person's feedback into one change you can check.",
-      "worked_case": "Design a trial for an unattended umbrella return. Suppose dry and wet umbrellas belong in separate bins. Write down which goes where. Give each willing newcomer one umbrella to return unaided. Include both kinds in the trial. Record the first choice and the final bin. Final position alone hides self-corrections. Revisit the two book bins. Change only the sign and retest both kinds with new users."
+      "worked_case": "Design a trial for an unattended umbrella return. Suppose dry and wet umbrellas need separate bins. Write which goes where. Give each newcomer one umbrella to return unaided, including both kinds. Record first choice and final bin; final position alone hides self-corrections. Revisit the two book bins. Change only the sign and retest with new users."
     }
   ],
   "edges": [

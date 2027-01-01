@@ -85,7 +85,7 @@ Does one hub tell you how shares change at higher degrees? Try a larger graph. D
 
 Each time degree doubles, the share falls to a quarter of its previous value. Convert to decimals and multiply by degree squared. The products 0.08 × 100, 0.02 × 400 and 0.005 × 1600 all equal 8. This inverse-square pattern is one power law.
 
-Calling a network scale-free generally requires evidence of an approximate power law across the high degrees. Three values cannot establish it. Broido and Clauset compared power laws with other distributions. Many networks lacked strong evidence for a power law.
+Calling a network scale-free generally requires evidence of a power law across the high degrees. Three values cannot establish it. Broido and Clauset compared power laws with other distributions. Many networks lacked strong evidence for a power law.
 
 Degrees alone miss the difference between one ring and two triangles. As in Watts (2002), check who is linked and when they join in.
 
@@ -215,7 +215,7 @@ In network diffusion, count each listener once across paths. Compare [carbon tra
 
 ## Knowledge check
 
-**Try a new case** Two rows of ten dominoes each take four seconds from the first tilt to the last. Thickness and clear gap are 2 and 18 cm in one row, 1 and 9 cm in the other. Same front speed? Answer unaided and mark the least certain step.
+**Try a new case** Two rows of ten dominoes each take four seconds from the first tilt to the last. Thickness and clear gap are 2 and 18 cm in one row, 1 and 9 cm in the other. Same front speed? Answer unaided, mark the least certain step, and write which distance over which time.
 
 <details><summary>Check and retry</summary>
 

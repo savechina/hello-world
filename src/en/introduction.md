@@ -111,18 +111,18 @@ From 18 add nine to get 27. Next you would have to add 27 ÷ 2 = 13.5 dots for a
 
 ## Six Knowledge Paths
 
-In Math you can recover a formula by counting dots. Separating the claims in the class message takes you into Philosophy. Society asks who sets the rules and bears the costs. Life asks you to examine your choices. In Craft you make something another person can use. Nature asks what happens when many simple actions combine.
+In Math you can recover a formula by counting dots. Separating the claims in the class message takes you into Philosophy. Nature asks what happens when many simple actions combine. Society asks who sets the rules and bears the costs. Life asks you to examine your choices. In Craft you make something another person can use.
 
 | Path | Question it answers | Entry |
 |---|---|---|
 | Math | Where do formulas come from, and how do you rebuild them? | [Probability: From Intuition to Counting](math/01-probability-intuition.md) |
 | Philosophy | How do you think clearly and take arguments apart? | [Problem Framing](philosophy/01-problem-framing.md) |
+| Nature | How do systems, complexity, networks, and life emerge? | [Systems and Feedback](nature/01-systems-and-feedback.md) |
 | Society | How do [money and debt](society/06-money-credit-and-debt.md), information and institutions work? | [Scarcity and Choice](society/01-scarcity-and-choice.md) |
 | Life | How do you choose, review, and grow under uncertainty? | [Self-Knowledge and Calibration](life/01-self-knowledge-and-calibration.md) |
 | Craft | How can I [balance practice and rest](craft/03-learning-and-mastery.md) and make something others can use unaided? | [Choosing Problems](craft/01-choosing-problems.md) |
-| Nature | How do systems, complexity, networks, and life emerge? | [Systems and Feedback](nature/01-systems-and-feedback.md) |
 
-Start wherever the question takes you. To find out whether students got help, you might check the mean in Math, look for other explanations in Philosophy, then design a clearer score report in Craft.
+The recommended linear order is Math → Philosophy → Nature → Society → Life → Craft, and every path still opens independently. Start wherever the question takes you. To find out whether students got help, you might check the mean in Math, look for other explanations in Philosophy, then design a clearer score report in Craft.
 
 ## Fourteen Questions from Real Life
 
@@ -232,7 +232,7 @@ Choose the entry mode that fits your question.
 1. **Kernel-first**. Try the lunch line in the [World Kernel and Thinking Map](world_logic.md#the-minimal-kernel-five-invariants-and-one-growth-loop). Use five sets of questions and a verification loop to examine one event.
 2. **Map-first**. Use the [Learning Path and Progress Checklist](learning_path.md) and [Mental Models](mental_models.md) to see how the chapters fit together.
 3. **Problem-first**. Take a question such as “[After five losses, am I due a win?](math/01-probability-intuition.md)” straight to its chapter.
-4. **Linear**. Follow one path from its first chapter through the final review, then move to the next.
+4. **Linear**. Follow Math → Philosophy → Nature → Society → Life → Craft, reading each path from its first chapter through the final review; you can also enter any path directly.
 
 You can start at the first chapter of any path. When you get stuck, check its prerequisites for a step to revisit.
 

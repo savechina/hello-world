@@ -2,7 +2,7 @@
 
 **Feature Branch**: `001-general-knowledge`
 **Created**: 2026-05-23
-**Updated**: 2026-12-30
+**Updated**: 2027-01-01
 **Status**: The main [118-chapter manuscript](../../../src/SUMMARY.md) has 59 bilingual pairs and uses 创造 / Craft. [M1](../../../old/m1/inventory.json) retains 54 pairs with 实践 / Practice. The [earlier public book](../../../old/README.md) contains 14 Chinese math chapters. See the [publication record](quickstart.md#edition-decision) for the decision and remaining evidence.
 **Input**: User description: 通识知识点，适合各类用户学习了解世界的通识知识，提供全面的知识点，让用户认知世界，理解世界，有很好的价值观，从人生，世界等多个方面，包括所有的知识点，有清晰的知识路径，可以提供知识的历史脉络，从一个知识点，可以运用逻辑一步步推理了整个知识的面貌。包括所有的通识，常识等
 
@@ -39,6 +39,16 @@ The 59-pair edition has moved to the main `src/` tree. Use `old/m1/` for the reg
 
 For the final bilingual review, record where the reader frames a problem, predicts before consulting a tool, checks a plausible answer independently, identifies missing evidence, and revises a decision or artifact. Use changed cases without method hints. Report simulated perspectives separately from reader observations. No claims of superiority over AI follow from an editorial check.
 
+
+## Linear reading and independent practice · 2027-01-01
+
+**FR-005 and FR-034.** The default linear route in both languages MUST be 数学 Math → 思想 Philosophy → 自然 Nature → 社会 Society → 人生 Life → 创造 Craft. Math gives readers ways to express a prediction. Philosophy tests its premises. Nature brings predictions to observations. Society asks how rules and incentives change the outcome. Life brings choices and responsibility to the individual. Craft brings these skills together in work someone else can use. Readers can start on any path. Preserve all four entry modes, including access to the world kernel and verification loop from the opening pages. Explain the limit of an analogy when moving between domains.
+
+**FR-016 and FR-024.** A first attempt MUST be answerable from the information provided, including an explicit finding that evidence is missing. When several histories fit, ask which observation would distinguish them. A counterexample must satisfy the stated premises. Let the reader decide whether one exists. Keep hints and verdicts behind a separate reveal. Each requested action must have corresponding feedback in each language. Review the reasoning with answers closed before comparing the keys.
+
+**FR-033 and FR-041.** Offer a shared-equipment project alongside the Craft return-desk project. Ask for a capacity estimate, a test of demand, a feedback diagram, an allocation rule, a named decision maker and a prototype another person can operate. Record a prediction before AI advice, check advice against original evidence, state a failure condition, revise and retry later. Distinguish a paper rehearsal from observed use.
+
+**Acceptance.** Check both tables of contents, all five path boundaries in each language, direct entry and equivalent-page switching. Preserve chapter IDs, anchors, all 59 pairs, 12 graphs, 12 frontiers and nine support pages per language. See [review tasks](tasks.md#phase-201--review-of-the-current-working-draft-2027-01-01) for the open cases. This design does not establish reader outcomes or change the pilot or release decision.
 
 ## About Hello
 
@@ -465,7 +475,7 @@ A reader wants to understand the operating logic of the world and act/verify ind
 - **FR-004**: Every claim MUST be labeled with its evidentiary status: established fact, scientific theory, hypothesis, or debunked pseudoscience, and MUST be traceable to a credible source (cited inline or listed in the chapter's metadata `sources` field and rendered in the published chapter); no unsourced substantive claims.
 
   **Formal and empirical checks (2026-12-26).** For each formal claim selected for verification, state its domain, premises, units and conclusion. Check that the premises can hold together, test the conclusion or exhibit a counterexample, then compare the expression with both language versions and the answer key. A finite example supports only the scope actually checked. Report the exact scope of any machine result. For empirical extensions, check the measured outcome, population, rival explanations and limits against the source. State value premises separately. See the [pre-migration review](pre-migration-review.md) and [cross-domain verification protocol](evidence-review.md). For numerical reports retain the denominator, statistic, outcome, time window and whether values were observed or modeled. Distinguish recomputation with the same data from replication with fresh observations. For historical claims separate primary attribution from later interpretation. For advice give a feasible check and a stopping condition. No in-book solver, change to M1 items or new pilot threshold follows.
-- **FR-005**: Both languages MUST offer six independent paths in three pairs. 认识世界 / How We Know pairs 数学 / Math (formal models, computation and uncertainty) with 思想 / Philosophy (arguments, evidence and ethics). 理解世界 / How the World Works pairs 自然 / Nature (matter, energy, living systems and evolution) with 社会 / Society (incentives, institutions, power and historical change). 生活与创造 / How We Live and Create pairs 人生 / Life (self, relationships, meaning and choices) with 创造 / Craft (making useful work for others). These pairs organize questions. They impose no reading order and do not replace the four progress levels, three scenarios or four entry modes. Math keeps 14 chapters. Each other path moves from eight to nine within its 8–10 budget. Practice remains a learning activity on every path.
+- **FR-005**: Both languages MUST offer six independent paths in three pairs. 认识世界 / How We Know pairs 数学 / Math (formal models, computation and uncertainty) with 思想 / Philosophy (arguments, evidence and ethics). 理解世界 / How the World Works pairs 自然 / Nature (matter, energy, living systems and evolution) with 社会 / Society (incentives, institutions, power and historical change). 生活与创造 / How We Live and Create pairs 人生 / Life (self, relationships, meaning and choices) with 创造 / Craft (making useful work for others). These pairs organize questions. They impose no mandatory reading order and do not replace the four progress levels, three scenarios or four entry modes. Math keeps 14 chapters. Each other path moves from eight to nine within its 8–10 budget. Practice remains a learning activity on every path.
 - **FR-006**: Content MUST be written in plain language accessible to readers without specialized education.
 - **FR-007**: Each chapter MUST identify and address at least one common misconception related to its topic.
 - **FR-008**: The book MUST provide cross-references between related knowledge paths so readers can navigate from one domain to connected ones.

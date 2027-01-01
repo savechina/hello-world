@@ -84,9 +84,9 @@ Change the road instead. In 1997 Stan Wagon and Loren Kellen built a square-whee
 
 Straight edges can bound curved lengths. Around 250 BCE Archimedes used inner and outer regular polygons of 96 sides. The two bounds in *Measurement of a Circle*, Proposition 3, are an established fact. In modern notation, $223/71<\pi<22/7$. William Jones used π for this ratio in 1706.
 
-Around 263 CE Liu Hui’s commentary on the *Nine Chapters* starts with a regular hexagon and doubles the side count repeatedly. As he explains, finer cuts leave less area out.
+Around 263 CE Liu Hui’s commentary on the *Nine Chapters* starts with a regular hexagon and doubles the sides repeatedly. As he explains, finer cuts leave less area out.
 
-<a id="liu-ratios"></a>In Liu Hui’s example, a disk 20 *cun* across fits a square of side 20 *cun*. A *cun* measures length. Dropping the fraction from the inscribed 192-sided polygon’s area gave 314 square *cun*. He estimated the circumference at 62.8 *cun*.
+<a id="liu-ratios"></a>In Liu Hui’s example, a disk 20 *cun* across fits a square of side 20 *cun*. A *cun* measures length. Dropping the fraction from the 192-sided polygon’s area gave 314 square *cun*. He estimated the circumference at 62.8 *cun*.
 
 Restore two missing denominators. Circumference divided by diameter gives 157/□. Disk area divided by square area gives 157/△. Which denominator must exceed 157?
 
@@ -350,7 +350,7 @@ Close the book. Try to answer the questions below. Do not chase a perfect answer
 4. An arc has chord length 24 cm and sagitta 4 cm. What is the radius of the circle? Draw a figure and label the three sides.
 5. What is the inscribed angle subtended by a diameter? Why? What relationship do opposite angles of an inscribed quadrilateral have?
 
-**Try a new case** A straight bar has both ends on a circular window rim of radius 5 dm. Its nearest point is 3 dm from the center. Find its length. Work alone and mark the step you feel least sure about.
+**Try a new case** A straight bar has both ends on a circular window rim of radius 5 dm. Its nearest point is 3 dm from the center. Find its length. Work alone, mark the step you feel least sure about, and draw the perpendicular from the center.
 
 <details>
 <summary>Reference points</summary>

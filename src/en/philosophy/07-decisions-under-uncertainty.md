@@ -187,7 +187,7 @@ Expected value and risk answer different questions. An extra token on average fo
 
 ## Knowledge check
 
-**Try a new case** A shortcut saves two minutes on average, but you sometimes miss the bus. How would you choose a route? Answer unaided and mark the least certain step.
+**Try a new case** A shortcut saves two minutes on average, but you sometimes miss the bus. How would you choose a route? Answer unaided, mark the least certain step, and write how many missed buses you would accept.
 
 <details><summary>Check and retry</summary>
 

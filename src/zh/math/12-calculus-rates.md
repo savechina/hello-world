@@ -6,7 +6,7 @@ difficulty: advanced
 order: 12
 prerequisites:
   - "11-functions-modeling.md"
-estimated_read_minutes: 17
+estimated_read_minutes: 18
 concepts:
   - derivative-rate-of-change
 assessment_points:
@@ -54,7 +54,7 @@ sources:
 
 ## 前置要求
 
-前置章节：[函数与建模](11-functions-modeling.md)。本章是路径第 12 篇，共 14 篇，难度较高，预计阅读 17 分钟。需要会用小数做除法，知道平方是把一个数和自己相乘。
+前置章节：[函数与建模](11-functions-modeling.md)。本章是路径第 12 篇，共 14 篇，难度较高，预计阅读 18 分钟。需要会用小数做除法，知道平方是把一个数和自己相乘。
 
 > 回忆一下。上一章用函数表示一种对应关系。如果输入是时间，输出是骑过的路程，怎样从两个输出里找出这一段多骑了多远？
 
@@ -341,7 +341,7 @@ v(t)
 
 ## 跨路径连接
 
-[排练室](../society/01-scarcity-and-choice.md)按小时收费，不足一小时按一小时算。从 59 到 60 分钟和从 60 到 61 分钟，各多付多少？[设备](../society/08-financial-cycles.md)从一百分跌到九十九分，欠款不变，两人各损失原净值的百分之几？
+[排练室](../society/01-scarcity-and-choice.md)按小时收费，不足一小时按一小时算。从 59 到 60 分钟，再从 60 到 61 分钟，计费小时数各增加多少？要报金额，先问每小时多少钱。整点附近，还能沿用光滑路程曲线的算法吗？[设备](../society/08-financial-cycles.md)从一百分跌到九十九分，欠款不变，两人各损失原净值的百分之几？
 
 在[复杂性与涌现](../nature/02-complexity-and-emergence.md)里，小车每轮走一格或停下。你可以算它平均每轮走几格。要问一轮中间某一刻有多快，还缺什么记录？
 

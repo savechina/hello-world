@@ -48,7 +48,7 @@ Nature 5. Estimated reading time: 12 minutes. Review [Energy](03-energy-matter-a
 
 ## Opening
 
-A thick layer of leaves fell last autumn. By spring only a thin layer remains. Jo wonders how much carbon the woodland lost. She sweeps up the remaining leaves and weighs them. It rained yesterday and the sun is out today. Can she compare that reading directly with last year’s?
+A thick layer of leaves fell last autumn. By spring only a thin layer remains. Jo wonders how much carbon the woodland lost. She sweeps up the remaining leaves and weighs them. It rained yesterday and the sun is out today. Can she compare that reading with last year’s?
 
 Narrow the search. Imagine marking every carbon atom in last autumn’s leaves. Today you find a scrap of leaf with marks still on it.
 
@@ -80,7 +80,7 @@ Use your [carbon cycle diagram](https://openstax.org/books/microbiology/pages/8-
 
 “Missing leaves mean lost matter.”
 
-Marks downstream let Jo cross out “all”. One carbon atom might pass from a leaf to a decomposer and out through respiration, then enter another tree next year. Wet leaves on a scale include rainwater. Even an exact measure of the carbon in those leaves would leave other stores to check before you could tell how much carbon the woodland lost.
+Marks downstream let Jo cross out “all”. One carbon atom might pass from a leaf to a decomposer and out through respiration, then enter another tree next year. Wet leaves on a scale include rainwater. Even an exact measure of the carbon in those leaves would leave other stores to check before you could tell how much the woodland lost.
 
 ## Examples for comparison
 
@@ -207,7 +207,7 @@ If you drew only the final pattern, sketch an intermediate step. Mark the first 
 
 ## Knowledge check
 
-**Try a new case** Fewer algae are visible at the surface. Have nutrients left the pond? Answer unaided and mark the least certain step.
+**Try a new case** Fewer algae are visible at the surface. Have nutrients left the pond? Answer unaided, mark the least certain step, and draw the pond boundary and mark where nutrients go.
 
 <details><summary>Check and retry</summary>
 

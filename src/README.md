@@ -48,10 +48,10 @@
 - [术语表](zh/glossary.md)
 - [数学路径](zh/math/01-probability-intuition.md)
 - [思想路径](zh/philosophy/01-problem-framing.md)
+- [自然路径](zh/nature/01-systems-and-feedback.md)
 - [社会路径](zh/society/01-scarcity-and-choice.md)
 - [人生路径](zh/life/01-self-knowledge-and-calibration.md)
 - [创造路径](zh/craft/01-choosing-problems.md)
-- [自然路径](zh/nature/01-systems-and-feedback.md)
 
 </div>
 <div lang="en">
@@ -69,10 +69,10 @@
 - [Glossary](en/glossary.md)
 - [Math Path](en/math/01-probability-intuition.md)
 - [Philosophy Path](en/philosophy/01-problem-framing.md)
+- [Nature Path](en/nature/01-systems-and-feedback.md)
 - [Society Path](en/society/01-scarcity-and-choice.md)
 - [Life Path](en/life/01-self-knowledge-and-calibration.md)
 - [Craft Path](en/craft/01-choosing-problems.md)
-- [Nature Path](en/nature/01-systems-and-feedback.md)
 
 </div>
 </nav>
@@ -90,14 +90,14 @@
 ## 阅读方式 · <span lang="en">How to read</span> {#阅读方式}
 
 1. 先读导言，也可以选上面的一道题。把第一稿留在纸上。
-2. 选一条路径，按编号顺序阅读。碰到思考题先猜、再算或动手试，最后核对推导和出处。
+2. 按数学 → 思想 → 自然 → 社会 → 人生 → 创造的推荐顺序读，或选一条路径按编号顺序读。碰到思考题先猜、再算或动手试，最后核对推导和出处。
 3. 合上书，做章末的知识检查。卡住时，沿前置章节回去补，再换个例子。
 4. 在学习路径页的清单上记下哪一步能独立做。把做好的东西交给同伴试用，根据他的反馈改一处。
 
 <div lang="en">
 
 1. Start with the introduction or pick a problem above. Keep your first draft on paper.
-2. Follow a path in order. At each question, make a prediction and try it out. Then check the reasoning and sources.
+2. Follow the recommended order Math → Philosophy → Nature → Society → Life → Craft, or choose any path and read it in order. At each question, make a prediction and try it out. Then check the reasoning and sources.
 3. Close the book and try the chapter’s self-check. If you get stuck, revisit the earlier chapter and try a different example.
 4. On the progress checklist, mark what you can do on your own. Let someone try what you made and use their feedback to revise it.
 

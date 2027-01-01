@@ -23,7 +23,7 @@ except ImportError as exc:
     sys.exit(2)
 
 LANGS = ("zh", "en")
-PATHS = ("math", "philosophy", "society", "life", "craft", "nature")
+PATHS = ("math", "philosophy", "nature", "society", "life", "craft")
 
 MATH_CHAPTERS = (
     "01-probability-intuition.md",
@@ -148,8 +148,8 @@ SUPPORT_PAGE_BUDGETS = {
     "independent_capability.md": {"zh": 7000, "en": 4500},
 }
 PATH_BRIEF_HEADING = {
-    "zh": ("路径实践项目简报", ("数学", "思想", "社会", "人生", "创造", "自然")),
-    "en": ("Path Practice Project Brief", ("Math", "Philosophy", "Society", "Life", "Craft", "Nature")),
+    "zh": ("路径实践项目简报", ("数学", "思想", "自然", "社会", "人生", "创造")),
+    "en": ("Path Practice Project Brief", ("Math", "Philosophy", "Nature", "Society", "Life", "Craft")),
 }
 PATH_BRIEF_MAX_EN_WORDS = 300
 # T267 (FR-033/SC-027; contract §2.11 L159): path-end project block presence.
@@ -158,8 +158,8 @@ PATH_BRIEF_MAX_EN_WORDS = 300
 PATH_PROJECT_HEADING = {"zh": "路径实践项目", "en": "Path Practice Project"}
 PATH_PROJECT_FINAL_ORDER = {"math": 14, "non-math": 9}
 SIX_PATH_DISPLAY_NAMES = {
-    "zh": ("数学", "思想", "社会", "人生", "创造", "自然"),
-    "en": ("Math", "Philosophy", "Society", "Life", "Craft", "Nature"),
+    "zh": ("数学", "思想", "自然", "社会", "人生", "创造"),
+    "en": ("Math", "Philosophy", "Nature", "Society", "Life", "Craft"),
 }
 FOUR_LEVEL_PROGRESSION = {
     "zh": ("了解世界", "认知世界", "理解世界", "独立判断与行动"),
@@ -179,19 +179,19 @@ PART_LABELS = {
         "start": "中文 · 开始阅读",
         "math": "中文 · 数学路径",
         "philosophy": "中文 · 思想路径",
+        "nature": "中文 · 自然路径",
         "society": "中文 · 社会路径",
         "life": "中文 · 人生路径",
         "craft": "中文 · 创造路径",
-        "nature": "中文 · 自然路径",
     },
     "en": {
         "start": "English · Start Reading",
         "math": "English · Math Path",
         "philosophy": "English · Philosophy Path",
+        "nature": "English · Nature Path",
         "society": "English · Society Path",
         "life": "English · Life Path",
         "craft": "English · Craft Path",
-        "nature": "English · Nature Path",
     },
 }
 

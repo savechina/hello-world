@@ -128,7 +128,7 @@ class Migration(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             base = Path(tmp)/'en'
             markup = []
-            for path in ('math', 'philosophy', 'society', 'life', 'craft', 'nature'):
+            for path in ('math', 'philosophy', 'nature', 'society', 'life', 'craft'):
                 (base/path).mkdir(parents=True)
                 markup.append('<h3 id="stage-review-and-remediation">Review</h3>')
                 for n, slug, label in [('05', 'stage-review', 'Stage review'),
@@ -243,7 +243,7 @@ class Migration(unittest.TestCase):
                 path, = (ROOT/'src'/lang/domain).glob(number+'-*.md')
                 return path.read_text()
             memory = read('craft', '03')
-            first, second = [('打开文件之前','再打开文稿'), ('Before opening the file','Now open the draft')][i]
+            first, second = [('打开文件前','再打开文稿'), ('Before opening the file','Now open the draft')][i]
             self.assertLess(memory.index(first), memory.index(second))
             decision = read('life','07')
             for phrase in ['20:40', '20:50', '20:52', '20:48']:

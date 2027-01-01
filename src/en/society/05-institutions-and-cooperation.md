@@ -54,9 +54,9 @@ Lin attended three meetings without speaking. This time she chaired the meeting.
 
 Another walker can share the [light](03-market-failures.md#would-one-rule-work-for-both-a-lamp-and-a-fishery). A fish caught is gone. Even at one net per day each, who gets the best spot?
 
-In *Governing the Commons* (1990), Elinor Ostrom compared successful and unsuccessful ways of managing shared resources. Some users made and enforced rules together. Inshore fishers in Alanya, Turkey, drew lots for fishing spots, then moved to the next spot each day of the season. The direction changed with the season so each had a chance at migrating fish.
+In *Governing the Commons* (1990), Elinor Ostrom compared successful and unsuccessful ways of managing shared resources. Some users made and enforced rules together. Inshore fishers in Alanya, Turkey, drew lots for fishing spots, then moved to the next spot daily. The direction changed with the season so each had a chance at migrating fish.
 
-If a new boat arrives, does the rotation say who can fish? In a Sri Lankan fishery Ostrom discussed, users also devised a rotation but struggled to enforce a separate rule on new entrants. Looking only at successes would hide this problem.
+If a new boat arrives, does the rotation say who can fish? In a Sri Lankan fishery Ostrom discussed, users also devised a rotation but struggled to enforce a separate rule on new entrants. Looking only at successes would hide this.
 
 Ostrom received the 2009 Nobel prize in economics for research on economic governance, especially the commons. Look back at the two fisheries. Allocating places, setting eligibility and enforcing rules are three different jobs.
 
@@ -251,11 +251,11 @@ Trace one delivery slip to its payment. Now trace each forwarded notice back to 
 
 ## Knowledge check
 
-**Try a new case** More short proposals came in after a reward for submission counts began. Is that progress? Answer unaided and mark the least certain step.
+**Try a new case** More short proposals came in after a reward for submission counts began. Is that progress? Answer unaided, mark the least certain step, and write what else to check and one rule change.
 
 <details><summary>Check and retry</summary>
 
-Lin submits one idea three times for 1 point each. How many points if the editor merges the entries? Changing the report leaves her 3. Award 1 point per distinct idea per person and she gets 1. Xiaohe independently suggests the same thing and earns 1 too. Check duplicate and acceptance rates in the original entries, problems solved and other rule changes.
+Lin submits one idea three times for 1 point each. How many points if the editor merges the entries? Changing the report leaves her 3. Award 1 point per distinct idea per person and she gets 1. Xiaohe independently suggests it and earns 1 too. Check duplicate and acceptance rates, problems solved and other rule changes.
 
 </details>
 

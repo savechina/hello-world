@@ -54,11 +54,11 @@ Both times she would return. She enjoyed the second concert more. Perhaps she ca
 
 ## [12](../src/en/craft/09-deliver-and-review.md)
 
-Leave a layout, sign version and log. With consent, use sample umbrellas, one first attempt per person. Stand back without prompting. Alternate sign and no sign. Keep bins fixed and match the numbers of dry and wet umbrellas across groups. Record first and final choices. Divide first successes by participants per group. If only the sign group includes regulars, memory may explain a difference. Try again with newcomers, drawing lots for who sees the sign.
+Leave a layout, sign version and log. With consent, use sample umbrellas, one first attempt per person. Stand back without prompting. Alternate sign and no sign; keep bins fixed and match dry and wet umbrellas across groups. Record first and final choices; divide first successes by participants per group. If only the sign group includes regulars, memory may explain a difference. Retry with newcomers, drawing lots for who sees the sign.
 
 ## [13](../src/en/philosophy/02-arguments-and-reasoning.md)
 
-Draw two products that meet the standard. A has a label and B awaits one. Every labeled product meets the standard. B does too. The pair obeys the new rule and defeats the earlier inference.
+Two products meet the standard: A is labeled, B is not. B satisfies “only products meeting the standard have labels” and still has no label. So B is a counterexample to “no label rules out meeting the standard,” and a missing label cannot rule it out.
 
 ## [14](../src/en/nature/08-tipping-points-and-stability.md)
 
@@ -128,11 +128,11 @@ Nine trips save 9 × 5 = 45 minutes. Subtract the extra delay. That leaves 45 �
 
 Both cases include a rectangle two minutes wide and two liters per minute high, giving four liters. The extra triangle has base two and height six minus two, or four. Half the product gives four extra liters, eight in total. Equal endpoint rates do not fix the amount.
 
-Measure only the excess above two. At most we can add four liters per minute. A full two minutes at the peak would give $4×2=8$ extra liters. We need to cut two liters off the corners.
+Measure only the excess above two. At most we can add four liters per minute. Two full minutes at the peak give $4×2=8$ extra liters. Cut two liters off the corners.
 
-One design rises linearly to six in half a minute, holds for one minute, then falls linearly to two in half a minute. Each missing corner costs $0.5×4÷2=1$ liter. This leaves $8-1-1=6$ extra liters. Check by adding the two triangles and the central rectangle, $1+4+1=6$. Add the base four to get ten liters in all.
+One design rises linearly to six in half a minute, holds for one minute, then falls back to two in half a minute. Each missing corner costs $0.5×4÷2=1$ liter. This leaves $8-1-1=6$ extra liters. Check by adding the two triangles and the central rectangle, $1+4+1=6$. Add the base four to get ten liters.
 
-For another design check all three readings, the peak and the area. All three readings can agree while the totals differ.
+For another design, check the three readings, the peak and the area. All three readings can agree while the totals differ.
 
 ## [30](../src/en/math/11-functions-modeling.md)
 

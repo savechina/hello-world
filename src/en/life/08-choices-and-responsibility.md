@@ -194,11 +194,11 @@ Before changing a shift, check who can decide and who may need new plans. A visi
 
 ## Knowledge check
 
-**Try a new case** You withdraw a promise to lend a camera. What now? Answer unaided and mark the least certain step.
+**Try a new case** You withdraw a promise to lend a camera. What now? Answer unaided, mark the least certain step, and write the message, receipt check, alternative and review date.
 
 <details><summary>Check and retry</summary>
 
-Contact the borrower, confirm they heard and ask what plans depend on the camera. If you only said “Someone will take it over”, revisit the volunteer who agreed to open the door. What did the substitute accept? Get permission to lend someone else’s camera. Agree on a solution, time, place and costs with the borrower.
+Write promptly: what changed, which plans depend on it, and your alternative (another time, device or lender). Ask the borrower to confirm receipt and the next step. Check what any substitute accepted, and get permission before lending someone else’s camera. Agree a solution, time, place and cost; set a review date and contact them again if nothing has arrived.
 
 </details>
 

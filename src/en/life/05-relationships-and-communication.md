@@ -54,7 +54,7 @@ Your family packed for you as a child. They offer to pack everything for your fi
 
 Lifespan research studies change across age and context. Track new skills and available support alongside age. Even at the same age, a change of setting may call for different help.
 
-A fifteen-year-old packs alone. A forty-year-old traveler asks for a check. Does the need for help grow with age? The two may have different experience. Asking the same person again years later can reveal a change, but new equipment could also explain it.
+A fifteen-year-old packs alone. A forty-year-old traveler asks for a check. Does needing help grow with age? The two may have different experience. Asking the same person again years later can reveal a change, but new equipment could also explain it.
 
 ## Core Concepts
 
@@ -94,11 +94,11 @@ Look at a decision with more time and a second outline. Ask why people chose as 
 
 Draft plans before and after hearing Zhou. Who changed their mind? Ask why. Perhaps they already agreed.
 
-Northouse offers several ways to study leadership. Consider traits, behaviour and situation. What is Zhou usually like? What did Zhou do today? Would the group respond the same way with time to spare? One round of nods cannot establish leadership skill.
+Northouse offers several ways to study leadership. Consider traits, behaviour and situation. What is Zhou usually like? What did Zhou do today? Would the group respond the same with time to spare? One round of nods cannot establish leadership.
 
-Simon Sinek suggests you start with the purpose. At rehearsal Zhou says, “We want late arrivals to find a seat.” Knowing why does not mean you can change the seating plan. You have the roster. The teacher has the key. Every change needs the leader’s approval. What might still be waiting ten minutes later?
+Simon Sinek suggests you start with the purpose. At rehearsal Zhou says, “We want late arrivals to find a seat.” Knowing why does not mean you can change the seating plan. You have the roster. The teacher has the key. Every change needs the leader’s approval. What might still wait ten minutes later?
 
-Draft a handoff note. Who gets the key? Who can move seats? Which seats must stay put? Who handles conflicts? Afterwards, ask a newcomer to find a seat from the entrance without seeing the roster.
+Draft a handoff note. Who gets the key? Who can move seats? Which seats must stay put? Who handles conflicts? Afterwards, ask a newcomer to find a seat from the entrance without the roster.
 
 If your teammate accepts and the leader delegates, ask them to [try it unaided](../craft/03-learning-and-mastery.md#where-did-you-stall-without-prompts). Can they open the room, take attendance and change seats?
 
@@ -242,11 +242,11 @@ Turn “They must want…” into a question they can answer. Suppose they disag
 
 ## Knowledge check
 
-**Try a new case** An old friend rarely writes after moving. How could you stay in touch? Answer unaided and mark the least certain step.
+**Try a new case** An old friend rarely writes after moving. How could you stay in touch? Answer unaided, mark the least certain step, and set the day you review the record.
 
 <details><summary>Check and retry</summary>
 
-Ask whether occasional messages or a short scheduled call would suit your friend. Try it if both of you want to, then compare how the timing felt. Respect a preference for less contact. Silence gives neither a reason nor permission.
+Ask whether occasional messages or a short call would suit your friend. If both want to, try it, set a review date, then compare how the timing felt. Respect less contact. Silence gives neither a reason nor permission.
 
 </details>
 

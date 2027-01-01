@@ -36,7 +36,7 @@ sources:
 
 ## Who this is for
 
-Chapter 12 took you from the volume of water in a tank to the rate at one instant. Now you have a log of rates. How much water came in?
+Chapter 12 took you from a tank’s water volume to the rate at one instant. Now you have a log of rates. How much water came in?
 
 ## What you will learn
 
@@ -75,7 +75,7 @@ If the rate stayed at 5 for the first minute and switched to 8 immediately after
 
 ## Historical context
 
-More than two thousand years ago, Archimedes studied the region between an arc of a parabola and the line joining its ends. He used that line segment as the base of a triangle and chose the point on the arc farthest from the line as its third vertex, then added triangles in the two gaps and repeated the process. He also bounded the area still uncovered. Using this method of exhaustion, he proved that the area was exactly four thirds of the area of his particular first triangle.
+More than two thousand years ago, Archimedes studied the region between an arc of a parabola and the line joining its ends. He used that segment as the base of a triangle and chose the point on the arc farthest from the line as its third vertex, then added triangles in the two gaps and repeated. He also bounded the area still uncovered. By this method of exhaustion, he proved the area was exactly four thirds of that first triangle.
 
 It is an established fact that Newton and Leibniz developed calculus independently in the seventeenth century. Today the fundamental theorem of calculus connects rates and accumulation. See Volume 1 of Apostol’s *Calculus* for the theorem.
 
@@ -93,13 +93,13 @@ Assume no water leaves the tank and it never overflows. Now start at 2 liters pe
 
 The rate rises throughout, so each starting reading is the lowest in its interval. The lower estimate is (2 + 5 + 8 + 11) × 1 = 26 liters. The upper estimate is (5 + 8 + 11 + 14) × 1 = 38 liters. Subtract the two rows. The shared readings 5, 8 and 11 cancel, leaving (14 − 2) × 1 = 12 liters.
 
-In half a minute the rate increases by $3÷2=1.5$ liters per minute. Write all nine readings in a row. They are 2, 3.5, 5, 6.5, 8, 9.5, 11, 12.5 and 14. Take the first eight for the starting readings. They sum to 58, which gives 29 liters after multiplying by 0.5. The last eight sum to 70, giving 35 liters.
+In half a minute the rate increases by $3÷2=1.5$ liters per minute. Write all nine readings in a row: 2, 3.5, 5, 6.5, 8, 9.5, 11, 12.5 and 14. Take the first eight as starting readings. They sum to 58, giving 29 liters after multiplying by 0.5. The last eight sum to 70, giving 35 liters.
 
 Each of the seven interior readings occurs once in each sum. Subtract and they cancel. That leaves (14 − 2) × 0.5 = 6 liters, which agrees with 35 − 29. The true volume lies between the estimates. With 0.1-minute intervals the gap is (14 − 2) × 0.1 = 1.2 liters.
 
 </details>
 
-**What did you just discover?** The lowest and highest readings in each interval give bounds on its volume. Which readings appear in both rows and cancel? Divide the time into more equal intervals. Do the two readings left over change?
+**What did you just discover?** The lowest and highest readings in each interval bound its volume. Which readings appear in both rows and cancel? Divide the time into more equal intervals. Do the two left-over readings change?
 
 Plot time horizontally and rate vertically. Duration times rate gives the area of a rectangle. Minutes times liters per minute gives liters. At minute $x$ the rate is $f(x)=3x+2$. Divide the four minutes into $n$ equal intervals of width $\Delta x=4/n$. The table uses the rate at each right endpoint.
 
@@ -112,23 +112,23 @@ Plot time horizontally and rate vertically. Duration times rate gives the area o
 
 For 10 intervals, pair the first and last values to get 3.2 + 14 = 17.2. Move inward one pair. One value increases by 1.2 and the other decreases by 1.2. Each pair has the same sum. Five pairs give 17.2 × 5 = 86. Multiply by 0.4 minute to get 34.4 liters. Try the row for 100 intervals yourself.
 
-Here the gap is $12\times 4/n=48/n$, which can become arbitrarily small. But what number do the estimates close in on? With four strips the midpoint of 26 and 38 is $(26+38)÷2=32$. With ten strips the right sum is 34.4 and the left sum is smaller by $48÷10=4.8$, giving 29.6. Again the midpoint is 32.
+Here the gap is $12\times 4/n=48/n$, which can shrink arbitrarily. But what number do the estimates close in on? With four strips the midpoint of 26 and 38 is $(26+38)÷2=32$. With ten strips the right sum is 34.4 and the left sum is smaller by $48÷10=4.8$, giving 29.6. Again the midpoint is 32.
 
-Why does it stay there? List the left readings in increasing order and the right readings in decreasing order. The first pair is 2 and 14, totaling 16. Each time the left reading rises, the right one falls by exactly as much because the rate follows a straight line. All $n$ pairs sum to 16 each. Multiply by the strip width to get $16n×(4/n)=64$ liters for the two estimates together.
+Why does it stay there? List the left readings in increasing order and the right readings in decreasing order. The first pair is 2 and 14, totaling 16. Each time the left reading rises, the right one falls by exactly as much because the rate follows a straight line. All $n$ pairs sum to 16. Multiply by the strip width to get $16n×(4/n)=64$ liters for the two estimates together.
 
-Their midpoint is always 32 liters. The gap is $48/n$ liters, so each estimate is $24/n$ liters from the midpoint. The true volume lies between them for every $n$. Its distance from 32 can therefore be no greater than $24/n$, however small we make that bound. Only 32 liters fits.
+Their midpoint is always 32 liters. The gap is $48/n$ liters, so each estimate is $24/n$ liters from the midpoint. The true volume lies between them for every $n$. Its distance from 32 can therefore be no greater than $24/n$, however small the bound. Only 32 liters fits.
 
 How could a single subdivision refute someone who insists on 33 liters? Try 25 intervals. The upper estimate exceeds 32 by only $24÷25=0.96$ liters. It falls short of 33. For any claimed excess of $d$ liters with $d>0$, take a whole number $n$ greater than $24÷d$. Then $24/n<d$, so even the upper estimate is too low for the claim. For a shortfall, use the lower estimate.
 
-The next shift accepts an error **strictly below** 0.1 liter. If you must use right endpoints, how few equal intervals can you use? Show one count that fails and the next that works.
+The next shift accepts an error **strictly below** 0.1 liter. If you must use right endpoints, how few equal intervals can you use? Show one failing count and the next that works.
 
 <details><summary>Check the minimum count</summary>
 
-Four intervals overshoot by 6 liters. In general the excess is $24/n$ liters. At 240 intervals we have $24÷240=0.1$, right on the boundary. Fewer intervals give a larger error. At 241 we get $24÷241$, below 0.1 for the first time.
+Four intervals overshoot by 6 liters. In general the excess is $24/n$ liters. At 240 intervals we have $24÷240=0.1$, on the boundary. Fewer intervals give a larger error. At 241 we get $24÷241$, below 0.1 for the first time.
 
 </details>
 
-Every reading on this rising line falls between the strip’s end readings. Even sampling midway here and near the left there respects both bounds. Try right endpoints on four unit strips to get $5+8+11+14$.
+Every reading on this rising line falls between the strip’s end readings. Even sampling midway here and near the left respects both bounds. Try right endpoints on four unit strips to get $5+8+11+14$.
 
 More generally, split $[a,b]$ into $n$ equal parts of width $\Delta x=(b-a)/n$. Pick a point $x_i$ in part $i$. The symbol $\sum$ adds the results from part 1 through part $n$. The rectangle sum you found is called a Riemann sum.
 
@@ -136,11 +136,19 @@ $$\sum_{i=1}^{n} f(x_i)\,\Delta x$$
 
 Keep the first two minutes whole. Split the rest into ever smaller strips. Match all samples after minute two. How far apart are the sums if the first strip uses opposite ends?
 
+<details><summary>Check the first two minutes</summary>
+
+Both sums match after minute two. The wide strip gives 2 × 2 = 4 liters at its start and 8 × 2 = 16 at its end, so they stay 12 liters apart however finely the rest is cut.
+
+Shrinking it to the first minute leaves (5 − 2) × 1 = 3 liters: smaller, not gone. More strips alone guarantee nothing. The theorem’s widest-strip condition rules this out.
+
+</details>
+
 Our proof used a line. A curve can peak inside a strip. For functions continuous on this closed interval, a theorem allows unequal widths. Multiply each reading by its strip’s width and add. As the widest strip shrinks to zero, all choices give one limit. This number is the definite integral. Here it is for equal widths.
 
 $$\int_a^b f(x)\,dx=\lim_{n\to\infty}\sum_{i=1}^{n} f(x_i)\,\Delta x$$
 
-If you forget this formula, walk back through the readings, rebuild both bounds and subtract. Count area above the axis as positive and below as negative. Convergence allows setbacks. One midpoint gives $8×4=32$ exactly. Two right endpoints give $(8+14)×2=44$, off by 12 liters.
+If you forget this formula, walk back through the readings, rebuild both bounds and subtract. Count area above the axis as positive, below as negative. Convergence allows setbacks. One midpoint gives $8×4=32$ exactly. Two right endpoints give $(8+14)×2=44$, off by 12 liters.
 
 ![Four right rectangles total 38 liters, including 6 above the line](../../images/area-under-curve.svg)
 
@@ -158,7 +166,7 @@ One last step connects accumulation and rate of change.
 
 One tank starts with 5 liters and another with 20. Water flows into each at 2 liters per minute for 3 minutes. How much is in each now? Write the original and added amounts on separate lines.
 
-Both gain 6 liters, yet they finish with 11 and 26 liters.
+Both gain 6 liters, yet finish with 11 and 26 liters.
 
 Look at the rising line again. At minute 4 the rectangle underneath has height 2 and width 4, giving 2 × 4 = 8. Above it is a triangle of height 14 − 2 = 12 and base 4. Its area is 12 × 4 ÷ 2 = 24. Together they give 8 + 24 = 32 liters.
 
@@ -166,13 +174,13 @@ Replace 4 by $x$. The rectangle gives $2x$. The triangle has height $3x$ and are
 
 Move from $x$ to $x+h$. The rectangle changes by $2(x+h)-2x=2h$. For the triangle, first subtract squares, $(x+h)^2-x^2=x^2+2xh+h^2-x^2=2xh+h^2$, then multiply by $\frac32$. The combined change is $2h+3xh+\frac32 h^2$. Divide each term by nonzero $h$ to get $2+3x+\frac32 h$. As $h$ tends to zero from either side, the rate $2+3x$ returns.
 
-A function satisfying $F'(x)=f(x)$ is called an antiderivative of $f$. Here $F(4)-F(0)=32-0=32$. Add 5 initial liters at both ends and the difference remains 37 − 5 = 32 liters. This example illustrates why we subtract the starting value. We have checked one straight line. What if the rate rises and falls? Will the derivative of accumulated volume still give the current rate?
+A function satisfying $F'(x)=f(x)$ is called an antiderivative of $f$. Here $F(4)-F(0)=32-0=32$. Add 5 initial liters at both ends and the difference remains 37 − 5 = 32 liters. This example illustrates why we subtract the starting value. We have checked one straight line. What if the rate rises and falls? Will the derivative of accumulated volume still give the rate?
 
-Try a valve whose rate no longer follows a straight line. Suppose the rate is 8 liters per minute at minute 2. If it stays between 7.9 and 8.1 for the next 0.1 minute, the gain lies between $7.9×0.1=0.79$ and $8.1×0.1=0.81$ liters. Divide by 0.1 and the average lies between 7.9 and 8.1 too. The argument also works on an interval ending at minute 2.
+Try a valve whose rate no longer follows a straight line. Suppose the rate is 8 liters per minute at minute 2. If it stays between 7.9 and 8.1 for the next 0.1 minute, the gain lies between $7.9×0.1=0.79$ and $8.1×0.1=0.81$ liters. Divide by 0.1 and the average lies between 7.9 and 8.1 too. The argument also works on an interval ending at 2.
 
-Continuity at that instant means we can shorten the interval enough to keep every rate within any chosen tolerance of 8. The average then approaches 8 as well. That average is precisely the change in accumulated volume divided by elapsed time, the quotient we used to find a derivative.
+Continuity at that instant means we can shorten the interval enough to keep every rate within any tolerance of 8. The average then approaches 8 as well. That average is the change in accumulated volume divided by elapsed time, the quotient used for a derivative.
 
-Let $A$ record the volume added since the start, beginning at zero. Inside the interval its derivative is the rate. If you already know another antiderivative $F$, can you subtract its readings?
+Let $A$ record the volume added since the start, from zero. Inside the interval its derivative is the rate. If you know another antiderivative $F$, can you subtract its readings?
 
 In general, take $a<b$, let $f$ be continuous on $[a,b]$ and let $F$ be continuous there with derivative $f$ in the interior. The fundamental theorem of calculus gives this rule.
 
@@ -194,9 +202,9 @@ Integrating zero gives 0, yet the readings give $5-0=5$. Right before the endpoi
 
 ### Can two rate readings recover the whole minute?
 
-Both gauges read two liters per minute at the start and at the end. The first rate stays constant, giving two liters. The second rises linearly to six liters per minute halfway through and falls linearly back to two.
+Both gauges read two liters per minute at the start and end. The first rate stays constant, giving two liters. The second rises linearly to six liters per minute halfway through and falls back to two.
 
-On a rate graph the extra region is a triangle. Its base is one minute and its height is six minus two, or four liters per minute. Multiply and halve to get two extra liters. The second tank gains four liters, twice the first despite identical endpoint rates. A midpoint reading distinguishes these two histories. Three readings still leave other curves possible without restrictions between readings.
+On a rate graph the extra region is a triangle. Its base is one minute and its height is six minus two, or four liters per minute. Multiply and halve to get two extra liters. The second tank gains four liters, twice the first despite identical endpoint rates. A midpoint reading distinguishes the histories. Three readings still leave other curves possible without restrictions between them.
 
 ## Common misconceptions
 
@@ -210,17 +218,17 @@ Could you tell which tank started fuller by looking at the flow rates alone? Add
 
 ## Examples
 
-Imagine weaving cloth, where we can measure output continuously. At $x$ meters the cost is rising at $c(x)=3x+2$ yuan per meter. The rate starts at 2 and reaches 5 after one meter. How much does that first meter add? The rectangle and triangle from the water example give $2+3÷2=3.5$ yuan. Using the final rate for the whole meter overstates the cost.
+Imagine weaving cloth with continuously measurable output. At $x$ meters the cost is rising at $c(x)=3x+2$ yuan per meter. The rate starts at 2 and reaches 5 after one meter. How much does that first meter add? The water example’s rectangle and triangle give $2+3÷2=3.5$ yuan. Using the final rate throughout overstates the cost.
 
-The same table now gives estimates in yuan. For four meters, 38, 34.4, 32.24 and 32.024 approach 32. Check with the fundamental theorem. An antiderivative is $F(x)=\frac{3}{2}x^2+2x$. Differentiate it to recover $3x+2$. At 4 we get $\frac{3}{2}\times16+2\times4=24+8=32$. At zero we get zero. Subtract to find the increase.
+The same table gives estimates in yuan. For four meters, 38, 34.4, 32.24 and 32.024 approach 32. Check with the fundamental theorem. An antiderivative is $F(x)=\frac{3}{2}x^2+2x$. Differentiate it to recover $3x+2$. At 4 we get $\frac{3}{2}\times16+2\times4=24+8=32$. At zero we get zero. Subtract to find the increase.
 
 $$\int_0^4 (3x+2)\,dx = \left[\frac{3}{2}x^2+2x\right]_0^4 = (24+8)-0 = 32$$
 
 From 0 to 4 the trapezoid has parallel sides of 2 and 14 and height 4. Its area is $(2+14)/2 \times 4=32$. All three methods give an increase of 32 yuan. With a fixed setup cost of 10 yuan, the total is 10 + 32 = 42 yuan.
 
-Now the mill makes four samples and bills separately for finishing them. The fees are 5, 8, 11 and 14 yuan. Those numbers match the readings at the end of each meter. Can you copy the 32 yuan answer?
+The mill now makes four samples and bills for finishing each. The fees are 5, 8, 11 and 14 yuan. Those match the readings at the end of each meter. Can you copy the 32 yuan answer?
 
-Each fee covers a whole item. Add them to get 5 + 8 + 11 + 14 = 38 yuan. Over the first meter of cloth the rate rose evenly from 2 to 5 yuan per meter, averaging 3.5. Charging the final rate for the whole meter would add 5 − 3.5 = 1.5 yuan. The same excess on all four meters gives 4 × 1.5 = 6 yuan. That accounts for the difference of 38 − 32 = 6 yuan.
+Each fee covers a whole item. Add them to get 5 + 8 + 11 + 14 = 38 yuan. Over the first meter the rate rose evenly from 2 to 5 yuan per meter, averaging 3.5. Charging the final rate for the whole meter would add 5 − 3.5 = 1.5 yuan. The same excess on four meters gives 4 × 1.5 = 6 yuan. That accounts for the 38 − 32 = 6 yuan difference.
 
 Use [marginal thinking](../mental_models.md#marginal-thinking-marginal-thinking) to track how fast costs change with output. Add the starting cost to find the total.
 
@@ -230,7 +238,7 @@ Return to compound growth in Chapter 3. Starting with 100 at 10% for one year gi
 
 Water only flows in. This time the meter shows the rate alone. At minute $t$ it reads $6t^2$ liters per minute. It reads 6 at minute 1 and 24 at minute 2. Jo averages the two readings and multiplies by one minute to get 15 liters. The straight line in the earlier problem has become a curve. Does her shortcut still work?
 
-> **Stop and Think**: Propose a rule for the volume and a way to test it. Even if you lack the starting amount, how can you check whether the rule gives the right gain?
+> **Stop and Think**: Propose a rule for the volume and a way to test it. Even without the starting amount, how can you check whether the rule gives the right gain?
 
 <details><summary>A hint from the last chapter</summary>
 
@@ -244,7 +252,7 @@ In the last chapter $t^3$ gave a rate of $3t^2$. We want twice that. Double both
 
 Check forwards. Its derivative is $2×3t^2=6t^2$, exactly the given rate. Now calculate both ends. We have $F(2)=2×8=16$ and $F(1)=2×1=2$. The gain is $16-2=14$ liters. Jo overestimated by $15-14=1$ liter.
 
-Why did the shortcut fail? Halfway along a straight line from 6 to 24 the value is 15. At minute 1.5 the actual rate is $6×1.5×1.5=13.5$ liters per minute. Joining the endpoints with a line changed the rate in between. One midpoint reveals that mismatch. We needed the accumulation calculation to find the total error.
+Why did the shortcut fail? Halfway along a straight line from 6 to 24 the value is 15. At minute 1.5 the actual rate is $6×1.5×1.5=13.5$ liters per minute. Joining the endpoints with a line changed the rate in between. One midpoint reveals the mismatch; only accumulation gives the total error.
 
 </details>
 
@@ -252,7 +260,7 @@ Why did the shortcut fail? Halfway along a straight line from 6 to 24 the value 
 
 ## Author's note
 
-I ask a friend to draw a curving rate graph and hand me the pen. Why cut it into strips? How do the two measurements on a strip give an amount? What justifies the limit? When I stumble I go back to the two rows of readings.
+I ask a friend to draw a curving rate graph and hand me the pen. Why cut it into strips? How do a strip’s two measurements give an amount? What justifies the limit? When I stumble I go back to those two rows.
 
 I write units beside a narrow strip. Minutes times liters per minute give water volume. Meters times yuan per meter give cost. I know what I am adding when the units still fit after the problem changes.
 
@@ -260,7 +268,7 @@ Try [compounding and accumulation](../mental_models.md#compounding-compounding-a
 
 ## Practical takeaways
 
-For a total, first identify what each entry records. A fee for a whole item can be added directly. For a rate, ask what to multiply it by. Is it time, output or distance?
+For a total, first identify what each entry records. A fee for a whole item adds directly. For a rate, ask what to multiply it by. Is it time, output or distance?
 
 Subtract outflow from inflow to find the change in water volume. Add the initial volume to find how much water is there now. Costs work the same way.
 
@@ -272,9 +280,9 @@ The next chapter is the close of the path. We pull the fourteen chapters into on
 
 ## Connections across paths
 
-In [Financial Cycles](../society/08-financial-cycles.md), compare outstanding debt with new borrowing this month. Given last month’s balance, what other entries could increase or decrease it?
+In [Financial Cycles](../society/08-financial-cycles.md), compare outstanding debt with new borrowing this month. Given last month’s balance, what else could increase or decrease it?
 
-In [Motivation, Goals, and Habits](../life/02-motivation-goals-and-habits.md), compare adding one minute of practice each day with increasing the previous duration by one percent. Which column would you add for a weekly total?
+In [Motivation, Goals, and Habits](../life/02-motivation-goals-and-habits.md), compare adding one minute of practice daily with increasing the previous duration by one percent. Which column would you add for a weekly total?
 
 In [Systems and Feedback](../nature/01-systems-and-feedback.md), how much more water enters if the valve closes a minute late? What must you know about the tank to convert volume to depth?
 
@@ -288,7 +296,7 @@ Do not look anything up. Finish the following from memory.
 
 **Try a new case** A cart moves east at 3 m/s for 4 seconds and west at 2 m/s for 3 seconds. Where does it finish and how much does the distance counter add?
 
-A tank starts with 7 liters. Net inflow rises linearly from 2 to 6 liters per minute in 4 minutes. How much is in the tank at the end? What if only the endpoint rates are known? Work alone and mark the step you feel least sure about.
+A tank starts with 7 liters. Net inflow rises linearly from 2 to 6 liters per minute in 4 minutes. How much is in the tank at the end? What if only the endpoint rates are known? Work alone, mark the step you feel least sure about, and write which rate you multiplied by the time.
 
 <details><summary>Reference points</summary>
 
@@ -308,11 +316,11 @@ The base flow adds 2×4 = 8 liters. The triangular excess adds 4×4÷2 = 8 liter
 
 Both cases include a rectangle two minutes wide and two liters per minute high, giving four liters. The extra triangle has base two and height six minus two, or four. Half the product gives four extra liters, eight in total. Equal endpoint rates do not fix the amount.
 
-Measure only the excess above two. At most we can add four liters per minute. A full two minutes at the peak would give $4×2=8$ extra liters. We need to cut two liters off the corners.
+Measure only the excess above two. At most we can add four liters per minute. Two full minutes at the peak give $4×2=8$ extra liters. Cut two liters off the corners.
 
-One design rises linearly to six in half a minute, holds for one minute, then falls linearly to two in half a minute. Each missing corner costs $0.5×4÷2=1$ liter. This leaves $8-1-1=6$ extra liters. Check by adding the two triangles and the central rectangle, $1+4+1=6$. Add the base four to get ten liters in all.
+One design rises linearly to six in half a minute, holds for one minute, then falls back to two in half a minute. Each missing corner costs $0.5×4÷2=1$ liter. This leaves $8-1-1=6$ extra liters. Check by adding the two triangles and the central rectangle, $1+4+1=6$. Add the base four to get ten liters.
 
-For another design check all three readings, the peak and the area. All three readings can agree while the totals differ.
+For another design, check the three readings, the peak and the area. All three readings can agree while the totals differ.
 
 </details>
 

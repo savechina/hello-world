@@ -157,6 +157,34 @@ test('root page selection opens target language home', () => {
   assert.equal(en.resolution, 'home');
 });
 
+test('equivalent switch keeps the exact page at route boundaries', () => {
+  const pages = [
+    'philosophy/01-problem-framing.html',
+    'nature/01-systems-and-feedback.html',
+    'society/01-scarcity-and-choice.html',
+    'life/01-self-knowledge-and-calibration.html',
+    'craft/01-choosing-problems.html'
+  ];
+  const routeIndex = core.buildRouteIndex([
+    ...pages.flatMap(page => ['../zh/' + page, '../en/' + page]),
+    '../zh/introduction.html',
+    '../en/introduction.html'
+  ]);
+  for (const page of pages) {
+    for (const [from, target] of [['zh', 'en'], ['en', 'zh']]) {
+      const result = core.resolveLanguageSwitch({
+        pathname: `/hello-world/${from}/${page}`,
+        search: '',
+        targetLang: target,
+        routeIndex
+      });
+      assert.equal(result.resolution, 'exact');
+      assert.equal(result.targetPath, page);
+      assert.equal(result.href, `/hello-world/${target}/${page}`);
+    }
+  }
+});
+
 test('hash is dropped while query is preserved', () => {
   const routeIndex = core.buildRouteIndex([
     '../zh/introduction.html',

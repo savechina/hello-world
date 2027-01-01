@@ -55,7 +55,7 @@ North has one projector, P7, for one crew per evening. An operator has photograp
 
 In 1997 Parasuraman and Riley described how relying too heavily on automation can lead people to skip checks. Frequent false alarms can also lead people to ignore warnings. Look for each problem separately.
 
-In a 1999 flight simulation study, Skitka and colleagues reported missed events when the aid gave no prompt. Some participants followed advice despite other reliable signals to the contrary. Letting a machine’s judgment replace a check can lead to automation bias. This experiment did not measure errors in AI captions.
+In a 1999 flight simulation study, Skitka and colleagues reported missed events when the aid gave no prompt. Some followed advice despite other reliable signals to the contrary. Letting a machine’s judgment replace a check can lead to automation bias. This experiment did not measure errors in AI captions.
 
 In 2000 Parasuraman, Sheridan and Wickens distinguished [acquiring information, analyzing it, choosing and acting](https://doi.org/10.1109/3468.844354). Each can have a different degree of automation. What changes when a tool can send a reply as well as draft it?
 
@@ -71,7 +71,7 @@ It is 3 pm on Saturday. Yu adds “Today, North.” The operator joins her two m
 
 Using only fictional requests, a teammate writes, “Suggest two ways people can borrow without phones. Give each a short customer message and an example that would break it. Leave missing facts blank.”
 
-A simulated reply suggests a sign outside saying “In stock? Come collect.” Another proposal lets both desks take slips, with receipts issued only on the keeper’s approval. “What if a call and a walk-in arrive together?” That gives us a test for two helpers. Yet the reply ends by drafting “Reserved for you” for both crews.
+A simulated reply suggests a sign outside saying “In stock? Come collect.” Another lets both desks take slips, with receipts issued only on the keeper’s approval. “What if a call and a walk-in arrive together?” That gives a test for two helpers. Yet the reply ends by drafting “Reserved for you” for both crews.
 
 </details>
 
@@ -81,13 +81,13 @@ Draw four boxes. First the operator records the original words and request numbe
 
 <details><summary>Walk through Saturday</summary>
 
-The keeper holds [one ticket](02-design-and-abstraction.md#one-ticket) for North, P7, this Saturday evening. Take complete requests in the order the keeper receives them. Draw lots for ties. Both crews request pickup at 6 pm. R17 arrives first.
+The keeper holds [one ticket](02-design-and-abstraction.md#one-ticket) for North, P7, this Saturday evening. Take complete requests in the order received. Draw lots for ties. Both crews request pickup at 6 pm. R17 arrives first.
 
 The keeper tests P7 and checks the ledger. Only if available does the keeper clip the ticket to R17, log it and notify the operator. The operator checks the receipt before replying. Yu gets “R17 booked. Collect P7 at North this Saturday at 6 pm.” The other crew gets “R18 still pending until 6 pm today. Please wait.” What changes if R18 arrives first?
 
 </details>
 
-Deciding who does each job is called function allocation. A tool could automatically send “Request received. Wait for confirmation.” When could it book equipment too? Test outages, retries and simultaneous requests. Until the service can guarantee at most one active booking for the same machine and time slot, leave the ticket with the keeper.
+Deciding who does each job is called function allocation. A tool could send “Request received. Wait for confirmation.” When could it book equipment too? Test outages, retries and simultaneous requests. Until the service can guarantee at most one active booking per machine and time slot, leave the ticket with the keeper.
 
 ### Who can collect P7 if a cancellation arrives twice?
 
@@ -101,7 +101,7 @@ If the ledger is missing, accept requests but pause confirmations. At handover t
 
 </details>
 
-Use the same practice slips for both versions. Time preparation, checks and repairs. Count false promises and unanswered requests separately. Reverse the order with fresh slips. Can time saved serve more borrowers? Try [a second site](../learning_path.md#second-site).
+Use the same practice slips for both versions. Time preparation, checks and repairs. Count false promises and unanswered requests separately. Reverse the order with fresh slips. Can time saved serve more borrowers? Try [a second site](../learning_path.md#second-site). Hand it to someone who has not read this chapter: try the [studio handoff](../learning_path.md#studio-handoff).
 
 ## Common Misconceptions
 
@@ -205,7 +205,7 @@ Automation bias can lead us to trust a neat summary and skip the original rows. 
 
 ## Knowledge check
 
-**Try a new case** A tool reports four orders delivered. The table shows only four payment times and no order IDs. What can you accept? Answer unaided and mark the least certain step.
+**Try a new case** A tool reports four orders delivered. The table shows only four payment times and no order IDs. What can you accept? Answer unaided, mark the least certain step, and write which record could prove delivery.
 
 <details><summary>Check and retry</summary>
 

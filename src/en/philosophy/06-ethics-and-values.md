@@ -52,11 +52,11 @@ You keep the rehearsal room key. One hour remains today. You confirmed A’s boo
 
 ## Historical Context
 
-If you judge by consequences, count losses on both sides. Include the effect on trust in future bookings. If you start from duties, ask what you promised and whether you may change it on your own. These two traditions in ethics might both lead you to hand A the key. Character and care offer other starting points.
+If you judge by consequences, count losses on both sides. Include the effect on trust in future bookings. If you start from duties, ask what you promised and whether you may change it alone. These two traditions might both lead you to hand A the key. Character and care offer other starting points.
 
 Imagine drawing lots to decide whether you are A or B. Before the draw, what booking rule would you post? You still know that rooms are scarce and a late change could waste a trip. What information is missing?
 
-In *A Theory of Justice* (1971), Rawls asks people to choose principles of justice for society’s basic institutions. They know general facts about how society works but do not know their own social position. He calls this restriction the veil of ignorance. The rehearsal room is our analogy. Hiding identities cannot give consent on A’s behalf or settle on a unique booking rule.
+In *A Theory of Justice* (1971), Rawls asks people to choose principles of justice for society’s institutions. They know general facts about how society works but not their own social position. He calls this restriction the veil of ignorance. The rehearsal room is our analogy. Hiding identities cannot give consent on A’s behalf or settle on a unique booking rule.
 
 ## Core Concepts
 
@@ -178,7 +178,7 @@ One view of value pluralism holds that several goods matter in their own right a
 
 ## Knowledge check
 
-**Try a new case** Someone wants to read a private letter to the whole class. The class plans to vote. Who should make this decision? State the principle behind your answer. Answer unaided and mark the least certain step.
+**Try a new case** Someone wants to read a private letter to the whole class. The class plans to vote. Who should make this decision? State the principle behind your answer. Answer unaided, mark the least certain step, and write whom you would ask before sharing.
 
 <details><summary>Check and retry</summary>
 

@@ -451,7 +451,7 @@ async function checkPathShortcuts(page, url) {
 async function checkStudyMaps(page, lang) {
   const maps = page.locator('main details.map-reading');
   assert.equal(await maps.count(), 6);
-  const routeNames = ['math', 'philosophy', 'society', 'life', 'craft', 'nature'];
+  const routeNames = ['math', 'philosophy', 'nature', 'society', 'life', 'craft'];
   for (const [index, route] of routeNames.entries()) {
     const map = maps.nth(index);
     assert.equal(await map.evaluate(e => e.open), false, route);

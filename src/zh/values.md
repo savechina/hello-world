@@ -131,10 +131,10 @@
 
 - **数学**。像分开统计误报那样，重算[红圈里的比例](math/02-statistics-judgment.md)，用[规定的费率](math/11-functions-modeling.md)复查邮费界线。
 - **思想**。在[论证](philosophy/02-arguments-and-reasoning.md)里标出哪句需要证据。对照[价值冲突](philosophy/06-ethics-and-values.md)，再替迟到的人讲一遍难处。
+- **自然**。检查[反馈的迟延](nature/01-systems-and-feedback.md)会不会影响读数。写[演化](nature/04-evolution-and-genetics.md)稿时，列出能改变某种颜色比例的其他过程。
 - **社会**。在[账上](society/06-money-credit-and-debt.md)把临时借来的邮费和集资收入分开。查[三处转发](society/07-information-media-and-networks.md)是否只有一个来源。
 - **人生**。按 [ABZ 计划](life/07-life-strategy-under-uncertainty.md)备一条退路。谈[意义和幸福](life/06-meaning-values-and-wellbeing.md)时，先请值班同学说说延长开放会挤掉什么。
 - **创造**。让[接手的人](craft/07-collaboration-and-coordination.md)用印样找到更正处。原话真实，能否刊出录音还要查[受访者的约定](craft/06-quality-and-taste.md)。答应保密时，试着[如实拒绝代答](life/08-choices-and-responsibility.md)。
-- **自然**。检查[反馈的迟延](nature/01-systems-and-feedback.md)会不会影响读数。写[演化](nature/04-evolution-and-genetics.md)稿时，列出能改变某种颜色比例的其他过程。
 
 ## 把它们放在一起
 

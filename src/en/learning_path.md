@@ -5,12 +5,12 @@ Times assume about 200 words of English prose per minute, rounded up. Allow extr
 ## Four entry modes
 
 You can enter any of the six paths directly. Are you bringing a question or looking for an overview?  
-[Math](#math-route) · [Philosophy](#philosophy-route) · [Society](#society-route) · [Life](#life-route) · [Craft](#craft-route) · [Nature](#nature-route)
+[Math](#math-route) · [Philosophy](#philosophy-route) · [Nature](#nature-route) · [Society](#society-route) · [Life](#life-route) · [Craft](#craft-route)
 
 - **Kernel-first**. Explain a change in the lunch line with the [World Kernel and Thinking Map](world_logic.md#the-minimal-kernel-five-invariants-and-one-growth-loop). Take the five sets of questions and the verification loop into another chapter.
 - **Map-first**. Compare the tables here with [Mental Models](mental_models.md), then start at the first chapter of a path.
 - **Problem-first**. Pick a question below to see the reasoning. To try one on your own, take [a photo assignment](faq.md#photo-shift) and write your note before opening the hint.
-- **Linear**. Read through one path in order, then move to the next.
+- **Linear**. Follow the default order Math → Philosophy → Nature → Society → Life → Craft, reading each path from its first chapter through the final review; every path can also be entered directly.
 
 ### What would you try with a sheet of paper? {#try-it}
 
@@ -43,6 +43,18 @@ You can also pick a question below. When it has two links, follow the first and 
 - **Attention and habits** Can you practise in [the half hour you saved](craft/frontier.md#attention-and-scattered-minutes)? Once you find time, [locate the missed step](life/02-motivation-goals-and-habits.md#where-did-practice-break-down).
 - **Iceberg model** A teammate slaps the table. Could you distinguish a rush to finish from a change in requirements? [Compare ten meetings](life/03-emotions-stress-and-resilience.md#can-one-action-have-two-explanations), then [check the rule and the motive](life/03-emotions-stress-and-resilience.md#what-can-a-slap-on-the-table-tell-us).
 - **A deadline**. Revise [a story about a prize](philosophy/frontier.md#first-news), then write two sentences on [whether to let AI draft first](craft/frontier.md#edit-desk). Keep each draft and mark the evidence behind each change. For a pitch of your own, leave the paper [a story someone else can check](#fact-desk).
+
+## Five transitions: from one path to the next {#path-transitions}
+
+The order below is a recommended reading route, not a prerequisite. You can start on any path; when a question calls for the next kind of check, use a transition and return when you are ready.
+
+| From → to | What connects them | One example | One limit |
+|---|---|---|---|
+| Math → Philosophy | How evidence tests a mathematical prediction | Use [statistics and judgment](math/02-statistics-judgment.md) to get a number, then ask in [evidence and science](philosophy/03-evidence-and-science.md) which sample produced it and who is missing. | Correct arithmetic cannot show that the sample is fair; check the result against original records. |
+| Philosophy → Nature | How a natural model can be tested | Write a falsifiable prediction in [evidence and science](philosophy/03-evidence-and-science.md), then use measurements in [models and uncertainty](nature/07-models-and-uncertainty.md) to see which prediction holds. | One experiment tests only the conditions it actually changes; repeat it in another season or place. |
+| Nature → Society | Where a feedback analogy needs new evidence | Borrow the stocks, flows and delays in [systems and feedback](nature/01-systems-and-feedback.md) to read [money, credit and debt](society/06-money-credit-and-debt.md) and [financial cycles](society/08-financial-cycles.md). | A feedback loop in a flock or a thermostat does not prove that markets self-correct; replace the actors, rules and records with social ones and check again. |
+| Society → Life | How institutions affect personal choices | Rewards and penalties in [institutions and cooperation](society/05-institutions-and-cooperation.md) change the cost of promising or backing out in [choices and responsibility](life/08-choices-and-responsibility.md). | A macro rule cannot show one person’s motive; ask what they say and check their own record. |
+| Life → Craft | How responsibility becomes a handoff | Confirming receipt and leaving a remedy in [choices and responsibility](life/08-choices-and-responsibility.md) become a card and a trial someone else can follow in [collaboration and coordination](craft/07-collaboration-and-coordination.md). | Good intentions do not prove the artefact works; have someone who has not read the chapter try it, then revise. |
 
 ## Four levels of progress
 
@@ -78,7 +90,7 @@ Keep the [project sheet](independent_capability.md#project-sheet) for yourself. 
 
 To start with a problem, try the [math self-check](math/14-comprehensive-self-check.md) or choose a set below.
 
-[Philosophy](#philosophy-practice) · [Society](#society-practice) · [Life](#life-practice) · [Craft](#craft-practice) · [Nature](#nature-practice)
+[Philosophy](#philosophy-practice) · [Nature](#nature-practice) · [Society](#society-practice) · [Life](#life-practice) · [Craft](#craft-practice)
 
 - [ ] Finish an initial read of all six paths
 - [ ] Complete at least one stage review per path
@@ -715,7 +727,7 @@ Pick one set. Close the chapter and write your answers before trying the new cas
 2. What is the first-principles approach? Give an example from your life.
 3. What does "the map is not the territory" remind us of?
 
-**Try a new case** A class magazine goes to print Friday. Articles and cover art are missing. How would you split the work to expose likely delays? Work alone and mark the step you feel least sure about.
+**Try a new case** A class magazine goes to print Friday. Articles and cover art are missing. How would you split the work to expose likely delays? Work alone, mark the step you feel least sure about, and write which premise, if false, would delay printing.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -781,7 +793,7 @@ Read again · [Cognitive Biases](philosophy/04-cognitive-biases.md)
 2. How would you choose a goal, get feedback and adjust difficulty for a move you often miss?
 3. Why is "understanding the principle means you can naturally do it" a misconception?
 
-**Try a new case** You can recite every gear change but shift late on climbs. How would you use ten minutes to locate the problem? Work alone and mark the step you feel least sure about.
+**Try a new case** You can recite every gear change but shift late on climbs. How would you use ten minutes to locate the problem? Work alone, mark the step you feel least sure about, and write one record each explanation needs.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -874,7 +886,7 @@ Read again · [Ethics and Values](philosophy/06-ethics-and-values.md)
 2. What is the difference between deductive and inductive reasoning? Give an example of each.
 3. Why is "science is absolute truth" a misconception?
 
-**Try a new case** Ten volunteers say a speed-reading class made them faster. The school declares success. What else would you check? Work alone and mark the step you feel least sure about.
+**Try a new case** Ten volunteers say a speed-reading class made them faster. The school declares success. What else would you check? Work alone, mark the step you feel least sure about, and write the premise behind the conclusion, then a counterexample.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -913,6 +925,486 @@ Read again · [Comprehensive Review](philosophy/09-comprehensive-review.md)
 </details>
 
 
+## Nature
+
+You counted fewer butterflies. Did their numbers fall, or were they harder to see? Sketch what affects what in the garden, then plan two comparable observations.
+
+### What will you record on your next visit? {#nature-route}
+
+- **What have you counted?** Mark [the garden boundary](nature/01-systems-and-feedback.md). Track arrivals and departures. Who could [your observation method](nature/07-models-and-uncertainty.md) miss? If you change route or time, repeat part of the first survey for comparison.
+- **Why did the count change?** Look at [how individual movements form a group](nature/02-complexity-and-emergence.md). Draw [the flows of energy](nature/03-energy-matter-and-transformation.md). Separate [differences inherited by offspring](nature/04-evolution-and-genetics.md) from [changes to the habitat](nature/05-ecology-and-earth-systems.md).
+- **How far can an effect travel?** Trace two possible routes through [a network](nature/06-networks-and-contagion.md). Remove a disturbance and ask [how long recovery takes](nature/08-tipping-points-and-stability.md). In [a new system](nature/09-comprehensive-review.md), check what you assumed was constant.
+- **Start on paper.** Is one count along each of [two routes](#nature-trial) enough to say what happened across the garden?
+
+| Chapter | Title | Difficulty | Time | Prerequisites | Checkpoint |
+|---|---|---|---|---|---|
+| [01](nature/01-systems-and-feedback.md) | Systems and Feedback | foundational | 12 min | None | Five books return and six leave daily. Would more borrowing slots refill the shelf? |
+| [02](nature/02-complexity-and-emergence.md) | Complexity and Emergence | foundational | 12 min | [Ch. 1](nature/01-systems-and-feedback.md) | Everyone leaves by one door. Must the other be locked? |
+| [03](nature/03-energy-matter-and-transformation.md) | Energy, Matter, and Transformation | intermediate | 12 min | [Ch. 1](nature/01-systems-and-feedback.md) | An open cup loses water. Where would you look? |
+| [04](nature/04-evolution-and-genetics.md) | Evolution and Genetics | intermediate | 12 min | [Ch. 1](nature/01-systems-and-feedback.md) | Dark beetles often shelter under stones by day. What if you count only beetles on leaves? |
+| [05](nature/05-ecology-and-earth-systems.md) | Ecology and Earth Systems | intermediate | 12 min | [Ch. 3](nature/03-energy-matter-and-transformation.md), [Ch. 4](nature/04-evolution-and-genetics.md) | Fewer algae at the surface. Have nutrients left the pond? |
+| [06](nature/06-networks-and-contagion.md) | Networks and Contagion | intermediate | 12 min | [Ch. 2](nature/02-complexity-and-emergence.md) | Ten dominoes fall in each of two rows. Equal propagation speeds? |
+| [07](nature/07-models-and-uncertainty.md) | Models and Uncertainty | advanced | 12 min | [Ch. 1](nature/01-systems-and-feedback.md) | A walk predicted to take ten minutes takes fifteen. What could explain the gap? |
+| [08](nature/08-tipping-points-and-stability.md) | Tipping Points and Stability | advanced | 12 min | [Ch. 1](nature/01-systems-and-feedback.md), [Ch. 7](nature/07-models-and-uncertainty.md) | Does a sudden rise in water level prove a tipping point? |
+| [09](nature/09-comprehensive-review.md) | Comprehensive Review | advanced | 12 min | [Ch. 5](nature/05-ecology-and-earth-systems.md), [Ch. 6](nature/06-networks-and-contagion.md), [Ch. 8](nature/08-tipping-points-and-stability.md) | How would you check whether campus bird calls are declining? |
+
+<details><summary>Check your answers for this path</summary>
+
+1. While these flows hold and books remain, stock falls by one daily. Returns plus additions must exceed loans to rebuild it.
+2. A locked door and following the crowd could both fit. Check door status and signs at the time.
+3. Check for leaks and spills. Put equal amounts of water in matching cups and cover one. Compare changes in total mass over the same time under similar conditions. Include the lid in both weighings of the covered cup. A larger loss from the open cup supports evaporation.
+4. If pale beetles stay on leaves more often, you may underestimate the dark share. Observe both places for equal periods and consider missed detections.
+5. Nutrients may enter sediment or other organisms. Define the pond boundary and check inflows, outflows and stocks.
+6. Check spacing and time. Ten evenly spaced dominoes span nine gaps. Divide the initial distance between the first and tenth by the time between their first movements to compare average speeds.
+7. Check endpoints, route and stops. If lights took five minutes, compare moving times and check whether the estimate included stops.
+8. Check rainfall, gates and instruments. A sudden inflow can also raise levels. Observe what happens when inflow returns to its earlier level. If less than the usual drainage time has passed, a high level alone tells you little about a lasting change.
+9. Repeat equal-length observations at matching locations and times. Log weather and noise. Compare calls per minute. Fewer calls alone cannot establish fewer birds.
+
+</details>
+
+### Does a different survey route change the result? {#nature-trial}
+
+On Saturday a sunny path yields twelve butterfly sightings in ten minutes. On Sunday a shaded path yields six in ten minutes. A proposed caption reads “The garden lost half its butterflies in a day.” You have two more ten-minute walks. Where and when would you walk? Draw a two-by-two table with the day and path for each observation.
+
+<details><summary>Check after writing</summary>
+
+One path is missing each day. A blank is not a zero. Once it is Sunday, you cannot fill Saturday’s gap. Walk both paths today at similar times with the same counting rule. Two observers could walk simultaneously. Record who took each path, since observers can differ too.
+
+Suppose today you again log twelve sightings in the sun and six in the shade. A difference between sites could explain the original records. Even if both paths yield six today, check weather, observer differences, repeat sightings and unseen individuals. The records compare sightings. Estimating the whole garden population takes another sampling design.
+
+</details>
+
+- Draw who closes the valve after a [rise in water level](nature/01-systems-and-feedback.md), then who might sell after a [fall in price](society/08-financial-cycles.md). When could the response amplify the original change?
+
+```mermaid
+flowchart TD
+    n_feedback_loops["feedback loops"]
+    n_nature_case_1["Systems and Feedback"]
+    n_check_nature_case_1["Check 1 · feedback loops"]
+    n_emergence["emergence"]
+    n_nature_case_2["Complexity and Emergence"]
+    n_check_nature_case_2["Check 2 · emergence"]
+    n_energy_conservation["energy conservation"]
+    n_nature_case_3["Energy, Matter, and Transformation"]
+    n_check_nature_case_3["Check 3 · energy conservation"]
+    n_natural_selection["natural selection"]
+    n_nature_case_4["Evolution and Genetics"]
+    n_check_nature_case_4["Check 4 · natural selection"]
+    n_earth_system_cycles["earth system cycles"]
+    n_nature_case_5["Ecology and Earth Systems"]
+    n_check_nature_case_5["Check 5 · earth system cycles"]
+    n_network_diffusion["network diffusion"]
+    n_nature_case_6["Networks and Contagion"]
+    n_check_nature_case_6["Check 6 · network diffusion"]
+    n_measurement_error["measurement error"]
+    n_nature_case_7["Models and Uncertainty"]
+    n_check_nature_case_7["Check 7 · measurement error"]
+    n_tipping_points["tipping points"]
+    n_nature_case_8["Tipping Points and Stability"]
+    n_check_nature_case_8["Check 8 · tipping points"]
+    n_nature_case_9["Comprehensive Review"]
+    n_check_nature_case_9["Check 9 · feedback loops"]
+    n_society__n_society_case_8["Society 08 · Financial Cycles"]
+    n_feedback_loops -.-> n_nature_case_1
+    n_check_nature_case_1 -.-> n_nature_case_1
+    n_emergence -.-> n_nature_case_2
+    n_check_nature_case_2 -.-> n_nature_case_2
+    n_nature_case_1 --> n_nature_case_2
+    n_energy_conservation -.-> n_nature_case_3
+    n_check_nature_case_3 -.-> n_nature_case_3
+    n_natural_selection -.-> n_nature_case_4
+    n_check_nature_case_4 -.-> n_nature_case_4
+    n_earth_system_cycles -.-> n_nature_case_5
+    n_check_nature_case_5 -.-> n_nature_case_5
+    n_nature_case_4 --> n_nature_case_5
+    n_network_diffusion -.-> n_nature_case_6
+    n_check_nature_case_6 -.-> n_nature_case_6
+    n_measurement_error -.-> n_nature_case_7
+    n_check_nature_case_7 -.-> n_nature_case_7
+    n_tipping_points -.-> n_nature_case_8
+    n_check_nature_case_8 -.-> n_nature_case_8
+    n_nature_case_7 --> n_nature_case_8
+    n_feedback_loops -.-> n_nature_case_9
+    n_check_nature_case_9 -.-> n_nature_case_9
+    n_nature_case_1 ==> n_society__n_society_case_8
+    n_nature_case_8 --> n_nature_case_9
+    n_nature_case_1 --> n_nature_case_3
+    n_nature_case_1 --> n_nature_case_4
+    n_nature_case_3 --> n_nature_case_5
+    n_nature_case_2 --> n_nature_case_6
+    n_nature_case_1 --> n_nature_case_7
+    n_nature_case_1 --> n_nature_case_8
+    n_nature_case_5 --> n_nature_case_9
+    n_nature_case_6 --> n_nature_case_9
+
+```
+
+### Stage review and remediation
+
+Draw the boundary and mark what crosses it. If you counted sightings as all the butterflies in the garden, compare the routes and time spent observing on both visits.
+
+Try the [four questions in Chapter 5](nature/05-ecology-and-earth-systems.md#stage-review). Add missing conditions beside your first answers. On another day try the [new cases in Chapter 9](nature/09-comprehensive-review.md#comprehensive-review-1).
+
+### Progress checklist
+
+**How do local changes affect the whole?**
+
+- [ ] 01 Systems and Feedback
+- [ ] 02 Complexity and Emergence
+- [ ] 03 Energy, Matter, and Transformation
+
+**How do organisms and their surroundings interact?**
+
+- [ ] 04 Evolution and Genetics
+- [ ] 05 Ecology and Earth Systems
+
+**How could we tell two explanations apart?**
+
+- [ ] 06 Networks and Contagion
+- [ ] 07 Models and Uncertainty
+- [ ] 08 Tipping Points and Stability
+- [ ] 09 Comprehensive Review
+- [ ] Complete the Path Practice Project: Nature ([brief](independent_capability.md#path-practice-project-brief-nature))
+
+### Nature practice
+
+Pick one set. Close the chapter and write your answers before trying the new case. Open the key last. If your judgment changed, underline the condition that changed it.
+
+<details class="practice" id="practice-n1"><summary>Why does opening more windows leave the room too cold?</summary>
+
+1. In one sentence: what is a feedback loop? What is the difference between negative and positive feedback?
+2. How could a delay cause overcorrection? What record would make you look elsewhere?
+3. Give an example from your life of "the more you adjust, the worse it gets," and analyze it with feedback loops.
+4. A tank starts with 10 litres. It gains 2 litres and loses 1.5 litres per minute at constant rates without overflowing. How much is in it after 10 and 20 minutes? Restart with outflow of 0.75 litres per minute.
+
+**Try a new case** It is cooler outside. A classroom thermometer lags five minutes. A pupil opens another window every minute while it reads hot. Why might the room get too cold? Work alone, mark the step you feel least sure about, and draw the classroom boundary and mark the heat flowing out and the thermometer’s delay.
+
+<details class="solution"><summary>Check your reasoning and try a variation</summary>
+
+1. A feedback loop is a causal chain returning to its starting point. Negative feedback opposes change and positive feedback reinforces it. A delayed, strong negative response can still oscillate.
+2. Old readings might prompt extra cooling. If the first change showed up promptly and no one took another action, look for other explanations.
+3. Suppose you turn the shower hotter again before the first adjustment reaches you. The two changes may add up to more heat than you wanted. Would you make fewer corrections if you waited for each change to take effect?
+4. The net gain is 2 − 1.5 = 0.5 litres per minute. At ten minutes you have 10 + 0.5 × 10 = 15 litres and at twenty, 10 + 0.5 × 20 = 20. With 2 − 0.75 = 1.25 litres gained each minute, the totals are 10 + 1.25 × 10 = 22.5 and 10 + 1.25 × 20 = 35 litres.
+
+**Check and retry** On your sketch, draw the classroom as a boundary, arrows of heat leaving through the open windows, and the thermometer’s five-minute lag. Cooling should reduce the need to open windows. Old readings prolong the action. Repeated action alone cannot identify positive feedback. Trace the loop again with decisions made after the reading updates.
+
+Read again · [Systems and Feedback](nature/01-systems-and-feedback.md)
+
+</details>
+
+</details>
+
+<details class="practice" id="practice-n2"><summary>How did two lanes form in the corridor?</summary>
+
+1. Explain "emergence" in your own words, and give an example that is not a bird flock.
+2. Which two rules act in opposing directions in the flock model? How would you test one?
+3. Cars A, B and C occupy consecutive squares from left to right. All squares to the right are empty. Each round, cars move one square right together if that square was empty at the start. Who starts first? Does this establish the cause of a real traffic jam?
+
+**Try a new case** Two streams of walkers form lanes without visible instructions. Must someone have planned the lanes? Before checking, rate your confidence.
+
+<details class="solution"><summary>Check your reasoning and try a variation</summary>
+
+1. Emergence describes a property of the whole absent from a single part. Cars move right as the wave of starts moves left.
+2. Cohesion and separation. Keep initial positions and other rules fixed, remove one rule and compare formations.
+3. C moves right first. B cannot use C’s old square until round two. A cannot use B’s old square until round three. Check incidents, signals and flow records on actual roads.
+
+**Check and retry** Following a nearby walker headed the same way could produce lanes. Order alone cannot identify a planner. Revisit local rules. Try random sidesteps instead and compare how long lanes last.
+
+Read again · [Complexity and Emergence](nature/02-complexity-and-emergence.md)
+
+</details>
+
+</details>
+
+<details class="extension" data-question id="car-photo"><summary>Can a snapshot after round four tell you when a car joined?</summary>
+
+Cars on a straight road face right. Take a photo at the start of each round. A car moves one square if the next square is empty in that photo. All cars move together. A, B and C start in squares 1, 2 and 3 with clear road ahead. At the end of round four a photo shows D, A, B and C in squares 1, 3, 5 and 7.
+
+One witness says D started in square 0. Another says D arrived just after round three, one square behind A. Can you tell who is right from the photo? Draw a record for each story. If you can request just one more photo, which do you want?
+
+<details class="solution"><summary>Compare the two records</summary>
+
+| Time | D present from the start | D arrives later |
+|---|---|---|
+| Start | 0, 1, 2, 3 | 1, 2, 3 |
+| End of round one | 0, 1, 2, 4 | 1, 2, 4 |
+| End of round two | 0, 1, 3, 5 | 1, 3, 5 |
+| End of round three, after any arrival | 0, 2, 4, 6 | 1, 2, 4, 6 |
+| End of round four | 1, 3, 5, 7 | 1, 3, 5, 7 |
+
+Track D alone. If D was there all along, A still occupied square 1 at the start of round three. D first moves in round four. If D joined late, it entered in square 1 with A blocking its way. D first moves in round five. At the end of round four D occupies the same square in both stories, even though it moved in only one.
+
+Ask for the photo taken at the start of round four and check square 0. What if you asked for the end of round five instead? Carry on drawing. Then invent two starting arrangements that later look alike. Show a friend just the final photo.
+
+</details>
+
+</details>
+
+<details class="extension" data-question id="flock-gap"><summary>One more photo. When would you take it?</summary>
+
+Two counters stand for birds flying side by side. Track only their sideways positions. Start in columns 0 and 8 on squared paper. Read both positions before each round and move both counters at once. These are rules invented for the exercise.
+
+In game A each bird moves one square toward the other every round. Game B uses that rule with one exception. If the gap at the start of a round is four squares or less, each bird moves one square away from the other instead. Play only three rounds.
+
+A photo after round two shows birds in columns 2 and 6. Can you identify the game? Draw each round. If you can ask for one more photo, which round would you choose? What was the smallest gap in each game over the three rounds?
+
+<details class="solution"><summary>Compare the two tracks</summary>
+
+Both pairs go from 0 and 8 to 1 and 7, then to 2 and 6. Round three starts with a gap of exactly 6 − 2 = 4, so B changes direction for the first time. Ask for the photo after round three. A ends at 3 and 5, B at 1 and 7. The gaps in A go from 8 to 6, 4 and 2, with a minimum of 2. In B they go from 8 to 6, 4 and 6, with a minimum of 4.
+
+</details>
+
+Set a puzzle of your own. Keep the left bird at 0 at the start and pick a different whole number for the right bird. The first two photos must still look identical across games and the third must tell them apart. Try it before reading on.
+
+<details class="solution"><summary>Work backward to the start</summary>
+
+Each inward move closes the gap by two. The gap must exceed 4 at the start of round two and be at most 4 at the start of round three. Add back the two and four squares lost by then. The starting gap must exceed 6 and be at most 8. Apart from 8, only 7 works. Try 7 and the gap is three when round three begins.
+
+The last photo distinguishes these two paper rules. If each bird had its own list of the same positions to visit, would it even need to watch the other bird? To tell [which neighbors real birds follow](nature/02-complexity-and-emergence.md), what other explanations would you need to test?
+
+</details>
+
+</details>
+
+<details class="practice" id="practice-n3"><summary>Could showing the first two votes change later choices?</summary>
+
+1. What could keep ants moving in a circle? What layout would make it hard to tell?
+2. Draw a loop with a side path. Suppose marks guide walkers around the loop. How could you distinguish following those marks from being unable to leave?
+3. Give an example of a "positive feedback trap" you have encountered in life. How would you break it?
+
+**Try a new case** The first two votes are for A. Once those votes become public, everyone else votes for A as well. Does the tally establish independent agreement? Give your reasoning and mark how sure you are.
+
+<details class="solution"><summary>Check your reasoning and try a variation</summary>
+
+1. The ants move repeatedly along a closed path. Followers may reinforce that path for later ants. When there is no alternative route, the ring alone cannot establish reinforcement.
+2. More turns after erasing marks with an open path would support trail following. If the path is sealed, nobody can turn even without marks. That result cannot rule out following.
+3. Early votes may influence later ones. Record opinions independently before discussion. Compare them with later choices and ask why people changed their minds.
+
+**Check and retry** If a lead attracts more votes and these widen the lead, that is positive feedback. Check what voters could see. Ask a comparable group that has seen no result to vote privately at the same time. Agreement there shows unanimity is possible without seeing early votes. The original voters’ motives remain open.
+
+Read again · [Complexity and Emergence](nature/02-complexity-and-emergence.md)
+
+</details>
+
+</details>
+
+<details class="practice" id="practice-n4"><summary>Where would you add a link between classes?</summary>
+
+1. Does a hub prove a network is scale-free? What else would you check?
+2. When might a weak tie bring new information? Give a counterexample.
+3. Give an example of a "hub node" you have encountered in life. What role did it play in spread?
+
+**Try a new case** Everyone in each class knows everyone else there. Only one friendship links the classes. Where would you add a friendship to protect message delivery? Work alone, mark the step you feel least sure about, and draw the two clusters and mark the edge you add.
+
+<details class="solution"><summary>Check your reasoning and try a variation</summary>
+
+1. No. Check the tail of the degree distribution for a plausible power law and compare other distributions.
+2. A contact with access to another circle may bring a new lead. Two acquaintances reading the same notice have no new lead to share.
+3. A club coordinator with many contacts can notify several members at once. If one other student holds the only link to another class, reaching that class still depends on that student.
+
+**Check and retry** On your sketch, draw the two classes as clusters of points and your new friendship as a cross-class edge. Make another link across the classes with two different endpoints, then delete the original link. The new one still connects the groups. What if one of the original contacts is away? Delete that person and all their links as well. A route still depends on someone passing along the message and someone reading it.
+
+Read again · [Networks and Contagion](nature/06-networks-and-contagion.md)
+
+</details>
+
+</details>
+
+<details class="practice" id="practice-n5"><summary>How long is a finger’s width on a transit map?</summary>
+
+1. Explain "the map is not the territory" in your own words, and give an example that is not a map.
+2. How do you judge a model's boundary of applicability?
+3. Give an example from your life of "treating the model as reality" and making a mistake.
+
+**Try a new case** Two stations lie a finger apart on a subway diagram. Is that a ten-minute walk? Before checking, rate your confidence.
+
+<details class="solution"><summary>Check your reasoning and try a variation</summary>
+
+1. A model can retain some information while leaving out other details. A timetable tells you when the class meets but not what each student understood.
+2. Name the task. Check the assumptions, the range already tested and examples of failure. Outside that range you need fresh checks. Lack of validation alone does not show the prediction is false.
+3. I read a twenty per cent chance of rain as a promise of dry weather. One wet day cannot settle calibration. Compare the fraction of rainy days across many such forecasts.
+
+**Check and retry** Look for a scale, a walking route and a walking speed. A diagram may preserve connections while distorting distances. To check whether you need a transfer under normal service, look for a train that stops at both stations. What information would you lack on a day with a closure?
+
+Read again · [Models and Uncertainty](nature/07-models-and-uncertainty.md)
+
+</details>
+
+</details>
+
+<details class="practice" id="practice-n6"><summary>Both waves take four seconds. Which travels faster?</summary>
+
+1. How does gravity turn a tile after its center of mass passes directly above the pivot? Does this show the wave speeds up?
+2. A class runs with at least ten signups. How does that threshold differ from a tipping point where an earlier stable state is lost? Give an example outside physics.
+3. What is the relationship between the domino effect and positive feedback?
+
+**Try a new case** In two rows of dominoes, the eleventh tile starts moving four seconds after the first. A friend says the two waves have the same average speed over the full run. How would you check? Design a log that could also compare each stage. Give your reasons and rate your confidence.
+
+<details class="solution"><summary>Check your reasoning and try a variation</summary>
+
+1. Assume the base does not slip. After the center of mass passes directly above the pivot, gravity acts down a line beyond the pivot. The horizontal distance to that line is the lever arm. Weight times that distance gives the magnitude of the [torque](https://openstax.org/books/university-physics-volume-1/pages/10-6-torque) driving the fall. Before the next collision, if we neglect losses, the drop in gravitational potential energy as the center of mass falls becomes a gain in kinetic energy. Measure the speed of the wave separately.
+2. The tenth signup changes a decision by rule. That alone shows no mechanism for stability or its loss. In the plant-card model, going from six to seven removes a card. Back at six it stays off until the setting falls to four. Different thresholds on the way up and down show dependence on history in this model. A real lake needs a check against long-term observations.
+3. A one-way chain has no closed loop. Positive feedback requires an effect that returns and reinforces the initial change.
+
+**Check and retry** Both fronts cross ten gaps. If you counted only tiles, measure the distance from the first to the eleventh tile. Suppose the distances are 2 m and 1 m. Divide each by 4 s to get 0.5 and 0.25 m/s. Try 2 s for the second row. Now 1 ÷ 2 gives 0.5 m/s, matching the first row’s average speed over the full run.
+
+What about the first half? With even spacing within each row, the sixth tile marks the midpoint. Invent times that give different speeds over the first half while keeping the two overall averages equal.
+
+For example, suppose the waves reach the sixth tile after 2 s and 0.5 s respectively. The first-half averages are 1 ÷ 2 = 0.5 m/s and 0.5 ÷ 0.5 = 1 m/s. To check every stage, record each tile’s number, position and starting time. For each adjacent pair, divide the distance between them by the difference in starting times.
+
+Read again · [Gravity and torque](nature/06-networks-and-contagion.md#how-gravity-turns-a-tile-once-its-center-of-mass-passes-the-pivot) · [Tipping points and stability](nature/08-tipping-points-and-stability.md)
+
+</details>
+
+</details>
+
+<details class="practice" id="practice-n7"><summary>If each generation adds the same number, what happens to the total?</summary>
+
+1. In an ideal model everyone starts susceptible. What does the basic reproduction number mean? What happens if you halve generation averages of 3 and 1.5?
+2. Assume random mixing, complete protection and unchanged contact patterns. With a basic reproduction number of 4, what immune fraction gives one new case per case on average? Do expected new counts fall at that point?
+3. A population already varies in heritable resistance. How could natural selection change the proportion with resistance in the next generation?
+
+**Try a new case** In a simple model there are eight new cases per generation. Each case leads to one more on average. Has transmission stopped? Work alone, mark the step you feel least sure about, and draw this generation’s boundary and mark each case’s flow into the next.
+
+<details class="solution"><summary>Check your reasoning and try a variation</summary>
+
+1. Under the stated conditions, the basic reproduction number is the mean number of new cases from one case when everyone else is susceptible. The products are 3 × 0.5 = 1.5, above one, and 1.5 × 0.5 = 0.75, below one. This arithmetic alone cannot compare real-world feasibility.
+2. Four times the susceptible share must equal one, so that share is one quarter. The immune fraction is 1 − 1/4 = 75%. Expected new counts stay level. In this model, for an initial multiplier above one, the threshold is one minus its reciprocal. Below one, the expected count already declines, so a negative fraction would make no sense. This model result is not a vaccination target.
+3. Individuals can differ in resistance. If the difference is heritable and affects reproductive success in that environment, the proportion with resistance can change.
+
+**Check and retry** On your sketch, circle this generation and draw an arrow from each case to the new cases it leads to in the next. The record says eight new cases per generation. Two generations add sixteen to the running total. It is the new count per generation that stays level. A model average of one alone would not guarantee eight each time. Start with eight and try a multiplier of 0.5. The next generation has 8 × 0.5 = 4 expected new cases.
+
+Read again · [Networks and Contagion](nature/06-networks-and-contagion.md)
+
+</details>
+
+</details>
+
+<details class="practice" id="practice-n8"><summary>Why do the two dining halls take turns filling up?</summary>
+
+1. How would you distinguish feedback from transmission using one loop and one chain?
+2. Choose a new everyday problem and analyse it with two ideas from this path.
+3. Which idea changed your prediction? What will you observe next?
+
+**Try a new case** Two cafeterias share a queue display updated every ten minutes. People rush to the shorter line. Why might crowds alternate between sites? Before checking, rate your confidence.
+
+<details class="solution"><summary>Check your reasoning and try a variation</summary>
+
+1. A thermostat responds to a warm room by increasing cooling. The changed room temperature then affects its next decision. That closes a loop. If each tile only knocks over the next, the last tile never changes what the first does. The chain transmits without closing a loop.
+2. Try a library shelf. Check the daily net outflow and whether empty spaces trigger restocking. Suppose one book leaves on balance each day, a delivery takes five days and three books remain today. With no backup the shelf could be empty in three days.
+3. “The books will be replaced” misses the delay. Record the order date and arrival date next time. If staff top up the shelf from a storeroom before opening each day, would the delivery date still determine when the shelf runs out this week?
+
+**Check and retry** Queue lengths affect the display, which guides choices that change queue lengths. A shared signal could move many people together while the delay hides the growing line. Demand alone misses the alternation. Log update times and switches. If nobody checks the display, seek another explanation. If faster updates leave large swings, check service rates too.
+
+Read again · [Comprehensive Review](nature/09-comprehensive-review.md)
+
+</details>
+
+</details>
+
+### Whom would you ask for a lead?
+
+You want to join a club outside your usual circle. Which clubs are taking new members? Could you do the job well? Write down whom you would ask about each question and why.
+
+Ten new contacts look like ten new audiences. If they all read the same group chat, however, your notice may still stay inside that group.
+
+Ask what you need. For a fresh lead, try a different circle. To judge whether a role suits you, ask someone familiar with your work.
+
+Check [who might bring different news](society/07-information-media-and-networks.md#when-can-a-weak-tie-bring-new-information) and choose [one alert worth the interruption](craft/frontier.md#which-alert-is-worth-an-interruption). Make separate columns for delivery, reading and attendance. Which record is missing?
+
+### Take five questions elsewhere
+
+<details class="extension" data-question id="nature-five"><summary>From a thermostat to body temperature, from a message to two circles</summary>
+
+Pick a pair. Describe the simplest case in a sentence. Draw the key relationship and try the second example. How much of the first explanation still works?
+
+1. A cooling unit switches on and off in response to room temperature. What has to happen for sweat to carry heat away? What about shivering in the cold?
+2. A flock can form without a leader. Can a market produce a transaction price without one person setting the price for everyone? Write two offers and a trading rule.
+3. Ants follow a circular trail. Now consider a popular post in a class chat. Which step would have to feed back into an earlier step for positive feedback?
+4. Researchers sent a document to each of 296 volunteers to pass through acquaintances to one target. Of these, 217 passed it on. The 64 completed chains averaged about 5.2 intermediaries. Which denominator gives “about three in ten arrived”? Does the study put everyone within six steps of everyone else? Draw a counterexample. What could a link between circles change?
+5. A 70% rain forecast is followed by a dry day. What did the forecast leave open? Now take a country’s gross domestic product (GDP). What does it tell you? What is missing?
+
+<details class="solution"><summary>Compare the five relationships after drawing yours</summary>
+
+1. Cooling pushes room temperature back toward the setting, but delays in sensing and acting can still cause overshoot. [Evaporation of sweat removes heat](https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance). At the same temperature, higher humidity makes evaporation harder. In the cold, [shivering muscles generate heat](https://pmc.ncbi.nlm.nih.gov/articles/PMC6034117/). Both responses can counter a departure from the usual temperature.
+2. A simulated flock can form from local responses to neighbors. A buyer will pay up to 8, a seller will accept 6. If they agree to split the difference, they trade at (8 + 6) ÷ 2 = 7. Trading at the asking price gives 6. Offers and trading rules both matter.
+3. If each follower makes a route more conspicuous and that attracts more followers, the effect reinforces the first step. Shares can increase exposure, which can bring more shares. Which link weakens if every share reaches the same readers who have already seen it?
+4. [The study’s mean](https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f16/wrap/readings/Travers%2BMilgram-Sociometry-1969-2786545.pdf#page=8) includes only completed chains. Of the copies passed on, 64 out of 217 arrived, about 29%. Count all the volunteers who were sent a copy instead and 64 ÷ 296 gives about 22%. One intermediary means two steps, and a mean gives no maximum. Put eight people in a line. If only immediate neighbors know each other, a message takes seven steps from end to end. One link between two disconnected circles makes passage possible. It cannot guarantee anyone will pass the message on.
+5. A 70% forecast leaves a 30% chance of no rain. Compare many 70% forecasts using the same place and time window. [GDP measures output and alone cannot tell us about overall well-being](https://www.oecd.org/en/publications/beyond-gdp_9789264307292-en/full-report/component-5.html). For a family’s leisure, check how its members spend their time.
+
+</details>
+
+</details>
+
+<details class="extension" data-question id="chain-table"><summary>How many intermediaries and how many handoffs?</summary>
+
+In a study published in 1969, Travers and Milgram asked people to pass a document through acquaintances to a target. An editor copied all the completions from [Table 1](https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f16/wrap/readings/Travers%2BMilgram-Sociometry-1969-2786545.pdf#page=12). A colleague found a mean of about 5.2 intermediaries in [the abstract](https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f16/wrap/readings/Travers%2BMilgram-Sociometry-1969-2786545.pdf#page=2). Can you recover that number from the counts below?
+
+| Handoffs | Copies delivered |
+|---:|---:|
+| 2 | 2 |
+| 3 | 3 |
+| 4 | 8 |
+| 5 | 14 |
+| 6 | 8 |
+| 7 | 16 |
+| 8 | 6 |
+| 9 | 2 |
+| 10 | 2 |
+| 11 | 3 |
+
+Draw one route from the first row, marking the sender and the target. Then choose a horizontal axis for a plot that makes the most common number of intermediaries easy to see. Compare it with [Figure 1](https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f16/wrap/readings/Travers%2BMilgram-Sociometry-1969-2786545.pdf#page=9) afterwards.
+
+<details class="solution"><summary>Compare the two counts</summary>
+
+From A to B and then to C takes two handoffs, with only B in between. The two copies in the first row account for 2 × 2 = 4 handoffs. The second row gives 3 × 3 = 9. Across the ten rows the count is 4 + 9 + 32 + 70 + 48 + 112 + 48 + 18 + 20 + 33 = 394.
+
+The right column adds up to 64 copies. Subtract one handoff per copy to count intermediaries. That gives 394 − 64 = 330 appearances. The mean is 330 ÷ 64 = 5.15625, or 5.2 to one decimal place. The mean for handoffs is 394 ÷ 64 = 6.15625. If one person passed on two copies, that person appears twice.
+
+Subtract one from each number on the left for the horizontal axis. Plot copies on the vertical axis. The peak is at 6 intermediaries, with 16 copies. The three longest completed chains had 10 intermediaries each. Undelivered copies do not appear here. Was every step on a completed route necessary?
+
+</details>
+
+Try a separate game with just five people. A letter goes from A to B, then to C, D and finally E. Only acquaintances can pass the letter to one another, in either direction. Anyone who knows E must pass straight to E. Others may choose any acquaintance.
+
+Draw two networks that allow this trip but make the shortest routes from A to E as different as possible. Design a card asking only which pairs know each other. Can a friend use it to find the minimum number of steps?
+
+<details class="solution"><summary>Test the card against the same trip</summary>
+
+Connect only the four pairs who passed the letter. Even the shortest route takes four steps. If A also knows D, the letter could still go to B first, but the shortcut A → D → E takes just two steps. One is impossible. If A knew E, the rules would have forced a direct delivery.
+
+First ask whether A knows D. If not, check A and C, then B and D. If either link exists, three steps suffice. Otherwise only the four original steps remain. Neither B nor C knows E, or the letter would have arrived earlier.
+
+Have a friend try to draw a network that fools your card. Which questions would you add if a sixth person could help? Try the original four links with a sixth person who knows both A and E.
+
+</details>
+
+</details>
+
+<details class="extension" data-question id="nature-combine"><summary>Connect five clues before checking the answers</summary>
+
+Write a sentence about each of the first eight Nature chapters. Use two of them to explain a new situation of your own. Draw an arrow that a new observation could challenge. Try any of these five questions separately.
+
+1. Connect feedback, emergence and networks in a short paragraph. Four spaces lead to a closed parking exit. Cars fill the first three and the fourth is empty. Each round, cars with an empty space ahead at the start move one space simultaneously. Which way does the gap move? Draw the first three steps.
+2. What could ants following a circular trail have in common with buyers chasing a stock price up in a bubble? Give one condition that could interrupt each process.
+3. Try a paper counting game. Each mark sends out slips. Each slip has the same chance of being set aside. Each remaining slip becomes a mark in the next round. Assume no overlaps or capacity limits. With an average of three slips per mark, what fraction must be set aside to keep the expected number of marks level? What if the average is 1.2? Does level mean no new marks?
+4. Think of a recent decision based on a model. Give one detail the model keeps and one it leaves out. If you choose clothes from a weather forecast, what else would you check?
+5. Compare a line of dominoes with a message that can reach many people. Why does contact matter for both? Which can branch? Does branching guarantee feedback?
+
+<details class="solution"><summary>Check the arrows, denominators and assumptions</summary>
+
+1. Leave one space ahead of three adjacent cars. Everyone uses the gaps at the start of each round. The front car fills the space, then the middle car moves, then the last. The gap travels toward the rear. The network describes who can affect whom. The retreating gap is an emergent pattern. If a crowded exit also halts admissions and admissions in turn affect crowding, there is a feedback loop. What happens when a new car fills the last gap?
+2. A trail can attract more followers whose passage reinforces the trail. Higher prices can attract buyers whose bids push prices higher. The chain may break if walkers disperse at a fork or buyers decline to pay more. A circle or a price rise alone cannot establish the mechanism. Revisit [following](nature/02-complexity-and-emergence.md) and [credit and prices](society/08-financial-cycles.md).
+3. Start with ten marks. Expect 30 slips and keep ten, setting aside 20 ÷ 30 = 2/3. At 1.2 slips per mark expect 12. To keep ten, set aside 2 ÷ 12 = 1/6. Both leave new marks. At two slips per mark, setting aside half keeps the expected count level. Set aside 60% and each mark contributes 2 × 0.4 = 0.8 on average. Actual rounds can vary.
+4. Check place, time window, issue time and what was forecast. The probability of rain during a day gives no exact time or intensity for your trip to school. To compare three-day and ten-day forecasts, check the same dates and places with the same scoring rule. See [two sets of forecasts](nature/frontier.md).
+5. In a line where a tile hits only the next, each tile directly affects at most one other. A message may have no takers or several people who pass it on. Contact gives an opportunity. What happens next depends on conditions. If no arrow leads back to an earlier quantity, the branches alone have yet to show feedback.
+
+</details>
+
+</details>
+
+Stuck on the gap? Revisit [local actions](nature/02-complexity-and-emergence.md). If every chain seems to loop, revisit the [water level](nature/01-systems-and-feedback.md). To check links, redraw the [six-person ring](nature/06-networks-and-contagion.md). Compare a cutoff and a change of state with the [plant card](nature/08-tipping-points-and-stability.md). Check the [model’s limits](nature/07-models-and-uncertainty.md) before explaining the same observations. Distinguish [offspring contributed](nature/04-evolution-and-genetics.md) from the number of individuals counted this round. In a few days, choose another situation, make a prediction first and seek a new record.
+
 ## Society
 
 People queue beside an empty court. Find out who can book it and who bears the cost of a missed booking. Trace information and payments, then propose a rule to try for a week.
@@ -926,7 +1418,7 @@ People queue beside an empty court. Find out who can book it and who bears the c
 
 | Chapter | Title | Difficulty | Time | Prerequisites | Checkpoint |
 |---|---|---|---|---|---|
-| [01](society/01-scarcity-and-choice.md) | Scarcity and Choice | foundational | 11 min | None | A free ticket expires tonight. What could attending cost? |
+| [01](society/01-scarcity-and-choice.md) | Scarcity and Choice | foundational | 12 min | None | A free ticket expires tonight. What could attending cost? |
 | [02](society/02-markets-and-prices.md) | Markets and Prices | foundational | 12 min | [Ch. 1](society/01-scarcity-and-choice.md) | Umbrella sales and prices rise in rain. Did higher prices cause more sales? |
 | [03](society/03-market-failures.md) | Market Failures | intermediate | 12 min | [Ch. 2](society/02-markets-and-prices.md) | Noise disturbs neighbours, street lighting lacks funding and a few users monopolize a court. What rules might help? |
 | [04](society/04-trade-and-growth.md) | Trade and Growth | intermediate | 12 min | [Ch. 1](society/01-scarcity-and-choice.md) | Compared with working separately, A saves 40 minutes of work but spends an additional 30 on handoff. Does the team save time? |
@@ -1066,7 +1558,7 @@ Pick one set. Close the chapter and write your answers before trying the new cas
 3. What is wrong with "money is naturally gold and silver"?
 4. Why might people accept salt or deposits as money? Does this establish a single origin of money?
 
-**Try a new case** A market trades rice for tea bricks. A ferry accepts redeemable tickets. Why accept either? Can these facts tell us which practice came first? Work alone and mark the step you feel least sure about.
+**Try a new case** A market trades rice for tea bricks. A ferry accepts redeemable tickets. Why accept either? Can these facts tell us which practice came first? Work alone, mark the step you feel least sure about, and write another condition that would explain both exchanges.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -1186,7 +1678,7 @@ Read again · [Financial Cycles](society/08-financial-cycles.md)
 4. Give an example of how double-entry bookkeeping records a transaction.
 5. Starting from numbers, re-walk the borrowing example: start with 100 yuan of assets and 30 yuan of liabilities, then borrow 50 yuan. Show each move and check both sides of the equation.
 
-**Try a new case** A shop has only 90 in cash and owes suppliers 40. It repays 30. Does the new cash balance show that the owner lost 30? Work alone and mark the step you feel least sure about.
+**Try a new case** A shop has only 90 in cash and owes suppliers 40. It repays 30. Does the new cash balance show that the owner lost 30? Work alone, mark the step you feel least sure about, and write one asset or liability that changed when the debt was repaid.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -1259,7 +1751,7 @@ Read again · [Information, Media, and Networks](society/07-information-media-an
 3. What is wrong with "morality alone can solve all cooperation problems"?
 4. Give an example of how institutional design affects cooperation.
 
-**Try a new case** Everyone promises to return brushes. The club often cannot locate them. What rule would you test? Work alone and mark the step you feel least sure about.
+**Try a new case** Everyone promises to return brushes. The club often cannot locate them. What rule would you test? Work alone, mark the step you feel least sure about, and write another feasible rule and the record it would need.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -1485,7 +1977,7 @@ Pick one set. Close the chapter and write your answers before trying the new cas
 2. Why is "Plan A is enough" a risky assumption?
 3. Give an example from your own life and write out its A, B, and Z plans.
 
-**Try a new case** A poster is due tomorrow. Your usual printer may close. Hand drawing is allowed. What will you prepare tonight and when will you switch? Work alone and mark the step you feel least sure about.
+**Try a new case** A poster is due tomorrow. Your usual printer may close. Hand drawing is allowed. What will you prepare tonight and when will you switch? Work alone, mark the step you feel least sure about, and set the hour tonight when you decide to switch.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -1573,7 +2065,7 @@ Read again · [Self-Knowledge and Calibration](life/01-self-knowledge-and-calibr
 2. Why should step two be "list only facts, no interpretation"?
 3. Give an example from your own life and write out the four review steps.
 
-**Try a new case** A ten-minute talk took fourteen minutes. The leader blames poor preparation. Plan the next round. Work alone and mark the step you feel least sure about.
+**Try a new case** A ten-minute talk took fourteen minutes. The leader blames poor preparation. Plan the next round. Work alone, mark the step you feel least sure about, and set the rehearsal date and the moment you will check the time.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -1581,7 +2073,7 @@ Read again · [Self-Knowledge and Calibration](life/01-self-knowledge-and-calibr
 2. A clock can establish a twenty-minute delay. Blaming it all on lost keys needs a timeline. Separating those statements shows which evidence is missing.
 3. You aimed for nine and arrived at 9:20. Even if all ten minutes spent finding keys delayed you, 20 − 10 = 10 minutes remain unexplained. Give the keys a fixed place, then record departure and arrival to check travel time.
 
-**Check and retry** The four-minute overrun is observed. Its cause is open. Revisit facts in the review. Time each section. If equipment changes explain the delay, rehearse handoffs and time them again.
+**Check and retry** The four-minute overrun is observed. Its cause is open. Revisit facts in the review. Set the next rehearsal date, time each section and check the time at the end of each section. If equipment changes explain the delay, rehearse handoffs and time them again.
 
 Read again · [Learning From Experience](life/04-learning-from-experience.md)
 
@@ -1702,7 +2194,7 @@ Tomorrow’s volunteer has never checked in a returned book. You can leave one c
 | [05](craft/05-making-and-engineering.md) | Making and Engineering | intermediate | 12 min | [Ch. 4](craft/04-writing-and-communication.md) | A paper bridge must hold five coins. How would you test it before decorating, and what would count as success? |
 | [06](craft/06-quality-and-taste.md) | Quality and Taste | intermediate | 12 min | [Ch. 1](craft/01-choosing-problems.md), [Ch. 5](craft/05-making-and-engineering.md) | Both programs are accurate. How would you test which helps newcomers find their seats? |
 | [07](craft/07-collaboration-and-coordination.md) | Collaboration and Coordination | advanced | 12 min | [Ch. 4](craft/04-writing-and-communication.md), [Ch. 6](craft/06-quality-and-taste.md) | Two writers split a play and one renames the lead. How would you check the result? |
-| [08](craft/08-tools-and-ai.md) | What Can AI Do for a Product Team? | advanced | 12 min | [Ch. 2](craft/02-design-and-abstraction.md), [Ch. 7](craft/07-collaboration-and-coordination.md) | An AI infers four deliveries from four payment times. What do you accept? |
+| [08](craft/08-tools-and-ai.md) | What Can AI Do for a Product Team? | advanced | 12 min | [Ch. 2](craft/02-design-and-abstraction.md), [Ch. 7](craft/07-collaboration-and-coordination.md) | An AI infers four deliveries from four payment times. What do you accept? An old cancellation arrives again. What lets the next operator decide whether to release the ticket? |
 | [09](craft/09-deliver-and-review.md) | Deliver and Review | advanced | 12 min | [Ch. 3](craft/03-learning-and-mastery.md), [Ch. 8](craft/08-tools-and-ai.md) | How could a trial expose errors at an unattended umbrella return? |
 
 <details><summary>Check your answers for this path</summary>
@@ -1714,7 +2206,7 @@ Tomorrow’s volunteer has never checked in a returned book. You can leave one c
 5. For example, set supports 20 cm apart. Add five identical coins one by one at the center. Agree in advance that the bridge must stay up for ten seconds with all five in place. Record where it bends and whether it collapses. Change only the fold. Keep paper, span, placement and timing fixed.
 6. Define a wrong seat and a failed search first. Assign first-time visitors one version by lot. Have them find the same seat separately from the same entrance. Count errors, help, time and failures.
 7. Compare both halves with the cast list, search for the old name and read through the join to catch missed references or broken actions.
-8. The table contains four payment times. Check order IDs to count orders and receipts or other delivery evidence to establish arrival.
+8. The table contains four payment times. Check order IDs to count orders and receipts or other delivery evidence to establish arrival. Before a release, match the request number on the message with the number now on the ticket and confirm the holder really cancels; pause and check the log when either is missing. Site, machine and slot alone would release a ticket already passed to the next crew. Releasing nothing leaves the rightful cancellation waiting.
 9. Decide which bin takes wet or dry umbrellas. Newcomers get only the sign. Compare first and final choices. If returns also require a log, try a duplicate entry and a wrong slot with numbered sample umbrellas. Check records against objects. Revise, change testers and umbrellas, and record what was tried.
 
 </details>
@@ -1774,6 +2266,35 @@ Suppose assisted work takes eighteen minutes of preparation per shift and manual
 Hand your one-evening service to a new team. Agree when to withdraw it. For example, if two valid confirmations cover one machine for the same slot, pause confirmations and contact each affected person. Count crews wanting to borrow, receiving replies, making wasted trips, collecting equipment and actually showing a film. Ask someone who would decline a second use why. Leave that entry blank if you have no such person. What error can paper already rule out? Which benefit still needs actual use?
 
 For a product of your own, write down one discovery next week that would make you scrap your design. Then ask [what a good proposal score can establish](craft/frontier.md#product-study).
+
+### Studio handoff: four messages {#studio-handoff}
+
+Swap the projector for a recording studio. Only Saturday afternoon is left, and both the band and the radio club want it. Your shift is ending. Leave three things for the next operator: one instruction card, one reply to each group, and the last line of the log. They have not read this chapter and have only these three things.
+
+At handover your records show: Saturday afternoon is now held by the radio club, request B-07, with the holder Lin’s signature on file at booking. The band’s old request A-03 has been transferred to the radio club and marked “transferred” beside the ticket.
+
+Once written, have them handle four messages alone. For each, record whose booking was kept, who approved it and what the next person checks against:
+
+1. The band’s cancellation from last week arrives again: request A-03, cancel Saturday afternoon.
+2. A summary reads “Saturday afternoon, cancel.” It has no request number.
+3. The radio club cancels: request B-07, signature “Lin”.
+4. Someone cancels on the radio club’s behalf: request B-07, signature “Zhou”.
+
+<details><summary>Check the four log cards</summary>
+
+Do not release on the first. The request number A-03 on the message is the band’s old one. The ticket now carries the radio club’s B-07. The numbers differ, so mark the old one “already handled” and leave the ticket. The keeper approves a release; the next person matches the message number against the ticket. Treating this as a cancellation would let the band’s old message take the radio club’s ticket.
+
+Hold the second. Without a request number you cannot tell which group or slot. Reply and ask for the request number, holder and slot, then check the log. The ticket stays until they arrive.
+
+Release on the third. Request B-07 matches the ticket, and the signature “Lin” matches the holder’s signature on file. Only after that comparison do you know the holder is the person cancelling. Add a log line with the time, approver and reason. The slot is free again, and only that line tells the next person it may be lent.
+
+Hold the fourth. The request number matches, but the signature “Zhou” differs from the “Lin” on file. The message only claims to cancel for the radio club; a signature written on a message is not verified authorization. Contact the holder Lin to confirm; do not release on a claim alone.
+
+The instruction card comes down to one sentence: release only when the number matches and the signature matches the record on file; pause and check when either is missing or differs. A card that says “cancel on any cancellation” would take the radio club’s ticket on the first message and could let an unauthorised person cancel on the fourth. A card that says “never release” would make the radio club wait for nothing on the third.
+
+</details>
+
+Return to [chapter 8](craft/08-tools-and-ai.md#service-team) and reread the two protections.
 
 ### A handoff card in nine chapters {#craft-desk}
 
@@ -2087,13 +2608,47 @@ Which file did you open first? Which would you hand over? Give the editor your r
 
 Pick one set. Close the chapter and write your answers before trying the new case. Open the key last. If your judgment changed, underline the condition that changed it.
 
+**One more for chapter 8’s division of labour.** Only the sixth set returns to chapter 8, and it practises attention. This extra problem revisits allocating work between people and tools.
+
+**Try it unaided: notices for two same-named shows.** A drama club sends rehearsal notices for two same-named shows, each with a signed room slip. Only Saturday moved from Hall A to Hall B; Friday stays in Hall A. Two people already hold Saturday’s old notice, which names Hall A. A tool drafts “Both rehearsals move to Hall B.” You take over the shift. What do you leave the next operator so nothing goes out wrong? Each version may go out only after the lead approves it. Write your handoff card and sending rule first, before opening the hint or key below.
+
+<details><summary>Stuck? Open this hint</summary>
+
+Check the two protections in the [studio handoff](#studio-handoff) earlier on this page: compare against the original record, then confirm who may approve; pause if either is missing.
+
+</details>
+
+<details><summary>Check: only Saturday changes, both earlier recipients are reached, approval is verified</summary>
+
+Change only Saturday. First check both signed room slips: Friday stays in its hall and only Saturday moves from Hall A to Hall B. The tool’s “both move” version cannot go out.
+
+Send each of the two people who already hold the old notice a separate correction: “Only Saturday moves to Hall B. Friday is unchanged. Please discard the old notice.” Ask each to reply, confirming receipt and repeating the change. One group message can miss people who rarely read the group.
+
+Approval means the version the lead signed off, not the tool draft. Give the correction with the original room slips to the lead, send only after approval, and keep the approved version and date so the next shift checks those two things. The handoff card says: before sending, compare with the original room slip and check which version the lead approved; pause if either is missing.
+
+</details>
+
+**Now the timing: two, six and eight notices.** The unit is one lead-approved notice, including writing and approval; sending time is equal and not counted. Handwriting and approving takes four minutes per notice. The tool takes twelve minutes to set up, then two minutes per notice including approval. For two, six or eight notices, which way is faster? Work it out first, then open the check.
+
+<details><summary>Check: unit of work and the three quantities</summary>
+
+The tool’s setup is paid once per shift. For $n$ notices, manual work takes $4n$ minutes and assisted work takes $12+2n$ minutes.
+
+- Two notices: manual $2\times4=8$ minutes, assisted $12+2\times2=16$ minutes. Manual is faster.
+- Six notices: manual $6\times4=24$ minutes, assisted $12+2\times6=24$ minutes. Equal.
+- Eight notices: manual $8\times4=32$ minutes, assisted $12+2\times8=28$ minutes. Assisted is faster.
+
+Compare this with the six-minute example among chapter 8’s misconceptions, then see how [a second site](#second-site) compares the two methods.
+
+</details>
+
 <details class="practice" id="practice-c1"><summary>Should you proofread in the morning or evening?</summary>
 
 1. With half an hour available, how could you record time and concentration separately?
 2. Why is "doing a little of everything equally" not the same as balance?
 3. If you could give a friend only one piece of advice about "balanced living," what would it be?
 
-**Try a new case** Two half-hour checks missed one typo in the morning and six at night. When would you schedule tomorrow’s check? Work alone and mark the step you feel least sure about.
+**Try a new case** Two half-hour checks missed one typo in the morning and six at night. When would you schedule tomorrow’s check? Work alone, mark the step you feel least sure about, and write which record you would request, then compare 1/1 with 6/12.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -2161,7 +2716,7 @@ Read again · [Writing and Communication](craft/04-writing-and-communication.md)
 2. What is the key to division of labor? Why is "splitting tasks" not enough — why do you also need to "define interfaces"?
 3. If you were to design a "division of labor memo" for a group project, what would it include?
 
-**Try a new case** An editor receives a recording but cannot open it. What should change at the next handoff? Work alone and mark the step you feel least sure about.
+**Try a new case** An editor receives a recording but cannot open it. What should change at the next handoff? Work alone, mark the step you feel least sure about, and write who tests the file on which device before the handoff counts as complete.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -2229,7 +2784,7 @@ Read again · [What Can AI Do for a Product Team?](craft/08-tools-and-ai.md)
 2. When might changing a cue help? When might it do little?
 3. If you were to design a "read 15 minutes every day" habit system, how would you design the cue, routine, and reward?
 
-**Try a new case** A handwriting reminder arrives while you are on the bus. Redesign the routine and test it. Work alone and mark the step you feel least sure about.
+**Try a new case** A handwriting reminder arrives while you are on the bus. Redesign the routine and test it. Work alone, mark the step you feel least sure about, and write the three counts to keep in both weeks and how to compare them.
 
 <details class="solution"><summary>Check your reasoning and try a variation</summary>
 
@@ -2267,486 +2822,6 @@ Read again · [Deliver and Review](craft/09-deliver-and-review.md)
 
 </details>
 
-
-## Nature
-
-You counted fewer butterflies. Did their numbers fall, or were they harder to see? Sketch what affects what in the garden, then plan two comparable observations.
-
-### What will you record on your next visit? {#nature-route}
-
-- **What have you counted?** Mark [the garden boundary](nature/01-systems-and-feedback.md). Track arrivals and departures. Who could [your observation method](nature/07-models-and-uncertainty.md) miss? If you change route or time, repeat part of the first survey for comparison.
-- **Why did the count change?** Look at [how individual movements form a group](nature/02-complexity-and-emergence.md). Draw [the flows of energy](nature/03-energy-matter-and-transformation.md). Separate [differences inherited by offspring](nature/04-evolution-and-genetics.md) from [changes to the habitat](nature/05-ecology-and-earth-systems.md).
-- **How far can an effect travel?** Trace two possible routes through [a network](nature/06-networks-and-contagion.md). Remove a disturbance and ask [how long recovery takes](nature/08-tipping-points-and-stability.md). In [a new system](nature/09-comprehensive-review.md), check what you assumed was constant.
-- **Start on paper.** Is one count along each of [two routes](#nature-trial) enough to say what happened across the garden?
-
-| Chapter | Title | Difficulty | Time | Prerequisites | Checkpoint |
-|---|---|---|---|---|---|
-| [01](nature/01-systems-and-feedback.md) | Systems and Feedback | foundational | 12 min | None | Five books return and six leave daily. Would more borrowing slots refill the shelf? |
-| [02](nature/02-complexity-and-emergence.md) | Complexity and Emergence | foundational | 12 min | [Ch. 1](nature/01-systems-and-feedback.md) | Everyone leaves by one door. Must the other be locked? |
-| [03](nature/03-energy-matter-and-transformation.md) | Energy, Matter, and Transformation | intermediate | 12 min | [Ch. 1](nature/01-systems-and-feedback.md) | An open cup loses water. Where would you look? |
-| [04](nature/04-evolution-and-genetics.md) | Evolution and Genetics | intermediate | 12 min | [Ch. 1](nature/01-systems-and-feedback.md) | Dark beetles often shelter under stones by day. What if you count only beetles on leaves? |
-| [05](nature/05-ecology-and-earth-systems.md) | Ecology and Earth Systems | intermediate | 12 min | [Ch. 3](nature/03-energy-matter-and-transformation.md), [Ch. 4](nature/04-evolution-and-genetics.md) | Fewer algae at the surface. Have nutrients left the pond? |
-| [06](nature/06-networks-and-contagion.md) | Networks and Contagion | intermediate | 12 min | [Ch. 2](nature/02-complexity-and-emergence.md) | Ten dominoes fall in each of two rows. Equal propagation speeds? |
-| [07](nature/07-models-and-uncertainty.md) | Models and Uncertainty | advanced | 12 min | [Ch. 1](nature/01-systems-and-feedback.md) | A walk predicted to take ten minutes takes fifteen. What could explain the gap? |
-| [08](nature/08-tipping-points-and-stability.md) | Tipping Points and Stability | advanced | 12 min | [Ch. 1](nature/01-systems-and-feedback.md), [Ch. 7](nature/07-models-and-uncertainty.md) | Does a sudden rise in water level prove a tipping point? |
-| [09](nature/09-comprehensive-review.md) | Comprehensive Review | advanced | 12 min | [Ch. 5](nature/05-ecology-and-earth-systems.md), [Ch. 6](nature/06-networks-and-contagion.md), [Ch. 8](nature/08-tipping-points-and-stability.md) | How would you check whether campus bird calls are declining? |
-
-<details><summary>Check your answers for this path</summary>
-
-1. While these flows hold and books remain, stock falls by one daily. Returns plus additions must exceed loans to rebuild it.
-2. A locked door and following the crowd could both fit. Check door status and signs at the time.
-3. Check for leaks and spills. Put equal amounts of water in matching cups and cover one. Compare changes in total mass over the same time under similar conditions. Include the lid in both weighings of the covered cup. A larger loss from the open cup supports evaporation.
-4. If pale beetles stay on leaves more often, you may underestimate the dark share. Observe both places for equal periods and consider missed detections.
-5. Nutrients may enter sediment or other organisms. Define the pond boundary and check inflows, outflows and stocks.
-6. Check spacing and time. Ten evenly spaced dominoes span nine gaps. Divide the initial distance between the first and tenth by the time between their first movements to compare average speeds.
-7. Check endpoints, route and stops. If lights took five minutes, compare moving times and check whether the estimate included stops.
-8. Check rainfall, gates and instruments. A sudden inflow can also raise levels. Observe what happens when inflow returns to its earlier level. If less than the usual drainage time has passed, a high level alone tells you little about a lasting change.
-9. Repeat equal-length observations at matching locations and times. Log weather and noise. Compare calls per minute. Fewer calls alone cannot establish fewer birds.
-
-</details>
-
-### Does a different survey route change the result? {#nature-trial}
-
-On Saturday a sunny path yields twelve butterfly sightings in ten minutes. On Sunday a shaded path yields six in ten minutes. A proposed caption reads “The garden lost half its butterflies in a day.” You have two more ten-minute walks. Where and when would you walk? Draw a two-by-two table with the day and path for each observation.
-
-<details><summary>Check after writing</summary>
-
-One path is missing each day. A blank is not a zero. Once it is Sunday, you cannot fill Saturday’s gap. Walk both paths today at similar times with the same counting rule. Two observers could walk simultaneously. Record who took each path, since observers can differ too.
-
-Suppose today you again log twelve sightings in the sun and six in the shade. A difference between sites could explain the original records. Even if both paths yield six today, check weather, observer differences, repeat sightings and unseen individuals. The records compare sightings. Estimating the whole garden population takes another sampling design.
-
-</details>
-
-- Draw who closes the valve after a [rise in water level](nature/01-systems-and-feedback.md), then who might sell after a [fall in price](society/08-financial-cycles.md). When could the response amplify the original change?
-
-```mermaid
-flowchart TD
-    n_feedback_loops["feedback loops"]
-    n_nature_case_1["Systems and Feedback"]
-    n_check_nature_case_1["Check 1 · feedback loops"]
-    n_emergence["emergence"]
-    n_nature_case_2["Complexity and Emergence"]
-    n_check_nature_case_2["Check 2 · emergence"]
-    n_energy_conservation["energy conservation"]
-    n_nature_case_3["Energy, Matter, and Transformation"]
-    n_check_nature_case_3["Check 3 · energy conservation"]
-    n_natural_selection["natural selection"]
-    n_nature_case_4["Evolution and Genetics"]
-    n_check_nature_case_4["Check 4 · natural selection"]
-    n_earth_system_cycles["earth system cycles"]
-    n_nature_case_5["Ecology and Earth Systems"]
-    n_check_nature_case_5["Check 5 · earth system cycles"]
-    n_network_diffusion["network diffusion"]
-    n_nature_case_6["Networks and Contagion"]
-    n_check_nature_case_6["Check 6 · network diffusion"]
-    n_measurement_error["measurement error"]
-    n_nature_case_7["Models and Uncertainty"]
-    n_check_nature_case_7["Check 7 · measurement error"]
-    n_tipping_points["tipping points"]
-    n_nature_case_8["Tipping Points and Stability"]
-    n_check_nature_case_8["Check 8 · tipping points"]
-    n_nature_case_9["Comprehensive Review"]
-    n_check_nature_case_9["Check 9 · feedback loops"]
-    n_society__n_society_case_8["Society 08 · Financial Cycles"]
-    n_feedback_loops -.-> n_nature_case_1
-    n_check_nature_case_1 -.-> n_nature_case_1
-    n_emergence -.-> n_nature_case_2
-    n_check_nature_case_2 -.-> n_nature_case_2
-    n_nature_case_1 --> n_nature_case_2
-    n_energy_conservation -.-> n_nature_case_3
-    n_check_nature_case_3 -.-> n_nature_case_3
-    n_natural_selection -.-> n_nature_case_4
-    n_check_nature_case_4 -.-> n_nature_case_4
-    n_earth_system_cycles -.-> n_nature_case_5
-    n_check_nature_case_5 -.-> n_nature_case_5
-    n_nature_case_4 --> n_nature_case_5
-    n_network_diffusion -.-> n_nature_case_6
-    n_check_nature_case_6 -.-> n_nature_case_6
-    n_measurement_error -.-> n_nature_case_7
-    n_check_nature_case_7 -.-> n_nature_case_7
-    n_tipping_points -.-> n_nature_case_8
-    n_check_nature_case_8 -.-> n_nature_case_8
-    n_nature_case_7 --> n_nature_case_8
-    n_feedback_loops -.-> n_nature_case_9
-    n_check_nature_case_9 -.-> n_nature_case_9
-    n_nature_case_1 ==> n_society__n_society_case_8
-    n_nature_case_8 --> n_nature_case_9
-    n_nature_case_1 --> n_nature_case_3
-    n_nature_case_1 --> n_nature_case_4
-    n_nature_case_3 --> n_nature_case_5
-    n_nature_case_2 --> n_nature_case_6
-    n_nature_case_1 --> n_nature_case_7
-    n_nature_case_1 --> n_nature_case_8
-    n_nature_case_5 --> n_nature_case_9
-    n_nature_case_6 --> n_nature_case_9
-
-```
-
-### Stage review and remediation
-
-Draw the boundary and mark what crosses it. If you counted sightings as all the butterflies in the garden, compare the routes and time spent observing on both visits.
-
-Try the [four questions in Chapter 5](nature/05-ecology-and-earth-systems.md#stage-review). Add missing conditions beside your first answers. On another day try the [new cases in Chapter 9](nature/09-comprehensive-review.md#comprehensive-review-1).
-
-### Progress checklist
-
-**How do local changes affect the whole?**
-
-- [ ] 01 Systems and Feedback
-- [ ] 02 Complexity and Emergence
-- [ ] 03 Energy, Matter, and Transformation
-
-**How do organisms and their surroundings interact?**
-
-- [ ] 04 Evolution and Genetics
-- [ ] 05 Ecology and Earth Systems
-
-**How could we tell two explanations apart?**
-
-- [ ] 06 Networks and Contagion
-- [ ] 07 Models and Uncertainty
-- [ ] 08 Tipping Points and Stability
-- [ ] 09 Comprehensive Review
-- [ ] Complete the Path Practice Project: Nature ([brief](independent_capability.md#path-practice-project-brief-nature))
-
-### Nature practice
-
-Pick one set. Close the chapter and write your answers before trying the new case. Open the key last. If your judgment changed, underline the condition that changed it.
-
-<details class="practice" id="practice-n1"><summary>Why does opening more windows leave the room too cold?</summary>
-
-1. In one sentence: what is a feedback loop? What is the difference between negative and positive feedback?
-2. How could a delay cause overcorrection? What record would make you look elsewhere?
-3. Give an example from your life of "the more you adjust, the worse it gets," and analyze it with feedback loops.
-4. A tank starts with 10 litres. It gains 2 litres and loses 1.5 litres per minute at constant rates without overflowing. How much is in it after 10 and 20 minutes? Restart with outflow of 0.75 litres per minute.
-
-**Try a new case** It is cooler outside. A classroom thermometer lags five minutes. A pupil opens another window every minute while it reads hot. Why might the room get too cold? Work alone and mark the step you feel least sure about.
-
-<details class="solution"><summary>Check your reasoning and try a variation</summary>
-
-1. A feedback loop is a causal chain returning to its starting point. Negative feedback opposes change and positive feedback reinforces it. A delayed, strong negative response can still oscillate.
-2. Old readings might prompt extra cooling. If the first change showed up promptly and no one took another action, look for other explanations.
-3. Suppose you turn the shower hotter again before the first adjustment reaches you. The two changes may add up to more heat than you wanted. Would you make fewer corrections if you waited for each change to take effect?
-4. The net gain is 2 − 1.5 = 0.5 litres per minute. At ten minutes you have 10 + 0.5 × 10 = 15 litres and at twenty, 10 + 0.5 × 20 = 20. With 2 − 0.75 = 1.25 litres gained each minute, the totals are 10 + 1.25 × 10 = 22.5 and 10 + 1.25 × 20 = 35 litres.
-
-**Check and retry** Cooling should reduce the need to open windows. Old readings prolong the action. Repeated action alone cannot identify positive feedback. Trace the loop again with decisions made after the reading updates.
-
-Read again · [Systems and Feedback](nature/01-systems-and-feedback.md)
-
-</details>
-
-</details>
-
-<details class="practice" id="practice-n2"><summary>How did two lanes form in the corridor?</summary>
-
-1. Explain "emergence" in your own words, and give an example that is not a bird flock.
-2. Which two rules act in opposing directions in the flock model? How would you test one?
-3. Cars A, B and C occupy consecutive squares from left to right. All squares to the right are empty. Each round, cars move one square right together if that square was empty at the start. Who starts first? Does this establish the cause of a real traffic jam?
-
-**Try a new case** Two streams of walkers form lanes without visible instructions. Must someone have planned the lanes? Before checking, rate your confidence.
-
-<details class="solution"><summary>Check your reasoning and try a variation</summary>
-
-1. Emergence describes a property of the whole absent from a single part. Cars move right as the wave of starts moves left.
-2. Cohesion and separation. Keep initial positions and other rules fixed, remove one rule and compare formations.
-3. C moves right first. B cannot use C’s old square until round two. A cannot use B’s old square until round three. Check incidents, signals and flow records on actual roads.
-
-**Check and retry** Following a nearby walker headed the same way could produce lanes. Order alone cannot identify a planner. Revisit local rules. Try random sidesteps instead and compare how long lanes last.
-
-Read again · [Complexity and Emergence](nature/02-complexity-and-emergence.md)
-
-</details>
-
-</details>
-
-<details class="extension" data-question id="car-photo"><summary>Can a snapshot after round four tell you when a car joined?</summary>
-
-Cars on a straight road face right. Take a photo at the start of each round. A car moves one square if the next square is empty in that photo. All cars move together. A, B and C start in squares 1, 2 and 3 with clear road ahead. At the end of round four a photo shows D, A, B and C in squares 1, 3, 5 and 7.
-
-One witness says D started in square 0. Another says D arrived just after round three, one square behind A. Can you tell who is right from the photo? Draw a record for each story. If you can request just one more photo, which do you want?
-
-<details class="solution"><summary>Compare the two records</summary>
-
-| Time | D present from the start | D arrives later |
-|---|---|---|
-| Start | 0, 1, 2, 3 | 1, 2, 3 |
-| End of round one | 0, 1, 2, 4 | 1, 2, 4 |
-| End of round two | 0, 1, 3, 5 | 1, 3, 5 |
-| End of round three, after any arrival | 0, 2, 4, 6 | 1, 2, 4, 6 |
-| End of round four | 1, 3, 5, 7 | 1, 3, 5, 7 |
-
-Track D alone. If D was there all along, A still occupied square 1 at the start of round three. D first moves in round four. If D joined late, it entered in square 1 with A blocking its way. D first moves in round five. At the end of round four D occupies the same square in both stories, even though it moved in only one.
-
-Ask for the photo taken at the start of round four and check square 0. What if you asked for the end of round five instead? Carry on drawing. Then invent two starting arrangements that later look alike. Show a friend just the final photo.
-
-</details>
-
-</details>
-
-<details class="extension" data-question id="flock-gap"><summary>One more photo. When would you take it?</summary>
-
-Two counters stand for birds flying side by side. Track only their sideways positions. Start in columns 0 and 8 on squared paper. Read both positions before each round and move both counters at once. These are rules invented for the exercise.
-
-In game A each bird moves one square toward the other every round. Game B uses that rule with one exception. If the gap at the start of a round is four squares or less, each bird moves one square away from the other instead. Play only three rounds.
-
-A photo after round two shows birds in columns 2 and 6. Can you identify the game? Draw each round. If you can ask for one more photo, which round would you choose? What was the smallest gap in each game over the three rounds?
-
-<details class="solution"><summary>Compare the two tracks</summary>
-
-Both pairs go from 0 and 8 to 1 and 7, then to 2 and 6. Round three starts with a gap of exactly 6 − 2 = 4, so B changes direction for the first time. Ask for the photo after round three. A ends at 3 and 5, B at 1 and 7. The gaps in A go from 8 to 6, 4 and 2, with a minimum of 2. In B they go from 8 to 6, 4 and 6, with a minimum of 4.
-
-</details>
-
-Set a puzzle of your own. Keep the left bird at 0 at the start and pick a different whole number for the right bird. The first two photos must still look identical across games and the third must tell them apart. Try it before reading on.
-
-<details class="solution"><summary>Work backward to the start</summary>
-
-Each inward move closes the gap by two. The gap must exceed 4 at the start of round two and be at most 4 at the start of round three. Add back the two and four squares lost by then. The starting gap must exceed 6 and be at most 8. Apart from 8, only 7 works. Try 7 and the gap is three when round three begins.
-
-The last photo distinguishes these two paper rules. If each bird had its own list of the same positions to visit, would it even need to watch the other bird? To tell [which neighbors real birds follow](nature/02-complexity-and-emergence.md), what other explanations would you need to test?
-
-</details>
-
-</details>
-
-<details class="practice" id="practice-n3"><summary>Could showing the first two votes change later choices?</summary>
-
-1. What could keep ants moving in a circle? What layout would make it hard to tell?
-2. Draw a loop with a side path. Suppose marks guide walkers around the loop. How could you distinguish following those marks from being unable to leave?
-3. Give an example of a "positive feedback trap" you have encountered in life. How would you break it?
-
-**Try a new case** The first two votes are for A. Once those votes become public, everyone else votes for A as well. Does the tally establish independent agreement? Give your reasoning and mark how sure you are.
-
-<details class="solution"><summary>Check your reasoning and try a variation</summary>
-
-1. The ants move repeatedly along a closed path. Followers may reinforce that path for later ants. When there is no alternative route, the ring alone cannot establish reinforcement.
-2. More turns after erasing marks with an open path would support trail following. If the path is sealed, nobody can turn even without marks. That result cannot rule out following.
-3. Early votes may influence later ones. Record opinions independently before discussion. Compare them with later choices and ask why people changed their minds.
-
-**Check and retry** If a lead attracts more votes and these widen the lead, that is positive feedback. Check what voters could see. Ask a comparable group that has seen no result to vote privately at the same time. Agreement there shows unanimity is possible without seeing early votes. The original voters’ motives remain open.
-
-Read again · [Complexity and Emergence](nature/02-complexity-and-emergence.md)
-
-</details>
-
-</details>
-
-<details class="practice" id="practice-n4"><summary>Where would you add a link between classes?</summary>
-
-1. Does a hub prove a network is scale-free? What else would you check?
-2. When might a weak tie bring new information? Give a counterexample.
-3. Give an example of a "hub node" you have encountered in life. What role did it play in spread?
-
-**Try a new case** Everyone in each class knows everyone else there. Only one friendship links the classes. Where would you add a friendship to protect message delivery? Work alone and mark the step you feel least sure about.
-
-<details class="solution"><summary>Check your reasoning and try a variation</summary>
-
-1. No. Check the tail of the degree distribution for a plausible power law and compare other distributions.
-2. A contact with access to another circle may bring a new lead. Two acquaintances reading the same notice have no new lead to share.
-3. A club coordinator with many contacts can notify several members at once. If one other student holds the only link to another class, reaching that class still depends on that student.
-
-**Check and retry** Make another link across the classes with two different endpoints. Delete the original link. The new one still connects the groups. What if one of the original contacts is away? Delete that person and all their links as well. A route still depends on someone passing along the message and someone reading it.
-
-Read again · [Networks and Contagion](nature/06-networks-and-contagion.md)
-
-</details>
-
-</details>
-
-<details class="practice" id="practice-n5"><summary>How long is a finger’s width on a transit map?</summary>
-
-1. Explain "the map is not the territory" in your own words, and give an example that is not a map.
-2. How do you judge a model's boundary of applicability?
-3. Give an example from your life of "treating the model as reality" and making a mistake.
-
-**Try a new case** Two stations lie a finger apart on a subway diagram. Is that a ten-minute walk? Before checking, rate your confidence.
-
-<details class="solution"><summary>Check your reasoning and try a variation</summary>
-
-1. A model can retain some information while leaving out other details. A timetable tells you when the class meets but not what each student understood.
-2. Name the task. Check the assumptions, the range already tested and examples of failure. Outside that range you need fresh checks. Lack of validation alone does not show the prediction is false.
-3. I read a twenty per cent chance of rain as a promise of dry weather. One wet day cannot settle calibration. Compare the fraction of rainy days across many such forecasts.
-
-**Check and retry** Look for a scale, a walking route and a walking speed. A diagram may preserve connections while distorting distances. To check whether you need a transfer under normal service, look for a train that stops at both stations. What information would you lack on a day with a closure?
-
-Read again · [Models and Uncertainty](nature/07-models-and-uncertainty.md)
-
-</details>
-
-</details>
-
-<details class="practice" id="practice-n6"><summary>Both waves take four seconds. Which travels faster?</summary>
-
-1. How does gravity turn a tile after its center of mass passes directly above the pivot? Does this show the wave speeds up?
-2. A class runs with at least ten signups. How does that threshold differ from a tipping point where an earlier stable state is lost? Give an example outside physics.
-3. What is the relationship between the domino effect and positive feedback?
-
-**Try a new case** In two rows of dominoes, the eleventh tile starts moving four seconds after the first. A friend says the two waves have the same average speed over the full run. How would you check? Design a log that could also compare each stage. Give your reasons and rate your confidence.
-
-<details class="solution"><summary>Check your reasoning and try a variation</summary>
-
-1. Assume the base does not slip. After the center of mass passes directly above the pivot, gravity acts down a line beyond the pivot. The horizontal distance to that line is the lever arm. Weight times that distance gives the magnitude of the [torque](https://openstax.org/books/university-physics-volume-1/pages/10-6-torque) driving the fall. Before the next collision, if we neglect losses, the drop in gravitational potential energy as the center of mass falls becomes a gain in kinetic energy. Measure the speed of the wave separately.
-2. The tenth signup changes a decision by rule. That alone shows no mechanism for stability or its loss. In the plant-card model, going from six to seven removes a card. Back at six it stays off until the setting falls to four. Different thresholds on the way up and down show dependence on history in this model. A real lake needs a check against long-term observations.
-3. A one-way chain has no closed loop. Positive feedback requires an effect that returns and reinforces the initial change.
-
-**Check and retry** Both fronts cross ten gaps. If you counted only tiles, measure the distance from the first to the eleventh tile. Suppose the distances are 2 m and 1 m. Divide each by 4 s to get 0.5 and 0.25 m/s. Try 2 s for the second row. Now 1 ÷ 2 gives 0.5 m/s, matching the first row’s average speed over the full run.
-
-What about the first half? With even spacing within each row, the sixth tile marks the midpoint. Invent times that give different speeds over the first half while keeping the two overall averages equal.
-
-For example, suppose the waves reach the sixth tile after 2 s and 0.5 s respectively. The first-half averages are 1 ÷ 2 = 0.5 m/s and 0.5 ÷ 0.5 = 1 m/s. To check every stage, record each tile’s number, position and starting time. For each adjacent pair, divide the distance between them by the difference in starting times.
-
-Read again · [Gravity and torque](nature/06-networks-and-contagion.md#how-gravity-turns-a-tile-once-its-center-of-mass-passes-the-pivot) · [Tipping points and stability](nature/08-tipping-points-and-stability.md)
-
-</details>
-
-</details>
-
-<details class="practice" id="practice-n7"><summary>If each generation adds the same number, what happens to the total?</summary>
-
-1. In an ideal model everyone starts susceptible. What does the basic reproduction number mean? What happens if you halve generation averages of 3 and 1.5?
-2. Assume random mixing, complete protection and unchanged contact patterns. With a basic reproduction number of 4, what immune fraction gives one new case per case on average? Do expected new counts fall at that point?
-3. A population already varies in heritable resistance. How could natural selection change the proportion with resistance in the next generation?
-
-**Try a new case** In a simple model there are eight new cases per generation. Each case leads to one more on average. Has transmission stopped? Work alone and mark the step you feel least sure about.
-
-<details class="solution"><summary>Check your reasoning and try a variation</summary>
-
-1. Under the stated conditions, the basic reproduction number is the mean number of new cases from one case when everyone else is susceptible. The products are 3 × 0.5 = 1.5, above one, and 1.5 × 0.5 = 0.75, below one. This arithmetic alone cannot compare real-world feasibility.
-2. Four times the susceptible share must equal one, so that share is one quarter. The immune fraction is 1 − 1/4 = 75%. Expected new counts stay level. In this model, for an initial multiplier above one, the threshold is one minus its reciprocal. Below one, the expected count already declines, so a negative fraction would make no sense. This model result is not a vaccination target.
-3. Individuals can differ in resistance. If the difference is heritable and affects reproductive success in that environment, the proportion with resistance can change.
-
-**Check and retry** The record says eight new cases per generation. Two generations add sixteen to the running total. It is the new count per generation that stays level. A model average of one alone would not guarantee eight each time. Start with eight and try a multiplier of 0.5. The next generation has 8 × 0.5 = 4 expected new cases.
-
-Read again · [Networks and Contagion](nature/06-networks-and-contagion.md)
-
-</details>
-
-</details>
-
-<details class="practice" id="practice-n8"><summary>Why do the two dining halls take turns filling up?</summary>
-
-1. How would you distinguish feedback from transmission using one loop and one chain?
-2. Choose a new everyday problem and analyse it with two ideas from this path.
-3. Which idea changed your prediction? What will you observe next?
-
-**Try a new case** Two cafeterias share a queue display updated every ten minutes. People rush to the shorter line. Why might crowds alternate between sites? Before checking, rate your confidence.
-
-<details class="solution"><summary>Check your reasoning and try a variation</summary>
-
-1. A thermostat responds to a warm room by increasing cooling. The changed room temperature then affects its next decision. That closes a loop. If each tile only knocks over the next, the last tile never changes what the first does. The chain transmits without closing a loop.
-2. Try a library shelf. Check the daily net outflow and whether empty spaces trigger restocking. Suppose one book leaves on balance each day, a delivery takes five days and three books remain today. With no backup the shelf could be empty in three days.
-3. “The books will be replaced” misses the delay. Record the order date and arrival date next time. If staff top up the shelf from a storeroom before opening each day, would the delivery date still determine when the shelf runs out this week?
-
-**Check and retry** Queue lengths affect the display, which guides choices that change queue lengths. A shared signal could move many people together while the delay hides the growing line. Demand alone misses the alternation. Log update times and switches. If nobody checks the display, seek another explanation. If faster updates leave large swings, check service rates too.
-
-Read again · [Comprehensive Review](nature/09-comprehensive-review.md)
-
-</details>
-
-</details>
-
-### Whom would you ask for a lead?
-
-You want to join a club outside your usual circle. Which clubs are taking new members? Could you do the job well? Write down whom you would ask about each question and why.
-
-Ten new contacts look like ten new audiences. If they all read the same group chat, however, your notice may still stay inside that group.
-
-Ask what you need. For a fresh lead, try a different circle. To judge whether a role suits you, ask someone familiar with your work.
-
-Check [who might bring different news](society/07-information-media-and-networks.md#when-can-a-weak-tie-bring-new-information) and choose [one alert worth the interruption](craft/frontier.md#which-alert-is-worth-an-interruption). Make separate columns for delivery, reading and attendance. Which record is missing?
-
-### Take five questions elsewhere
-
-<details class="extension" data-question id="nature-five"><summary>From a thermostat to body temperature, from a message to two circles</summary>
-
-Pick a pair. Describe the simplest case in a sentence. Draw the key relationship and try the second example. How much of the first explanation still works?
-
-1. A cooling unit switches on and off in response to room temperature. What has to happen for sweat to carry heat away? What about shivering in the cold?
-2. A flock can form without a leader. Can a market produce a transaction price without one person setting the price for everyone? Write two offers and a trading rule.
-3. Ants follow a circular trail. Now consider a popular post in a class chat. Which step would have to feed back into an earlier step for positive feedback?
-4. Researchers sent a document to each of 296 volunteers to pass through acquaintances to one target. Of these, 217 passed it on. The 64 completed chains averaged about 5.2 intermediaries. Which denominator gives “about three in ten arrived”? Does the study put everyone within six steps of everyone else? Draw a counterexample. What could a link between circles change?
-5. A 70% rain forecast is followed by a dry day. What did the forecast leave open? Now take a country’s gross domestic product (GDP). What does it tell you? What is missing?
-
-<details class="solution"><summary>Compare the five relationships after drawing yours</summary>
-
-1. Cooling pushes room temperature back toward the setting, but delays in sensing and acting can still cause overshoot. [Evaporation of sweat removes heat](https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance). At the same temperature, higher humidity makes evaporation harder. In the cold, [shivering muscles generate heat](https://pmc.ncbi.nlm.nih.gov/articles/PMC6034117/). Both responses can counter a departure from the usual temperature.
-2. A simulated flock can form from local responses to neighbors. A buyer will pay up to 8, a seller will accept 6. If they agree to split the difference, they trade at (8 + 6) ÷ 2 = 7. Trading at the asking price gives 6. Offers and trading rules both matter.
-3. If each follower makes a route more conspicuous and that attracts more followers, the effect reinforces the first step. Shares can increase exposure, which can bring more shares. Which link weakens if every share reaches the same readers who have already seen it?
-4. [The study’s mean](https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f16/wrap/readings/Travers%2BMilgram-Sociometry-1969-2786545.pdf#page=8) includes only completed chains. Of the copies passed on, 64 out of 217 arrived, about 29%. Count all the volunteers who were sent a copy instead and 64 ÷ 296 gives about 22%. One intermediary means two steps, and a mean gives no maximum. Put eight people in a line. If only immediate neighbors know each other, a message takes seven steps from end to end. One link between two disconnected circles makes passage possible. It cannot guarantee anyone will pass the message on.
-5. A 70% forecast leaves a 30% chance of no rain. Compare many 70% forecasts using the same place and time window. [GDP measures output and alone cannot tell us about overall well-being](https://www.oecd.org/en/publications/beyond-gdp_9789264307292-en/full-report/component-5.html). For a family’s leisure, check how its members spend their time.
-
-</details>
-
-</details>
-
-<details class="extension" data-question id="chain-table"><summary>How many intermediaries and how many handoffs?</summary>
-
-In a study published in 1969, Travers and Milgram asked people to pass a document through acquaintances to a target. An editor copied all the completions from [Table 1](https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f16/wrap/readings/Travers%2BMilgram-Sociometry-1969-2786545.pdf#page=12). A colleague found a mean of about 5.2 intermediaries in [the abstract](https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f16/wrap/readings/Travers%2BMilgram-Sociometry-1969-2786545.pdf#page=2). Can you recover that number from the counts below?
-
-| Handoffs | Copies delivered |
-|---:|---:|
-| 2 | 2 |
-| 3 | 3 |
-| 4 | 8 |
-| 5 | 14 |
-| 6 | 8 |
-| 7 | 16 |
-| 8 | 6 |
-| 9 | 2 |
-| 10 | 2 |
-| 11 | 3 |
-
-Draw one route from the first row, marking the sender and the target. Then choose a horizontal axis for a plot that makes the most common number of intermediaries easy to see. Compare it with [Figure 1](https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f16/wrap/readings/Travers%2BMilgram-Sociometry-1969-2786545.pdf#page=9) afterwards.
-
-<details class="solution"><summary>Compare the two counts</summary>
-
-From A to B and then to C takes two handoffs, with only B in between. The two copies in the first row account for 2 × 2 = 4 handoffs. The second row gives 3 × 3 = 9. Across the ten rows the count is 4 + 9 + 32 + 70 + 48 + 112 + 48 + 18 + 20 + 33 = 394.
-
-The right column adds up to 64 copies. Subtract one handoff per copy to count intermediaries. That gives 394 − 64 = 330 appearances. The mean is 330 ÷ 64 = 5.15625, or 5.2 to one decimal place. The mean for handoffs is 394 ÷ 64 = 6.15625. If one person passed on two copies, that person appears twice.
-
-Subtract one from each number on the left for the horizontal axis. Plot copies on the vertical axis. The peak is at 6 intermediaries, with 16 copies. The three longest completed chains had 10 intermediaries each. Undelivered copies do not appear here. Was every step on a completed route necessary?
-
-</details>
-
-Try a separate game with just five people. A letter goes from A to B, then to C, D and finally E. Only acquaintances can pass the letter to one another, in either direction. Anyone who knows E must pass straight to E. Others may choose any acquaintance.
-
-Draw two networks that allow this trip but make the shortest routes from A to E as different as possible. Design a card asking only which pairs know each other. Can a friend use it to find the minimum number of steps?
-
-<details class="solution"><summary>Test the card against the same trip</summary>
-
-Connect only the four pairs who passed the letter. Even the shortest route takes four steps. If A also knows D, the letter could still go to B first, but the shortcut A → D → E takes just two steps. One is impossible. If A knew E, the rules would have forced a direct delivery.
-
-First ask whether A knows D. If not, check A and C, then B and D. If either link exists, three steps suffice. Otherwise only the four original steps remain. Neither B nor C knows E, or the letter would have arrived earlier.
-
-Have a friend try to draw a network that fools your card. Which questions would you add if a sixth person could help? Try the original four links with a sixth person who knows both A and E.
-
-</details>
-
-</details>
-
-<details class="extension" data-question id="nature-combine"><summary>Connect five clues before checking the answers</summary>
-
-Write a sentence about each of the first eight Nature chapters. Use two of them to explain a new situation of your own. Draw an arrow that a new observation could challenge. Try any of these five questions separately.
-
-1. Connect feedback, emergence and networks in a short paragraph. Four spaces lead to a closed parking exit. Cars fill the first three and the fourth is empty. Each round, cars with an empty space ahead at the start move one space simultaneously. Which way does the gap move? Draw the first three steps.
-2. What could ants following a circular trail have in common with buyers chasing a stock price up in a bubble? Give one condition that could interrupt each process.
-3. Try a paper counting game. Each mark sends out slips. Each slip has the same chance of being set aside. Each remaining slip becomes a mark in the next round. Assume no overlaps or capacity limits. With an average of three slips per mark, what fraction must be set aside to keep the expected number of marks level? What if the average is 1.2? Does level mean no new marks?
-4. Think of a recent decision based on a model. Give one detail the model keeps and one it leaves out. If you choose clothes from a weather forecast, what else would you check?
-5. Compare a line of dominoes with a message that can reach many people. Why does contact matter for both? Which can branch? Does branching guarantee feedback?
-
-<details class="solution"><summary>Check the arrows, denominators and assumptions</summary>
-
-1. Leave one space ahead of three adjacent cars. Everyone uses the gaps at the start of each round. The front car fills the space, then the middle car moves, then the last. The gap travels toward the rear. The network describes who can affect whom. The retreating gap is an emergent pattern. If a crowded exit also halts admissions and admissions in turn affect crowding, there is a feedback loop. What happens when a new car fills the last gap?
-2. A trail can attract more followers whose passage reinforces the trail. Higher prices can attract buyers whose bids push prices higher. The chain may break if walkers disperse at a fork or buyers decline to pay more. A circle or a price rise alone cannot establish the mechanism. Revisit [following](nature/02-complexity-and-emergence.md) and [credit and prices](society/08-financial-cycles.md).
-3. Start with ten marks. Expect 30 slips and keep ten, setting aside 20 ÷ 30 = 2/3. At 1.2 slips per mark expect 12. To keep ten, set aside 2 ÷ 12 = 1/6. Both leave new marks. At two slips per mark, setting aside half keeps the expected count level. Set aside 60% and each mark contributes 2 × 0.4 = 0.8 on average. Actual rounds can vary.
-4. Check place, time window, issue time and what was forecast. The probability of rain during a day gives no exact time or intensity for your trip to school. To compare three-day and ten-day forecasts, check the same dates and places with the same scoring rule. See [two sets of forecasts](nature/frontier.md).
-5. In a line where a tile hits only the next, each tile directly affects at most one other. A message may have no takers or several people who pass it on. Contact gives an opportunity. What happens next depends on conditions. If no arrow leads back to an earlier quantity, the branches alone have yet to show feedback.
-
-</details>
-
-</details>
-
-Stuck on the gap? Revisit [local actions](nature/02-complexity-and-emergence.md). If every chain seems to loop, revisit the [water level](nature/01-systems-and-feedback.md). To check links, redraw the [six-person ring](nature/06-networks-and-contagion.md). Compare a cutoff and a change of state with the [plant card](nature/08-tipping-points-and-stability.md). Check the [model’s limits](nature/07-models-and-uncertainty.md) before explaining the same observations. Distinguish [offspring contributed](nature/04-evolution-and-genetics.md) from the number of individuals counted this round. In a few days, choose another situation, make a prediction first and seek a new record.
 
 ## Change one condition and try again
 

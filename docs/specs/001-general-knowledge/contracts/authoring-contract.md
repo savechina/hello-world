@@ -2,9 +2,11 @@
 
 **Feature**: `001-general-knowledge` | **Version**: 2.14 | **Date**: 2026-12-30
 
-**Freshness**: `synced-to-spec: 2026-12-30`
+**Freshness**: `synced-to-spec: 2027-01-01`
 
 Machine-checkable interface contract for authors and future tooling. Normative keywords: MUST, SHOULD, MAY.
+
+**Linear reading and practice · 2027-01-01.** Use Math → Philosophy → Nature → Society → Life → Craft for linear navigation. Keep direct entry to every path. Let readers attempt each case before seeing hints or verdicts. Check every requested action against its evidence and feedback in both languages. Preserve both Craft project options under FR-033.
 
 **Changelog**
 - **v2.11**: Added edition boundaries, six-path audit and outcome checks in §11.

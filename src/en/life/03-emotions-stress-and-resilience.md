@@ -57,13 +57,13 @@ Your email to a friend at eight last night was headed “Can you check my story�
 
 Psychologists Richard Lazarus and Susan Folkman wrote about stress and appraisal in 1984. Return to the draft. What is at stake if the reader stays silent? Seeing a threat to your deadline is an example of primary appraisal.
 
-What can you do about it? Could someone else review the draft? Could you revise it yourself? How effective would each option be? Judging your options and resources is secondary appraisal. A shared deadline cannot tell you how much stress each writer feels.
+What can you do about it? Could someone else review the draft? Could you revise it yourself? How effective would each be? Judging your options and resources is secondary appraisal. A shared deadline cannot tell you each writer’s stress.
 
 ## Core Concepts
 
 > **Stop and Think**: Your sent message says “See attached.” There is no attachment. How would you revise your note? You have an hour left tonight. What will you do with it?
 
-**What did you just discover?** He couldn’t read the ending from that message. Attach the file, check the version and resend. Your hurt was real. This evidence tells you little about whether he likes your work.
+**What did you just discover?** He couldn’t read the ending from that message. Attach the file, check the version and resend. Your hurt was real. This tells you little about whether he likes your work.
 
 Even if he gets it, he may lack time to read. Reinterpreting a situation to change how you feel is called **reappraisal**. Hiding anger and seeing another explanation can look alike. Do they feel alike?
 
@@ -194,7 +194,7 @@ Emotion regulation can start with another interpretation before the reply arrive
 
 ## Knowledge check
 
-**Try a new case** Before a show your heart races. Your notebook says, “I’m sure to fail tonight.” Put the two statements side by side. What would you keep or change? How would you test it? Answer unaided and mark the least certain step.
+**Try a new case** Before a show your heart races. Your notebook says, “I’m sure to fail tonight.” Put the two statements side by side. What would you keep or change? How would you test it? Answer unaided, mark the least certain step, and set the day you reread them.
 
 <details><summary>Check and retry</summary>
 

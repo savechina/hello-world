@@ -2,9 +2,11 @@
 
 **Branch**: `001-general-knowledge` | **Date**: 2026-12-30 | **Spec**: `docs/specs/001-general-knowledge/spec.md`
 **Input**: [Feature specification](spec.md), including the 2026-12-26 Life and Craft clarification.
-**synced-to-spec: 2026-12-30** (FR-001–043, SC-001–034)
+**synced-to-spec: 2027-01-01** (FR-001–043, SC-001–034)
 
 **Status (2026-12-30)**. Maintain the 118-chapter candidate locally under FR-001–043 and SC-001–034. Keep the [54-pair baseline review](independent-review.md) and the corrected M1 revision in quickstart §8 separate from the [59-pair candidate](../../../REVIEW.md). The six reviews test transfer. The other 53 pairs compare models. T253–254, T311, T314, T346 and T350 require separate evidence. T258 is on hold.
+
+**Route implementation · 2027-01-01.** Apply Math → Philosophy → Nature → Society → Life → Craft to both languages under T934–T938. Keep independent entry and stable links. Check first attempts against feedback under T923–T932 before the final route rehearsal.
 
 **Domain review.** Treat chapter numbering as reading order. Use the actual earlier operation needed by a chapter in the graph, chapter and table. Check routes in both languages, including remedies and alternatives. Keep fixed teaching counts and legacy links. Review the sources and problem choices separately from the graph.
 

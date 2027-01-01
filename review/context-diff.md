@@ -109,7 +109,7 @@
 | [nature/08](../old/m1/src/en/nature/08-comprehensive-review.md) | 开篇、历史脉络、核心概念、实例、实践应用 | [换题自测](../src/en/learning_path.md#practice-n8) · [nature/09](../src/en/nature/09-comprehensive-review.md) |
 | [philosophy/01](../old/m1/src/en/philosophy/01-thinking-frameworks.md) | 历史脉络、核心概念、实例、实践应用 | [换题自测](../src/en/learning_path.md#practice-p1) · [nature/07](../src/en/nature/07-models-and-uncertainty.md) · [philosophy/01](../src/en/philosophy/01-problem-framing.md) |
 | [philosophy/02](../old/m1/src/en/philosophy/02-seek-truth-from-facts.md) | 开篇、历史脉络、核心概念、实例、实践应用 | [换题自测](../src/en/learning_path.md#practice-p2) · [philosophy/02](../src/en/philosophy/02-arguments-and-reasoning.md) · [philosophy/03](../src/en/philosophy/03-evidence-and-science.md) · [philosophy/04](../src/en/philosophy/04-cognitive-biases.md) |
-| [philosophy/03](../old/m1/src/en/philosophy/03-cognitive-biases.md) | 核心概念、实例、实践应用 | [换题自测](../src/en/learning_path.md#practice-p3) · [philosophy/04](../src/en/philosophy/04-cognitive-biases.md) |
+| [philosophy/03](../old/m1/src/en/philosophy/03-cognitive-biases.md) | 历史脉络、核心概念、实例、实践应用 | [换题自测](../src/en/learning_path.md#practice-p3) · [philosophy/04](../src/en/philosophy/04-cognitive-biases.md) |
 | [philosophy/04](../old/m1/src/en/philosophy/04-mindware.md) | 开篇、历史脉络、核心概念、实例、实践应用 | [craft/03](../src/en/craft/03-learning-and-mastery.md) · [craft/04](../src/en/craft/04-writing-and-communication.md) · [craft/05](../src/en/craft/05-making-and-engineering.md) · [换题自测](../src/en/learning_path.md#practice-p4) · [philosophy/05](../src/en/philosophy/05-knowledge-and-expertise.md) |
 | [philosophy/05](../old/m1/src/en/philosophy/05-stoicism-control.md) | 历史脉络、核心概念、实例、实践应用 | [换题自测](../src/en/learning_path.md#practice-p5) · [philosophy/05](../src/en/philosophy/05-knowledge-and-expertise.md) · [philosophy/08](../src/en/philosophy/08-stoicism-and-practical-wisdom.md) |
 | [philosophy/06](../old/m1/src/en/philosophy/06-multi-perspective-thinking.md) | 开篇、历史脉络、核心概念、实例、实践应用 | [换题自测](../src/en/learning_path.md#practice-p6) · [philosophy/06](../src/en/philosophy/06-ethics-and-values.md) |
@@ -124,4 +124,4 @@
 | [society/07](../old/m1/src/en/society/07-institutions-and-cooperation.md) | 开篇、历史脉络、核心概念、实例、实践应用 | [换题自测](../src/en/learning_path.md#practice-s7) · [society/03](../src/en/society/03-market-failures.md) · [society/05](../src/en/society/05-institutions-and-cooperation.md) |
 | [society/08](../old/m1/src/en/society/08-comprehensive-review.md) | 开篇、历史脉络、核心概念、实例、实践应用 | [换题自测](../src/en/learning_path.md#practice-s8) · [society/05](../src/en/society/05-institutions-and-cooperation.md) · [society/06](../src/en/society/06-money-credit-and-debt.md) · [society/08](../src/en/society/08-financial-cycles.md) · [society/09](../src/en/society/09-comprehensive-review.md) |
 
-各栏有文字变动的章数为开篇 44、历史脉络 52、核心概念 54、实例 51、实践应用 51。
+各栏有文字变动的章数为开篇 44、历史脉络 53、核心概念 54、实例 51、实践应用 51。

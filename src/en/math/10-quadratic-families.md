@@ -338,7 +338,7 @@ Close the book. Do not look ahead. Use your own words to finish the tasks below.
 4. Sketch $y=-2x^2+4x+1$. Mark the opening direction, the axis of symmetry, and the vertex coordinates.
 5. Give an example from daily life that rises then falls, and state and test the assumptions needed to use the vertex formula for its peak.
 
-**Try a new case** With no wall, all four sides of a rectangle use a total of 20 m of fencing. Its width must be a whole number from 1 to 4 m. Which dimensions enclose the most area? Work alone and mark the step you feel least sure about.
+**Try a new case** With no wall, all four sides of a rectangle use a total of 20 m of fencing. Its width must be a whole number from 1 to 4 m. Which dimensions enclose the most area? Work alone, mark the step you feel least sure about, and list the area for widths 1 to 4.
 
 How many distinct real widths solve the equation for 25 square meters? Which are allowed?
 

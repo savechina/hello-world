@@ -62,13 +62,13 @@ You are new. The book code has been checked. The book, your loan card and the sh
 
 ## Historical Context
 
-A record can survive long after its meaning becomes uncertain. A clay tablet at the Metropolitan Museum of Art probably records deliveries and distributions of grain such as barley. The lack of verbs in early texts makes the reading uncertain. Imagine finding “Bin 2, 37” a thousand years from now. Were there 37 books or one book with code 37?
+A record can survive after its meaning becomes uncertain. A clay tablet at the Metropolitan Museum of Art probably records deliveries and distributions of grain such as barley. Missing verbs in early texts make the reading uncertain. Imagine finding “Bin 2, 37” a thousand years from now. Were there 37 books or one book with code 37?
 
 The *Xinian* records Zhou history on Warring States bamboo slips at Tsinghua University. Clay and bamboo can preserve words while leaving the original context uncertain. Even [printing many copies](../society/07-information-media-and-networks.md) cannot supply a missing action.
 
 Even a clear instruction can fail to persuade. In his Rhetoric, Aristotle examined three means of persuasion. Listeners judge the character a speaker conveys, respond emotionally and consider the argument. Persuasion cannot guarantee truth.
 
-Rewrite Jo’s overdue notice. Compare “You forgot again” with “At noon we could not find your book code in the log. Please check with the volunteer.” The two messages may feel quite different. The second gives the basis for concern. Before sending it, did you actually check today’s sheet?
+Rewrite Jo’s overdue notice. Compare “You forgot again” with “At noon we could not find your book code in the log. Please check with the volunteer.” The two messages may feel different. The second gives grounds for concern. Before sending it, did you check today’s sheet?
 
 ## Core Concepts
 
@@ -206,11 +206,11 @@ Audience design means giving a newcomer a landmark for “nearby.”
 
 ## Knowledge check
 
-**Try a new case** A notice says only “Give it to him when finished.” What do you need to clarify before rewriting it? Answer unaided and mark the least certain step.
+**Try a new case** A notice says only “Give it to him when finished.” What do you need to clarify before rewriting it? Answer unaided, mark the least certain step, and write how a new reader retells it and your two checks.
 
 <details><summary>Check and retry</summary>
 
-Circle the missing information. Who hands over what, to whom and by when? If the notice omits it, ask the sender. Give your revision to a new reader and check whether the recipient and deadline survive the retelling.
+Circle the missing information. Who hands over what, to whom and by when? If the notice omits it, ask the sender. Have a new reader retell your revision; check recipient and deadline.
 
 </details>
 

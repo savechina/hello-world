@@ -49,7 +49,7 @@ Of the two hundred cards, one will go on the bin. Readers can take the others ho
 
 In 1970 an oxygen tank exploded on Apollo 13. Three astronauts took shelter in the lunar module. They needed to remove carbon dioxide and had spare canisters meant for the command module. How could they use them here? A team on the ground designed and tested a device nicknamed the “mail box” before suggesting it to the crew. The astronauts still had to build it aboard the spacecraft.
 
-Imagine your ground test uses a part the crew lacks. What remains untested? A borrowed clear box poses a similar trap at the book desk. Seeing the words through a transparent lid tells you little about the actual opaque lid.
+Imagine your ground test uses a part the crew lacks. What remains untested? A borrowed clear box poses a similar trap at the book desk. Seeing the words through a transparent lid tells you little about the opaque lid.
 
 A prototype can test one question. Keep actual size for a sightline test. To test colour, reproduce the actual ink and paper instead.
 
@@ -200,11 +200,11 @@ Compare copying errors on similar half-hour tasks after rehearsal and after rest
 
 ## Knowledge check
 
-**Try a new case** Should a paper bridge start with a painted deck? Answer unaided and mark the least certain step.
+**Try a new case** Should a paper bridge start with a painted deck? Answer unaided, mark the least certain step, and write three conditions to agree on before it holds.
 
 <details><summary>Check and retry</summary>
 
-What are you testing? People choosing a pattern need to see it. To test load capacity, first agree on the span, load and duration. For example, span twenty centimetres and hold three identical coins at the centre for ten seconds without collapsing. Have a partner rebuild it from your notes.
+What are you testing? People choosing a pattern need to see it. To test load capacity, agree on span, load and duration. For example, span twenty centimetres and hold three identical coins at the centre for ten seconds without collapsing. Have a partner rebuild it from your notes.
 
 Painting before a load test can be like printing two hundred cards before lifting the lid. You may still have no answer to your main question. If paint softens the paper, retest with painted paper.
 

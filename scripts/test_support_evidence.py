@@ -161,5 +161,5 @@ class SupportEvidenceTests(unittest.TestCase):
                         ('还不能断定活动无效', 'does not show the program had no effect'),
                         ('前提全真、结论却为假', 'premises true while making its conclusion false'),
                         ('覆盖所有允许的情况', 'covering every permitted case'))
-        self.check_pair('about-hello', ('人生、创造和自然', 'Life, Craft or Nature'),
+        self.check_pair('about-hello', ('自然、社会、人生和创造', 'Nature, Society, Life or Craft'),
                         ('哪一步需要提示', 'where you still need a hint'))

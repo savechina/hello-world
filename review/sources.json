@@ -49,7 +49,7 @@
     "boundary": "组间差异不能当作每个人的前后变化。问卷缺失的边界计算另由题面给出。",
     "limits": [
       "不能据此说每个人",
-      "how much any one person shifted"
+      "says little about any individual’s shift"
     ],
     "reader": {
       "kind": "derivation",
@@ -66,12 +66,12 @@
       {
         "role": "reported",
         "zh": "特沃斯基和卡尼曼在 1974 年",
-        "en": "Tversky and Kahneman (1974) described"
+        "en": "Tversky and Kahneman (1974) used a spinning wheel"
       },
       {
         "role": "reported",
         "zh": "参加者先看转出的数字，再判断联合",
-        "en": "People saw a number and judged whether the percentage of UN members that were African countries was higher or lower. Then they estimated that percentage."
+        "en": "People judged whether the African share"
       },
       {
         "role": "reported",
@@ -81,12 +81,12 @@
       {
         "role": "application",
         "zh": "把每组估计从小到大排，人数为奇数",
-        "en": "Sort the estimates and take the middle"
+        "en": "That 20-point gap compares groups"
       },
       {
         "role": "limit",
         "zh": "两组相差 20 个百分点，不能据",
-        "en": "The gap of 20 percentage points compares groups. It tells us little about how much any one person shifted (see “Insufficient adjustment”)."
+        "en": "It says little about any individual’s shift"
       }
     ]
   },
@@ -794,7 +794,7 @@
     "trace": [
       {
         "role": "reported",
-        "zh": "瓦茨在 2002 年的模型里，让每个人在已经行动的邻居所占比例达到自己的门槛时跟进。门槛和连接结构都会影响连锁反应能走多远。",
+        "zh": "瓦茨在 2002 年的模型里，让每个人在已行动的邻居比例达到自己的门槛时跟进。门槛和连接结构都会影响连锁反应能走多远。",
         "en": "Watts (2002) studied a model in which people join once a threshold fraction of their neighbours have acted. Thresholds and connections both affect the reach of a cascade."
       },
       {
@@ -876,7 +876,7 @@
       {
         "role": "application",
         "zh": "想象一座浅湖，水草多，水也清。后来湖水变浑，水下的草少了。若把流进湖里的养分减回原来的量，湖水能不能自己变清？",
-        "en": "Imagine a clear, shallow lake full of underwater plants. Later the water turns cloudy and many of the plants disappear. If the nutrients entering the lake return to their old level, will the water clear?"
+        "en": "Imagine a clear, shallow lake full of plants. Later the water turns cloudy and many plants disappear. If the nutrients entering the lake return to their old level, will it clear?"
       },
       {
         "role": "application",
@@ -907,14 +907,14 @@
     "source": "a-removal-model",
     "anchors": [
       "鸟也可能改变了鸣叫频率",
-      "Birds may also call at different rates"
+      "Birds may call at different rates"
     ],
     "url": "https://www.usgs.gov/publications/a-removal-model-estimating-detection-probabilities-point-count-surveys",
     "check": "美国地质调查局收录的鸟类定点计数研究。鸣唱频率会影响被察觉的机会。",
     "boundary": "本书使用鸣叫次数做练习，没有实现论文的探测概率估计，也未测出校园鸟类个体数。",
     "limits": [
       "单凭声音还数不出有几只",
-      "calls alone cannot tell us how many birds"
+      "calls alone cannot count them"
     ],
     "reader": {
       "kind": "hypothesis",
@@ -931,12 +931,12 @@
       {
         "role": "application",
         "zh": "若只是观察时间缩短，按每十分钟换算后差距应当缩小。若相同时长下仍有差距，再比较安静和嘈杂时段。",
-        "en": "If shorter visits explain the drop, the gap should shrink when counts are compared per ten minutes. If it persists, compare quiet and noisy periods."
+        "en": "If shorter visits explain the drop, the gap should shrink per ten minutes."
       },
       {
         "role": "limit",
         "zh": "鸟也可能改变了鸣叫频率，单凭声音",
-        "en": "Birds may also call at different"
+        "en": "Birds may call at different rates, so calls alone cannot count them"
       }
     ]
   },
@@ -979,7 +979,7 @@
       {
         "role": "reported",
         "zh": "巴莱里尼等人（2008）重建了椋",
-        "en": "Ballerini and colleagues (2008) mapped starlings in three dimensions. The latter rule fit better, with an estimated [six or seven neighbors on average](https://pubmed.ncbi.nlm.nih.gov/18227508/)."
+        "en": "Ballerini and colleagues (2008) mapped starlings in 3D. The latter fit better, with an estimated [six or seven neighbors on average](https://pubmed.ncbi.nlm.nih.gov/18227508/)."
       },
       {
         "role": "limit",
@@ -1327,7 +1327,7 @@
       {
         "role": "limit",
         "zh": "要称一个网络为“无标度”网络，通常得看度数很大的那一段，分布是否近似服从幂律。只看三个数不够。",
-        "en": "Calling a network scale-free generally requires evidence of an approximate power law across the high degrees. Three values cannot establish it."
+        "en": "Calling a network scale-free generally requires evidence of a power law across the high degrees. Three values cannot establish it."
       },
       {
         "role": "reported",
@@ -1632,7 +1632,7 @@
       {
         "role": "reported",
         "zh": "土耳其阿拉尼亚的近海渔民先抽签分配位置，再在当季每天换到相邻的位置。换位方向随季节改变，各家都有机会赶上洄游的鱼群。",
-        "en": "Inshore fishers in Alanya, Turkey, drew lots for fishing spots, then moved to the next spot each day of the season. The direction changed with the season so each had a chance at migrating fish."
+        "en": "Inshore fishers in Alanya, Turkey, drew lots for fishing spots, then moved to the next spot daily. The direction changed with the season so each had a chance at migrating fish."
       },
       {
         "role": "application",
@@ -2050,12 +2050,12 @@
       },
       {
         "role": "application",
-        "zh": "再问“我手里有哪些应对办法？”能否另找人看稿，能否自己先改一遍？",
+        "zh": "再问“我手里有哪些应对办法？”能否另找人看稿，或自己先改一遍？",
         "en": "What can you do about it? Could someone else review the draft? Could you revise it yourself?"
       },
       {
         "role": "limit",
-        "zh": "知道两个人面对同一个交稿期限，仍",
+        "zh": "两个人面对同一个期限，仍",
         "en": "A shared deadline cannot tell you"
       }
     ]
@@ -2303,7 +2303,7 @@
       {
         "role": "calculation",
         "zh": "它恰好是累积量的变化除以时间间隔",
-        "en": "That average is precisely the change"
+        "en": "That average is the change"
       },
       {
         "role": "assumption",
@@ -3547,7 +3547,7 @@
       {
         "role": "assumption",
         "zh": "看个假设的例子。比赛将近，玩家争购设备，有人借钱竞价，等涨价再卖。",
-        "en": "Try that approach on a hypothetical case. Players buy gear for a tournament. Some borrow to bid, hoping to resell for more."
+        "en": "Try it on a hypothetical case. Players buy gear for a tournament. Some borrow to bid, hoping to resell higher."
       },
       {
         "role": "application",
@@ -4581,7 +4581,7 @@
     "source": "https://forecast.weather.gov/glossary.php?word=probability+of+precipitation",
     "anchors": [
       "先固定地点和时段",
-      "for a place and time period"
+      "for a place and period"
     ],
     "limits": [
       "不能替学校那一格打勾",
@@ -4610,17 +4610,17 @@
       {
         "role": "application",
         "zh": "甲报的是学校明天上午有降水的概率",
-        "en": "A forecast for school tomorrow morning"
+        "en": "A school-morning forecast differs"
       },
       {
         "role": "application",
         "zh": "先在地图上圈地点，在日历上画时段",
-        "en": "Mark both on a map and calendar."
+        "en": "Mark both on a map and calendar"
       },
       {
         "role": "limit",
         "zh": "山上下过雨，不能替学校那一格打勾",
-        "en": "Rain on the mountain cannot fill"
+        "en": "Mountain rain cannot fill in a school observation"
       }
     ]
   },
@@ -5393,7 +5393,7 @@
       {
         "role": "reported",
         "zh": "罗尔斯在 1971 年的《正义论",
-        "en": "In *A Theory of Justice* (1971), Rawls asks people to choose principles of justice for society’s basic institutions. They know general facts about how society works but do not know their own social position."
+        "en": "In *A Theory of Justice* (1971), Rawls asks people to choose principles of justice for society’s institutions. They know general facts about how society works but not their own social position."
       },
       {
         "role": "reported",
@@ -6712,7 +6712,7 @@
       {
         "role": "application",
         "zh": "看特质、行为和情境，可以分别问小",
-        "en": "What is Zhou usually like? What did Zhou do today? Would the group respond the same way with time to spare?"
+        "en": "What is Zhou usually like? What did Zhou do today? Would the group respond the same with time to spare?"
       },
       {
         "role": "limit",
@@ -6817,7 +6817,7 @@
       },
       {
         "role": "limit",
-        "zh": "这三步不能保证对方接受。",
+        "zh": "三步不能保证对方接受。",
         "en": "These three steps cannot guarantee"
       },
       {
@@ -7191,83 +7191,43 @@
     "trace": [
       {
         "role": "reported",
-        "zh": "英国设计委员会的双钻模型把小范围",
-        "en": "The Design Council includes small-scale"
+        "zh": "英国设计委员会的双钻模型把小范围试用和改进列入交付阶段",
+        "en": "The Design Council puts small-scale tests and improvements"
       },
       {
         "role": "limit",
         "zh": "一次成功不能证明人人都能独立接手",
-        "en": "One success cannot prove everyone"
+        "en": "One success cannot prove everyone can take over unaided"
       },
       {
         "role": "assumption",
-        "zh": "下面是一份虚构的试用记录。",
-        "en": "Here is a fictional trial."
+        "zh": "下面是一份虚构的试用记录",
+        "en": "Here is a fictional trial"
       },
       {
         "role": "alternative",
-        "zh": "试用者把书放进二号箱，在随书借阅",
-        "en": "The reader drops the book in bin"
+        "zh": "第一版写“还书后签字”",
+        "en": "The reader drops the book in bin two"
+      },
+      {
+        "role": "application",
+        "zh": "换没看过第一版的人，一人值班，一人带两本书来",
+        "en": "Try with a new volunteer and visitor"
       },
       {
         "role": "limit",
-        "zh": "任务要求桌面登记表上新增一行，所",
-        "en": "The desk register needs one new row,"
+        "zh": "第二次成功，只说明这位读者完成了这一版",
+        "en": "One success shows this reader finished this version"
       },
       {
         "role": "application",
-        "zh": "第二版写“先问来人哪本是借的。",
-        "en": "Version two reads “Ask which book"
-      },
-      {
-        "role": "application",
-        "zh": "请他只抄这本的封底书号，写在蓝夹",
-        "en": "Have the visitor copy only its back"
-      },
-      {
-        "role": "application",
-        "zh": "值班员对照封底。",
-        "en": "Check against the book."
-      },
-      {
-        "role": "limit",
-        "zh": "对不上先别投。",
-        "en": "If the codes differ, stop."
-      },
-      {
-        "role": "application",
-        "zh": "对上再填日期，把表夹回原位。",
-        "en": "If they match, enter the date and"
-      },
-      {
-        "role": "application",
-        "zh": "请来人把借来的书放进二号箱，赠书",
-        "en": "Have the visitor finish by putting"
-      },
-      {
-        "role": "application",
-        "zh": "收班时查两个箱子、表格和夹板。",
-        "en": "Inspect bins, log and clipboard."
-      },
-      {
-        "role": "limit",
-        "zh": "若第二次成功，你最多知道这位读者",
-        "en": "A success shows this reader finished"
-      },
-      {
-        "role": "application",
-        "zh": "想查改写是否真的有帮助，还得让相",
-        "en": "To study the effect of wording, give"
-      },
-      {
-        "role": "application",
-        "zh": "再做一次[小范围试用](http",
-        "en": "/resources/the-double-diamond/)."
+        "zh": "再做一次[小范围试用]",
+        "en": "Run a [small trial]"
       }
     ],
     "inline": [
       {
-        "at": 15,
+        "at": 7,
         "zh": "小范围试用",
         "en": "small trial"
       }
@@ -7301,18 +7261,18 @@
     "trace": [
       {
         "role": "reported",
-        "zh": "戴维·艾伦的任务管理法常简称 GTD。按现在的介绍，它包括收集、厘清、整理、回顾和行动。",
-        "en": "David Allen’s Getting Things Done, or GTD, describes five steps in its current guide. They are capture, clarify, organise, reflect and engage."
+        "zh": "戴维·艾伦的 GTD 分收集、厘清、整理、回顾和行动",
+        "en": "David Allen’s Getting Things Done (GTD) lists five steps"
       },
       {
         "role": "limit",
-        "zh": "清单能接住一个念头，却不能代替下",
-        "en": "A list cannot replace deciding what"
+        "zh": "清单接住念头，却不能代替下一步判断",
+        "en": "A list cannot replace deciding what to do next"
       },
       {
         "role": "application",
-        "zh": "比如把“借书桌”记下来以后，你发现缺的是箱号。旧照片可以留作参考，要做的事是请保管员到现场确认。把这件事记到明早的值班表，开工前查他有没有回复，再按确认的箱号试印一张。",
-        "en": "After jotting down “book desk,” you realise the bin number is missing. Keep the old photo for reference. Ask the keeper to check the actual bin. Put a reminder on the morning rota, check for a reply and print one test card with the confirmed number."
+        "zh": "记到明早值班表，开工前查回复",
+        "en": "Put a reminder on the morning rota, check for a reply"
       }
     ]
   },
@@ -7324,7 +7284,7 @@
       "two unfinished tasks"
     ],
     "limits": [
-      "没有检验",
+      "没检验",
       "did not test"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/21688924/",
@@ -7344,18 +7304,18 @@
     "trace": [
       {
         "role": "reported",
-        "zh": "2011 年的实验报告说，73 名大学生随机分成三组。一组写过去几天做完的两件事。另两组各写两件未完成的事，其中一组还写何时、何地、怎样做。",
-        "en": "A 2011 experiment randomly assigned 73 undergraduates to three groups. One listed two recently completed tasks. The others listed two unfinished tasks, one group adding when, where and how."
+        "zh": "2011 年的实验报告说，73 名大学生随机分成三组",
+        "en": "A 2011 experiment randomly assigned 73 undergraduates to three groups"
       },
       {
         "role": "reported",
         "zh": "读完故事，大家用一到七分表示先前",
-        "en": "After reading a story, they rated"
+        "en": "After a story, they rated task-related distraction"
       },
       {
         "role": "limit",
-        "zh": "实验没有检验整套 GTD，也没检",
-        "en": "This did not test GTD or handoff"
+        "zh": "评分不是走神次数；实验没检验整套 GTD 或交接质量",
+        "en": "Ratings are not lapse counts; this did not test GTD or handoffs"
       }
     ]
   },
@@ -7368,7 +7328,7 @@
     ],
     "limits": [
       "不能只凭",
-      "cannot establish"
+      "does not establish flow"
     ],
     "url": "https://books.google.com/books/about/Flow.html?id=V9KrQgAACAAJ",
     "check": "1990 年书目说明中的投入与愉悦。",
@@ -7387,18 +7347,18 @@
     "trace": [
       {
         "role": "reported",
-        "zh": "米哈里·契克森米哈赖在《心流》中",
-        "en": "In *Flow*, Mihaly Csikszentmihalyi"
+        "zh": "契克森米哈赖在《心流》中",
+        "en": "Csikszentmihalyi’s *Flow*"
       },
       {
         "role": "limit",
-        "zh": "不能只凭没注意时间就认定出现了心",
-        "en": "Losing track of time alone cannot"
+        "zh": "不能只凭没注意时间就认定心流",
+        "en": "Losing track of time alone does not establish flow"
       },
       {
         "role": "alternative",
-        "zh": "你也许正忙着赶工，心里一直在担心",
-        "en": "You might have been rushing and worrying"
+        "zh": "你可能正赶工，担心来不及",
+        "en": "You might be rushing or worried about a deadline"
       }
     ]
   },
@@ -7410,7 +7370,7 @@
       "28 studies"
     ],
     "limits": [
-      "不能说明",
+      "不等于条件凑齐",
       "does not mean"
     ],
     "url": "https://doi.org/10.1080/17439760.2014.967799",
@@ -7430,18 +7390,18 @@
     "trace": [
       {
         "role": "application",
-        "zh": "把目标写清楚，试一个需要动脑又做得来的改动，马上看别人怎样操作。这样你能得到反馈。",
-        "en": "Set a clear goal, try a demanding but manageable edit and watch someone use it right away. That gives you feedback."
+        "zh": "把目标写清楚，试一个动脑又做得来的改动",
+        "en": "Set a clear goal, try a demanding but manageable edit"
       },
       {
         "role": "reported",
-        "zh": "汇总 28 项研究的分析发现，挑",
-        "en": "A review of 28 studies linked a closer"
+        "zh": "汇总 28 项研究发现",
+        "en": "A review of 28 studies linked closer"
       },
       {
         "role": "limit",
-        "zh": "这种关联不能说明条件凑齐就一定进",
-        "en": "That link does not mean that meeting"
+        "zh": "这种关联不等于条件凑齐就进入心流",
+        "en": "does not mean a checklist guarantees flow"
       }
     ]
   },
@@ -7449,7 +7409,7 @@
     "id": "C09.performance",
     "source": "https://doi.org/10.1080/1750984X.2021.1929402",
     "anchors": [
-      "体育和电子游戏",
+      "体育、游戏",
       "sport and video games"
     ],
     "limits": [
@@ -7473,18 +7433,18 @@
     "trace": [
       {
         "role": "reported",
-        "zh": "另一篇综述发现，在体育和电子游戏",
-        "en": "Another review linked flow with better"
+        "zh": "另一篇综述发现，心流与体育、游戏中的更好表现相关",
+        "en": "Another review linked flow with better performance in sport and video games"
       },
       {
         "role": "limit",
-        "zh": "单靠这些资料分不清是投入让人发挥",
-        "en": "The evidence cannot tell us whether"
+        "zh": "这些资料分不清是投入带来好表现",
+        "en": "evidence cannot tell whether absorption improves performance"
       },
       {
         "role": "application",
-        "zh": "做卡片时，把自己有多投入和同伴在",
-        "en": "Record your own involvement separately"
+        "zh": "把投入程度和同伴停在哪里分开记",
+        "en": "Record your involvement separately from where the next operator stalls"
       }
     ]
   },
@@ -7775,7 +7735,7 @@
       {
         "role": "limit",
         "zh": "这些案例不能证明每个接班人都学会",
-        "en": "Their work does not show that every"
+        "en": "Their work does not show every"
       },
       {
         "role": "application",
@@ -8616,7 +8576,7 @@
       {
         "role": "limit",
         "zh": "早期文字缺少动词，具体意思仍难断",
-        "en": "The lack of verbs in early texts"
+        "en": "Missing verbs in early texts"
       },
       {
         "role": "assumption",
@@ -8658,7 +8618,7 @@
     "trace": [
       {
         "role": "reported",
-        "zh": "亚里士多德在《修辞学》里分析过三种说服手段。听众会看说话的人显得是否可信，会受到情绪影响，也会衡量给出的理由。",
+        "zh": "亚里士多德在《修辞学》里分析过三种说服手段。听众会看说话人是否可信，会受到情绪影响，也会衡量给出的理由。",
         "en": "In his Rhetoric, Aristotle examined three means of persuasion. Listeners judge the character a speaker conveys, respond emotionally and consider the argument."
       },
       {
@@ -8669,12 +8629,12 @@
       {
         "role": "application",
         "zh": "“你又忘还书了”和“截至今天中午，登记表还没查到这本书的书号，请和值班同学一起核对”可能让人有完全不同的感受。后一句还交代了证据来自哪里。",
-        "en": "Compare “You forgot again” with “At noon we could not find your book code in the log. Please check with the volunteer.” The two messages may feel quite different. The second gives the basis for concern."
+        "en": "Compare “You forgot again” with “At noon we could not find your book code in the log. Please check with the volunteer.” The two messages may feel different. The second gives grounds for concern."
       },
       {
         "role": "limit",
         "zh": "发信前再问一句，你查的真是今天那",
-        "en": "Before sending it, did you actually"
+        "en": "Before sending it, did you"
       }
     ]
   },
@@ -8717,12 +8677,12 @@
       {
         "role": "alternative",
         "zh": "有人却会追问，过去的准时能给今天",
-        "en": "Does past accuracy give good reason"
+        "en": "Does past accuracy justify relying on this broken clock"
       },
       {
         "role": "limit",
         "zh": "即使理由够好，碰巧说对又该怎么算",
-        "en": "Even if it does, what about luck"
+        "en": "What about luck"
       },
       {
         "role": "limit",
@@ -8974,7 +8934,7 @@
       {
         "role": "limit",
         "zh": "坚持晨读却没进步的人能反驳“只要",
-        "en": "A regular morning reader whose score stays flat challenges a guarantee of improvement. One case cannot measure the average benefit."
+        "en": "A regular morning reader whose score stays flat challenges a guaranteed improvement. One case cannot measure the average benefit."
       }
     ]
   },
@@ -9462,7 +9422,7 @@
       {
         "role": "reported",
         "zh": "威尔逊等人在 2000 年发表的研究中，请大学橄榄球迷预测比赛结果对自己心情的影响。先想一想接下来还会花时间做哪些事的球迷，较少高估这种影响会持续多久。",
-        "en": "In studies published in 2000, Wilson and colleagues asked college football fans to predict how the result of a game would affect them. Fans who first considered time spent on other activities were less likely to overestimate how long the effect would last."
+        "en": "In studies published in 2000, Wilson and colleagues asked college football fans to predict how the result of a game would affect them. Fans who first considered time on other activities were less likely to overestimate how long the effect would last."
       },
       {
         "role": "limit",
@@ -9472,7 +9432,7 @@
       {
         "role": "application",
         "zh": "预测周一的心情时，先写一遍答案，",
-        "en": "Predict your mood on Monday, then"
+        "en": "Predict your mood on Monday,"
       },
       {
         "role": "limit",
@@ -9648,7 +9608,7 @@
       },
       {
         "role": "limit",
-        "zh": "这道分界不总是清楚。有些诀窍，经人提醒也能说出来。",
+        "zh": "分界不总是清楚。有些诀窍，经人提醒也能说出来。",
         "en": "The boundary can shift. A cook may learn to name a cue."
       },
       {
@@ -10119,7 +10079,7 @@
       {
         "role": "calculation",
         "zh": "若两人一起检查四分钟，合计投入 ",
-        "en": "Counting each person’s active minutes,"
+        "en": "Counting active minutes,"
       },
       {
         "role": "assumption",
@@ -10227,7 +10187,7 @@
       {
         "role": "reported",
         "zh": "1999 年，斯基特卡等人报告了一项模拟飞行实验。有人漏掉了系统没提示的事件，也有人在别的可靠信号与系统建议冲突时，仍照建议操作。",
-        "en": "In a 1999 flight simulation study, Skitka and colleagues reported missed events when the aid gave no prompt. Some participants followed advice despite other reliable signals to the contrary."
+        "en": "In a 1999 flight simulation study, Skitka and colleagues reported missed events when the aid gave no prompt. Some followed advice despite other reliable signals to the contrary."
       },
       {
         "role": "limit",
@@ -10256,7 +10216,7 @@
     ],
     "limits": [
       "没规定",
-      "set no revision count"
+      "set no card revision count"
     ],
     "check": "The principles call for regular delivery of working software, favouring shorter intervals.",
     "boundary": "This is an analogy for testing a card early. The principles give no trial count for this context.",
@@ -10274,18 +10234,18 @@
     "trace": [
       {
         "role": "reported",
-        "zh": "2001 年《敏捷软件开发宣言》",
-        "en": "The principles behind the 2001 Agile"
+        "zh": "2001 年《敏捷软件开发宣言》背后的原则提倡经常交付可用的软件",
+        "en": "The 2001 Agile Manifesto principles call for frequent delivery of working software"
       },
       {
         "role": "limit",
-        "zh": "它没规定卡片该改几遍。",
-        "en": "They set no revision count for c"
+        "zh": "它没规定卡片该改几遍",
+        "en": "They set no card revision count"
       },
       {
         "role": "assumption",
-        "zh": "假如两百张交接卡印完才有人试，发",
-        "en": "You print two hundred cards. The first trial reveals a line missing on every copy. How many need fixing?"
+        "zh": "假如两百张交接卡印完才有人试",
+        "en": "You print two hundred cards and the first trial finds a line missing on every copy"
       }
     ]
   },
@@ -10295,11 +10255,11 @@
     "url": "https://users.wfu.edu/masicaej/MasicampoBaumeister2011JPSP.pdf",
     "anchors": [
       "订了计划的平均 1.77 分，没订计划的平均 3.00 分",
-      "averaged 1.77 against 3.00"
+      "Planners averaged 1.77"
     ],
     "limits": [
-      "不能当成走神次数",
-      "cannot read a count"
+      "评分不是走神次数",
+      "Ratings are not lapse counts"
     ],
     "check": "核作者所存在线先行稿 PDF 第 4 页。实验 1 称 73 人，剔除 4 人，69 人进入分析。问卷干扰评分 1.77、3.00、1.82。该处总体 F(2, 68) 与普通三组单因素计算 69 − 3 = 66 不符。同一行偏 η² 为 .13。按固定效应方差分析，2F/(2F+m) 在 F 舍入为 4.67、m 取 66 或 68 时均不到 .125。两次单项比较的 .10 与 .09 可复算。详见 craft-review.md。",
     "boundary": "按报告列示均分。四次注意力抽查与干扰评分、实际走神次数有别。组内自由度与偏 η² 的不一致处都待核，没有改写统计量或将先行稿差异外推正式刊本。",
@@ -10317,38 +10277,28 @@
     "trace": [
       {
         "role": "reported",
-        "zh": "2011 年的实验报告说，73 ",
-        "en": "A 2011 experiment randomly assigned"
+        "zh": "2011 年的实验报告说，73 名大学生随机分成三组",
+        "en": "A 2011 experiment randomly assigned 73 undergraduates to three groups"
       },
       {
         "role": "reported",
-        "zh": "一组写过去几天做完的两件事。",
-        "en": "One listed two recently completed"
+        "zh": "一组写过去几天做完的两件事；另两组各写两件未完成的事",
+        "en": "One listed two completed tasks; two listed two unfinished tasks"
       },
       {
         "role": "reported",
-        "zh": "另两组各写两件未完成的事，其中一",
-        "en": "The others listed two unfinished"
+        "zh": "四人事后猜出预期；作者说排除这四人后分析了其余 69 人",
+        "en": "Four guessed the prediction and were excluded; 69 were analysed"
       },
       {
         "role": "reported",
-        "zh": "读完故事，大家用一到七分表示先前",
-        "en": "After reading a story, they rated"
-      },
-      {
-        "role": "reported",
-        "zh": "四人事后猜出了研究者的预期。作者说，排除这四人后分析了其余 69 人的记录。",
-        "en": "The authors report excluding four"
-      },
-      {
-        "role": "reported",
-        "zh": "写未完成事项的两组，订了计划的平均 1.77 分，没订计划的平均 3.00 分。写已完成事项的组是 1.82 分。",
-        "en": "Planners averaged 1.77 against 3.00"
+        "zh": "订了计划的平均 1.77 分，没订计划的平均 3.00 分",
+        "en": "Planners averaged 1.77, no-planners 3.00, completed-task 1.82"
       },
       {
         "role": "limit",
-        "zh": "这些评分不能当成走神次数。实验没有检验整套 GTD，也没检验交接质量。",
-        "en": "We cannot read a count of lapses from ratings. This did not test GTD or handoffs."
+        "zh": "评分不是走神次数；实验没检验整套 GTD 或交接质量",
+        "en": "Ratings are not lapse counts; this did not test GTD or handoffs"
       }
     ]
   },
@@ -10635,12 +10585,12 @@
       {
         "role": "reported",
         "zh": "他写道，最难的是让事情各有固定的时间和位置。自己经营印刷生意，来访者常按对方方便的时间上门。",
-        "en": "He named order, giving tasks their time and belongings their place. As a master printer he often had to receive visitors when it suited them."
+        "en": "He named order, giving tasks their time and belongings their place. As a master printer he often received visitors when it suited them."
       },
       {
         "role": "limit",
         "zh": "这是他的回忆，轮到我们约时间，还",
-        "en": "This is his own account. We still need to ask our partners what works for them."
+        "en": "This is his own account. We still need to ask partners what works for them."
       },
       {
         "role": "application",
@@ -10832,7 +10782,7 @@
       {
         "role": "alternative",
         "zh": "一种情况可以让两项评价往不同的方向走。比如独自去新地方认路，你觉得自己有进步，却觉得有点孤单。",
-        "en": "Two answers can move in opposite directions. On your first trip alone you might feel more capable yet miss having company."
+        "en": "Two answers can move in opposite directions. On your first trip alone you might feel more capable yet miss company."
       }
     ]
   },
@@ -11494,7 +11444,7 @@
       {
         "role": "calculation",
         "zh": "在这条上升的直线上，每段中途的读数也都夹在两端之间。哪怕这一段取中点，下一段取靠左的点，总和也跑不出刚才的上下界。试把四段的右端读数填进下面的式子，每段宽 1，就能读回 $5+8+11+14$。",
-        "en": "Every reading on this rising line falls between the strip’s end readings. Even sampling midway here and near the left there respects both bounds. Try right endpoints on four unit strips to get $5+8+11+14$."
+        "en": "Every reading on this rising line falls between the strip’s end readings. Even sampling midway here and near the left respects both bounds. Try right endpoints on four unit strips to get $5+8+11+14$."
       },
       {
         "role": "assumption",
@@ -11655,12 +11605,12 @@
       {
         "role": "reported",
         "zh": "两千多年前，阿基米德研究一段抛物线和连接两端的直线围成的面积。他用这段直线做底，取弧上离这条直线最远的点做顶点，画出第一个三角形，再到两边剩下的弯月形区域里各画一个三角形，继续细分。",
-        "en": "More than two thousand years ago, Archimedes studied the region between an arc of a parabola and the line joining its ends. He used that line segment as the base of a triangle and chose the point on the arc farthest from the line as its third vertex, then added triangles in the two gaps and repeated the process."
+        "en": "More than two thousand years ago, Archimedes studied the region between an arc of a parabola and the line joining its ends. He used that segment as the base of a triangle and chose the point on the arc farthest from the line as its third vertex, then added triangles in the two gaps and repeated."
       },
       {
         "role": "reported",
         "zh": "用这种穷竭法，他证明了这块面积恰",
-        "en": "Using this method of exhaustion,"
+        "en": "By this method of exhaustion,"
       }
     ]
   },
@@ -11693,7 +11643,7 @@
       {
         "role": "reported",
         "zh": "牛顿和莱布尼茨在十七世纪分别发展",
-        "en": "It is an established fact that Newton"
+        "en": "Newton"
       },
       {
         "role": "application",
@@ -14537,7 +14487,7 @@
       {
         "role": "reported",
         "zh": "直径 20 寸的圆刚好放进边长 20 寸的正方形。他把内接 192 边形的面积去掉零头，取 314 平方寸来估圆面积，算出周长约 62.8 寸。",
-        "en": "<a id=\"liu-ratios\"></a>In Liu Hui’s example, a disk 20 *cun* across fits a square of side 20 *cun*. A *cun* measures length. Dropping the fraction from the inscribed 192-sided polygon’s area gave 314 square *cun*. He estimated the circumference at 62.8 *cun*."
+        "en": "<a id=\"liu-ratios\"></a>In Liu Hui’s example, a disk 20 *cun* across fits a square of side 20 *cun*. A *cun* measures length. Dropping the fraction from the 192-sided polygon’s area gave 314 square *cun*. He estimated the circumference at 62.8 *cun*."
       },
       {
         "role": "application",
@@ -18051,7 +18001,7 @@
       {
         "role": "assumption",
         "zh": "假定这些天只会下雨或保持干燥。",
-        "en": "Assume rain is the only possible"
+        "en": "Assume rain is the only p"
       },
       {
         "role": "calculation",
@@ -18071,7 +18021,7 @@
       {
         "role": "reported",
         "zh": "这套核对办法的来源是美国国家气象",
-        "en": "The source for this check is the"
+        "en": "The source is the"
       },
       {
         "role": "limit",
@@ -18139,11 +18089,11 @@
     "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/blooms-taxonomy",
     "anchors": [
       "1956 年的分类",
-      "1956 classification"
+      "separated comprehension from application in 1956"
     ],
     "limits": [
       "说不全也可能认得很准",
-      "even if your explanation falls short"
+      "may not name clues a stranger could use"
     ],
     "check": "1956 原分类的图列 comprehension 与 application，区分原版和 2001 修订版。",
     "boundary": "分类用于区分要查的表现。没有用口述失败判定不会。",
@@ -18167,7 +18117,7 @@
       {
         "role": "application",
         "zh": "怎样查一个人究竟卡在表达还是动手",
-        "en": "How can you tell difficulty explaining"
+        "en": "How do you tell difficulty explaining"
       }
     ]
   },
@@ -18181,7 +18131,7 @@
     ],
     "limits": [
       "说不全也可能认得很准",
-      "even if your explanation falls short"
+      "may not name clues a stranger could use"
     ],
     "check": "原文从辨认面容谈可说出的线索及其限度，也举了借助图片重建线索的办法。",
     "boundary": "说不全仍可能辨认。未断言任何线索都说不出。",
@@ -18200,17 +18150,17 @@
       {
         "role": "reported",
         "zh": "波兰尼在 1966 年问了另一件事。你一眼能认出熟悉的脸，能否把用到的线索都讲清楚，让没见过他的人也认得出？",
-        "en": "Polanyi asked a different question in 1966. You recognize a familiar face. Can you name every clue so a stranger can pick it out?"
+        "en": "Polanyi asked a different question in 1966"
       },
       {
         "role": "limit",
         "zh": "说不全也可能认得很准。",
-        "en": "You may recognize the face even if"
+        "en": "You recognize a familiar face but may not name clues a stranger could use"
       },
       {
         "role": "application",
         "zh": "怎样查一个人究竟卡在表达还是动手",
-        "en": "How can you tell difficulty explaining"
+        "en": "How do you tell difficulty explaining"
       }
     ]
   },
@@ -18670,7 +18620,7 @@
     ],
     "limits": [
       "标签可能脱落",
-      "label to fall off"
+      "let a label fall off later"
     ],
     "check": "同一条件下，若 A 则 B 与若非 B 则非 A 等价。",
     "boundary": "出厂和现在的标签不是同一个时点的命题，不能误判逆命题。",
@@ -18688,23 +18638,23 @@
     "trace": [
       {
         "role": "assumption",
-        "zh": "假设这件样品合格，那么按规则，它",
-        "en": "Suppose it meets the standard. The rule requires a label now, contradicting the observation."
+        "zh": "假设这件样品合格，那么按规则，它现在就该有标签，这与观察相反",
+        "en": "Suppose it meets the standard. The rule requires a label now"
       },
       {
         "role": "calculation",
-        "zh": "所以若规则对所有样品都成立，又确",
-        "en": "So if the rule holds and the label"
+        "zh": "所以只要规则对所有样品都成立，又确认没有标签，就能排除合格",
+        "en": "With both fixed, the sample cannot meet the standard"
       },
       {
         "role": "reported",
-        "zh": "从“合格就有标签”走到“没有标签",
-        "en": "Going from “meets the standard implies"
+        "zh": "从“合格就有标签”走到“没有标签就不合格”，这叫逆否推理",
+        "en": "Meets the standard implies a label” gives the contrapositive"
       },
       {
         "role": "alternative",
-        "zh": "若规则只保证出厂时贴过标签，后来",
-        "en": "A rule about labeling at the factory"
+        "zh": "若规则只保证出厂时贴过标签，后来标签可能脱落，结论便得重审",
+        "en": "A factory-labeling rule would let a label fall off later"
       }
     ]
   },
@@ -19161,7 +19111,7 @@
       {
         "role": "reported",
         "zh": "伦理学里重视后果和重视义务的两种",
-        "en": "These two traditions in ethics might"
+        "en": "These two traditions might"
       },
       {
         "role": "limit",
@@ -20067,18 +20017,18 @@
       },
       {
         "role": "assumption",
-        "zh": "先把葡萄牙做布的工人换去酿酒。",
-        "en": "Imagine shifting Portugal’s cloth"
+        "zh": "让葡萄牙做布的工人改去酿酒，就少了他们原本能织出的布。",
+        "en": "Turn it around: if the same workers keep weaving, they never make that wine."
       },
       {
         "role": "limit",
-        "zh": "若酿出的酒能换回比原先更多的布，",
-        "en": "Could that extra wine buy more cloth"
+        "zh": "反过来，若让同一批人继续织布，他们就酿不出那批酒。",
+        "en": "At lunch you gave up half an hour of ball; here you give up the other output of the same hands."
       },
       {
         "role": "application",
-        "zh": "你在午休换掉的是半小时打球，这里",
-        "en": "The forgone alternative at lunch was a game. Here the cost of making cloth includes the wine those workers could have made."
+        "zh": "你在午休换掉的是半小时打球，这里换掉的是同一批人手的另一种产出。",
+        "en": "Suppose Portugal’s cloth workers switch to wine. They give up the cloth they would have woven."
       }
     ]
   },
@@ -21194,7 +21144,7 @@
       },
       {
         "role": "application",
-        "zh": "回看这两个渔场，分位置、定资格和执行办法得分开查。一条轮换规则管不了三件事。",
+        "zh": "回看两个渔场，分位置、定资格和执行办法得分开查。一条轮换规则管不了三件事。",
         "en": "Look back at the two fisheries. Allocating places, setting eligibility and enforcing rules are three different jobs."
       }
     ]
@@ -21701,7 +21651,7 @@
       {
         "role": "reported",
         "zh": "票能换书，说明它能充当交换媒介。书价都写成几张票，票就兼作计价单位。把票留到下周再买书，还要求它能储存价值。",
-        "en": "A ticket accepted for books is a medium of exchange. Prices quoted in tickets make it a unit of account too. To save tickets for next week you also need a store of value."
+        "en": "A ticket accepted for books is a medium of exchange. Prices quoted in tickets make it a unit of account. To save tickets for next week you need a store of value."
       },
       {
         "role": "limit",
@@ -23378,7 +23328,7 @@
       {
         "role": "reported",
         "zh": "约瑟夫·布莱克在讲课时谈过融雪。冰雪表面已经开始化了，剩下的却要很久才能化完。把温度计放在正在融化的冰上，再去量刚流下的水滴，读数又几乎一样。",
-        "en": "In his lectures Joseph Black described a puzzle. Once the surface of ice or snow starts to melt, the rest can still take a long time. The first drops have almost the same temperature as the melting ice."
+        "en": "In his lectures Joseph Black described a puzzle. Once the surface of ice or snow starts to melt, the rest can take a long time. The first drops have almost the same temperature as the melting ice."
       },
       {
         "role": "application",
@@ -23387,7 +23337,7 @@
       },
       {
         "role": "reported",
-        "zh": "讲稿在布莱克去世后才出版，出版年",
+        "zh": "讲稿在布莱克去世后的 1803",
         "en": "The lectures appeared in 1803, after"
       },
       {
@@ -25341,7 +25291,7 @@
       {
         "role": "reported",
         "zh": "他把剩余面积能有多大也算了进去。用这种穷竭法，他证明了这块面积恰好是最初那个特定三角形面积的三分之四。",
-        "en": "He also bounded the area still uncovered. Using this method of exhaustion, he proved that the area was exactly four thirds of the area of his particular first triangle."
+        "en": "He also bounded the area still uncovered. By this method of exhaustion, he proved the area was exactly four thirds of that first triangle."
       }
     ]
   },
@@ -34784,12 +34734,12 @@
       },
       {
         "role": "application",
-        "zh": "回到那份草稿，先问“这次没回信对我意味着什么？”若你担心赶不上交稿，这涉及对损失或威胁的判断，叫初级评价。",
+        "zh": "回到草稿，先问“这次没回信对我意味着什么？”若你担心赶不上交稿，这涉及对损失或威胁的判断，叫初级评价。",
         "en": "Return to the draft. What is at stake if the reader stays silent? Seeing a threat to your deadline is an example of primary appraisal."
       },
       {
         "role": "limit",
-        "zh": "知道两个人面对同一个交稿期限，仍",
+        "zh": "两个人面对同一个期限，仍",
         "en": "A shared deadline cannot tell you"
       },
       {
@@ -36662,7 +36612,7 @@
       {
         "role": "application",
         "zh": "可以让工具自动发“已收申请，请等",
-        "en": "A tool could automatically send “Request received. Wait for confirmation.”"
+        "en": "A tool could send “Request received. Wait for confirmation.”"
       },
       {
         "role": "application",

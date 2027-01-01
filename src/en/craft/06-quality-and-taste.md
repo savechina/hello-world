@@ -221,7 +221,7 @@ A multi-criteria decision starts by naming the requirement. If everyone must rea
 
 ## Knowledge check
 
-**Try a new case** Both programs are accurate. Which one helps first-time visitors find their seats more easily? How would you tell? Answer unaided and mark the least certain step.
+**Try a new case** Both programs are accurate. Which one helps first-time visitors find their seats more easily? How would you tell? Answer unaided, mark the least certain step, and mark who tries and what counts as found.
 
 <details><summary>Check and retry</summary>
 

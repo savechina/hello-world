@@ -230,7 +230,7 @@ Work on your own first. Choose the answer you trust most. Change one condition a
 
 ## Knowledge check
 
-**Try a new case** People queue for a court while some bookings go unused. Design a one-week trial. How would you decide whether to keep the rule? Answer unaided and mark the least certain step.
+**Try a new case** People queue for a court while some bookings go unused. Design a one-week trial. How would you decide whether to keep the rule? Answer unaided, mark the least certain step, and write which numbers to record before and after the trial.
 
 <details><summary>Check and retry</summary>
 

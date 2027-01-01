@@ -7,7 +7,7 @@ order: 8
 prerequisites:
 - 01-problem-framing.md
 - 06-ethics-and-values.md
-estimated_read_minutes: 11
+estimated_read_minutes: 12
 concepts:
 - philosophy-case-8
 assessment_points:
@@ -39,7 +39,7 @@ sources:
 
 ## 前置要求与预计阅读时间
 
-思想第 8 章。预计阅读时间：11 分钟。可回看[问题界定](01-problem-framing.md)、[价值取舍](06-ethics-and-values.md)。
+思想第 8 章。预计阅读时间：12 分钟。可回看[问题界定](01-problem-framing.md)、[价值取舍](06-ethics-and-values.md)。
 
 ## 开篇
 
@@ -181,7 +181,7 @@ sources:
 
 ## 知识检查
 
-**换个条件**　队友没有回信，你如何安排？先独立作答，圈出最拿不准的一步。
+**换个条件**　队友没有回信，你如何安排？先独立作答，圈出最拿不准的一步，写出哪部分在你手里，哪部分要等。
 
 <details><summary>核对与重试</summary>
 

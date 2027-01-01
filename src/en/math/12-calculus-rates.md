@@ -64,13 +64,13 @@ Your bike computer shows 18 kilometers per hour as you pass a sign. A friend clo
 
 You can also count two seconds at a time. An hour has 60 minutes of 60 seconds each, or 60 × 60 = 3,600 seconds. That makes 3,600 ÷ 2 = 1,800 steps of two seconds each. At 10 meters per step you get the same 1,800 × 10 = 18,000 meters. Does the match prove your speed at the sign?
 
-> **Stop and Think**: Two riders can start at different points. Both pass the sign at the one-second mark. Each covers ten meters in two seconds. Can you tell from these totals who goes farther during the last second? Invent a pair of records, one distance per second. Where would you take readings to get closer to the instant they pass the sign?
+> **Stop and Think**: Two riders can start at different points. Both pass the sign at the one-second mark. Each covers ten meters in two seconds. Can you tell from these totals who goes farther during the last second? Invent a pair of records, one distance per second. Where would you take readings to get closer to that instant?
 
-One possible pair has A covering five meters in each second and B covering four then six. Swap the records and B now travels less in the last second. Both two-second averages stay at five meters per second.
+One pair has A covering five meters in each second and B covering four then six. Swap the records and B now travels less in the last second. Both two-second averages stay at five meters per second.
 
 One reading per second tells you how far you moved in each second. Even a tenth of a second still gives an average over an interval. Take both readings at the same instant and the time difference is zero. You cannot divide by it.
 
-**What did you just discover?** Keep one reading at the one-second mark. Take the other a little earlier or later. As the gap shrinks, do the two averages approach the same number? Let’s try a different ride with a complete distance record.
+**What did you just discover?** Keep one reading at the one-second mark. Take the other a little earlier or later. As the gap shrinks, do the two averages approach the same number? Try a different ride with a complete distance record.
 
 ## Historical context
 
@@ -91,9 +91,9 @@ Back on the bicycle, start with ordinary division. Then see how to sharpen the e
 
 ### How far did you ride in 0.1 seconds?
 
-Ride straight ahead and take forward to be positive. With no reversal, the numerical value of velocity agrees with speed. Once a vehicle can turn back, we must distinguish direction of travel from total distance.
+Ride straight ahead and take forward to be positive. With no reversal, velocity’s numerical value agrees with speed. Once a vehicle can turn back, we must distinguish travel direction from total distance.
 
-Suppose the distance in meters after $t$ seconds is the square of the number of seconds. Write $s(t)=t^2$. Read $s(3)$ as “distance at three seconds”. Put 3 in place of $t$ to find it. How fast are you going at exactly 3 seconds?
+Suppose the distance in meters after $t$ seconds is the square of the seconds. Write $s(t)=t^2$. Read $s(3)$ as “distance at three seconds”. Put 3 in place of $t$. How fast are you going at exactly 3 seconds?
 
 > **Stop and Think**: At 3 seconds you have ridden 9 meters. At 3.1 seconds you have ridden 9.61 meters. A friend divides $9.61÷3.1=3.1$ m/s. Which part of the ride does that average cover?
 
@@ -105,7 +105,7 @@ That average includes the whole ride. To isolate the last tenth of a second, tak
 
 **What did you just discover?** Divide the change over one interval by the time that same interval took. Try 0.01 seconds. The second reading is $3.01×3.01=9.0601$ meters. Subtract 9 and divide the remaining 0.0601 by 0.01 to get 6.01 m/s.
 
-Pair 3.001 seconds and 2.9 seconds separately with 3 seconds. Which interval gives the higher average speed? Put the earlier time first. Write the distance change, time change and quotient. What number might the averages approach as the other time moves closer to 3 seconds from either side?
+Pair 3.001 seconds and 2.9 seconds separately with 3 seconds. Which interval gives the higher average speed? Put the earlier time first. Write the distance change, time change and quotient. What number might the averages approach as the other time nears 3 seconds from either side?
 
 <details><summary>Check the calculations and units for all four intervals</summary>
 
@@ -343,7 +343,7 @@ In the next chapter, we ask the question the other way around: how do you comput
 
 ## Connections across paths
 
-A [rehearsal room](../society/01-scarcity-and-choice.md) bills each hour started. Compare extra costs from 59 to 60 and 60 to 61 minutes. With debt fixed, what fraction of each player’s equity does a [price drop](../society/08-financial-cycles.md) from 100 to 99 cost?
+A [rehearsal room](../society/01-scarcity-and-choice.md) bills each hour started. From 59 to 60, then 60 to 61 minutes: how many billed hours does each add? Money would need the hourly rate. Does the smooth-curve method apply at the hour mark? With debt fixed, what fraction of each player’s equity does a [price drop](../society/08-financial-cycles.md) from 100 to 99 cost?
 
 In [Complexity and Emergence](../nature/02-complexity-and-emergence.md), a car moves one space or stops each round. You can average spaces per round. What would reveal its speed halfway through one round?
 
@@ -351,7 +351,7 @@ Who gets the next hour in [Meaning, Values and Wellbeing](../life/06-meaning-val
 
 Try a measurement check as in [Making and Engineering](../craft/05-making-and-engineering.md). Suppose the ruler reads only to the nearest meter. The readings at 3 and 3.01 seconds both round to 9 meters. What speed do you calculate? Would a shorter interval fix the problem?
 
-The rounded difference is zero. Dividing by 0.01 still gives zero. A shorter interval can leave you with the same two readings. Taking a limit with an exact formula and measuring with a coarse ruler are different tasks. [Make a speed card](../learning_path.md#speed-card).
+The rounded difference is zero. Dividing by 0.01 still gives zero. A shorter interval can leave the same two readings. Taking a limit with an exact formula and measuring with a coarse ruler are different tasks. [Make a speed card](../learning_path.md#speed-card).
 
 ## Reinvent It Yourself
 

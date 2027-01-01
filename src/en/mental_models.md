@@ -139,10 +139,10 @@ Draw one map for both entrances. Choose the route you worry about most and write
 
 - **Math**. Use [averages](math/02-statistics-judgment.md) to plan the work. With five days left, will ten pages per day suffice? What if two days become unavailable?
 - **Philosophy**. What counts as finishing? [Define the task](philosophy/01-problem-framing.md). Think in reverse. Did you [record only the easy sessions](philosophy/04-cognitive-biases.md)?
+- **Nature**. If wrong turns prompt edits that change later choices, draw the [feedback loop](nature/01-systems-and-feedback.md). Use a [network](nature/06-networks-and-contagion.md) to ask how many different people received the map in fifty forwards.
 - **Society**. Trace [three citations](society/07-information-media-and-networks.md) to see whether they share one original. If someone compares reading progress to [credit expansion](society/08-financial-cycles.md), what plays the parts of principal, interest and repayment?
 - **Life**. Use [ABZ planning](life/07-life-strategy-under-uncertainty.md) to plan for failure. Consider [one more hour](life/06-meaning-values-and-wellbeing.md). Choose a [cue to start writing](life/02-motivation-goals-and-habits.md) each day. When [reviewing experience](life/04-learning-from-experience.md), ask how practice changed the next session.
 - **Craft**. Will [searchable notes](craft/03-learning-and-mastery.md) yield a usable map? Make a [paper prototype](craft/05-making-and-engineering.md). Ask a newcomer to follow it. Mark the first wrong turn.
-- **Nature**. If wrong turns prompt edits that change later choices, draw the [feedback loop](nature/01-systems-and-feedback.md). Use a [network](nature/06-networks-and-contagion.md) to ask how many different people received the map in fifty forwards.
 
 </details>
 
@@ -181,10 +181,10 @@ For a mathematical derivation, use the [master table](#master-table). Here you c
 | Question | Starting points |
 |---|---|
 | Philosophy · Do the reasons hold? | [Problem framing](#problem-framing-problem-framing), [Argument anatomy](#argument-anatomy-argument-anatomy), [Causal inference](#causal-inference-causal-inference), [Heuristics and biases](#heuristics-and-biases-heuristics-and-biases), [Evidence and confidence](#epistemic-calibration-epistemic-calibration), [Value pluralism](#value-pluralism-value-pluralism), [Expected value and risk](#expected-value-and-risk-expected-value-and-risk), [What is up to you?](#dichotomy-of-control-dichotomy-of-control) |
+| Nature · Which process left these traces? | [Feedback loops](#feedback-loops-feedback-loops), [Emergence](#emergence-emergence), [Energy conservation](#energy-conservation-energy-conservation), [Natural selection](#natural-selection-natural-selection), [Earth system cycles](#earth-system-cycles-earth-system-cycles), [Network diffusion](#network-diffusion-network-diffusion), [Measurement error](#measurement-error-measurement-error), [Tipping points](#tipping-points-tipping-points) |
 | Society · Who faces which rules? | [Opportunity cost](#opportunity-cost-opportunity-cost), [Supply and demand](#supply-and-demand-supply-and-demand), [Externalities](#externalities-externalities), [Comparative advantage](#comparative-advantage-comparative-advantage), [Collective action](#collective-action-collective-action), [Incentives](#incentives-incentives), [Credit and time value](#credit-and-time-value-credit-and-time-value), [Information diffusion](#information-diffusion-information-diffusion), [Financial cycles](#financial-cycles-financial-cycles) |
 | Life · What choice can I make? | [Checking your own predictions](#metacognitive-calibration-metacognitive-calibration), [Self-determination](#self-determination-self-determination), [Emotion regulation](#emotion-regulation-emotion-regulation), [Experiential learning](#experiential-learning-experiential-learning), [Social connection](#social-connection-social-connection), [Eudaimonic well-being](#eudaimonic-wellbeing-eudaimonic-wellbeing), [Keeping options open](#real-options-real-options), [Stakeholder analysis](#stakeholder-analysis-stakeholder-analysis) |
 | Craft · Can others use it? | [Means–ends analysis](#means-ends-analysis-means-ends-analysis), [Functional decomposition](#functional-decomposition-functional-decomposition), [Retrieval practice](#retrieval-practice-retrieval-practice), [Audience design](#audience-design-audience-design), [Prototype testing](#prototype-testing-prototype-testing), [Multi-criteria decisions](#multi-criteria-decision-multi-criteria-decision), [Team coordination](#team-coordination-team-coordination), [Function allocation](#function-allocation-function-allocation), [Automation bias](#automation-bias-automation-bias) |
-| Nature · Which process left these traces? | [Feedback loops](#feedback-loops-feedback-loops), [Emergence](#emergence-emergence), [Energy conservation](#energy-conservation-energy-conservation), [Natural selection](#natural-selection-natural-selection), [Earth system cycles](#earth-system-cycles-earth-system-cycles), [Network diffusion](#network-diffusion-network-diffusion), [Measurement error](#measurement-error-measurement-error), [Tipping points](#tipping-points-tipping-points) |
 
 ### Problem framing {#problem-framing-problem-framing}
 
@@ -263,6 +263,90 @@ At 8:50 it is raining and two of thirty registered guests have arrived. You can 
 <details><summary>Separate actions from outcomes</summary>
 
 You can decide whether to postpone, move seats closer and check the sound. If you promise a notice by 8:55, check the sending record. Delivery and attendance are further questions. Absence alone does not establish lack of interest. Separate your action from the channel and another person’s choice. See [Stoicism and Practical Wisdom](philosophy/08-stoicism-and-practical-wisdom.md).
+
+</details>
+
+### Feedback loops {#feedback-loops-feedback-loops}
+
+A tank starts with five liters. Three liters enter and two leave each minute. There is no leakage or overflow. At seven liters a float signals the inlet to cut back to two liters per minute. If the valve responds a minute late, how much water is there after two and three minutes?
+
+<details><summary>Match readings to valve times</summary>
+
+The net gain is one liter per minute. The successive amounts are 6, 7 and 8 liters. With no delay, minute three would end at 7. Water moves the float, which changes inflow, which changes the water level. That closes the feedback loop. Check reading and action times before blaming a broken valve. See [Systems and Feedback](nature/01-systems-and-feedback.md).
+
+</details>
+
+### Emergence {#emergence-emergence}
+
+Six cards numbered 1 through 6 point to the next number, with 6 pointing back to 1. Starting at 1, can you leave the ring in ten moves? Where do you stop?
+
+<details><summary>Trace the local rules</summary>
+
+Every arrow stays inside. Six moves return to 1. Four more take you to 5. Each card says only where to go next. Together they produce a repeating pattern. To explain the pattern, trace the links. An arrow from 6 to an outside card would break this cycle. See [Complexity and Emergence](nature/02-complexity-and-emergence.md).
+
+</details>
+
+### Energy conservation {#energy-conservation-energy-conservation}
+
+Ten grams of ice melt in a sealed bottle, adding ten grams of liquid water. The temperature stays near the melting point. The outside is dry at each weighing. Does the bottle lose ten grams? Does steady temperature rule out heat entering?
+
+<details><summary>Keep separate mass and energy accounts</summary>
+
+On an ordinary scale the ten grams lost from the ice reappear in the liquid. A sealed wall can still transfer heat. [Melting can take up energy](https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes) without warming the mixture. An energy balance must account for changes inside and transfers across the boundary. Weighing alone cannot measure heat transfer. See [Energy, Matter and Transformation](nature/03-energy-matter-and-transformation.md).
+
+</details>
+
+### Natural selection {#natural-selection-natural-selection}
+
+One generation has ten dark and ten light beetles. The next has thirty dark and ten light. How did the dark share change? What else would support the idea that dark color helps reproduction here?
+
+<details><summary>Separate frequency, inheritance and reproduction</summary>
+
+The share went from 10/20 = 1/2 to 30/40 = 3/4. Check whether color is inherited. Compare the average number of offspring per beetle of each color under similar conditions. Dark beetles might also have moved in.
+
+Versions of a gene are called alleles. Chance differences in which beetles leave more offspring can shift allele frequencies in a population. Such random changes are called [genetic drift](https://openstax.org/books/biology-2e/pages/19-1-population-evolution). Color counts alone cannot rule it out. If you counted only beetles visible on tree trunks each year, did you miss more pale ones? Missing beetles can change the counts even if the population stays the same. See [Evolution and Genetics](nature/04-evolution-and-genetics.md).
+
+</details>
+
+### Earth system cycles {#earth-system-cycles-earth-system-cycles}
+
+Autumn leaves covered the ground. Only a thin layer remains in spring. Does weighing it tell you how much carbon the whole woodland lost? Draw three possible routes for the original carbon.
+
+<details><summary>Trace the carbon</summary>
+
+Some can remain in soil, some enter decomposers and some [return to the air as carbon dioxide through respiration](https://openstax.org/books/microbiology/pages/8-7-biogeochemical-cycles). Plants may take it up again. Separate transfers within the woodland from flows across its boundary to account for net change. Extra weight on wet leaves need not be added carbon. See [Ecology and Earth Systems](nature/05-ecology-and-earth-systems.md).
+
+</details>
+
+### Network diffusion {#network-diffusion-network-diffusion}
+
+Only A knows the news initially. In round one A tells B and C. In round two B and C each tell only D. How many transmissions and how many distinct new listeners are there?
+
+<details><summary>Count transmissions, then people</summary>
+
+Two transmissions per round give four in all. The three new listeners are B, C and D. If C told E instead, there would still be four transmissions but four new listeners. The count of messages alone misses overlap. See [Networks and Contagion](nature/06-networks-and-contagion.md).
+
+</details>
+
+### Measurement error {#measurement-error-measurement-error}
+
+Two gray cards sit on different backgrounds. The one on the left looks lighter. Swap only the cards, leaving the backgrounds in place. The left still looks lighter. How would you separate the effects of paper, lighting and background?
+
+<details><summary>Change one condition at a time</summary>
+
+Place the cards in turn at one spot on the same background. Use the same light, angle and instrument to measure reflected light. To compare backgrounds, keep the card, position and lighting fixed. To compare lights, change only the source. Make two columns each time, one for the meter reading and one for how light the paper looks to the observer.
+
+Receptors in the eye [turn light into neural signals](https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception). [The background can affect perceived lightness](https://pubmed.ncbi.nlm.nih.gov/23664881/). Decide whether you are comparing readings or experiences. Ask someone else to look in the reverse order and record even a judgment of no difference. See [Models and Uncertainty](nature/07-models-and-uncertainty.md).
+
+</details>
+
+### Tipping points {#tipping-points-tipping-points}
+
+Two bowls have curved bottoms inside and out. One ball rests at the lowest point inside a bowl. Another balances on top of the inverted bowl. Move each a little to the left and release it from rest. If both roll freely, which first moves right? Can two still photos establish stability?
+
+<details><summary>Check motion after a disturbance</summary>
+
+The one inside rolls right. The one near the top rolls farther left. The [component of gravity along the slope](https://openstax.org/books/university-physics-volume-1/pages/15-2-energy-in-simple-harmonic-motion) points downhill. A small disturbance reveals whether the ball moves toward or away from the original position. With damping and no sticking, the ball inside can settle at the bottom. With a ridge, ask what would carry it across. See [Tipping Points and Stability](nature/08-tipping-points-and-stability.md).
 
 </details>
 
@@ -523,90 +607,6 @@ Only the book code column of a return log survives. Its three rows are A, A and 
 <details><summary>Check the unit behind each row</summary>
 
 Suppose an AI summary says “Three people returned books today.” Hold the story. There are three rows and two distinct codes. One person can return several books. Two copies can share a title code. Trusting an automated summary enough to skip the check can be a [sign of automation bias](https://doi.org/10.1006/ijhc.1999.0252). For a head count, check dates and a deduplicated tally. Keep names private. See [What Can AI Do for a Product Team?](craft/08-tools-and-ai.md#chart-check).
-
-</details>
-
-### Feedback loops {#feedback-loops-feedback-loops}
-
-A tank starts with five liters. Three liters enter and two leave each minute. There is no leakage or overflow. At seven liters a float signals the inlet to cut back to two liters per minute. If the valve responds a minute late, how much water is there after two and three minutes?
-
-<details><summary>Match readings to valve times</summary>
-
-The net gain is one liter per minute. The successive amounts are 6, 7 and 8 liters. With no delay, minute three would end at 7. Water moves the float, which changes inflow, which changes the water level. That closes the feedback loop. Check reading and action times before blaming a broken valve. See [Systems and Feedback](nature/01-systems-and-feedback.md).
-
-</details>
-
-### Emergence {#emergence-emergence}
-
-Six cards numbered 1 through 6 point to the next number, with 6 pointing back to 1. Starting at 1, can you leave the ring in ten moves? Where do you stop?
-
-<details><summary>Trace the local rules</summary>
-
-Every arrow stays inside. Six moves return to 1. Four more take you to 5. Each card says only where to go next. Together they produce a repeating pattern. To explain the pattern, trace the links. An arrow from 6 to an outside card would break this cycle. See [Complexity and Emergence](nature/02-complexity-and-emergence.md).
-
-</details>
-
-### Energy conservation {#energy-conservation-energy-conservation}
-
-Ten grams of ice melt in a sealed bottle, adding ten grams of liquid water. The temperature stays near the melting point. The outside is dry at each weighing. Does the bottle lose ten grams? Does steady temperature rule out heat entering?
-
-<details><summary>Keep separate mass and energy accounts</summary>
-
-On an ordinary scale the ten grams lost from the ice reappear in the liquid. A sealed wall can still transfer heat. [Melting can take up energy](https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes) without warming the mixture. An energy balance must account for changes inside and transfers across the boundary. Weighing alone cannot measure heat transfer. See [Energy, Matter and Transformation](nature/03-energy-matter-and-transformation.md).
-
-</details>
-
-### Natural selection {#natural-selection-natural-selection}
-
-One generation has ten dark and ten light beetles. The next has thirty dark and ten light. How did the dark share change? What else would support the idea that dark color helps reproduction here?
-
-<details><summary>Separate frequency, inheritance and reproduction</summary>
-
-The share went from 10/20 = 1/2 to 30/40 = 3/4. Check whether color is inherited. Compare the average number of offspring per beetle of each color under similar conditions. Dark beetles might also have moved in.
-
-Versions of a gene are called alleles. Chance differences in which beetles leave more offspring can shift allele frequencies in a population. Such random changes are called [genetic drift](https://openstax.org/books/biology-2e/pages/19-1-population-evolution). Color counts alone cannot rule it out. If you counted only beetles visible on tree trunks each year, did you miss more pale ones? Missing beetles can change the counts even if the population stays the same. See [Evolution and Genetics](nature/04-evolution-and-genetics.md).
-
-</details>
-
-### Earth system cycles {#earth-system-cycles-earth-system-cycles}
-
-Autumn leaves covered the ground. Only a thin layer remains in spring. Does weighing it tell you how much carbon the whole woodland lost? Draw three possible routes for the original carbon.
-
-<details><summary>Trace the carbon</summary>
-
-Some can remain in soil, some enter decomposers and some [return to the air as carbon dioxide through respiration](https://openstax.org/books/microbiology/pages/8-7-biogeochemical-cycles). Plants may take it up again. Separate transfers within the woodland from flows across its boundary to account for net change. Extra weight on wet leaves need not be added carbon. See [Ecology and Earth Systems](nature/05-ecology-and-earth-systems.md).
-
-</details>
-
-### Network diffusion {#network-diffusion-network-diffusion}
-
-Only A knows the news initially. In round one A tells B and C. In round two B and C each tell only D. How many transmissions and how many distinct new listeners are there?
-
-<details><summary>Count transmissions, then people</summary>
-
-Two transmissions per round give four in all. The three new listeners are B, C and D. If C told E instead, there would still be four transmissions but four new listeners. The count of messages alone misses overlap. See [Networks and Contagion](nature/06-networks-and-contagion.md).
-
-</details>
-
-### Measurement error {#measurement-error-measurement-error}
-
-Two gray cards sit on different backgrounds. The one on the left looks lighter. Swap only the cards, leaving the backgrounds in place. The left still looks lighter. How would you separate the effects of paper, lighting and background?
-
-<details><summary>Change one condition at a time</summary>
-
-Place the cards in turn at one spot on the same background. Use the same light, angle and instrument to measure reflected light. To compare backgrounds, keep the card, position and lighting fixed. To compare lights, change only the source. Make two columns each time, one for the meter reading and one for how light the paper looks to the observer.
-
-Receptors in the eye [turn light into neural signals](https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception). [The background can affect perceived lightness](https://pubmed.ncbi.nlm.nih.gov/23664881/). Decide whether you are comparing readings or experiences. Ask someone else to look in the reverse order and record even a judgment of no difference. See [Models and Uncertainty](nature/07-models-and-uncertainty.md).
-
-</details>
-
-### Tipping points {#tipping-points-tipping-points}
-
-Two bowls have curved bottoms inside and out. One ball rests at the lowest point inside a bowl. Another balances on top of the inverted bowl. Move each a little to the left and release it from rest. If both roll freely, which first moves right? Can two still photos establish stability?
-
-<details><summary>Check motion after a disturbance</summary>
-
-The one inside rolls right. The one near the top rolls farther left. The [component of gravity along the slope](https://openstax.org/books/university-physics-volume-1/pages/15-2-energy-in-simple-harmonic-motion) points downhill. A small disturbance reveals whether the ball moves toward or away from the original position. With damping and no sticking, the ball inside can settle at the bottom. With a ridge, ask what would carry it across. See [Tipping Points and Stability](nature/08-tipping-points-and-stability.md).
 
 </details>
 

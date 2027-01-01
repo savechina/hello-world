@@ -40,7 +40,7 @@ Two programs each get copies of the same forty return slips and one hour to sort
 
 <details><summary>Check the reply to the librarian</summary>
 
-“Among the slips handled, A is indeed more accurate at 18 ÷ 20 = 90% against B’s 24 ÷ 30 = 80%. If we want the most books in the right place by closing time, B gets six more right. How long does it take to find and fix a misplaced book or to process an untouched slip?”
+“Among the slips handled, A is indeed more accurate at 18 ÷ 20 = 90% against B’s 24 ÷ 30 = 80%. If we want the most books in the right place by closing time, B gets six more right. How long does it take to find and fix a misplaced book or process an untouched slip?”
 
 One worker finishes the slips in sequence. Allow one minute per untouched slip and two per error. A leaves twenty untouched and two wrong, requiring 20 + 2 × 2 = 24 minutes. B leaves ten untouched and six wrong, requiring 10 + 6 × 2 = 22.
 
@@ -206,7 +206,7 @@ Work on your own first. Choose the answer you trust most. Change one condition a
 
 ## Knowledge check
 
-**Try a new case** All prize winners rise early. Someone proposes an earlier school start. What would you check? Answer unaided and mark the least certain step.
+**Try a new case** All prize winners rise early. Someone proposes an earlier school start. What would you check? Answer unaided, mark the least certain step, and write its premise, then a counterexample.
 
 <details><summary>Check and retry</summary>
 

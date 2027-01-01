@@ -45,6 +45,19 @@
 - [09 思想综合复习](zh/philosophy/09-comprehensive-review.md)
 - [思想 · 前沿与专家视角](zh/philosophy/frontier.md)
 
+# 中文 · 自然路径
+
+- [01 系统与反馈：看见回路、存量与延迟](zh/nature/01-systems-and-feedback.md)
+- [02 复杂性与涌现](zh/nature/02-complexity-and-emergence.md)
+- [03 物质、能量与转化](zh/nature/03-energy-matter-and-transformation.md)
+- [04 演化与遗传：变异、选择与信息](zh/nature/04-evolution-and-genetics.md)
+- [05 生态与地球系统](zh/nature/05-ecology-and-earth-systems.md)
+- [06 网络与传播：连接、扩散与阈值](zh/nature/06-networks-and-contagion.md)
+- [07 模型与不确定性：地图不是疆域](zh/nature/07-models-and-uncertainty.md)
+- [08 临界点与稳定性：系统何时会翻转](zh/nature/08-tipping-points-and-stability.md)
+- [09 自然综合复习](zh/nature/09-comprehensive-review.md)
+- [自然 · 前沿与专家视角](zh/nature/frontier.md)
+
 # 中文 · 社会路径
 
 - [01 稀缺与选择：每个选择都有代价](zh/society/01-scarcity-and-choice.md)
@@ -83,19 +96,6 @@
 - [08 做产品时，哪些事交给 AI？](zh/craft/08-tools-and-ai.md)
 - [09 作品交付与复盘](zh/craft/09-deliver-and-review.md)
 - [创造 · 前沿与专家视角](zh/craft/frontier.md)
-
-# 中文 · 自然路径
-
-- [01 系统与反馈：看见回路、存量与延迟](zh/nature/01-systems-and-feedback.md)
-- [02 复杂性与涌现](zh/nature/02-complexity-and-emergence.md)
-- [03 物质、能量与转化](zh/nature/03-energy-matter-and-transformation.md)
-- [04 演化与遗传：变异、选择与信息](zh/nature/04-evolution-and-genetics.md)
-- [05 生态与地球系统](zh/nature/05-ecology-and-earth-systems.md)
-- [06 网络与传播：连接、扩散与阈值](zh/nature/06-networks-and-contagion.md)
-- [07 模型与不确定性：地图不是疆域](zh/nature/07-models-and-uncertainty.md)
-- [08 临界点与稳定性：系统何时会翻转](zh/nature/08-tipping-points-and-stability.md)
-- [09 自然综合复习](zh/nature/09-comprehensive-review.md)
-- [自然 · 前沿与专家视角](zh/nature/frontier.md)
 
 # English · Start Reading
 
@@ -140,6 +140,18 @@
 - [09 Comprehensive Review](en/philosophy/09-comprehensive-review.md)
 - [Philosophy · Frontier & Expert Perspective](en/philosophy/frontier.md)
 
+# English · Nature Path
+
+- [01 Systems and Feedback](en/nature/01-systems-and-feedback.md)
+- [02 Complexity and Emergence](en/nature/02-complexity-and-emergence.md)
+- [03 Energy, Matter, and Transformation](en/nature/03-energy-matter-and-transformation.md)
+- [04 Evolution and Genetics](en/nature/04-evolution-and-genetics.md)
+- [05 Ecology and Earth Systems](en/nature/05-ecology-and-earth-systems.md)
+- [06 Networks and Contagion](en/nature/06-networks-and-contagion.md)
+- [07 Models and Uncertainty](en/nature/07-models-and-uncertainty.md)
+- [08 Tipping Points and Stability](en/nature/08-tipping-points-and-stability.md)
+- [09 Comprehensive Review](en/nature/09-comprehensive-review.md)
+- [Nature · Frontier & Expert Perspective](en/nature/frontier.md)
 # English · Society Path
 
 - [01 Scarcity and Choice](en/society/01-scarcity-and-choice.md)
@@ -178,16 +190,3 @@
 - [08 What Can AI Do for a Product Team?](en/craft/08-tools-and-ai.md)
 - [09 Deliver and Review](en/craft/09-deliver-and-review.md)
 - [Craft · Frontier & Expert Perspective](en/craft/frontier.md)
-
-# English · Nature Path
-
-- [01 Systems and Feedback](en/nature/01-systems-and-feedback.md)
-- [02 Complexity and Emergence](en/nature/02-complexity-and-emergence.md)
-- [03 Energy, Matter, and Transformation](en/nature/03-energy-matter-and-transformation.md)
-- [04 Evolution and Genetics](en/nature/04-evolution-and-genetics.md)
-- [05 Ecology and Earth Systems](en/nature/05-ecology-and-earth-systems.md)
-- [06 Networks and Contagion](en/nature/06-networks-and-contagion.md)
-- [07 Models and Uncertainty](en/nature/07-models-and-uncertainty.md)
-- [08 Tipping Points and Stability](en/nature/08-tipping-points-and-stability.md)
-- [09 Comprehensive Review](en/nature/09-comprehensive-review.md)
-- [Nature · Frontier & Expert Perspective](en/nature/frontier.md)

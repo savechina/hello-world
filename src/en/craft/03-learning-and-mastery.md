@@ -82,11 +82,11 @@ A recipe can specify how much oil to use. A cook may also adjust the heat by ear
 
 > **Stop and Think**: A trainee can point out a color change in leaves but reacts late when doing the task. How could you check recognition and action separately?
 
-Have the cook mark suitable times on two clips where the leaves change at different moments. Ask the trainee to pause the first at the change and [mime adjusting the heat](../philosophy/08-stoicism-and-practical-wisdom.md#which-promises-survive-a-broken-projector) on the second. Compare both actions with the marked windows.
+Have the cook mark suitable times on two clips where the leaves change at different moments. Ask the trainee to pause the first at the change and [mime adjusting the heat](../philosophy/08-stoicism-and-practical-wisdom.md#which-promises-survive-a-broken-projector) on the second. Compare both with the marked windows.
 
 **What did you just discover?** If the pause was timely but the adjustment was late, check the delay between seeing and acting. One clip might also have been harder. Try a fresh pair and reverse the order of the two actions.
 
-The cook adds a cue to the recipe for the next shift. Nonaka and Takeuchi studied how firms make some tacit knowledge explicit so colleagues can use it. Their work does not show that every new cook learns the skill. The next cook can recite the cue. What does that tell you? Design a check.
+The cook adds a cue to the recipe for the next shift. Nonaka and Takeuchi studied how firms make some tacit knowledge explicit so colleagues can use it. Their work does not show every new cook learns the skill. The next cook can recite the cue. What does that tell you? Design a check.
 
 <details><summary>Check what the next cook can do</summary>
 
@@ -208,7 +208,7 @@ Retrieval practice exposes a missing step. If recall is perfect but the code is 
 
 ## Knowledge check
 
-**Try a new case** How can you tell if you remember only the answer to a sum? Answer unaided and mark the least certain step.
+**Try a new case** How can you tell if you remember only the answer to a sum? Answer unaided, mark the least certain step, and mark your first step with the example covered.
 
 <details><summary>Check and retry</summary>
 

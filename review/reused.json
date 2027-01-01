@@ -325,16 +325,14 @@
       "destination": "zh/society/08-financial-cycles.md",
       "heading": "欠的一样多，谁会逾期？",
       "blocks": [
-        "zh/society/03-financial-cycles.md:L46",
-        "zh/society/03-financial-cycles.md:L48"
+        "zh/society/03-financial-cycles.md:L46"
       ]
     },
     "en": {
       "destination": "en/society/08-financial-cycles.md",
       "heading": "Who can repay on time?",
       "blocks": [
-        "en/society/03-financial-cycles.md:L44",
-        "en/society/03-financial-cycles.md:L46"
+        "en/society/03-financial-cycles.md:L44"
       ]
     }
   },
@@ -1916,26 +1914,6 @@
   },
   {
     "source": "life/06",
-    "impact": "保留剪辑练习里三种卡点的不同查法。把没有录音练习的旧路径链接改为同一节可独立完成的新任务。",
-    "zh": {
-      "destination": "zh/philosophy/05-knowledge-and-expertise.md",
-      "heading": "为什么剪掉了半个字？",
-      "blocks": [
-        "zh/life/06-knowledge-types-and-gaps.md:L89"
-      ],
-      "target": "zh/philosophy/05-knowledge-and-expertise.html#为什么剪掉了半个字"
-    },
-    "en": {
-      "destination": "en/philosophy/05-knowledge-and-expertise.md",
-      "heading": "Why is half a word missing?",
-      "blocks": [
-        "en/life/06-knowledge-types-and-gaps.md:L87"
-      ],
-      "target": "en/philosophy/05-knowledge-and-expertise.html#why-is-half-a-word-missing"
-    }
-  },
-  {
-    "source": "life/06",
     "impact": "按场景相聚，数学变式紧接原来的画图自我解释，保留换炉子和谈话停顿以检验三种转用。",
     "zh": {
       "destination": "zh/philosophy/05-knowledge-and-expertise.md",
@@ -1950,14 +1928,11 @@
     },
     "en": {
       "destination": "en/philosophy/05-knowledge-and-expertise.md",
-      "heading": "How far can written instructions take you?",
+      "heading": "Why is half a word missing?",
       "blocks": [
-        "en/life/06-knowledge-types-and-gaps.md:L97",
-        "en/life/06-knowledge-types-and-gaps.md:L79",
-        "en/life/06-knowledge-types-and-gaps.md:L100",
-        "en/life/06-knowledge-types-and-gaps.md:L103"
+        "en/life/06-knowledge-types-and-gaps.md:L87"
       ],
-      "target": "en/philosophy/05-knowledge-and-expertise.html#how-far-can-written-instructions-take-you"
+      "target": "en/philosophy/05-knowledge-and-expertise.html#why-is-half-a-word-missing"
     }
   },
   {

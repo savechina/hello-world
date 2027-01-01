@@ -44,8 +44,8 @@
       "type": "assessment_point",
       "label": "Check 2 · argument anatomy",
       "chapter": "02-arguments-and-reasoning.md",
-      "criteria": "Draw what follows from the premises. Reverse the rule and test your new conclusion against a case that satisfies it.",
-      "worked_case": "Every product meeting the standard has a label. A sample certainly has no label. Can you rule out its meeting the standard? Suppose it meets the standard. The rule requires a label now, contradicting the observation. So if the rule holds and the label really is absent, the sample cannot meet the standard. Going from “meets the standard implies a label” to “no label implies it falls short” gives the contrapositive. A rule about labeling at the factory would leave room for a label to fall off later."
+      "criteria": "Draw what follows from the premises and explain why no counterexample exists while both premises hold. Reverse the rule and test your new conclusion against a case that satisfies it.",
+      "worked_case": "Every product meeting the standard has a label. A sample certainly has no label. Can you rule out its meeting the standard? Could a counterexample exist with both premises fixed? Suppose it meets the standard. The rule requires a label now, contradicting the observation. With both fixed, the sample cannot meet the standard and no counterexample exists. “Meets the standard implies a label” gives the contrapositive “no label implies falling short.” A factory-labeling rule would let a label fall off later."
     },
     {
       "id": "causal-inference",
@@ -88,8 +88,8 @@
       "type": "assessment_point",
       "label": "Check 4 · heuristics and biases",
       "chapter": "04-cognitive-biases.md",
-      "criteria": "Trace how the examples in front of you were selected. Change the denominator, recalculate and identify whose outcomes are still missing.",
-      "worked_case": "A poster shows five glowing reviews. Can you infer the share of satisfied customers? The five may be all the responses, so 5 ÷ 5 = 100% are positive. Or they could be the only positive ones among a hundred, giving 5 ÷ 100 = 5%. Check the period, repeat reviewers and nonrespondents. Did the question even measure satisfaction?"
+      "criteria": "Give two selection histories that could produce the same poster. Change the denominator, recalculate and name a record that distinguishes the histories; keep the result unknown when no record exists.",
+      "worked_case": "A poster shows five glowing reviews. Can you infer the share of satisfied customers? The poster alone does not show the satisfaction share or how the five were selected. Two histories fit: every reply from one period (5 ÷ 5 = 100%), or a hundred replies with only these five positive ones posted (5 ÷ 100 = 5%). Seek the total replies, omitted negatives, repeat reviewers and what was asked to distinguish them. Without a record of the selection, mark the history unknown."
     },
     {
       "id": "epistemic-calibration",
@@ -110,8 +110,8 @@
       "type": "assessment_point",
       "label": "Check 5 · epistemic calibration",
       "chapter": "05-knowledge-and-expertise.md",
-      "criteria": "Trace three opinions back to their records. Distinguish the errors you could detect by recalculating, obtaining independent records or checking a forecast.",
-      "worked_case": "Three experts cite one faulty table. Each of fifteen buses had an 80 percent chance of arriving on time according to the forecast. The table lists twelve as punctual. Which step can you check? How many independent sources of arrival data are there? Using the table, 12 ÷ 15 = 80%. That group matches on paper. There is only one source. Correct arithmetic cannot rule out omissions. Look for independent arrival records."
+      "criteria": "Trace three opinions back to their records. Distinguish 12/15 on paper from verified arrivals, name the independent record to seek and how to check its origin, and keep it unknown if none exists.",
+      "worked_case": "Three experts cite one faulty table. The forecast gave each of fifteen buses an 80 percent chance of arriving on time; the table lists twelve as punctual. Which step can you check? Which independent record would you seek, and how would you verify its origin? Using the table, 12 ÷ 15 = 80%, matching the forecast. That checks only paper arithmetic; the twelve on-time arrivals lack an independent arrival record. One shared table is not three sources. If rows may be missing, seek a same-day station arrival register, driver handover sheet or passenger log. Check that it covers these fifteen buses at the same station and date, who wrote it and when, and whether it matches the timetable. Whether such a record exists, and how these buses were selected, is unknown from the table; mark it unknown if none is found."
     },
     {
       "id": "value-pluralism",

@@ -54,7 +54,7 @@ Society 6. Estimated reading time: 12 minutes. Review [Trade-offs](01-scarcity-a
 
 ## Opening
 
-The club borrows ten tokens accepted at every stall, under [rules](05-institutions-and-cooperation.md) requiring eleven in a week. A classmate records the ten as proceeds of a sale.
+The club borrows ten tokens accepted at every stall, under [rules](05-institutions-and-cooperation.md) requiring eleven in a week. A classmate records the ten as sale proceeds.
 
 > **Stop and Think**: What comes in today? What’s due next week? Which record would differ if the ten came from a book sale?
 
@@ -62,7 +62,7 @@ The club borrows ten tokens accepted at every stall, under [rules](05-institutio
 
 ## Historical Context
 
-Put the receipt beside next week’s promise. Credit lets you use money now in return for a promise to repay.
+Put the receipt beside next week’s promise. Credit lets you use money now against a promise to repay.
 
 In 1494 Luca Pacioli described double-entry bookkeeping in his Summa. The Institute of Chartered Accountants in England and Wales calls this the first printed description of a practice merchants already used. That dates the publication but leaves the inventor unknown.
 
@@ -102,7 +102,7 @@ Nobody wants cloth. All 29 attempts fail. Can [word even reach everyone](../natu
 
 ### How long can a ticket serve as money?
 
-Try a meal ticket instead of school points. A ticket accepted for books is a medium of exchange. Prices quoted in tickets make it a unit of account too. To save tickets for next week you also need a store of value. An expiry date limits that use.
+Try a meal ticket instead of school points. A ticket accepted for books is a medium of exchange. Prices quoted in tickets make it a unit of account. To save tickets for next week you need a store of value. An expiry date limits that use.
 
 The Bank of Canada Museum holds Ethiopian salt money.
 
@@ -261,7 +261,7 @@ Credit and time value depend on dates. A week’s delay can cost you a half-pric
 
 ## Knowledge check
 
-**Try a new case** A different loan has ten tokens due, with no interest. Both parties agree to an extra week. Is the debt gone? Answer unaided and mark the least certain step.
+**Try a new case** A loan has ten tokens due, with no interest. Both parties agree to an extra week. Is the debt gone? Answer unaided, mark the least certain step, and write which entry changes and which does not.
 
 <details><summary>Check and retry</summary>
 

@@ -131,10 +131,10 @@ Take the cases to an editorial meeting. Choose one thing to verify. Report what 
 
 - **Math**. Recount [the share of true flags](math/02-statistics-judgment.md). Check the postage boundary with a [pricing rule](math/11-functions-modeling.md).
 - **Philosophy**. Mark the sentence in an [argument](philosophy/02-arguments-and-reasoning.md) that needs evidence. In a [clash of values](philosophy/06-ethics-and-values.md), explain the difficulty from the late pupil’s point of view.
+- **Nature**. Check whether a [feedback delay](nature/01-systems-and-feedback.md) can affect a reading. For a story on [evolution](nature/04-evolution-and-genetics.md), list other processes that could alter the share of one color.
 - **Society**. Keep a temporary loan for postage separate from income in [the accounts](society/06-money-credit-and-debt.md). Check whether [three reposts](society/07-information-media-and-networks.md) come from a single source.
 - **Life**. Prepare a fallback using [ABZ planning](life/07-life-strategy-under-uncertainty.md). When discussing [meaning and well-being](life/06-meaning-values-and-wellbeing.md), ask the pupil on duty what longer hours would displace.
 - **Craft**. Ask [the next editor](craft/07-collaboration-and-coordination.md) to find the correction in the proof. Even with an accurate quote, check [what the speaker agreed to](craft/06-quality-and-taste.md) before publishing audio. If you promised privacy, practice an [honest refusal to answer for someone else](life/08-choices-and-responsibility.md).
-- **Nature**. Check whether a [feedback delay](nature/01-systems-and-feedback.md) can affect a reading. For a story on [evolution](nature/04-evolution-and-genetics.md), list other processes that could alter the share of one color.
 
 ## Putting Them Together
 

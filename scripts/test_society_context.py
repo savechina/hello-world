@@ -358,7 +358,7 @@ class SocietyContext(unittest.TestCase):
             self.assertIn('1.98%',book)
             self.assertRegex(book, '整笔进货都没记|entire purchase went unrecorded')
             self.assertRegex(book, '两个方向走|both directions')
-            self.assertRegex(book, '另一笔借款|A different loan')
+            self.assertRegex(book, '另一笔借款|A loan has ten tokens')
 
     def test_legacy_function_links_find_actual_functions(self):
         import json

@@ -4,7 +4,7 @@ description: "Hello World bilingual book, six-path audit and Craft migration"
 
 # Tasks — Hello World bilingual book and Craft migration
 
-**synced-to-spec: 2026-12-30**
+**synced-to-spec: 2027-01-01**
 
 **Input**: Design documents from `docs/specs/001-general-knowledge/`
 **Prerequisites**: plan.md (required), spec.md (required), research.md (incl. Decisions 16a–16d, 17, 20), data-model.md, contracts/, quickstart.md
@@ -1973,3 +1973,56 @@ T253–254, T311 and T314 still require reader evidence. The release decision re
 - [X] T911 Point original-edition evidence, archive tests, trial preparation and comparisons to `old/m1/`. Keep the first public website in `old/published/`. Preserve the study instruments, score key, manifests and public recovery instructions.
 - [X] T912 Run the root mdBook build, metadata correction, validator, test suites and mobile, desktop and offline reading checks. Compare every generated reader file against the candidate before promotion.
 - [X] T913 Exercise the existing Pages workflow locally on a clean public checkout. Compare the current online files with the rollback copy and check the local reading ZIP. See the [verification record](quickstart.md#root-promotion). The production switch remains tracked separately by T258.
+
+## Phase 200 — Content review aac9743: five findings, rebalanced ledgers, release check
+
+Review input: the local report `dist/local/content-review-aac9743.md` (59 pairs checked; six-domain recomputation and source spot checks). The structure stays at six paths; only content and assessment change.
+
+- [X] T914 Society 1: rewrite the Ricardo cloth/wine paragraph in both languages so the sentence names what Portugal chooses and what it gives up before the reversal. Checked against Ricardo (econlib, ch. 7) and OpenStax 2.1.
+- [X] T915 Craft 8: point the chapter to a new [studio handoff](../../../src/zh/learning_path.md) exercise on the path page (`#studio-handoff`, three messages), extend the chapter-8 checkpoint and key with the booking-protection rule, and add the "one more for chapter 8" pointer in the path self-test. The chapter keeps its cap by linking instead of expanding.
+- [X] T916 Math 13: move the counterexample check beside the problem (`Check the first two minutes` fold); the sources note stays.
+- [X] T917 Math 12: ask for the billed hours at 59→60 and 60→61 minutes, whether money needs the hourly rate, and whether the smooth-curve method applies at the hour mark. Society 8 zh: "延期到再下一周、到时又领到 2 分，乙才刚好够还；只改日期、没有新收入，仍差 2 分" (registered as a revision; the block leaves `review/reused.json`).
+- [X] T918 Replace the shared prompt in 50 zh chapters and their en pairs with a domain-specific action, and give the 14 practice cards their own actions. `scripts/check_reconstruction.py` strips the trailing action before matching graph `worked_case` criteria; `scripts/test_applications.py` covers it.
+- [X] T919 Restore the 32 M1-retained paragraphs that the reading-time work had trimmed, keep every chapter at or under its SC-008 ceiling with cue-safe cuts in unprotected paragraphs, and repoint only the four `review/sources.json` trace cues that enter restored paragraphs. Regenerate `review/source-digests.json`.
+- [X] T920 Rebalance the editorial ledgers: six `rewritten.tsv` revisions, 37 remapped and 111 new `early-changes.tsv` rows, `splits.tsv` row 6, the early-comparison table in `review/reading/README.md` and `review/workflow.md`.
+- [X] T921 After T923–T927 and T929–T932, refresh the verification record. Run `check_reading --complete --refresh-queues`, `check_evidence`, build → URL fix → validator (0 errors, 0 warnings), harness, unittest and Node suites; write the numbers into `quickstart.md` and `AGENTS.md`. **Parallel split:** the `quickstart.md` note and the `AGENTS.md` note have disjoint write sets and can be drafted by two agents once the numbers exist.
+- [X] T922 After T921, run `editions.py verify`, `rehearse` and `publication` locally. Compare the current manuscript and site identifiers with the release record. Record stale identifiers separately from missing evidence. Commit on `001-general-knowledge` after review. Before any public push, check T928. The command reads the manual T258 decision and cannot grant approval.
+
+## Phase 201 — Review of the current working draft (2027-01-01)
+
+T914–T920 describe edits already present in the working tree. The checks below address residual issues found after those edits. Keep the existing M1 manuscript, questions and marking rules unchanged.
+
+- [X] T923 [P1] Repair the bilingual [P02 label exercise](../../../src/zh/philosophy/02-arguments-and-reasoning.md#L195). The prompt asks for a counterexample to a valid inference. Ask whether one can exist with both premises fixed. Explain why it cannot, then give a counterexample under the reversed rule in the retry. Check both keys and the graph criterion.
+- [X] T924 [P1] Make the [studio handoff](../../../src/zh/learning_path.md#L1778) independently solvable in both languages. Move the verdict on message 3 below the fold. Give the handoff enough information to compare the current and incoming request IDs and verify consent. Distinguish a claimed signature from verified authorization. Test stale, incomplete, verified current and mismatched requests. A blanket refusal and a mistaken cancellation must each fail.
+- [X] T925 [P2] Review the 50 chapter pairs and 14 practice cards touched by T918 against their actual questions and keys. Remove the repeated request for a principle in P06, ask for delivery evidence in C08 and match N09 to timed bird-call counts. Preserve unaided first attempts. Record mismatches and verify each revised action has feedback in both languages.
+- [X] T926 [P2] Narrow the trailing-instruction removal in `scripts/check_reconstruction.py` to a recognized final instruction. Add bilingual tests in `scripts/test_applications.py` proving that an added premise or question after the cue cannot silently disappear from the graph comparison.
+- [X] T927 [P2] Read the rendered zh/en versions of T914–T917 with answers closed. Reverse the cloth and wine choice, follow both C08 checkpoint links, find the 12-liter M13 check before the theorem, verify 0 and 1 extra billed hours in M12 and distinguish delayed payment from a second deposit in S08. Record outcomes and remaining discrepancies for T921.
+- [X] T928 [P1] Review public visibility of the already tracked pilot and study source files and scoring notes separately from ignored PDFs. Document exposure handling for T253, T311 and T314, including eligibility checks for prior access and what can still count as unseen. Review the outgoing file list before further public distribution. Do not recruit, distribute, change the instruments or rewrite Git history in this task.
+
+### Outstanding evidence and decision order
+
+- T346/T350 cover independent review of the revised edition, including the 53 teaching models and competing explanations. T354/T358/T371 track individual claims, contrary evidence, source changes and bilingual preservation. Keep editorial comparisons separate from independent verdicts.
+- T253 → T254 evaluates the registered 108-chapter M1 edition immediately and on day seven. Report the edition actually tested. T311 and T314 are separate studies awaiting authorization.
+- T258 remains HOLD with SC-030 PENDING. Check the eight required task IDs in [the publication guard](../../../scripts/pages.py#L10) before any release decision. T921 and T922 cover local verification and integration only.
+
+## Phase 202 — Can readers answer from the information given? (2027-01-01)
+
+Source review of the working draft against FR-016, FR-024 and FR-037. Each language has 59 chapters, 222 marked pauses and 59 retries. These counts check structure only. The findings below refine T925. Keep T923 and T924 open for the logic counterexample and premature studio verdict.
+
+- [X] T929 [P1] Remove unsupported assumptions from [P04](../../../src/zh/philosophy/04-cognitive-biases.md#L188) and [P05](../../../src/zh/philosophy/05-knowledge-and-expertise.md#L218) in both languages. Ask for two possible selection histories and the record that could distinguish them. For the bus table ask which independent record to seek and how to check its origin. Accept “unknown” for the actual selection method and the existence of a second record. Keep the distinction between 12/15 on paper and verified arrivals.
+- [X] T930 [P2] Align the added instructions with the worked feedback in [C01](../../../src/zh/craft/01-choosing-problems.md#L156), [C02](../../../src/zh/craft/02-design-and-abstraction.md) and [C04](../../../src/zh/craft/04-writing-and-communication.md). Remove requests to identify an unspecified decision maker or ask how to find one. In C01, ask how many visitors tried to enter and compare 2/20 with 2/2. Check both languages without assuming who approves printing.
+- [X] T931 [P2] Review the nine Life prompts and their English counterparts. In [L08](../../../src/zh/life/08-choices-and-responsibility.md#L197) have the reader draft a timely message, check receipt and offer an alternative. Keep a review date where a later observation could change a decision. Across the 50 pairs and 14 cards in T925, retain independent first attempts, remove redundant instructions and show how to check each requested action. Verify the new wording still matches the intended graph case under T926.
+- [X] T932 [P2] Split the [Craft rehearsal notice](../../../src/zh/learning_path.md#L2116) and [English version](../../../src/en/learning_path.md#L2116) into an unaided handoff, optional hint and separate cost comparison. Move the suggested checks below a closed fold. Give a local key for correcting only Saturday’s room, reaching the two earlier recipients and verifying approval. With equal sending times, compare manual and assisted minutes for two notices (8 vs 16), six (24 vs 24) and eight (32 vs 28). Make the unit of work explicit. Confirm the answer is hidden on first view.
+
+Record the bilingual before-and-after examples under T925 and rerun T921 after edits. No change to the registered study materials or publication decision.
+
+## Phase 203 — Default reading order and a final Craft project (2027-01-01)
+
+Specified linear route (FR-005, FR-034): 数学 Mathematics → 思想 Philosophy → 自然 Nature → 社会 Society → 人生 Life → 创造 Craft. Keep Life independent. The order is an editorial recommendation. Cross-links alone do not establish prerequisites or learner outcomes.
+
+- [X] T933 Recorded the default route and rationale in [spec.md](spec.md) and aligned the plan, authoring contract and derived guidance on 2027-01-01. Keep the world kernel and verification loop available from the opening pages, all four entry modes and independent entry to each path.
+- [X] T934 Apply T933 to both language sections in [SUMMARY.md](../../../src/SUMMARY.md), introductions, learning paths, progress lists and reader-facing maps. Move each path with its frontier. Preserve 14 math chapters and nine in each other path per language, chapter order within paths, existing URLs, anchors and graph IDs. Keep both archives and M1 unchanged.
+- [X] T935 Review the five transitions in both languages. Show how evidence tests a mathematical prediction, how a natural model can be tested, where feedback analogies need new evidence in society, how institutions affect personal choices and how responsibility shapes a handoff. Keep cross-path references optional. Record one example and one limit for each transition.
+- [X] T936 Extend the existing [Craft final project](../../../src/zh/craft/09-deliver-and-review.md) and its English counterpart with a cross-path option using the shared equipment service. Retain the return-desk project. Ask readers to estimate capacity, test a demand assumption, trace feedback, set an allocation rule, assign responsibility and hand off a prototype. Require a prediction before AI advice, a check against original records, a failure condition, revision and a later retry. Distinguish paper rehearsal from observed use.
+- [X] T937 Align order-sensitive checks in [validate_book.py](../../../scripts/validate_book.py), related scripts and fixtures with T933. Test both TOCs, previous/next navigation across all five boundaries, equivalent-language switching and direct chapter entry. Preserve historical ID mappings and independent checks for omitted, duplicated or misplaced chapters.
+- [X] T938 After T934–T937, compare both editions of the route against the pre-change inventory of 59 chapter pairs, 12 graphs, 12 frontiers and nine supporting pages per language. Walk the new project with hints closed. Repeat T921 on the final tree before T922 and record results, including unresolved reader evidence. Keep SC-030, T311, T314 and T258 separate.

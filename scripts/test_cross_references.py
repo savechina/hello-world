@@ -96,7 +96,7 @@ class CrossReferences(unittest.TestCase):
         for lang in LANGS:
             briefs = project_briefs(page(lang, 'independent_capability'))
             self.assertEqual(len(briefs),6)
-            for brief, domain in zip(briefs, ('math','philosophy','society','life','craft','nature'), strict=True):
+            for brief, domain in zip(briefs, ('math','philosophy','nature','society','life','craft'), strict=True):
                 link, = re.findall(r'\]\(([^)]+\.md)#(?:路径实践项目|path-practice-project)\)',brief)
                 self.assertTrue(link.startswith(domain+('/14-' if domain=='math' else '/09-')))
                 target = page(lang,link[:-3])

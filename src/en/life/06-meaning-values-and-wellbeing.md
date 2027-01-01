@@ -58,13 +58,13 @@ You arranged to see a film with a friend at two on Saturday. A newcomer asks for
 
 ## Historical Context
 
-In Book I of the Nicomachean Ethics Aristotle asks what it takes to live well. He links the Greek idea of eudaimonia, often translated as happiness, to acting with good character over a whole life. Reverse the order. Suppose you promised the tour first and keeping that promise cost you a good film. Would your mood that night settle whether you acted well? A single mood rating cannot settle that question of values.
+In Book I of the Nicomachean Ethics Aristotle asks what it takes to live well. He links the Greek idea of eudaimonia, often translated as happiness, to acting with good character over a whole life. Reverse the order. Suppose you promised the tour first and keeping that promise cost you a good film. Would your mood that night settle whether you acted well? A single mood rating cannot settle a question of values.
 
-In 1989 psychologist Carol Ryff asked people to rate six aspects of life. Can you accept yourself? How are your relationships? Can you make your own decisions? Can you manage your surroundings? Do you have a purpose? Are you growing? Two answers can move in opposite directions. On your first trip alone you might feel more capable yet miss having company.
+In 1989 psychologist Carol Ryff asked people to rate six aspects of life. Can you accept yourself? How are your relationships? Can you make your own decisions? Can you manage your surroundings? Do you have a purpose? Are you growing? Two answers can move in opposite directions. On your first trip alone you might feel more capable yet miss company.
 
 In 2000 Seligman and Csikszentmihalyi introduced a research programme in positive psychology. It included strengths and what helps people thrive. Try a narrower question. If your team wins on Saturday, how happy do you expect to be on Monday?
 
-In studies published in 2000, Wilson and colleagues asked college football fans to predict how the result of a game would affect them. Fans who first considered time spent on other activities were less likely to overestimate how long the effect would last. This comparison did not measure meaning in life. Try a related question. Predict your mood on Monday, then lay out the day’s schedule and predict again.
+In studies published in 2000, Wilson and colleagues asked college football fans to predict how the result of a game would affect them. Fans who first considered time on other activities were less likely to overestimate how long the effect would last. This comparison did not measure meaning in life. Try a related question. Predict your mood on Monday, lay out the day’s schedule and predict again.
 
 ## Core Concepts
 
@@ -194,11 +194,11 @@ Eudaimonic wellbeing concerns living well over time. An activity you value may s
 
 ## Knowledge check
 
-**Try a new case** Two events occupy the same Saturday afternoon in full. Would you enter a contest for a certificate or help someone organise materials anonymously? Pick one and name a condition that could change your mind. Answer unaided and mark the least certain step.
+**Try a new case** Two events fill the same Saturday afternoon. Would you enter a contest for a certificate or help someone organise materials anonymously? Pick one and name a condition that could change your mind. Answer unaided, mark the least certain step, and set the day you revisit it.
 
 <details><summary>Check and retry</summary>
 
-I would keep a promise to help. If someone else can help and the prize gives access to training I need, I might ask to reschedule. To check the need for training, [try without hints](../craft/03-learning-and-mastery.md#where-did-you-stall-without-prompts). You could also start with the contest and say when you would withdraw. If you wrote “worth more”, would losing recognition or training change your choice?
+I would keep a promise to help. If someone else can help and the prize gives access to training I need, I might ask to reschedule. To check the need for training, [try without hints](../craft/03-learning-and-mastery.md#where-did-you-stall-without-prompts). You could start with the contest, say when you would withdraw, and set a review date. If you wrote “worth more”, would losing recognition or training change it?
 
 </details>
 

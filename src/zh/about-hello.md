@@ -77,7 +77,7 @@ Hello 脱胎于作者的[《一周格致随想》](https://blog.renyan.org/)和�
 
 </details>
 
-这些文章现在编成了六条路径，分别是数学、思想、社会、人生、创造和自然。过去，一篇随想常常就到这个问题为止。书里再加一步，给出可以重做的例子和[检查点](learning_path.md)，让你知道卡住时能回哪里。
+这些文章现在编成了六条路径：数学、思想、自然、社会、人生和创造。过去，一篇随想常常就到这个问题为止。书里再加一步，给出可以重做的例子和[检查点](learning_path.md)，让你知道卡住时能回哪里。
 
 [《穷查理宝典》](https://stripe.press/poor-charlies-almanack/talk-two)收录的一篇演讲里，芒格建议从多个学科取用思维模型。从统计的角度看图书馆的指示牌，我们算了两批人走错的比例。
 
@@ -97,10 +97,10 @@ Hello 脱胎于作者的[《一周格致随想》](https://blog.renyan.org/)和�
 
 - [数学](math/01-probability-intuition.md)有十四章，从抽签讲到变化率和累积。拿到两份记录，你愿意怎样检验直觉？
 - [思想](philosophy/01-problem-framing.md)先把问题问清，再查论证、证据和偏见。哪一条记录会让你改主意？
+- [自然](nature/01-systems-and-feedback.md)从反馈、复杂性和网络看变化。两个人都收到同样的消息，是不是就有了两份证据？
 - [社会](society/01-scarcity-and-choice.md)从有限的时间谈到交换、信用和信息传播。赊购一本书，[账上](society/06-money-credit-and-debt.md#一笔进货留下几项记录)为什么要记两面？
 - [人生](life/01-self-knowledge-and-calibration.md)谈自知、情绪、关系、选择和责任。可以从[冰山比喻](life/03-emotions-stress-and-resilience.md#一次拍桌子能看出什么)的局限、[领导力](life/05-relationships-and-communication.md#领导力如何让同伴独立开工)、[复盘](life/04-learning-from-experience.md)、[精力管理](life/07-life-strategy-under-uncertainty.md#精力管理从一次试排开始)和[ABZ 计划](life/07-life-strategy-under-uncertainty.md)找问题。
 - [创造](craft/01-choosing-problems.md)从需求走到试用和交接。试着[写一张还书说明](craft/04-writing-and-communication.md)，再和同伴[核对箱号与卡片](craft/07-collaboration-and-coordination.md)。用[第二大脑](craft/04-writing-and-communication.md#存下来的话怎样变成自己的文章)这样的笔记办法留出处，再查[找得到是否也用得上](craft/03-learning-and-mastery.md#笔记好找判断也会变好吗)。排不下练习和休息时，回人生路径算一算[时间怎么分](life/07-life-strategy-under-uncertainty.md#把休息也算进同一段时间)。
-- [自然](nature/01-systems-and-feedback.md)从反馈、复杂性和网络看变化。两个人都收到同样的消息，是不是就有了两份证据？
 
 ## 如何阅读
 
@@ -117,7 +117,7 @@ Hello 脱胎于作者的[《一周格致随想》](https://blog.renyan.org/)和�
 
 读到证据标签，先用自己的话说清它指哪一句。再翻到来源，查作者观察了什么、遗漏了什么、有没有别的解释。一个标签不能替你完成这些检查。
 
-第一次读可以按顺序走。想从手边的问题读起也行。遇到不熟悉的词，按章节开头的前置要求补一小段，再回来试。
+第一次读可以按数学 → 思想 → 自然 → 社会 → 人生 → 创造的推荐顺序走，想从手边的问题读起也行。遇到不熟悉的词，按章节开头的前置要求补一小段，再回来试。
 
 ## 价值主张
 

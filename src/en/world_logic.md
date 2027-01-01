@@ -164,10 +164,10 @@ Choose a path by the evidence you need. To check causality and feedback, you cou
 
 - **Math** asks whether the counts determine mean waiting time. Build a formal model. Test the inference with a counterexample. Arithmetic cannot detect every missed entry. See the [Math frontier](math/frontier.md).
 - **Philosophy** asks what makes a rule fair. Test principles against individual cases and look for bias in the argument. Reasons alone cannot predict demand. See the [Philosophy frontier](philosophy/frontier.md).
+- **Nature** asks why the food heats slowly. Hold the amount of water fixed and measure temperature changes to test a heat transfer model. Measurements cannot decide who goes first. See the [Nature frontier](nature/frontier.md).
 - **Society** asks who can change the rules. Compare rules, enforcement and traffic to study cooperation. These records rarely reveal individual motives. See the [Society frontier](society/frontier.md).
 - **Life** asks why I keep switching lines. Log anxiety and choices, then try a change in habit. My experience cannot settle what works for the school. See the [Life frontier](life/frontier.md).
 - **Craft** asks whether others can follow a sign. Make a paper prototype, observe mistakes, revise and test again. Mark solo rehearsals as awaiting user trials. See the [Craft frontier](craft/frontier.md).
-- **Nature** asks why the food heats slowly. Hold the amount of water fixed and measure temperature changes to test a heat transfer model. Measurements cannot decide who goes first. See the [Nature frontier](nature/frontier.md).
 
 Bring the five questions back to lunch. Look in [Mental models](mental_models.md) for another explanation and in [Values](values.md) when aims conflict.
 
@@ -194,7 +194,7 @@ Choose a starting point from the [four entry modes](learning_path.md#four-entry-
 - **Kernel-first**. Use the five questions and the loop on an everyday decision.
 - **Map-first**. Scan five layers, eight mechanisms and six paths. Pick a path.
 - **Problem-first**. Start with your own question. Find the relevant layer, mechanism and path.
-- **Linear**. Read and try the problems in order.
+- **Linear**. Read in the order Math → Philosophy → Nature → Society → Life → Craft, then try the problems in order.
 
 For further reading, choose any of these works.
 

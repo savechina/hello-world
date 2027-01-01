@@ -48,7 +48,7 @@ Nature 3. Estimated reading time: 12 minutes. Review [Systems](01-systems-and-fe
 
 ## Opening
 
-Jo leaves a sealed bottle of ice and water, dry on the outside, with a thermometer inside by the window. The ice shrinks, the thermometer still reads zero degrees Celsius and the scale reads more than before. She writes down three questions. How much ice melted? How much heavier is the bottle with its contents? How much energy came in?
+Jo leaves a sealed bottle of ice and water, dry outside, with a thermometer inside by the window. The ice shrinks, the thermometer still reads zero Celsius and the scale reads more than before. She writes three questions. How much ice melted? How much heavier is the bottle with its contents? How much energy came in?
 
 Should the droplets that appeared on the outside count? Jo draws a loop around the bottle, cap, thermometer and contents. The droplets sit outside the loop. She will compare readings with the exterior dry both times.
 
@@ -56,11 +56,11 @@ Should the droplets that appeared on the outside count? Jo draws a loop around t
 
 **What did you just discover?** The ice loses ten grams and the liquid gains ten. Together they lose nothing. Within the precision of an ordinary scale, total mass stays constant if no matter enters or leaves. This is conservation of mass. Track only the ice and the melted portion leaves that account.
 
-The part we choose to study is the system. The line we drew is the system boundary. Moving that line changes which records we need.
+The part we choose to study is the system. The line we drew is the system boundary. Moving it changes which records we need.
 
 ## Historical Context
 
-In his lectures Joseph Black described a puzzle. Once the surface of ice or snow starts to melt, the rest can still take a long time. The first drops have almost the same temperature as the melting ice. In a warm room, where does the energy entering the ice go all that time?
+In his lectures Joseph Black described a puzzle. Once the surface of ice or snow starts to melt, the rest can take a long time. The first drops have almost the same temperature as the melting ice. In a warm room, where does the energy entering the ice go all that time?
 
 The lectures appeared in 1803, after his death. Black described adding ice to an equal quantity of hot water. The mixture ended near freezing. Would an equal mass of liquid water near freezing cool the hot water as much?
 
@@ -192,7 +192,7 @@ Energy conservation requires counting heat entering even a sealed bottle. Replac
 
 ## Knowledge check
 
-**Try a new case** An open cup loses water. Where would you look? Answer unaided and mark the least certain step.
+**Try a new case** An open cup loses water. Where would you look? Answer unaided, mark the least certain step, and draw the cup’s boundary and list where water goes.
 
 <details><summary>Check and retry</summary>
 

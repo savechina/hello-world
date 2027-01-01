@@ -44,7 +44,7 @@ Your school wants to expand a promising programme. What would you ask first?
 
 ## What You Will Learn
 
-Morning readers score higher. Choose groups and time periods to help isolate the effect of reading.
+Morning readers score higher. Choose groups and time periods to isolate the effect of reading.
 
 ## Prerequisites and estimated reading time
 
@@ -56,11 +56,11 @@ The school wants to make a voluntary morning reading session compulsory. Its rea
 
 > **Stop and Think**: Would cancelling the sessions erase the gap? Tell two stories that fit the scores.
 
-**What did you just discover?** Extra reading could help. Or keen readers volunteer and also read more at home, scoring well anyway. In that story the two observations share a cause.
+**What did you just discover?** Extra reading could help. Or keen readers volunteer and read more at home, scoring well anyway. In that story the two observations share a cause.
 
 ## Historical Context
 
-Stories about high scorers leave someone out. In the Novum Organum (1620), Bacon proposed listing cases where an expected phenomenon was absent. A regular morning reader whose score stays flat challenges a guarantee of improvement. One case cannot measure the average benefit.
+Stories about high scorers leave someone out. In the Novum Organum (1620), Bacon proposed listing cases where an expected phenomenon was absent. A regular morning reader whose score stays flat challenges a guaranteed improvement. One case cannot measure the average benefit.
 
 In *The Logic of Scientific Discovery* (English edition, 1959), Karl Popper proposed a test for distinguishing empirical science from other claims. Can you specify an observation that would clash with the theory? He called that possibility falsifiability.
 
@@ -168,7 +168,7 @@ An AI backs the headline with 80 ÷ 100 = 80%. How many of the students outside 
 
 <details><summary>Check two school lists</summary>
 
-Schoolwide support of 80% requires 500 × 80% = 400 supporters. Subtract the 80 known supporters to get 400 − 80 = 320 unseen supporters. Check it. 80 + 320 = 400 and 400 ÷ 500 = 80%. With no further support the share is 80 ÷ 500 = 16%. Both lists fit all 100 replies.
+Schoolwide support of 80% requires 500 × 80% = 400 supporters. Subtract the 80 known to get 400 − 80 = 320 unseen supporters. Check it. 80 + 320 = 400 and 400 ÷ 500 = 80%. With no further support the share is 80 ÷ 500 = 16%. Both lists fit all 100 replies.
 
 Try “80% of students surveyed at the field agree.” To estimate support across the school, first check whether students away from the field had a chance of being selected.
 
@@ -218,7 +218,7 @@ A prior gap complicates causal inference. If both accounts predict a gain, what 
 
 ## Knowledge check
 
-**Try a new case** People who take notes remember more in a survey. Should the school require everyone to take notes? Answer unaided and mark the least certain step.
+**Try a new case** People who take notes remember more in a survey. Should the school require everyone to take notes? Answer unaided, mark the least certain step, and write the missing premise between them.
 
 <details><summary>Check and retry</summary>
 
