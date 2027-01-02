@@ -1,7 +1,7 @@
 {
   "math/01-probability-intuition.md": {
-    "zh": "e4be479e1331ffcc0b4a508a4fcd8e129a7500cceb945d3f2dce83822a49c77d",
-    "en": "6431c4b936832e5f35531429795fed7de354dc12be3e3180cf47589f8bac9437"
+    "zh": "9773fd62008ba258762665e8e6beef6cf8a77e55ae88915f93a6a5b4b2d7c55b",
+    "en": "d377c9ca331116aab439d33f102e2b50cc560875a573beb75f07169c43deaac9"
   },
   "math/02-statistics-judgment.md": {
     "zh": "792cb0f031217bbf068bf40cb224696a0bbb42a2a7b620c43449c2d1c0072040",
@@ -45,7 +45,7 @@
   },
   "math/12-calculus-rates.md": {
     "zh": "7873c20f033f428aa472e831278ebdbb5c8eed091cf0437f52dc98b9973daac2",
-    "en": "dd50e3705865a867c8e478376569dc1b17d48b7146b3593d7da54cacbb7a7a4f"
+    "en": "8e1615b910dcf389ad6bf27cec2a01afb268804ca451e3937018b1f572b8309e"
   },
   "math/13-calculus-accumulation.md": {
     "zh": "d44f067867553a75a8ad54f68118e9dd22c833f8f131b1f6b8d4cc38cc2c1847",
@@ -77,7 +77,7 @@
   },
   "philosophy/06-ethics-and-values.md": {
     "zh": "6fe6603d543e4c7ca61c7d8654deec8d8acf9aacc1049f7517709893f7a99292",
-    "en": "1b09c7197d23d47ee527db4c3dffd2d69445bb63bf855b098053001717c8e897"
+    "en": "bfb621a4581627f7ba066becc78e69a69f9f825fe8d20372fc5013bf0d4b9929"
   },
   "philosophy/07-decisions-under-uncertainty.md": {
     "zh": "a4f6a1135d764645864414de7fa70a5c7f17e14ec93d885c36e2e726b1151934",
@@ -117,7 +117,7 @@
   },
   "society/07-information-media-and-networks.md": {
     "zh": "26729bc411909a5d91e722cf5a165773f386a24f172b7869dc1a2821fdfa1157",
-    "en": "cb76917b8d5905095f9cb2b5d16f01783fedd642bc318b6503b34b28b6997dd0"
+    "en": "cc51bc87f7407f5b85d56c77deb792591594a4e57864dbf49a799a0773ac52b6"
   },
   "society/08-financial-cycles.md": {
     "zh": "a805463eaae4e00712f65eadcbad75083d4ee2fafe34e3f3ceec0b59f729c4d5",
@@ -193,7 +193,7 @@
   },
   "craft/08-tools-and-ai.md": {
     "zh": "8b0cefda026dbd7c700fd44ae0b6869bf90b1602389d07c35360eb1e078694d5",
-    "en": "772c6e0dc0c67a439230d81fb131cd671f80a35bda2a74c86009cd6327ee6e19"
+    "en": "c44a0a5cfddc9f7739405e30d14a6cfe3fd5ff351dfa6afdefb86fecf21b2105"
   },
   "craft/09-deliver-and-review.md": {
     "zh": "9ca39c3629b9f92055d587bdadb13e8b818966af04785e8a0373bd58f063978c",

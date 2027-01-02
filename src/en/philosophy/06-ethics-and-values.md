@@ -76,7 +76,7 @@ This is **defeasible reasoning**. New evidence can break the link between a reas
 
 Take the other side. A critic fears staff costs will eat into the book budget. A separate grant covers all extra pay. Which objection loses force? Even with the book budget intact, keeping the doors open for two readers calls for a judgment about cost and fairness.
 
-**A hypothesis to test** Chapter 9 of *Introduction to Philosophy* asks what we owe others and what results our actions bring. First [consider the consequences](https://openstax.org/books/introduction-philosophy/pages/9-summary). If a manager can cancel at will, will more users keep backup rooms? Check who can book two rooms. Count groups with backups per hundred groups before and after the change.
+**A hypothesis to test** Chapter 9 of *Introduction to Philosophy* separates judging by consequences from judging by duties. First [consider the consequences](https://openstax.org/books/introduction-philosophy/pages/9-summary). If a manager can cancel at will, will more users keep backup rooms? Check who can book two rooms. Count groups with backups per hundred groups before and after the change.
 
 Did an extra room open? Some groups may always have wanted backups and only now found one. Finding the cause still leaves open whether we should make exceptions.
 

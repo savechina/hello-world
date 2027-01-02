@@ -23,7 +23,7 @@ sources:
   - "MacTutor, Kolmogorov. https://mathshistory.st-andrews.ac.uk/BEA/kolmogorov_bea.pdf"
   - "MacTutor, Thomas Bayes. https://mathshistory.st-andrews.ac.uk/SH/bayes_sh.pdf"
   - "MacTutor / Strick, Jacob Bernoulli. https://mathshistory.st-andrews.ac.uk/Strick/Bernoulli_Jacob.pdf"
-  - "MacTutor, 27 April. https://mathshistory.st-andrews.ac.uk/Miscellaneous/messages/04-27/"
+  - "MacTutor, Christiaan Huygens. https://mathshistory.st-andrews.ac.uk/Biographies/Huygens/"
   - "MacTutor, Blaise Pascal. https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/"
   - "OpenStax, Introductory Statistics 2e, §3.1. https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology"
   - "OpenStax, Introductory Statistics 2e, §4.3. https://openstax.org/books/introductory-statistics-2e/pages/4-3-binomial-distribution"
@@ -161,7 +161,7 @@ timeline
 
 </details>
 
-现在有了一个可用的数。独立抛公平硬币，每一种完整记录机会相等。抛多少次，总分平方的平均就是多少。若抛一百次，有一半的记录总分的平方都不小于 400，另一半就算全得零，平均也有 $400÷2=200$。这件事可能吗？只凭平均数，能把这个比例的上限压到几分之几？
+现在有了一个可用的数。独立抛公平硬币，每一种完整记录机会相等。抛多少次，总分平方的平均就是多少。若抛一百次，假设有一半的记录总分的平方都不小于 400，另一半就算全得零，平均也有 $400÷2=200$。这件事可能吗？只凭平均数，能把这个比例的上限压到几分之几？
 
 <details><summary>从平均数找一条上限</summary>
 

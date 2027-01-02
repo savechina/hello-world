@@ -2083,3 +2083,7 @@ The parent tasks above remain open until their evidence is recorded. Use the exi
 - [X] T954 [US7] 复核 T942、T951。五组按申请先后排列，给出改期限制。对比两种规则，并改变 B 的限制。删去约束、替代分配或重排结果应触发双语回归检查。
 - [X] T955 [US4] 将 [53 个模型的案例反查和六条来源复核](../../../review/decision-audit.md) 对应到 model-trials.md 题号及 sources.json 记录。仅计编辑推演。第 19 题英文读数是否相异有歧义，保留原题和评分，独立复核时须接受明确条件的推理并在下一版研究材料定稿前处理。
 - T337 追踪 T354、T358、T371 的未决事项。六条分句的复核不能外推至全部 726 个来源记录。还需核原文、反证、双语改写及省略理由，尤其是 related-editions.md 中每种语言 11 个非同版条目。T346、T350 独立复核另记。
+
+## Phase 211 · 审计修复与复核（2027-01-02）
+
+- [X] T956 [US4] 按两个并行只读审阅（T354/T358 证据与反例；T371 双语保全 + 53 个模型复核）修复 P2 措辞缺陷：中文 math/01 补“假设”限定、math/01 的惠更斯来源改为传记页并重核 reader 问题、en society/07 恢复“地图不是疆域”专名、en math/12 表头补差商记号、philosophy/06 英文补第九章“后果与义务”术语对、craft/08 英文补“理由写在背面”。重跑全套验证（validator 0/0、check_reading、check_evidence、harness、unittest 160、Node 17）。模型标签 M1–M8 与 P3 项留待下一编辑轮；T258 仍 HOLD。

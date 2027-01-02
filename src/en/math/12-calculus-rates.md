@@ -264,7 +264,7 @@ Divide $22.05-20=2.05$ meters by 0.1 seconds for 20.5 m/s. Starting at 2, find t
 
 <details><summary>Check both rows</summary>
 
-| Step (s) | Time (s) | Distance (m) | Change (m) | Average speed (m/s) |
+| Step (s) | Time (s) | Distance (m) | Change (m) | Average speed (m/s) $\frac{s(2+h)-s(2)}{h}$ |
 |---|---|---|---|---|
 | 0.1 | 2.1 | 22.05 | 2.05 | 20.5 |
 | 0.01 | 2.01 | 20.2005 | 0.2005 | 20.05 |

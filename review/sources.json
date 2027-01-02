@@ -12115,8 +12115,8 @@
   },
   {
     "id": "M01.huygens",
-    "source": "https://mathshistory.st-andrews.ac.uk/Miscellaneous/messages/04-27/",
-    "url": "https://mathshistory.st-andrews.ac.uk/Miscellaneous/messages/04-27/",
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Huygens/",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Huygens/",
     "anchors": [
       "惠更斯",
       "Huygens"
@@ -12125,17 +12125,17 @@
       "1657",
       "1657"
     ],
-    "check": "Huygens published his work on games of chance in 1657.",
-    "boundary": "Date of publication, not the beginning of all probability thinking.",
+    "check": "MacTutor’s Huygens biography records his 1657 work on games of chance (De Ratiociniis).",
+    "boundary": "The biography dates the publication; it does not mark the start of all probability thinking.",
     "reader": {
       "kind": "fact",
       "zh": [
-        "1657 年这一格能证明谁最先想到公平分法吗？",
-        "它给惠更斯论机会游戏的著作定了出版年份。此前的通信已经提出分赌本的问题。"
+        "传记里哪一年记录了惠更斯关于机会游戏的著作？",
+        "1657 年，惠更斯出版《论赌博中的推理》。更早的帕斯卡-费马通信已经提出分赌本问题。"
       ],
       "en": [
-        "Does the date 1657 settle who first thought of a fair division?",
-        "It dates Huygens’ publication on games of chance. Earlier correspondence already posed the problem of dividing the stakes."
+        "Which year does the biography give for Huygens’ work on games of chance?",
+        "1657: Huygens published On Reasoning in Games of Chance. The earlier Pascal–Fermat correspondence had already posed dividing the stakes."
       ]
     },
     "trace": [

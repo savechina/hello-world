@@ -132,7 +132,7 @@ B asks “Can anyone check this?” Pennycook and Rand’s 2021 review shows tha
 
 At 8:30 a caretaker sees a locked gate. That tells you about the gate then. What if it normally opens at nine?
 
-Try another case. The school paper and radio station both say the library closes at four today. The paper cites the duty roster. The presenter asked a librarian. At ten past four a classmate photographs people reading inside. Can readers still enter after four? Write down what each report establishes and one thing you would check next.
+Try another case. The school paper and radio station both report that the library closes at four. The paper cites the duty roster. The presenter asked a librarian. At ten past four a classmate photographs readers inside. Can readers still enter after four? Write down what each report establishes and one thing to check next.
 
 <details><summary>Check the three library reports</summary>
 
@@ -188,7 +188,7 @@ Suppose a club must notify 40 people of a new date. At 0.5 yuan each, 40 copies 
 
 If you can hand the eight people a copy each, printing costs 8 × 0.5 = 4 yuan. If they are away, printing alone cannot reach them. To check who issued the notice, look for the signed original.
 
-**What did you just discover?** Check cost, reach and credibility separately. Like a [map](../nature/07-models-and-uncertainty.md), a roster omits details. Who actually read the notice?
+**What did you just discover?** Check cost, reach and credibility separately. The [map is not the territory](../mental_models.md#map-is-not-territory-map-is-not-territory): a roster cannot tell who actually read it.
 
 All forty join and thirty-six confirm receipt. Four copies cost 4 × 0.5 = 2 yuan. Silent members may have read it, and one person could click forty times. Ask the four what needs explaining.
 

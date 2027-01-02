@@ -63,7 +63,7 @@ In 2000 Parasuraman, Sheridan and Wickens distinguished [acquiring information, 
 
 ### Give the tool a useful job {#service-team}
 
-It is 3 pm on Saturday. Yu adds “Today, North.” The operator joins her two messages as R17. Each request has its own number, never reused after cancellation. R18 asks for P7 at North that same evening. Write your procedure on paper. Draft both replies unaided.
+It is 3 pm on Saturday. Yu adds “Today, North.” The operator joins her two messages as R17. Each request has its own number, never reused after cancellation. R18 asks for North P7 that evening. On paper, draft both replies unaided, and write your reasons on the back.
 
 > **Stop and Think** What would you give AI to help design this service? What should it return? Write a request before opening a teammate’s attempt.
 

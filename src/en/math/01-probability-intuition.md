@@ -23,7 +23,7 @@ sources:
   - "MacTutor, Kolmogorov. https://mathshistory.st-andrews.ac.uk/BEA/kolmogorov_bea.pdf"
   - "MacTutor, Thomas Bayes. https://mathshistory.st-andrews.ac.uk/SH/bayes_sh.pdf"
   - "MacTutor / Strick, Jacob Bernoulli. https://mathshistory.st-andrews.ac.uk/Strick/Bernoulli_Jacob.pdf"
-  - "MacTutor, 27 April. https://mathshistory.st-andrews.ac.uk/Miscellaneous/messages/04-27/"
+  - "MacTutor, Christiaan Huygens. https://mathshistory.st-andrews.ac.uk/Biographies/Huygens/"
   - "MacTutor, Blaise Pascal. https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/"
   - "OpenStax, Introductory Statistics 2e, §3.1. https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology"
   - "OpenStax, Introductory Statistics 2e, §4.3. https://openstax.org/books/introductory-statistics-2e/pages/4-3-binomial-distribution"
