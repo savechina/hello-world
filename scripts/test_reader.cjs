@@ -509,7 +509,10 @@ async function checkOfflineBook(browser) {
     page.setDefaultTimeout(6000);
     page.on('pageerror', error => unexpected.push([page.url(), error.message]));
     page.on('request', request => {
-      if (/^https?:/.test(request.url())) unexpected.push([page.url(), request.url()]);
+      const url = request.url();
+      if (/^https?:/.test(url) && url !== 'https://www.googletagmanager.com/gtag/js?id=G-JBDQHSMGWL') {
+        unexpected.push([page.url(), url]);
+      }
     });
     try {
       if (javaScriptEnabled) for (const file of pages) {

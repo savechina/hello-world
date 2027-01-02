@@ -2607,6 +2607,12 @@ def validate_html(root, book_dir, image_targets, errors, warnings):
                 r"\brel=['\"](?:canonical|alternate)['\"]", tag, re.IGNORECASE
             ):
                 continue
+            if re.match(r"<script\b", tag, re.IGNORECASE) and re.search(
+                r"\bsrc=['\"]https://www\.googletagmanager\.com/gtag/js\?id=G-JBDQHSMGWL['\"]",
+                tag,
+                re.IGNORECASE,
+            ):
+                continue
             errors.append(f"{html_path}: external script/link/CDN reference found")
             break
         if "mathjax" in html.lower():

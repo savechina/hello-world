@@ -122,7 +122,7 @@ Self-host KaTeX CSS + fonts: the slice vendors KaTeX 0.16.4 (`assets/css/katex.m
 Reader UI (combining the best of the existing `hello-rust/docs` mdBook setup with mdBook 0.5 requirements):
 - `assets/css/reader-theme.css`: warm paper/reader typography, chapter H1, opening-story lede, `仁言曰` author-note callout, recall/self-check cards, tables/charts.
 - `theme/pagetoc.css` + `theme/pagetoc.js`: local right-side page TOC from page headings (`H1`–`H4`), sticky at `>=1440px`, hidden below that width, active-section highlighting; no `mdbook-pagetoc` runtime dependency or external CDN.
-- `theme/head.hbs`: canonical, Open Graph, Twitter and JSON-LD metadata; no analytics/third-party scripts. `scripts/fix_book_urls.py` rewrites source `.md` paths in canonical/OG URLs to `.html` after build.
+- `theme/head.hbs`: canonical, Open Graph, Twitter and JSON-LD metadata, plus the Google Analytics tag (`G-JBDQHSMGWL`) matching `boltdb-rs/docs`. `scripts/fix_book_urls.py` rewrites source `.md` paths in canonical/OG URLs to `.html` after build. `scripts/validate_book.py` allows that configured tag as the only external script.
 - `git-repository-icon = "fab-github"` is required for mdBook 0.5's Font Awesome 6 icon parser (`fa-github` works only in older versions).
 
 Verify built pages reference no external formula CDN.
@@ -357,7 +357,7 @@ Validation checks:
 - chapter frontmatter validates against `contracts/chapter-frontmatter.schema.json` (incl. `sources`, `prerequisites`, `estimated_read_minutes`, `concepts`, `assessment_points`, `models`, `values`); each chapter body starts with an H1 matching `title`;
 - path/lang/order match directory & filename; required template sections present (FR-021/SC-016); **every chapter in every path and both languages** contains the reconstruction elements (2–3 recommended, at least 2 enforced stop-and-think blocks, insight naming, thinking-moves footer, formula anchor line when display formulas exist; zh/en markers per `contracts/authoring-contract.md` §8.3 / research Decision 18a) and a static knowledge check (FR-016/FR-020/Constitution VIII);
 - every chapter links explicitly to ≥2 chapters in different knowledge paths (FR-008/SC-006) and has zh/en parity in full-book mode;
-- built HTML contains no visible YAML frontmatter leakage, no `.md` canonical/OG URLs, no raw `$...$`, no MathJax/external CDN references; custom `reader-theme.css`, `theme/pagetoc.css`, `theme/pagetoc.js`, local Mermaid init/runtime and copied KaTeX fonts are linked/present; generated `404.html` uses `<base href="/hello-world/">`;
+- built HTML contains no visible YAML frontmatter leakage, no `.md` canonical/OG URLs, no raw `$...$`, no MathJax/external CDN references (the configured Google Analytics tag is the only permitted external script); custom `reader-theme.css`, `theme/pagetoc.css`, `theme/pagetoc.js`, local Mermaid init/runtime and copied KaTeX fonts are linked/present; generated `404.html` uses `<base href="/hello-world/">`;
 - every chapter has ≥1 misconception + evidentiary label + traceable source + natural-prose/cognitive-load/voice compliance checks (SC-019) + recall hook + static knowledge check (FR-020);
 - mid-path stage review at order 5 and path-end comprehensive review/self-check (FR-023/SC-018); mastery criteria + remediation routing in reviews + static progress checklist in `learning_path.md` (FR-029/SC-024);
 - every path has ≥1 historical timeline (SC-003, Mermaid preferred);
@@ -528,7 +528,7 @@ Use a static local server on the validated output, `old/m1/book/` for the pilot 
 - [ ] mdBook state after replacement: active link is highlighted, chapter fold toggles still work, the active chapter stays in view at its previous offset where possible, and `on-this-page` header rows still appear under the active chapter.
 - [ ] Keyboard: Tab to the language menu, Enter/Space opens, Escape closes and returns focus; focus outline is visible; `aria-current` marks the active language.
 - [ ] On a narrow screen check the sidebar and language menu for overlap. At browser defaults check the 14 px label, 16 px items and 44 px minimum hit areas.
-- [ ] Browser console has no errors; network panel shows no external CDN/third-party requests; right-side page TOC still renders on wide screens and follows the current page's headings.
+- [ ] Browser console has no errors; network panel shows no external CDN/third-party requests other than the configured Google Analytics tag; right-side page TOC still renders on wide screens and follows the current page's headings.
 - [ ] `mdbook serve` does not run `fix_book_urls.py`; use the clean build → `fix_book_urls.py` → validator flow for final canonical/OG metadata checks.
 
 ### Notes

@@ -37,6 +37,14 @@ class PreviewTests(unittest.TestCase):
         self.assertNotIn('通识知识手册', head)
         self.assertIn('"teaches": "Check two slips."', head)
 
+    def test_analytics_tag_survives_page_details(self):
+        html = self.render().replace(
+            '</head>',
+            '<script async src="https://www.googletagmanager.com/gtag/js?id=G-JBDQHSMGWL"></script></head>',
+        )
+        updated = page_details(html, self.path)
+        self.assertIn('src="https://www.googletagmanager.com/gtag/js?id=G-JBDQHSMGWL"', updated.split('</head>')[0])
+
     def test_quotes_and_tags_stay_text_in_both_formats(self):
         prompt = 'Compare "A & B" with </script> and <title>.'
         html = self.render(prompt)
